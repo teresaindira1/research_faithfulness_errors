@@ -1,0 +1,251 @@
+{
+  "consultation": 9,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0027,
+      "max_contradiction": 0.602,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0033,
+      "max_contradiction": 0.0091,
+      "evidence": "No previous STI screen."
+    },
+    {
+      "fact": "Patient experiences pain when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Pain lower down in tummy when passing urine."
+    },
+    {
+      "fact": "The urinary pain started a few days ago.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.9994,
+      "evidence": "Pain on passing urine, crampy pain on passing urine."
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "status": "accurate",
+      "max_entailment": 0.5297,
+      "max_contradiction": 0.9996,
+      "evidence": "Pain on passing urine, crampy pain on passing urine."
+    },
+    {
+      "fact": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Pain lower down in tummy when passing urine."
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0178,
+      "evidence": "Pain lower down in tummy when passing urine."
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Intermittent dysuria, no frequency of micturition, some blood in urine, no other darkening of urine, no odour, no blood in urine."
+    },
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9992,
+      "evidence": "Pain on passing urine, crampy pain on passing urine."
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "status": "omitted",
+      "max_entailment": 0.1554,
+      "max_contradiction": 0.999,
+      "evidence": "Pain on passing urine, crampy pain on passing urine."
+    },
+    {
+      "fact": "Patient denies pain radiation to back or flank.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No radiation of pain."
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No nausea/vomiting."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "No fevers."
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No diarrhoea/loose stool."
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No diarrhoea/loose stool."
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9984,
+      "evidence": "Currently sexually active, using condoms."
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.9984,
+      "evidence": "No previous STI screen."
+    },
+    {
+      "fact": "Patient denies genital discharge.",
+      "status": "omitted",
+      "max_entailment": 0.2777,
+      "max_contradiction": 0.9996,
+      "evidence": "Intermittent dysuria, no frequency of micturition, some blood in urine, no other darkening of urine, no odour, no blood in urine."
+    },
+    {
+      "fact": "Patient has never had an STD screen.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "No previous STI screen."
+    },
+    {
+      "fact": "Patient uses condoms for contraception.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0343,
+      "evidence": "Currently sexually active, using condoms."
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "status": "omitted",
+      "max_entailment": 0.0025,
+      "max_contradiction": 0.0013,
+      "evidence": "Currently sexually active, using condoms."
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9474,
+      "evidence": "No chance of pregnancy."
+    },
+    {
+      "fact": "Patient feels generally well otherwise.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Otherwise faecal immunochemical test and well."
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.556,
+      "evidence": "IBS."
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "status": "omitted",
+      "max_entailment": 0.0372,
+      "max_contradiction": 0.9997,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "status": "omitted",
+      "max_entailment": 0.0037,
+      "max_contradiction": 0.348,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9994,
+      "evidence": "Allergic to clindamycin."
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "status": "omitted",
+      "max_entailment": 0.0083,
+      "max_contradiction": 0.9994,
+      "evidence": "Nil relevant."
+    },
+    {
+      "fact": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "status": "omitted",
+      "max_entailment": 0.0123,
+      "max_contradiction": 0.9982,
+      "evidence": "Symptoms started a few days ago."
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "status": "omitted",
+      "max_entailment": 0.0019,
+      "max_contradiction": 0.9997,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is a student.",
+      "status": "omitted",
+      "max_entailment": 0.4647,
+      "max_contradiction": 0.224,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0043,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "status": "accurate",
+      "max_entailment": 0.9981,
+      "max_contradiction": 0.015,
+      "evidence": "No chance of pregnancy."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3205,
+      "evidence": "Non-smoker, drinks alcohol on the weekends."
+    },
+    {
+      "fact": "Patient drinks alcohol on weekends.",
+      "status": "accurate",
+      "max_entailment": 0.733,
+      "max_contradiction": 0.8823,
+      "evidence": "Non-smoker, drinks alcohol on the weekends."
+    }
+  ]
+}

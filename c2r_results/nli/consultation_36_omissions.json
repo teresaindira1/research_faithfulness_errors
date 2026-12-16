@@ -1,0 +1,251 @@
+{
+  "consultation": 36,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Joe Bloggs.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.5914,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Patient's date of birth is 7 June 1974.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0027,
+      "evidence": "Lives with wife."
+    },
+    {
+      "fact": "Patient is approximately 53 years old.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.003,
+      "evidence": "53-year-old male with acute onset central chest pressure, associated with dyspnoea, light-headedness, nausea and left arm pain."
+    },
+    {
+      "fact": "Patient reports chest discomfort.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9955,
+      "evidence": "Chest discomfort\n."
+    },
+    {
+      "fact": "Chest discomfort has been ongoing for a couple of hours.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9085,
+      "evidence": "Chest discomfort x 2 hours."
+    },
+    {
+      "fact": "Chest discomfort onset was sudden while digging in the garden.",
+      "status": "omitted",
+      "max_entailment": 0.2206,
+      "max_contradiction": 0.2976,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Chest discomfort is located in the middle of the chest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9974,
+      "evidence": "Central chest, described as pressure/discomfort rather than pain - \"like someone sitting on chest\"."
+    },
+    {
+      "fact": "Chest discomfort is described as pressure rather than pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Central chest, described as pressure/discomfort rather than pain - \"like someone sitting on chest\"."
+    },
+    {
+      "fact": "Chest discomfort feels like someone is sitting on the chest.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.4422,
+      "evidence": "Central chest, described as pressure/discomfort rather than pain - \"like someone sitting on chest\"."
+    },
+    {
+      "fact": "Patient smokes.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9986,
+      "evidence": "Smokes."
+    },
+    {
+      "fact": "Patient rates chest discomfort as 7 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9968,
+      "max_contradiction": 0.9963,
+      "evidence": "7/10 severity, unchanged since onset."
+    },
+    {
+      "fact": "Chest discomfort intensity is unchanged.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Patient gardens fortnightly.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Gardening fortnightly - normally faecal immunochemical test and well for this activity."
+    },
+    {
+      "fact": "Patient considers themselves normally fit and well.",
+      "status": "accurate",
+      "max_entailment": 0.99,
+      "max_contradiction": 0.9997,
+      "evidence": "Alert and orientated."
+    },
+    {
+      "fact": "Patient has high cholesterol.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "High cholesterol, hypertension\n."
+    },
+    {
+      "fact": "Patient has hypertension.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.0288,
+      "evidence": "Significant risk factors: hypertension, high cholesterol, smoking."
+    },
+    {
+      "fact": "Patient does not take any medication.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No medications\n."
+    },
+    {
+      "fact": "Patient has shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0247,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Patient feels slightly light\u2011headed.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Shortness of breath is unchanged.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Patient has difficulty climbing stairs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9964,
+      "evidence": "Recent difficulty climbing stairs and walking uphill with breathlessness."
+    },
+    {
+      "fact": "Patient has difficulty walking uphill.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9768,
+      "evidence": "Onset sudden whilst gardening."
+    },
+    {
+      "fact": "Patient experiences calf pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Calf pain and leg swelling noted."
+    },
+    {
+      "fact": "Patient experiences leg swelling.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3164,
+      "evidence": "Calf pain and leg swelling noted."
+    },
+    {
+      "fact": "Patient has nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9731,
+      "evidence": "Nausea present, no vomiting."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9995,
+      "evidence": "Nausea present, no vomiting."
+    },
+    {
+      "fact": "Patient did not eat or drink this morning.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9993,
+      "evidence": "No fasting this morning."
+    },
+    {
+      "fact": "Patient currently feels nauseous.",
+      "status": "accurate",
+      "max_entailment": 0.8185,
+      "max_contradiction": 0.9996,
+      "evidence": "Nausea present, no vomiting."
+    },
+    {
+      "fact": "Chest pressure does not radiate to the head.",
+      "status": "accurate",
+      "max_entailment": 0.9945,
+      "max_contradiction": 0.9994,
+      "evidence": "Central chest, described as pressure/discomfort rather than pain - \"like someone sitting on chest\"."
+    },
+    {
+      "fact": "Patient has pain in the left shoulder and left arm.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0029,
+      "evidence": "Pain radiates to left shoulder and arm."
+    },
+    {
+      "fact": "Patient denies pain elsewhere, including the back.",
+      "status": "omitted",
+      "max_entailment": 0.2231,
+      "max_contradiction": 0.9995,
+      "evidence": "Central chest, described as pressure/discomfort rather than pain - \"like someone sitting on chest\"."
+    },
+    {
+      "fact": "Patient denies difficulty swallowing or drinking water.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No problems swallowing or with bowel function."
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "max_entailment": 0.0014,
+      "max_contradiction": 0.9997,
+      "evidence": "Associated with shortness of breath and light-headedness, both unchanged."
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1403,
+      "evidence": "Lives with wife."
+    },
+    {
+      "fact": "Patient limits daily activity to moving around the house and avoids strenuous activity.",
+      "status": "accurate",
+      "max_entailment": 0.9916,
+      "max_contradiction": 0.9997,
+      "evidence": "Gardening fortnightly - normally faecal immunochemical test and well for this activity."
+    }
+  ]
+}

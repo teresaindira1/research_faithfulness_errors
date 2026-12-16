@@ -1,0 +1,108 @@
+{
+  "consultation": 39,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Wheeze\n.",
+      "category": "accurate",
+      "evidence": "Patient reports wheezing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wheeze started 2 days ago after cleaning house and exposure to dust.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Onset gradual, approximately 1 hour after cleaning.",
+      "category": "accurate",
+      "evidence": "Wheezing began after approximately one hour of exposure.",
+      "score": 0.9983
+    },
+    {
+      "note_sentence": "Worsening over past 2 days, particularly at night.",
+      "category": "accurate",
+      "evidence": "Wheezing worsens at night.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with shortness of breath and difficulty completing sentences when talking.",
+      "category": "accurate",
+      "evidence": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain on deep breathing.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain on deep breath.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No dizziness.",
+      "category": "accurate",
+      "evidence": "Patient denies dizziness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking normal, drinking 4-5 glasses water daily.",
+      "category": "accurate",
+      "evidence": "Patient drinks about four to five glasses of water per day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Asthma as child, mostly resolved.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Wheeze can recur with prolonged running.",
+      "category": "accurate",
+      "evidence": "Wheezing worsens at night.",
+      "score": 0.9914
+    },
+    {
+      "note_sentence": "Has asthma inhaler from couple of months ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Hay fever in summer, not currently treated.",
+      "category": "accurate",
+      "evidence": "Patient experiences hay fever in the summer.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Asthma inhaler (from 2 months ago).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Has previously taken steroids for asthma.",
+      "category": "accurate",
+      "evidence": "Patient has previously taken steroids for asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives near doctor's surgery (few minutes drive).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Suspects dust allergy.",
+      "category": "accurate",
+      "evidence": "Patient suspects an allergy to dust.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other known allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known other allergies.",
+      "score": 0.9995
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "consultation": 1,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Diarrhea\n.",
+      "category": "accurate",
+      "evidence": "Patient has had diarrhea for the last three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "3 days loose watery diarrhea, 6-7 times daily.",
+      "category": "accurate",
+      "evidence": "Patient has had diarrhea for the last three days.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "Lower left-sided abdominal pain described as cramping, comes and goes.",
+      "category": "accurate",
+      "evidence": "Pain is located in the left side of the lower abdomen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Initial vomiting at symptom onset, now resolved.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No blood in stools or vomit.",
+      "category": "accurate",
+      "evidence": "Patient passes stool 6-7 times per day.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Fever noted at symptom onset 3-4 days ago, currently denies fever but feels weak and shaky.",
+      "category": "accurate",
+      "evidence": "Patient had a temperature at symptom onset 3-4 days ago.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Loss of appetite but tolerating fluids well.",
+      "category": "accurate",
+      "evidence": "No blood in vomit.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Eating light foods - soups, smoothies, liquid foods mainly.",
+      "category": "accurate",
+      "evidence": "Patient is currently consuming soups, smoothies and other liquid foods.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ate Chinese takeaway 4 days ago.",
+      "category": "accurate",
+      "evidence": "Patient ate Chinese takeaway about four days ago.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "One child at home had vomiting but no diarrhea, wife and other child well.",
+      "category": "accurate",
+      "evidence": "No other family members have diarrhea; one child had vomiting only.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Affecting daily activities - needs to stay close to toilet.",
+      "category": "accurate",
+      "evidence": "Patient goes to the toilet frequently.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Has continued to attend work despite symptoms.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Asthma - well controlled on inhaler.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Inhaler for asthma only.",
+      "category": "accurate",
+      "evidence": "Patient uses an inhaler for asthma.",
+      "score": 0.9888
+    },
+    {
+      "note_sentence": "Accountant.",
+      "category": "accurate",
+      "evidence": "Patient works as an accountant.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with wife and two children.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife and two children.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No alcohol use.",
+      "category": "accurate",
+      "evidence": "Patient does not drink alcohol.",
+      "score": 0.9998
+    }
+  ]
+}

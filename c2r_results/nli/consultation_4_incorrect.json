@@ -1,0 +1,198 @@
+{
+  "consultation": 4,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Viral illness - sore throat, runny nose, cough\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "4 weeks feeling unwell.",
+      "category": "accurate",
+      "evidence": "Patient had a runny nose that started four days ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Started with sore throat and runny nose after exposure to colleague's sneezing.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Sore throat quite painful for 1-2 days, now resolving.",
+      "category": "accurate",
+      "evidence": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "Painful to swallow initially.",
+      "category": "accurate",
+      "evidence": "Patient had a sore throat that started four days ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Runny nose clearing, currently congested.",
+      "category": "accurate",
+      "evidence": "Patient reports constant nasal congestion (stuffed nose).",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Dry cough started yesterday, constant throughout day, not painful.",
+      "category": "accurate",
+      "evidence": "Patient has a dry cough that started yesterday and is constant.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Night sweats for 3-4 days causing tiredness and unease.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Initial fever now settling with Paracetamol and Ibuprofen.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels winded on exertion, hasn't attended gym.",
+      "category": "accurate",
+      "evidence": "Patient experiences shortness of breath on exertion but not at rest.",
+      "score": 0.9978
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No ear pain/discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies ear blockage or discharge.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "General intermittent headaches.",
+      "category": "accurate",
+      "evidence": "Patient has intermittent general headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No visual disturbance/photophobia.",
+      "category": "accurate",
+      "evidence": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No nausea/vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea or vomiting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bowels normal.",
+      "category": "accurate",
+      "evidence": "Patient reports normal bowel movements.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Passing urine normally.",
+      "category": "accurate",
+      "evidence": "Patient reports normal urination.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Increased thirst, eating slightly less than usual.",
+      "category": "accurate",
+      "evidence": "Patient reports slightly reduced food intake.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No rashes.",
+      "category": "accurate",
+      "evidence": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Muscle aches/joint pain started past couple days.",
+      "category": "accurate",
+      "evidence": "Patient reports muscle and joint aches that started in the past couple days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No difficulty breathing at rest, managing work.",
+      "category": "accurate",
+      "evidence": "Patient works as an accountant.",
+      "score": 0.9823
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "Paracetamol, Ibuprofen (self-prescribed for fever)\n.",
+      "category": "accurate",
+      "evidence": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "Grandmother type 2 diabetes.",
+      "category": "accurate",
+      "evidence": "Patient's grandmother has type 2 diabetes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Great grandfather eczema.",
+      "category": "accurate",
+      "evidence": "Patient's great-grandfather had eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Accountant.",
+      "category": "accurate",
+      "evidence": "Patient works as an accountant.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Currently busy work period (end of year).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Denies mood/anxiety issues.",
+      "category": "accurate",
+      "evidence": "Patient denies photophobia.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Occasional cigar smoker at company parties.",
+      "category": "accurate",
+      "evidence": "Patient occasionally smokes cigars at social events.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Occasional alcohol drinker socially.",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol occasionally and is not a heavy drinker.",
+      "score": 0.9998
+    }
+  ]
+}

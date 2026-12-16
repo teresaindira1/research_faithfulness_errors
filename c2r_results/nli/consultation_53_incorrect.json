@@ -1,0 +1,144 @@
+{
+  "consultation": 53,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Wheeziness and shortness of breath\n.",
+      "category": "accurate",
+      "evidence": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "2-3 days wheeziness and shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient reports shortness of breath for 2-3 days.",
+      "score": 0.9955
+    },
+    {
+      "note_sentence": "Associated with cough and fever (37\u00b0C).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Unable to walk to work due to shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient cannot walk to work due to shortness of breath.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Difficulty completing sentences occasionally.",
+      "category": "accurate",
+      "evidence": "Patient currently works from home or takes sick leave due to symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No haemoptysis.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in sputum.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not woken at night.",
+      "category": "accurate",
+      "evidence": "Patient denies being woken at night by symptoms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Unable to exercise.",
+      "category": "accurate",
+      "evidence": "Patient occasionally missed school due to asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Currently feeling well at rest.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Childhood asthma (quite bad, required hospitalisation occasionally, missed school).",
+      "category": "accurate",
+      "evidence": "Patient occasionally missed school due to asthma.",
+      "score": 0.988
+    },
+    {
+      "note_sentence": "Also hay fever and eczema as child.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Similar wheezing symptoms in adulthood previously but cannot recall when.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Asthma resolved 3-4 years ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Salbutamol inhaler normally every few weeks, also used with exercise.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives with partner.",
+      "category": "accurate",
+      "evidence": "Patient lives with partner.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Engineer.",
+      "category": "accurate",
+      "evidence": "Patient is an engineer.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Recently working from home/on sick leave.",
+      "category": "accurate",
+      "evidence": "Patient currently works from home or takes sick leave due to symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Alcohol: one glass of wine every 2-3 days.",
+      "category": "accurate",
+      "evidence": "Patient drinks one glass of wine every 2-3 days.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Temperature 37\u00b0C.",
+      "category": "accurate",
+      "evidence": "Patient measured temperature of 37\u00b0C.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Currently asymptomatic at rest.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Able to climb stairs.",
+      "category": "accurate",
+      "evidence": "Patient can go up and down stairs without difficulty.",
+      "score": 0.9998
+    }
+  ]
+}

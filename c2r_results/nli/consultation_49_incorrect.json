@@ -1,0 +1,144 @@
+{
+  "consultation": 49,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Lower abdominal pain\n.",
+      "category": "accurate",
+      "evidence": "Patient has severe lower abdominal pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lower abdominal pain for few days, worsening significantly.",
+      "category": "accurate",
+      "evidence": "Abdominal pain started a few days ago and has been worsening.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain 8/10 severity.",
+      "category": "accurate",
+      "evidence": "Pain severity is 8 out of 10.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Located in lower abdomen below belly button, in midline.",
+      "category": "accurate",
+      "evidence": "Pain is located in the lower abdomen, below the umbilicus, and in the midline.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Constant but getting worse from time to time.",
+      "category": "accurate",
+      "evidence": "Pain is constant.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Associated with light pink vaginal bleeding (different from normal period which stopped 2-3 weeks ago), nausea without vomiting, and constipation last week now resolved.",
+      "category": "accurate",
+      "evidence": "Patient reports intermittent light-colored vaginal bleeding.",
+      "score": 0.9893
+    },
+    {
+      "note_sentence": "Normal bowel movements this week.",
+      "category": "accurate",
+      "evidence": "Bowel movements are normal this week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Small amount of vaginal discharge.",
+      "category": "accurate",
+      "evidence": "Patient has a small amount of vaginal discharge.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies difficulty breathing, shoulder pain, fever, or feeling faint.",
+      "category": "accurate",
+      "evidence": "Pain severity is 8 out of 10.",
+      "score": 0.9956
+    },
+    {
+      "note_sentence": "Able to continue work and regular activities but pain is very uncomfortable.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Last period 2-3 weeks ago, normal.",
+      "category": "accurate",
+      "evidence": "Last menstrual period was about two to three weeks ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Sexually active, last intercourse 4 days ago.",
+      "category": "accurate",
+      "evidence": "Patient has regular sexual intercourse, most recent encounter four days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Using Implanon contraception for 1 year.",
+      "category": "accurate",
+      "evidence": "Patient uses an implant contraceptive placed one year ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Periods irregular/sporadic since starting Implanon.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional constipation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pregnancy test done approximately 1 month ago (negative).",
+      "category": "accurate",
+      "evidence": "Patient took a pregnancy test about a month ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No recent foreign travel.",
+      "category": "accurate",
+      "evidence": "Patient traveled abroad a year ago, not recently.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Amoxicillin allergy.",
+      "category": "accurate",
+      "evidence": "Patient has an amoxicillin allergy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No previous pregnancies.",
+      "category": "accurate",
+      "evidence": "Patient has no prior pregnancies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No previous surgery.",
+      "category": "accurate",
+      "evidence": "Patient has no prior surgeries.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Implanon (contraceptive implant)\n.",
+      "category": "accurate",
+      "evidence": "Patient uses an implant contraceptive placed one year ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "School teacher.",
+      "category": "accurate",
+      "evidence": "Patient works as a school teacher.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with husband and husband's family.",
+      "category": "accurate",
+      "evidence": "Patient lives with husband and his family.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies smoking and alcohol use.",
+      "category": "accurate",
+      "evidence": "Patient was unable to state smoking or alcohol use.",
+      "score": 0.9998
+    }
+  ]
+}

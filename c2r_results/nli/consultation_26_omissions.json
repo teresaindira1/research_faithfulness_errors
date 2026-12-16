@@ -1,0 +1,125 @@
+{
+  "consultation": 26,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0013,
+      "evidence": "Lip swelling and difficulty breathing\n."
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0016,
+      "evidence": "History of severe allergic reaction at age 6 requiring hospital admission (details unclear, mother present)."
+    },
+    {
+      "fact": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Acute onset lip swelling after eating prawn soup at approximately 19:00."
+    },
+    {
+      "fact": "Patient has swelling of the upper lip that is getting bigger.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0005,
+      "evidence": "Lip swelling and difficulty breathing\n."
+    },
+    {
+      "fact": "Swelling developed approximately half an hour after the prawn soup.",
+      "status": "accurate",
+      "max_entailment": 0.9968,
+      "max_contradiction": 0.02,
+      "evidence": "Previous similar episode approximately 1 year ago after eating at Chinese restaurant (curry or similar), woke next morning with swelling and difficult breathing."
+    },
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "Lip swelling and difficulty breathing\n."
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9706,
+      "evidence": "Denies throat closing sensation but reports generally difficult breathing."
+    },
+    {
+      "fact": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0003,
+      "evidence": "Previous similar episode approximately 1 year ago after eating at Chinese restaurant (curry or similar), woke next morning with swelling and difficult breathing."
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0012,
+      "evidence": "Asthma\n."
+    },
+    {
+      "fact": "Patient uses a salbutamol inhaler regularly.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0005,
+      "evidence": "Salbutamol inhaler (regular use)."
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "status": "accurate",
+      "max_entailment": 0.9873,
+      "max_contradiction": 0.9993,
+      "evidence": "Salbutamol inhaler (regular use)."
+    },
+    {
+      "fact": "Patient has a peanut allergy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0021,
+      "evidence": "Known peanut allergy since childhood."
+    },
+    {
+      "fact": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0012,
+      "evidence": "Antihistamines occasionally for peanut allergy but unsure which type."
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "status": "accurate",
+      "max_entailment": 0.9462,
+      "max_contradiction": 0.9994,
+      "evidence": "History of severe allergic reaction at age 6 requiring hospital admission (details unclear, mother present)."
+    },
+    {
+      "fact": "Patient had a severe allergic reaction around the age of six.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "History of severe allergic reaction at age 6 requiring hospital admission (details unclear, mother present)."
+    },
+    {
+      "fact": "Patient feels a little dizzy currently.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.4093,
+      "evidence": "Currently feeling dizzy."
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Lives alone (mother present at time of consultation)."
+    }
+  ]
+}

@@ -1,0 +1,157 @@
+[
+  {
+    "fact": "Patient has a severe left-sided headache.",
+    "transcript_span": "Um, so I kind of woke up this morning, um, and I've just got this, really horrible pain on the left side of my head. Um, a real kind of headachy feeling.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Headache woke the patient at approximately 5:30 am.",
+    "transcript_span": "Um, probably around, five thirty ish.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Headache is ongoing at the time of consultation.",
+    "transcript_span": "Yes, it is.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a prior history of headaches that were less severe and usually involved the front of the head bilaterally.",
+    "transcript_span": "Um, I mean uh, I've, had a bit of a history with headaches, but nothing as severe as this before. Um, not so much on the one side, it tends to be, a bit of a cluster at the front of my head in a way. ... normally they kind of spread across the front of my head.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies neck stiffness.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies fever.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports mild photophobia, with eyes feeling sore in bright light.",
+    "transcript_span": "Um, it, I'm a little bit sensitive it just, it kind of, makes my eyes a little bit sore, but nothing that I can't really handle.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies nausea.",
+    "transcript_span": "Um, not really, like .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experienced brief dizziness on waking, which has since subsided.",
+    "transcript_span": "When I first got up this morning, my head felt a bit dizzy, but that's kind of subsided now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies family history of migraines.",
+    "transcript_span": "Uh, no. They haven't.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has a history of anxiety.",
+    "transcript_span": "My mum's had a history of anxiety as well but, no kind of like physical illnesses or anything like that.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports work-related stress for approximately two months.",
+    "transcript_span": "Uh, for probably about a couple of months now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports mood fluctuates with occasional frustration but not persistent anger or moodiness.",
+    "transcript_span": "I'm not, like moody, I'm not angry or, um, like I get a bit frustrated during the day. ... it kind of, um, ebbs and flows every now and then, but, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has been diagnosed with anxiety for about two years.",
+    "transcript_span": "I've had, um, like anxiety for about, two years now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is currently taking sertraline.",
+    "transcript_span": "Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports occasional anxiety at work but not severe.",
+    "transcript_span": "no, not necessarily at work, sometimes I do feel a bit anxious.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies suicidal thoughts.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports headache is initially worsened when lying down, feeling sore, then improves after a short period.",
+    "transcript_span": "when I lay down, like, uh, it kind of feels a little bit sore at first, ... but then again that's just kind of, um, soothes a little bit.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports headache improves overall when lying down.",
+    "transcript_span": "Uh, yeah, I would say so.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has taken paracetamol for the headache.",
+    "transcript_span": "I've taken some Paracetamol.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports paracetamol provided no relief.",
+    "transcript_span": "not really, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no other illnesses.",
+    "transcript_span": "Uh, none.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having hypertension.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has never had blood pressure checked.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no other current medications besides sertraline and paracetamol.",
+    "transcript_span": "Um, no, other, other than Sertraline and having taken, um, Paracetamol this morning, uh, nothing else.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no known drug allergies.",
+    "transcript_span": "Not that I'm aware of, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his partner.",
+    "transcript_span": "I live with my partner.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is a non-smoker.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a cat as a pet.",
+    "transcript_span": "I have a cat.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient tries to run at least three times per week.",
+    "transcript_span": "try to go running at least three times a week.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports diet is not unhealthy.",
+    "transcript_span": "I wouldn't say unhealthy.",
+    "is_uncertainty_fact": false
+  }
+]

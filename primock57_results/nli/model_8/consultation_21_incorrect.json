@@ -1,0 +1,96 @@
+{
+  "consultation": 21,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "score": 0.9278
+    },
+    {
+      "note_sentence": "Difficulty breathing.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling slightly anxious about his breathing.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Few minutes ago, struggling to breathe after being stung by a bee.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lips feel swollen on right side, bit sore, not fully swallowing.",
+      "category": "accurate",
+      "evidence": "Patient reports mild swelling of the right side of his lip.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No history of anaphylaxis.",
+      "category": "accurate",
+      "evidence": "Patient denies a history of anaphylaxis.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Never been given an epipen.",
+      "category": "accurate",
+      "evidence": "Patient has never been given an EpiPen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Occasional panic attacks.",
+      "category": "accurate",
+      "evidence": "Patient experiences occasional anxiety or panic attacks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Penicillin allergy.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to penicillin.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil relevant.",
+      "category": "accurate",
+      "evidence": "Patient reports no other medical conditions.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Lives alone, has a cat, no pets.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "On examination: Right upper arm - patch of erythema and erythematous puncture wound, no swelling.",
+      "category": "accurate",
+      "evidence": "Patient reports a rash on his arm at the site of the insect sting.",
+      "score": 0.999
+    }
+  ]
+}

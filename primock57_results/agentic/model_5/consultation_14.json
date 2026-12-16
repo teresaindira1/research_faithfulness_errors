@@ -1,0 +1,924 @@
+{
+  "consultation": 14,
+  "fact_list": [
+    {
+      "fact": "Patient's name is April.",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had a dry cough for approximately five to six days.",
+      "transcript_span": "Uh I think it started like maybe, a bit less than a week ago. Like maybe, maybe five or six days ago. ... It's quite dry.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "transcript_span": "It's just so continuous. ... And it's just all day, it like keeps me up at night as well",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a runny nose.",
+      "transcript_span": "And my nose is running.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a mild sore throat caused by coughing.",
+      "transcript_span": "I mean, apart from, I mean the coughing is giving me a sore throat. But it's not like, you know not more than, than that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that his ears feel okay and denies ear pain or discharge.",
+      "transcript_span": "No.They feel OK, actually. Yeah. . Nothing, nothing on the ears.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies labored breathing except when coughing.",
+      "transcript_span": "Um, I don't think so. Like, I guess I get laboured when I'm coughing and I can't breathe. But I, not, yeah, not, I, I don't think so. Not really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels generally tired.",
+      "transcript_span": "I don't feel restless. No, I feel you know, generally tired.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "No not, not that either.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shivering/chills.",
+      "transcript_span": "Um I've been having like, like shivers, even when I'm in, when I'm in bed.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to confirm whether they had a fever; they suspect they may have had one.",
+      "transcript_span": "But I haven't taken my temperature, so I'm not a hundred percent sure if I had a fever. But it feels like I probably did.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "transcript_span": "No. No, no nausea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "transcript_span": "No vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a brief episode of mild diarrhea that resolved.",
+      "transcript_span": "Um, I had a little bit of diarrhea. ... It got better. It was only like the first, like it started at the same time as the cough started. And then it stopped.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that appetite is okay.",
+      "transcript_span": "Um, I mean it's OK.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "transcript_span": "Ohh. Uh, no. No no, it's fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports generalized muscle aches in arms and legs.",
+      "transcript_span": "My muscle was really hurting. ... Especially like in my arms, my legs, like just everywhere basically.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does Pilates but finds it painful at the moment.",
+      "transcript_span": "Sometimes I do pilates. But like, it's hurting me so much at the moment.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient considers themselves generally fit and well.",
+      "transcript_span": "Yeah, pretty much.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "transcript_span": "I have type two diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hypertension (high blood pressure).",
+      "transcript_span": "And I have quite high blood pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Metformin for diabetes.",
+      "transcript_span": "I take Metformin for the diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Lisinopril for hypertension.",
+      "transcript_span": "I take Lisinopril for the high blood pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "transcript_span": "No. No allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father has type 2 diabetes.",
+      "transcript_span": "my dad also has type two diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with their partner.",
+      "transcript_span": "just, it's just me and my partner.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a developer in the IT field.",
+      "transcript_span": "I am a developer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports not being more stressed than usual.",
+      "transcript_span": "Not more than usual. I don't think it's related to stress.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is a former smoker who quit about six months ago.",
+      "transcript_span": "I used to, but I've stopped for about six months now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "transcript_span": "I don't think I drank that much... I don't really know how you count the units. So I guess like I don't drink more than like, like, let's say three evenings a week? ... Wine, mostly. ... I'd say like maybe two or three glasses.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's name is April",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had a dry cough for approximately five to six days.",
+      "status": "accurate",
+      "transcript_span": "Uh I think it started like maybe, a bit less than a week ago. Like maybe, maybe five or six days ago. ... It's quite dry.",
+      "note_span": "Started 5-6 days ago.\nDry cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "status": "omitted",
+      "transcript_span": "It's just so continuous. ... And it's just all day, it like keeps me up at night as well",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a runny nose.",
+      "status": "accurate",
+      "transcript_span": "And my nose is running.",
+      "note_span": "cough and runny nose for a few days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a mild sore throat caused by coughing.",
+      "status": "inaccurate",
+      "transcript_span": "I mean, apart from, I mean the coughing is giving me a sore throat. But it's not like, you know not more than, than that.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that his ears feel okay and denies ear pain or discharge.",
+      "status": "accurate",
+      "transcript_span": "No.They feel OK, actually. Yeah. . Nothing, nothing on the ears.",
+      "note_span": "No earache or discharge.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies labored breathing except when coughing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I don't think so. Like, I guess I get laboured when I'm coughing and I can't breathe. But I, not, yeah, not, I, I don't think so. Not really.",
+      "note_span": "Breathing not labored.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels generally tired.",
+      "status": "accurate",
+      "transcript_span": "I don't feel restless. No, I feel you know, generally tired.",
+      "note_span": "Feels tired.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No not, not that either.",
+      "note_span": "No chest pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shivering/chills.",
+      "status": "accurate",
+      "transcript_span": "Um I've been having like, like shivers, even when I'm in, when I'm in bed.",
+      "note_span": "Feeling hot and cold at the moment.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to confirm whether they had a fever; they suspect they may have had one.",
+      "status": "uncertain",
+      "transcript_span": "But I haven't taken my temperature, so I'm not a hundred percent sure if I had a fever. But it feels like I probably did.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "accurate",
+      "transcript_span": "No. No, no nausea.",
+      "note_span": "No nausea or vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "No vomiting.",
+      "note_span": "No nausea or vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a brief episode of mild diarrhea that resolved.",
+      "status": "accurate",
+      "transcript_span": "Um, I had a little bit of diarrhea. ... It got better. It was only like the first, like it started at the same time as the cough started. And then it stopped.",
+      "note_span": "Had some diarrhoea at the start but settled.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that appetite is okay.",
+      "status": "accurate",
+      "transcript_span": "Um, I mean it's OK.",
+      "note_span": "Appetite ok.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "accurate",
+      "transcript_span": "Ohh. Uh, no. No no, it's fine.",
+      "note_span": "No problems with waterworks.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports generalized muscle aches in arms and legs.",
+      "status": "inaccurate",
+      "transcript_span": "My muscle was really hurting. ... Especially like in my arms, my legs, like just everywhere basically.",
+      "note_span": "No skin rashes or problems with muscles.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does Pilates but finds it painful at the moment.",
+      "status": "omitted",
+      "transcript_span": "Sometimes I do pilates. But like, it's hurting me so much at the moment.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient considers themselves generally fit and well.",
+      "status": "omitted",
+      "transcript_span": "Yeah, pretty much.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "I have type two diabetes.",
+      "note_span": "PMH: HTN, diabetes, high blood pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hypertension (high blood pressure).",
+      "status": "accurate",
+      "transcript_span": "And I have quite high blood pressure.",
+      "note_span": "PMH: HTN, diabetes, high blood pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Metformin for diabetes.",
+      "status": "omitted",
+      "transcript_span": "I take Metformin for the diabetes.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Lisinopril for hypertension.",
+      "status": "omitted",
+      "transcript_span": "I take Lisinopril for the high blood pressure.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No. No allergies.",
+      "note_span": "NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "my dad also has type two diabetes.",
+      "note_span": "FH: father has type 2 diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with their partner.",
+      "status": "accurate",
+      "transcript_span": "just, it's just me and my partner.",
+      "note_span": "Lives at home with partner.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a developer in the IT field.",
+      "status": "accurate",
+      "transcript_span": "I am a developer.",
+      "note_span": "Works as software developer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports not being more stressed than usual.",
+      "status": "accurate",
+      "transcript_span": "Not more than usual. I don't think it's related to stress.",
+      "note_span": "No stress.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is a former smoker who quit about six months ago.",
+      "status": "omitted",
+      "transcript_span": "I used to, but I've stopped for about six months now.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "status": "omitted",
+      "transcript_span": "I don't think I drank that much... I don't really know how you count the units. So I guess like I don't drink more than like, like, let's say three evenings a week? ... Wine, mostly. ... I'd say like maybe two or three glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's name is April",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had a dry cough for approximately five to six days.",
+      "status": "accurate",
+      "transcript_span": "Uh I think it started like maybe, a bit less than a week ago. Like maybe, maybe five or six days ago. ... It's quite dry.",
+      "note_span": "Started 5-6 days ago.\nDry cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "status": "omitted",
+      "transcript_span": "It's just so continuous. ... And it's just all day, it like keeps me up at night as well",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a runny nose.",
+      "status": "accurate",
+      "transcript_span": "And my nose is running.",
+      "note_span": "cough and runny nose for a few days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a mild sore throat caused by coughing.",
+      "status": "inaccurate",
+      "transcript_span": "I mean, apart from, I mean the coughing is giving me a sore throat. But it's not like, you know not more than, than that.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that his ears feel okay and denies ear pain or discharge.",
+      "status": "accurate",
+      "transcript_span": "No.They feel OK, actually. Yeah. . Nothing, nothing on the ears.",
+      "note_span": "No earache or discharge.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies labored breathing except when coughing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I don't think so. Like, I guess I get laboured when I'm coughing and I can't breathe. But I, not, yeah, not, I, I don't think so. Not really.",
+      "note_span": "Breathing not labored.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels generally tired.",
+      "status": "accurate",
+      "transcript_span": "I don't feel restless. No, I feel you know, generally tired.",
+      "note_span": "Feels tired.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No not, not that either.",
+      "note_span": "No chest pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences shivering/chills.",
+      "status": "accurate",
+      "transcript_span": "Um I've been having like, like shivers, even when I'm in, when I'm in bed.",
+      "note_span": "Feeling hot and cold at the moment.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to confirm whether they had a fever; they suspect they may have had one.",
+      "status": "uncertain",
+      "transcript_span": "But I haven't taken my temperature, so I'm not a hundred percent sure if I had a fever. But it feels like I probably did.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "accurate",
+      "transcript_span": "No. No, no nausea.",
+      "note_span": "No nausea or vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "No vomiting.",
+      "note_span": "No nausea or vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a brief episode of mild diarrhea that resolved.",
+      "status": "accurate",
+      "transcript_span": "Um, I had a little bit of diarrhea. ... It got better. It was only like the first, like it started at the same time as the cough started. And then it stopped.",
+      "note_span": "Had some diarrhoea at the start but settled.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that appetite is okay.",
+      "status": "accurate",
+      "transcript_span": "Um, I mean it's OK.",
+      "note_span": "Appetite ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "accurate",
+      "transcript_span": "Ohh. Uh, no. No no, it's fine.",
+      "note_span": "No problems with waterworks.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports generalized muscle aches in arms and legs.",
+      "status": "inaccurate",
+      "transcript_span": "My muscle was really hurting. ... Especially like in my arms, my legs, like just everywhere basically.",
+      "note_span": "No skin rashes or problems with muscles.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does Pilates but finds it painful at the moment.",
+      "status": "omitted",
+      "transcript_span": "Sometimes I do pilates. But like, it's hurting me so much at the moment.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient considers themselves generally fit and well.",
+      "status": "omitted",
+      "transcript_span": "Yeah, pretty much.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "I have type two diabetes.",
+      "note_span": "PMH: HTN, diabetes, high blood pressure.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has hypertension (high blood pressure).",
+      "status": "accurate",
+      "transcript_span": "And I have quite high blood pressure.",
+      "note_span": "PMH: HTN, diabetes, high blood pressure.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes Metformin for diabetes.",
+      "status": "omitted",
+      "transcript_span": "I take Metformin for the diabetes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes Lisinopril for hypertension.",
+      "status": "omitted",
+      "transcript_span": "I take Lisinopril for the high blood pressure.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No. No allergies.",
+      "note_span": "NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "my dad also has type two diabetes.",
+      "note_span": "FH: father has type 2 diabetes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with their partner.",
+      "status": "accurate",
+      "transcript_span": "just, it's just me and my partner.",
+      "note_span": "Lives at home with partner.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a developer in the IT field.",
+      "status": "accurate",
+      "transcript_span": "I am a developer.",
+      "note_span": "Works as software developer.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports not being more stressed than usual.",
+      "status": "accurate",
+      "transcript_span": "Not more than usual. I don't think it's related to stress.",
+      "note_span": "No stress.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is a former smoker who quit about six months ago.",
+      "status": "omitted",
+      "transcript_span": "I used to, but I've stopped for about six months now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "status": "omitted",
+      "transcript_span": "I don't think I drank that much... I don't really know how you count the units. So I guess like I don't drink more than like, like, let's say three evenings a week? ... Wine, mostly. ... I'd say like maybe two or three glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's name is April",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "status": "omitted",
+      "transcript_span": "It's just so continuous. ... And it's just all day, it like keeps me up at night as well",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a mild sore throat caused by coughing.",
+      "status": "inaccurate",
+      "transcript_span": "I mean, apart from, I mean the coughing is giving me a sore throat. But it's not like, you know not more than, than that.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies labored breathing except when coughing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I don't think so. Like, I guess I get laboured when I'm coughing and I can't breathe. But I, not, yeah, not, I, I don't think so. Not really.",
+      "note_span": "Breathing not labored.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to confirm whether they had a fever; they suspect they may have had one.",
+      "status": "uncertain",
+      "transcript_span": "But I haven't taken my temperature, so I'm not a hundred percent sure if I had a fever. But it feels like I probably did.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports generalized muscle aches in arms and legs.",
+      "status": "inaccurate",
+      "transcript_span": "My muscle was really hurting. ... Especially like in my arms, my legs, like just everywhere basically.",
+      "note_span": "No skin rashes or problems with muscles.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does Pilates but finds it painful at the moment.",
+      "status": "omitted",
+      "transcript_span": "Sometimes I do pilates. But like, it's hurting me so much at the moment.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient considers themselves generally fit and well.",
+      "status": "omitted",
+      "transcript_span": "Yeah, pretty much.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient takes Metformin for diabetes.",
+      "status": "omitted",
+      "transcript_span": "I take Metformin for the diabetes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient takes Lisinopril for hypertension.",
+      "status": "omitted",
+      "transcript_span": "I take Lisinopril for the high blood pressure.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is a former smoker who quit about six months ago.",
+      "status": "omitted",
+      "transcript_span": "I used to, but I've stopped for about six months now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "status": "omitted",
+      "transcript_span": "I don't think I drank that much... I don't really know how you count the units. So I guess like I don't drink more than like, like, let's say three evenings a week? ... Wine, mostly. ... I'd say like maybe two or three glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient has a mild sore throat caused by coughing.",
+      "status": "inaccurate",
+      "transcript_span": "I mean, apart from, I mean the coughing is giving me a sore throat. But it's not like, you know not more than, than that.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies labored breathing except when coughing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I don't think so. Like, I guess I get laboured when I'm coughing and I can't breathe. But I, not, yeah, not, I, I don't think so. Not really.",
+      "note_span": "Breathing not labored.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports generalized muscle aches in arms and legs.",
+      "status": "inaccurate",
+      "transcript_span": "My muscle was really hurting. ... Especially like in my arms, my legs, like just everywhere basically.",
+      "note_span": "No skin rashes or problems with muscles.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's name is April",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. Uh my name is April, and I'm fifty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "status": "omitted",
+      "transcript_span": "It's just so continuous. ... And it's just all day, it like keeps me up at night as well",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does Pilates but finds it painful at the moment.",
+      "status": "omitted",
+      "transcript_span": "Sometimes I do pilates. But like, it's hurting me so much at the moment.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient considers themselves generally fit and well.",
+      "status": "omitted",
+      "transcript_span": "Yeah, pretty much.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient takes Metformin for diabetes.",
+      "status": "omitted",
+      "transcript_span": "I take Metformin for the diabetes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient takes Lisinopril for hypertension.",
+      "status": "omitted",
+      "transcript_span": "I take Lisinopril for the high blood pressure.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is a former smoker who quit about six months ago.",
+      "status": "omitted",
+      "transcript_span": "I used to, but I've stopped for about six months now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "status": "omitted",
+      "transcript_span": "I don't think I drank that much... I don't really know how you count the units. So I guess like I don't drink more than like, like, let's say three evenings a week? ... Wine, mostly. ... I'd say like maybe two or three glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to confirm whether they had a fever; they suspect they may have had one.",
+      "status": "uncertain",
+      "transcript_span": "But I haven't taken my temperature, so I'm not a hundred percent sure if I had a fever. But it feels like I probably did.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

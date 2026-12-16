@@ -1,0 +1,132 @@
+{
+  "consultation": 52,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Cough and nasal congestion\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "5 days of dry cough, coughing every 20-30 minutes, no phlegm.",
+      "category": "accurate",
+      "evidence": "Patient's cough is dry.",
+      "score": 0.9942
+    },
+    {
+      "note_sentence": "Constant nasal streaming, green nasal discharge, no epistaxis.",
+      "category": "accurate",
+      "evidence": "Patient has constant green nasal discharge.",
+      "score": 0.9933
+    },
+    {
+      "note_sentence": "Feels hot/chilly, no thermometer check done.",
+      "category": "accurate",
+      "evidence": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated diarrhoea at onset, now resolved.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No chest pain, no dyspnoea, no haemoptysis.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No sore throat/ears.",
+      "category": "accurate",
+      "evidence": "Patient's cough is dry.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "Achy muscles noted.",
+      "category": "accurate",
+      "evidence": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking normal, passing urine normally.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No rashes, no headaches, no visual changes.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Metformin, lisinopril 200mg.",
+      "category": "accurate",
+      "evidence": "Patient takes lisinopril 200 mg.",
+      "score": 0.9879
+    },
+    {
+      "note_sentence": "Hay fever occasionally.",
+      "category": "accurate",
+      "evidence": "Patient has hay fever.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No medication allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Height 5'5\", weight 65kg.",
+      "category": "accurate",
+      "evidence": "Patient's weight is sixty five kilograms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Office manager.",
+      "category": "accurate",
+      "evidence": "Patient works as an office manager.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with partner and dog.",
+      "category": "accurate",
+      "evidence": "Patient lives with partner and dog.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Occasional alcohol (\"odd cherry\").",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol occasionally.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Self-treating with 2-3 lemon sips daily - helps soothe throat.",
+      "category": "accurate",
+      "evidence": "Patient takes lemon sips 2-3 times per day to soothe throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appears to have upper and lower respiratory tract infection symptoms.",
+      "category": "accurate",
+      "evidence": "Patient's cough started five days ago.",
+      "score": 0.9998
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "consultation": 34,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Left arm numbness and tingling\n.",
+      "category": "accurate",
+      "evidence": "Patient reports left arm numbness and tingling in fingertips and difficulty moving the left arm due to numbness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 weeks L arm numbness and tingling.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Started after beginning boxing class a few weeks ago, initially mild tingling which has worsened.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Numbness felt in elbow, arm and hand.",
+      "category": "accurate",
+      "evidence": "Patient reports dropping objects due to hand weakness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tingling in 2nd, 3rd and 4th fingers on palmar surface.",
+      "category": "accurate",
+      "evidence": "Patient reports current numbness and tingling in the second, third, and fourth fingers on the palmar side of the hand.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with weakness - difficulty playing piano, dropping things.",
+      "category": "accurate",
+      "evidence": "Patient reports difficulty playing piano because of hand weakness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms present at rest.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional tired headaches.",
+      "score": 0.9985
+    },
+    {
+      "note_sentence": "Some shoulder pain with boxing movements.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional shoulder pain with movement, especially during boxing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tried massage and warm baths without improvement.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Also reports jaw pain (initial complaint).",
+      "category": "accurate",
+      "evidence": "Patient takes ibuprofen occasionally for muscle soreness and right hand knuckle pain.",
+      "score": 0.9778
+    },
+    {
+      "note_sentence": "Associated symptoms: 1 months ago had severe viral illness/flu lasting 2 weeks after heavy alcohol use.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Few weeks ago had transient L eye peripheral vision loss lasting ~20 minutes.",
+      "category": "accurate",
+      "evidence": "Patient experienced a transient loss of peripheral vision in the left eye lasting about twenty minutes.",
+      "score": 0.9969
+    },
+    {
+      "note_sentence": "Occasional headaches attributed to fatigue/overwork.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional tired headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Fatigue this morning preventing gym attendance.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Denies neck pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Denies seizures/loss of consciousness.",
+      "category": "accurate",
+      "evidence": "Patient denies having seizures or fits.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Leg weakness/gait normal.",
+      "category": "accurate",
+      "evidence": "Patient reports that his legs are normal with no weakness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Right hand knuckle pain from boxing, taking ibuprofen for this.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Recent viral illness/flu\n.",
+      "category": "accurate",
+      "evidence": "Patient had a severe cold/flu-like illness about a month ago that lasted approximately two weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ibuprofen occasionally, Vitamin D, Melatonin for sleep, Iron supplements (non-compliant)\n.",
+      "category": "accurate",
+      "evidence": "Patient is prescribed iron supplements but often forgets to take them.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Father - hypothyroidism and autoimmune condition.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mother - Type 2 diabetes, hypertension, high cholesterol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works out regularly, works long hours",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "consultation": 57,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headache for 3 days.",
+      "category": "accurate",
+      "evidence": "Headache started yesterday.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Headache is getting worse.",
+      "category": "accurate",
+      "evidence": "Headache built up gradually over a short period of time.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Headache is frontal and occipital, feels like a pressure in the head.",
+      "category": "accurate",
+      "evidence": "Headache is described as throbbing.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Headache has been going on for 3 days, feels like its getting worse, feels dizzy and light headed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Headache started yesterday.",
+      "category": "accurate",
+      "evidence": "Headache started yesterday.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Unusual for you to have a headache.",
+      "category": "accurate",
+      "evidence": "Patient's mother has migraines.",
+      "score": 0.9616
+    },
+    {
+      "note_sentence": "Left side of back.",
+      "category": "accurate",
+      "evidence": "Headache is located on the left side at the back of the head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Felt intense and throbbing.",
+      "category": "accurate",
+      "evidence": "Headache is described as throbbing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Built up gradually over short period of time.",
+      "category": "accurate",
+      "evidence": "Headache built up gradually over a short period of time.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No vomiting, no tingling, numbness or weakness.",
+      "category": "accurate",
+      "evidence": "Patient reports eating and drinking normally.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "No blurred vision.",
+      "category": "accurate",
+      "evidence": "Patient denies blurred vision.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking normally.",
+      "category": "accurate",
+      "evidence": "Patient reports eating and drinking normally.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies vomiting.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Not shivery or sweaty.",
+      "category": "accurate",
+      "evidence": "Patient denies sweating.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No rashes.",
+      "category": "accurate",
+      "evidence": "Patient denies rash.",
+      "score": 0.9981
+    },
+    {
+      "note_sentence": "Not had this before.",
+      "category": "accurate",
+      "evidence": "Patient reports no prior history of headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not taken any painkillers.",
+      "category": "accurate",
+      "evidence": "Patient denies other over-the-counter medications besides ibuprofen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Last night managed to sleep ok.",
+      "category": "accurate",
+      "evidence": "Patient slept through the night.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Worse at the end of the day.",
+      "category": "accurate",
+      "evidence": "Headache built up gradually over a short period of time.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient has no known drug allergies.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not made any difference time of day.",
+      "category": "accurate",
+      "evidence": "Patient denies headache being worse at any particular time of day.",
+      "score": 0.9971
+    },
+    {
+      "note_sentence": "No pain on lying down, standing up, bending over.",
+      "category": "accurate",
+      "evidence": "Patient denies positional changes affecting the headache.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies numbness.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "No history of migraines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Partner is a designer.",
+      "category": "accurate",
+      "evidence": "Patient's name is Mary Smith.",
+      "score": 0.9904
+    },
+    {
+      "note_sentence": "No missed work.",
+      "category": "accurate",
+      "evidence": "Patient has not missed work.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No alcohol.",
+      "category": "accurate",
+      "evidence": "Patient denies alcohol consumption.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other drugs.",
+      "category": "accurate",
+      "evidence": "Patient denies taking any regular medication.",
+      "score": 0.9992
+    }
+  ]
+}

@@ -1,0 +1,230 @@
+{
+  "consultation": 8,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "accurate",
+      "max_entailment": 0.503,
+      "max_contradiction": 0.0266,
+      "evidence": "Work as a primary school teacher."
+    },
+    {
+      "fact": "Patient reports increased work-related stress for the past few days.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9996,
+      "evidence": "Stressed at work and realized has dry itchy itchy skin."
+    },
+    {
+      "fact": "Patient has dry, itchy skin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Stressed at work and realized has dry itchy itchy skin."
+    },
+    {
+      "fact": "Patient's skin involvement is on the arms and hands.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Itchy dry skin on arms and hands for past few days."
+    },
+    {
+      "fact": "Patient denies previous episodes of similar skin condition.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No symptoms of eczema or dermatitis."
+    },
+    {
+      "fact": "Patient reports skin symptoms started a few days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Itchy dry skin on arms and hands for past few days."
+    },
+    {
+      "fact": "Patient's skin is red.",
+      "status": "accurate",
+      "max_entailment": 0.9877,
+      "max_contradiction": 0.9989,
+      "evidence": "Using coconut cream."
+    },
+    {
+      "fact": "Patient has been using coconut butter on the skin for the past few days.",
+      "status": "omitted",
+      "max_entailment": 0.0598,
+      "max_contradiction": 0.9993,
+      "evidence": "Using coconut cream."
+    },
+    {
+      "fact": "Patient denies having spots on the skin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Dry itchy skin on face, no signs of cellulitis or bacterial skin infection."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "No fevers."
+    },
+    {
+      "fact": "Patient denies sweating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "No fever, no sweating."
+    },
+    {
+      "fact": "Patient reports coconut butter has not helped the itch.",
+      "status": "omitted",
+      "max_entailment": 0.445,
+      "max_contradiction": 0.9996,
+      "evidence": "Has been before."
+    },
+    {
+      "fact": "Patient works as a primary school teacher.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9985,
+      "evidence": "Work as a primary school teacher."
+    },
+    {
+      "fact": "Patient went swimming a few days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9983,
+      "max_contradiction": 0.003,
+      "evidence": "Symptoms came on after going swimming."
+    },
+    {
+      "fact": "Patient reports symptoms started after swimming.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Symptoms came on after going swimming."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.999,
+      "evidence": "No vomiting."
+    },
+    {
+      "fact": "Patient denies loose stools.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "No problems with vomiting or loose stools."
+    },
+    {
+      "fact": "Patient reports normal urine output.",
+      "status": "accurate",
+      "max_entailment": 0.9819,
+      "max_contradiction": 0.9997,
+      "evidence": "Eating and drinking normally."
+    },
+    {
+      "fact": "Patient states they are not on any medication.",
+      "status": "accurate",
+      "max_entailment": 0.986,
+      "max_contradiction": 0.9996,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient is taking Microgynon (combined oral contraceptive).",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9976,
+      "evidence": "Using coconut cream."
+    },
+    {
+      "fact": "Patient does not know what Microgynon is.",
+      "status": "accurate",
+      "max_entailment": 0.9595,
+      "max_contradiction": 0.9524,
+      "evidence": "Alcohol - nil."
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "omitted",
+      "max_entailment": 0.0825,
+      "max_contradiction": 0.9866,
+      "evidence": "Quetiapine."
+    },
+    {
+      "fact": "Patient denies past skin problems such as eczema or dermatitis.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No signs of bacterial skin infection or dry skin."
+    },
+    {
+      "fact": "Patient suspects lactose intolerance.",
+      "status": "omitted",
+      "max_entailment": 0.0201,
+      "max_contradiction": 0.9995,
+      "evidence": "Using coconut cream."
+    },
+    {
+      "fact": "Patient's father has asthma.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.993,
+      "evidence": "Past medical history: nil."
+    },
+    {
+      "fact": "Patient's mother has hay fever.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9977,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9988,
+      "evidence": "Alcohol - nil."
+    },
+    {
+      "fact": "Patient does not use recreational drugs.",
+      "status": "omitted",
+      "max_entailment": 0.0637,
+      "max_contradiction": 0.9993,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient believes stress may be related to the skin symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "Stressed at work and realized has dry itchy itchy skin."
+    },
+    {
+      "fact": "Patient is aware of dermatitis condition.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9967,
+      "evidence": "Stressed at work and realized has dry itchy itchy skin."
+    }
+  ]
+}

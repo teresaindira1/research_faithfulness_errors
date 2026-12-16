@@ -1,0 +1,335 @@
+{
+  "consultation": 57,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Mary Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0581,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is 28 years old.",
+      "status": "omitted",
+      "max_entailment": 0.1949,
+      "max_contradiction": 0.0171,
+      "evidence": "No alcohol."
+    },
+    {
+      "fact": "Patient lives at apartment 405, 9C Clerkenwell Road.",
+      "status": "omitted",
+      "max_entailment": 0.0807,
+      "max_contradiction": 0.6858,
+      "evidence": "No alcohol."
+    },
+    {
+      "fact": "Patient reports a headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Headache for 3 days."
+    },
+    {
+      "fact": "Headache started yesterday.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9985,
+      "evidence": "Headache started yesterday."
+    },
+    {
+      "fact": "Headache is located on the left side at the back of the head.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Left side of back."
+    },
+    {
+      "fact": "Headache onset was around mid-morning.",
+      "status": "accurate",
+      "max_entailment": 0.502,
+      "max_contradiction": 0.984,
+      "evidence": "Not made any difference time of day."
+    },
+    {
+      "fact": "Headache is described as intense.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Felt intense and throbbing."
+    },
+    {
+      "fact": "Headache is described as throbbing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Felt intense and throbbing."
+    },
+    {
+      "fact": "Headache built up gradually over a short period of time.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.977,
+      "evidence": "Headache is getting worse."
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "accurate",
+      "max_entailment": 0.8272,
+      "max_contradiction": 0.9995,
+      "evidence": "Not taken any painkillers."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "No vomiting, no tingling, numbness or weakness."
+    },
+    {
+      "fact": "Patient denies tingling.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No vomiting, no tingling, numbness or weakness."
+    },
+    {
+      "fact": "Patient denies numbness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No vomiting, no tingling, numbness or weakness."
+    },
+    {
+      "fact": "Patient denies weakness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No vomiting, no tingling, numbness or weakness."
+    },
+    {
+      "fact": "Patient denies blurred vision.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No blurred vision."
+    },
+    {
+      "fact": "Patient denies visual disturbances such as funny lights.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No blurred vision."
+    },
+    {
+      "fact": "Patient reports eating and drinking normally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Eating and drinking normally."
+    },
+    {
+      "fact": "Patient denies feeling sick.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9995,
+      "evidence": "Not shivery or sweaty."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient denies shivering.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Not shivery or sweaty."
+    },
+    {
+      "fact": "Patient denies sweating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Not shivery or sweaty."
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "No rashes."
+    },
+    {
+      "fact": "Patient reports no prior history of headaches.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "No history of migraines."
+    },
+    {
+      "fact": "Patient rates headache pain as 8 out of 10.",
+      "status": "omitted",
+      "max_entailment": 0.3475,
+      "max_contradiction": 0.9993,
+      "evidence": "Headache for 3 days."
+    },
+    {
+      "fact": "Patient took Nurofen (ibuprofen) yesterday.",
+      "status": "accurate",
+      "max_entailment": 0.6563,
+      "max_contradiction": 0.9994,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient reports Nurofen did not relieve the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5375,
+      "evidence": "Not taken any painkillers."
+    },
+    {
+      "fact": "Patient slept through the night.",
+      "status": "accurate",
+      "max_entailment": 0.9822,
+      "max_contradiction": 0.9941,
+      "evidence": "Not shivery or sweaty."
+    },
+    {
+      "fact": "Patient denies headache being worse at any particular time of day.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.999,
+      "evidence": "Not made any difference time of day."
+    },
+    {
+      "fact": "Patient denies positional changes affecting the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No pain on lying down, standing up, bending over."
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "status": "accurate",
+      "max_entailment": 0.9964,
+      "max_contradiction": 0.9996,
+      "evidence": "No history of migraines."
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9972,
+      "evidence": "Not taken any painkillers."
+    },
+    {
+      "fact": "Patient has no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0879,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies other over-the-counter medications besides ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0179,
+      "evidence": "Not taken any painkillers."
+    },
+    {
+      "fact": "Patient denies stomach problems.",
+      "status": "accurate",
+      "max_entailment": 0.9943,
+      "max_contradiction": 0.9996,
+      "evidence": "Eating and drinking normally."
+    },
+    {
+      "fact": "Patient denies asthma.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9995,
+      "evidence": "Left side of back."
+    },
+    {
+      "fact": "Patient's mother has hypertension.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0011,
+      "evidence": "No other drugs."
+    },
+    {
+      "fact": "Patient's mother has migraines.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9996,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient has not had blood pressure checked recently.",
+      "status": "omitted",
+      "max_entailment": 0.0358,
+      "max_contradiction": 0.3878,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient lives with partner.",
+      "status": "omitted",
+      "max_entailment": 0.4716,
+      "max_contradiction": 0.0084,
+      "evidence": "Partner is a designer."
+    },
+    {
+      "fact": "Patient's occupation is designer.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.6617,
+      "evidence": "Partner is a designer."
+    },
+    {
+      "fact": "Patient has not missed work.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9994,
+      "evidence": "No missed work."
+    },
+    {
+      "fact": "Patient finds it hard to do work due to the headache.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.9986,
+      "evidence": "Not shivery or sweaty."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9962,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient denies alcohol consumption.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "No alcohol."
+    },
+    {
+      "fact": "Patient denies use of recreational drugs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Not taken any painkillers."
+    },
+    {
+      "fact": "Patient reports no recent changes in stress, diet, or lifestyle.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "Eating and drinking normally."
+    }
+  ]
+}

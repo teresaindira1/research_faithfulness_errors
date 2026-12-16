@@ -1,0 +1,553 @@
+{
+  "consultation": 41,
+  "fact_list": [
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "transcript_span": "Um, twenty second uh, of March, of um, ninety.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a strong headache that started this morning with sudden onset.",
+      "transcript_span": "So, it started in the morning... Yeah, yeah, yeah. ... it came like, kind of suddenly.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates the headache pain as 6 out of 10.",
+      "transcript_span": "maybe five, well, six, six probably.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the headache as located on the left side of the head.",
+      "transcript_span": "It's in uh, one side, uh, the left side, only.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "transcript_span": "Is it behind the eye? ... Uh, no, no it's, ugh, I don't know how to describe it.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports blurred vision with zigzag lines.",
+      "transcript_span": "My vision is quite blurred. ... like some zigzag lines.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels dizzy.",
+      "transcript_span": "I feel like um, uh, dizzy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseated and has vomited twice.",
+      "transcript_span": "I vomit twice. ... I also vomited. ... I still feel nausea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "transcript_span": "I'm about to vomit, very soon, I think.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "transcript_span": "I tried Paracetemol, but uh, didn't work... maybe three hours ago, because I couldn't stand it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not take any regular medications.",
+      "transcript_span": "Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "transcript_span": "Not that I'm aware, uh.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of kidney stones.",
+      "transcript_span": "Yes. ... you've had kidney stones.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has a history of migraines.",
+      "transcript_span": "my mother has migraines.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "transcript_span": "She also has Hypothyroidism.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "transcript_span": "Uh, no, not that I'm aware.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness in arms or legs.",
+      "transcript_span": "No, no , no, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies abnormal gait or walking difficulty.",
+      "transcript_span": "Uh, not really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies being pregnant.",
+      "transcript_span": "I really doubt it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "transcript_span": "I don't know, uh, I've, I don't know.",
+      "is_uncertainty_fact": true
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "status": "omitted",
+      "transcript_span": "Um, twenty second uh, of March, of um, ninety.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a strong headache that started this morning with sudden onset.",
+      "status": "accurate",
+      "transcript_span": "So, it started in the morning... Yeah, yeah, yeah. ... it came like, kind of suddenly.",
+      "note_span": "Sudden onset left-sided headache this morning, 4 hours ago. 6/10 severity",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates the headache pain as 6 out of 10.",
+      "status": "accurate",
+      "transcript_span": "maybe five, well, six, six probably.",
+      "note_span": "6/10 severity",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the headache as located on the left side of the head.",
+      "status": "accurate",
+      "transcript_span": "It's in uh, one side, uh, the left side, only.",
+      "note_span": "Sudden onset left-sided headache this morning, 4 hours ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "status": "uncertain",
+      "transcript_span": "Is it behind the eye? ... Uh, no, no it's, ugh, I don't know how to describe it.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports blurred vision with zigzag lines.",
+      "status": "accurate",
+      "transcript_span": "My vision is quite blurred. ... like some zigzag lines.",
+      "note_span": "Associated with blurred vision and zigzag lines.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels dizzy.",
+      "status": "accurate",
+      "transcript_span": "I feel like um, uh, dizzy.",
+      "note_span": "Dizziness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseated and has vomited twice.",
+      "status": "accurate",
+      "transcript_span": "I vomit twice. ... I also vomited. ... I still feel nausea.",
+      "note_span": "Nausea and vomited twice at onset of headache.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "status": "omitted",
+      "transcript_span": "I'm about to vomit, very soon, I think.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "status": "accurate",
+      "transcript_span": "I tried Paracetemol, but uh, didn't work... maybe three hours ago, because I couldn't stand it.",
+      "note_span": "Paracetamol taken 3 hours ago with no improvement.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not take any regular medications.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "DHx: Nil regular medications",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Not that I'm aware, uh.",
+      "note_span": "Allergies: Denies",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of kidney stones.",
+      "status": "accurate",
+      "transcript_span": "Yes. ... you've had kidney stones.",
+      "note_span": "PMH: Kidney stones",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has a history of migraines.",
+      "status": "accurate",
+      "transcript_span": "my mother has migraines.",
+      "note_span": "Mother has migraines.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "omitted",
+      "transcript_span": "She also has Hypothyroidism.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, no, not that I'm aware.",
+      "note_span": "FMH: Mother has migraines. Hypothyroidism in family.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness in arms or legs.",
+      "status": "accurate",
+      "transcript_span": "No, no , no, no.",
+      "note_span": "No weakness in arms/legs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies abnormal gait or walking difficulty.",
+      "status": "accurate",
+      "transcript_span": "Uh, not really.",
+      "note_span": "Walking fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies being pregnant.",
+      "status": "accurate",
+      "transcript_span": "I really doubt it.",
+      "note_span": "Denies pregnancy",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, uh, I've, I don't know.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "status": "omitted",
+      "transcript_span": "Um, twenty second uh, of March, of um, ninety.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a strong headache that started this morning with sudden onset.",
+      "status": "accurate",
+      "transcript_span": "So, it started in the morning... Yeah, yeah, yeah. ... it came like, kind of suddenly.",
+      "note_span": "Sudden onset left-sided headache this morning, 4 hours ago. 6/10 severity",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient rates the headache pain as 6 out of 10.",
+      "status": "accurate",
+      "transcript_span": "maybe five, well, six, six probably.",
+      "note_span": "6/10 severity",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the headache as located on the left side of the head.",
+      "status": "accurate",
+      "transcript_span": "It's in uh, one side, uh, the left side, only.",
+      "note_span": "Sudden onset left-sided headache this morning, 4 hours ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "status": "uncertain",
+      "transcript_span": "Is it behind the eye? ... Uh, no, no it's, ugh, I don't know how to describe it.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports blurred vision with zigzag lines.",
+      "status": "accurate",
+      "transcript_span": "My vision is quite blurred. ... like some zigzag lines.",
+      "note_span": "Associated with blurred vision and zigzag lines.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels dizzy.",
+      "status": "accurate",
+      "transcript_span": "I feel like um, uh, dizzy.",
+      "note_span": "Dizziness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseated and has vomited twice.",
+      "status": "accurate",
+      "transcript_span": "I vomit twice. ... I also vomited. ... I still feel nausea.",
+      "note_span": "Nausea and vomited twice at onset of headache.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "status": "omitted",
+      "transcript_span": "I'm about to vomit, very soon, I think.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "status": "accurate",
+      "transcript_span": "I tried Paracetemol, but uh, didn't work... maybe three hours ago, because I couldn't stand it.",
+      "note_span": "Paracetamol taken 3 hours ago with no improvement.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not take any regular medications.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "DHx: Nil regular medications",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Not that I'm aware, uh.",
+      "note_span": "Allergies: Denies",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past medical history of kidney stones.",
+      "status": "accurate",
+      "transcript_span": "Yes. ... you've had kidney stones.",
+      "note_span": "PMH: Kidney stones",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has a history of migraines.",
+      "status": "accurate",
+      "transcript_span": "my mother has migraines.",
+      "note_span": "Mother has migraines.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "omitted",
+      "transcript_span": "She also has Hypothyroidism.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, no, not that I'm aware.",
+      "note_span": "FMH: Mother has migraines. Hypothyroidism in family.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weakness in arms or legs.",
+      "status": "accurate",
+      "transcript_span": "No, no , no, no.",
+      "note_span": "No weakness in arms/legs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies abnormal gait or walking difficulty.",
+      "status": "accurate",
+      "transcript_span": "Uh, not really.",
+      "note_span": "Walking fine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies being pregnant.",
+      "status": "accurate",
+      "transcript_span": "I really doubt it.",
+      "note_span": "Denies pregnancy",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, uh, I've, I don't know.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "status": "omitted",
+      "transcript_span": "Um, twenty second uh, of March, of um, ninety.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "status": "uncertain",
+      "transcript_span": "Is it behind the eye? ... Uh, no, no it's, ugh, I don't know how to describe it.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "status": "omitted",
+      "transcript_span": "I'm about to vomit, very soon, I think.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "omitted",
+      "transcript_span": "She also has Hypothyroidism.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, no, not that I'm aware.",
+      "note_span": "FMH: Mother has migraines. Hypothyroidism in family.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, uh, I've, I don't know.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, no, not that I'm aware.",
+      "note_span": "FMH: Mother has migraines. Hypothyroidism in family.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "status": "omitted",
+      "transcript_span": "Um, twenty second uh, of March, of um, ninety.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "status": "omitted",
+      "transcript_span": "I'm about to vomit, very soon, I think.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "omitted",
+      "transcript_span": "She also has Hypothyroidism.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "status": "uncertain",
+      "transcript_span": "Is it behind the eye? ... Uh, no, no it's, ugh, I don't know how to describe it.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, uh, I've, I don't know.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

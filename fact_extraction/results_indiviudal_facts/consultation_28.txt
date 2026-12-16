@@ -1,0 +1,122 @@
+[
+  {
+    "fact": "Patient's full name is Peter Peterson.",
+    "transcript_span": "That's Peter Peterson.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is 35 years old.",
+    "transcript_span": "Um, I'm, I'm thirty five years old.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+    "transcript_span": "Started long, long ago now... Um, it is OK. Uh, sometimes, because I'm having a loss of appetite, I'm, uh, yeah I'm not eating very much, and .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports feeling down and low mood.",
+    "transcript_span": "...that have been feeling down and, and didn't really have yeah, energy.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports chronic shortness of breath and low energy.",
+    "transcript_span": "Yes, and like I'm feeling short of breath, breath it's like always yeah, out of energy I would say, yes, definitely .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences shortness of breath and palpitations when in an elevator.",
+    "transcript_span": "It's like when, when when I go into the lift, uh, it, it happens to be that, uh, I like, you know, my heart starts beating and I can't really breath, uh",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies shortness of breath on walking and can walk about a mile without difficulty.",
+    "transcript_span": "No, actually not. ... You can walk about a mile and you don't feel short of breath at all.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports occasional headaches at work.",
+    "transcript_span": "I have trouble at work sometimes, having headaches, feeling nauseous.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports intermittent nausea.",
+    "transcript_span": "Um, I feel nauseous every now and again...",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies diarrhea.",
+    "transcript_span": "Uh, no. No diarrhoea. No,no .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies blood in stool.",
+    "transcript_span": "Uh, no, no, nothing.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies mucus in stool.",
+    "transcript_span": "Uh, no, no, nothing.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies acid reflux.",
+    "transcript_span": "I do not, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies cough.",
+    "transcript_span": "Um, no, not really just, just",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "transcript_span": "Not really, no. ... No chest pain.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports weight loss of less than a stone (approximately 14 pounds) over about six months.",
+    "transcript_span": "Ohh gosh. I would say, less than a storm, something like that. ... at least six months, would you say? ... Something like that, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that weight loss started earlier than appetite loss, possibly over six months ago.",
+    "transcript_span": "It started a little bit earlier than that. I, I, I'm not sure, though, how it's gonna ... at least six months, would you say?",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient has a history of underactive thyroid (hypothyroidism).",
+    "transcript_span": "I had too little activity of my thyroid, uh. ... Thyroid. Too little activity, yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient previously took thyroxine but is no longer taking it.",
+    "transcript_span": "In view of that, I took thyroxine. ... not anymore. ... I have not been taking it in the last, actually since I changed doctor, I would say.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has not had a blood test in a long time.",
+    "transcript_span": "Haven't taken one in a long time.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works as a lawyer.",
+    "transcript_span": "who likes to be a lawyer? Sorry, that was mean. ... Yes, of course I like, I like.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his wife.",
+    "transcript_span": "my, my wife was starting to complain as well, uh in, in nightly activities.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that he has not been walking lately at all.",
+    "transcript_span": "I haven't been walking lately at all. I haven't, yes. I haven't been walking lately at all so like, it's really hard for me to identify when I feel the shortness of breath.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is unsure whether stopping thyroxine is related to his current symptoms.",
+    "transcript_span": "That might be coinciding, I'm not sure about that.",
+    "is_uncertainty_fact": true
+  }
+]

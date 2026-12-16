@@ -1,0 +1,223 @@
+{
+  "consultation": 7,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0015,
+      "max_contradiction": 0.0076,
+      "evidence": "No sore throat."
+    },
+    {
+      "fact": "Patient has been feeling unwell for a good few days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9826,
+      "evidence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night."
+    },
+    {
+      "fact": "Patient feels run-down.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Feels rundown, has a cough, sniffles, dry cough."
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Feels rundown, has a cough, sniffles, dry cough."
+    },
+    {
+      "fact": "Patient reports having a cold.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Sore throat."
+    },
+    {
+      "fact": "Patient has a sore throat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Sore throat."
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9498,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient experiences shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Feels rundown, has a cough, sniffles, dry cough."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night."
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "status": "omitted",
+      "max_entailment": 0.178,
+      "max_contradiction": 0.9996,
+      "evidence": "Feels rundown, has a cough, sniffles, dry cough."
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "status": "accurate",
+      "max_entailment": 0.9074,
+      "max_contradiction": 0.9997,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "status": "omitted",
+      "max_entailment": 0.002,
+      "max_contradiction": 0.9976,
+      "evidence": "No abdominal pain/stiffness."
+    },
+    {
+      "fact": "Patient denies ongoing diarrhoea.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "No nausea/vomiting/nausea/diarrhoea."
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "status": "accurate",
+      "max_entailment": 0.9969,
+      "max_contradiction": 0.9997,
+      "evidence": "On examination: Looks well, alert, talking in full sentences, no resp distress."
+    },
+    {
+      "fact": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Has noticed when bending down when bending elbows/knees and knees, feels a bit stiffer than normal."
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "status": "accurate",
+      "max_entailment": 0.9896,
+      "max_contradiction": 0.9966,
+      "evidence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night."
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9609,
+      "evidence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night."
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0024,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9996,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "status": "omitted",
+      "max_entailment": 0.0527,
+      "max_contradiction": 0.9979,
+      "evidence": "No white spots or redness at back of throat."
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "status": "omitted",
+      "max_entailment": 0.0271,
+      "max_contradiction": 0.1077,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "status": "omitted",
+      "max_entailment": 0.0151,
+      "max_contradiction": 0.9974,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "status": "omitted",
+      "max_entailment": 0.2596,
+      "max_contradiction": 0.7394,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9968,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.999,
+      "evidence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night."
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.0206,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9987,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.0003,
+      "evidence": "Feels rundown, has a cough, sniffles, dry cough."
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0046,
+      "evidence": "No sore throat."
+    },
+    {
+      "fact": "Patient experiences night sweats, keeping his wife awake.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night."
+    },
+    {
+      "fact": "Patient denies nausea, vomiting, and abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.6238,
+      "max_contradiction": 0.9997,
+      "evidence": "No nausea/vomiting/nausea/diarrhoea."
+    }
+  ]
+}

@@ -1,0 +1,279 @@
+{
+  "consultation": 55,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "status": "omitted",
+      "max_entailment": 0.0062,
+      "max_contradiction": 0.9996,
+      "evidence": "No recent travel."
+    },
+    {
+      "fact": "Patient has a blinding headache for a few days, which makes it hard to focus and prevents working.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9981,
+      "evidence": "Woke up with it 3 days ago and persistent."
+    },
+    {
+      "fact": "Patient had previous intermittent headaches, including one lasting about two days that resolved with ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.999,
+      "evidence": "Previous headaches: occasional, on and off, one lasted 2 days recently, resolved with Ibuprofen."
+    },
+    {
+      "fact": "Headache started suddenly upon waking three days ago and has persisted since.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Woke up with it 3 days ago and persistent."
+    },
+    {
+      "fact": "Ibuprofen provides only slight improvement and does not fully relieve the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.4879,
+      "evidence": "8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely."
+    },
+    {
+      "fact": "Headache is diffuse but feels stronger over the right eye.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9985,
+      "evidence": "Bilateral but stronger over right eye."
+    },
+    {
+      "fact": "Patient is sensitive to bright lights (photophobia).",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9994,
+      "evidence": "Reports shooting lights/visual disturbance."
+    },
+    {
+      "fact": "Patient reports occasional shooting light visual phenomena.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "Reports shooting lights/visual disturbance."
+    },
+    {
+      "fact": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4516,
+      "evidence": "Described as pressure between eyes, nothing major."
+    },
+    {
+      "fact": "Patient feels a bit sick (nauseated) but has no vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Nausea but no vomiting."
+    },
+    {
+      "fact": "Patient denies tingling, numbness, and weakness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No tingling/numbness/weakness/change in smell or taste."
+    },
+    {
+      "fact": "Patient denies changes in smell or taste.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No tingling/numbness/weakness/change in smell or taste."
+    },
+    {
+      "fact": "Past headaches were described as pressure between the eyes.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9991,
+      "evidence": "Reports shooting lights/visual disturbance."
+    },
+    {
+      "fact": "Headache is present most of the time, partially improves with ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9989,
+      "evidence": "8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely."
+    },
+    {
+      "fact": "Patient rates headache pain severity between 5 and 8 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely."
+    },
+    {
+      "fact": "Patient reports sleeping well.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Sleeping well, not waking at night."
+    },
+    {
+      "fact": "Headache does not wake patient at night, but they wake with headache in the morning.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9943,
+      "evidence": "Constant presence, present on waking."
+    },
+    {
+      "fact": "Patient experiences stabbing pain on rapid standing and a sensation of something moving inside the head when moving the head.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Blinding headache\n."
+    },
+    {
+      "fact": "Recent eye examination showed no change in vision.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Recent eye check - no vision change."
+    },
+    {
+      "fact": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever/cold symptoms/sore throat/sore ears/sinus pain/cough/nose bleeds."
+    },
+    {
+      "fact": "Patient denies nosebleeds and coughing up blood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever/cold symptoms/sore throat/sore ears/sinus pain/cough/nose bleeds."
+    },
+    {
+      "fact": "Patient reports no change in weight.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "No change in weight."
+    },
+    {
+      "fact": "Patient reports lack of energy, possibly due to headaches, and difficulty performing daily activities.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today."
+    },
+    {
+      "fact": "Patient works from home, sometimes unable to work due to headache, took a full day off and missed part of work on the third day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.6994,
+      "evidence": "Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today."
+    },
+    {
+      "fact": "Patient had a pain in younger years, cause not found, resolved; no other medical problems.",
+      "status": "omitted",
+      "max_entailment": 0.0383,
+      "max_contradiction": 0.9819,
+      "evidence": "Pain when younger, no cause found, resolved."
+    },
+    {
+      "fact": "Patient has not been abroad recently.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No recent travel."
+    },
+    {
+      "fact": "Patient is taking a pill, started about a year ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.001,
+      "evidence": "Oral contraceptive pill (started 1 year ago), Ibuprofen occasionally."
+    },
+    {
+      "fact": "Patient reports no side effects from the pill.",
+      "status": "accurate",
+      "max_entailment": 0.9989,
+      "max_contradiction": 0.9997,
+      "evidence": "No visual symptoms/flashing lights/nausea/vomiting with previous headaches."
+    },
+    {
+      "fact": "Patient reports no increase in headache frequency since starting the pill.",
+      "status": "accurate",
+      "max_entailment": 0.9427,
+      "max_contradiction": 0.999,
+      "evidence": "No visual symptoms/flashing lights/nausea/vomiting with previous headaches."
+    },
+    {
+      "fact": "Patient denies visual symptoms with past headaches.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No visual symptoms/flashing lights/nausea/vomiting with previous headaches."
+    },
+    {
+      "fact": "Patient's blood pressure was checked at a pharmacy when starting the pill and was normal.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0028,
+      "evidence": "Blood pressure checked 1 year ago at pharmacy - normal."
+    },
+    {
+      "fact": "Blood pressure check occurred a year ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0766,
+      "evidence": "Blood pressure checked 1 year ago at pharmacy - normal."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0048,
+      "max_contradiction": 0.9996,
+      "evidence": "Constant presence, present on waking."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9974,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient consumes alcohol about three drinks per week, typically once a week.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9991,
+      "evidence": "Alcohol 3 units once weekly."
+    },
+    {
+      "fact": "Patient does not take any other drugs apart from ibuprofen as needed.",
+      "status": "accurate",
+      "max_entailment": 0.6017,
+      "max_contradiction": 0.9771,
+      "evidence": "Previous headaches: occasional, on and off, one lasted 2 days recently, resolved with Ibuprofen."
+    },
+    {
+      "fact": "Patient has not measured temperature and does not feel feverish.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever/cold symptoms/sore throat/sore ears/sinus pain/cough/nose bleeds."
+    },
+    {
+      "fact": "Patient's mother suffers from migraines with vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Mother has migraines with vomiting."
+    }
+  ]
+}

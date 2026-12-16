@@ -1,0 +1,195 @@
+{
+  "consultation": 12,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0053,
+      "max_contradiction": 0.0196,
+      "evidence": "No blood in stools."
+    },
+    {
+      "fact": "Patient has had diarrhea for three days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "Has been having diarrhoea for the past 3 days."
+    },
+    {
+      "fact": "Patient passes stool five to six times per day.",
+      "status": "accurate",
+      "max_entailment": 0.9921,
+      "max_contradiction": 0.9943,
+      "evidence": "No blood in stools."
+    },
+    {
+      "fact": "Stool is watery and loose.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9497,
+      "evidence": "Watery loose stools."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No recent unwell with diarrhoea."
+    },
+    {
+      "fact": "Patient had a couple of vomiting episodes that have resolved.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7933,
+      "evidence": "Vomiting is now stopped."
+    },
+    {
+      "fact": "Patient denies abdominal (tummy) pain.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9996,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient feels very dehydrated.",
+      "status": "accurate",
+      "max_entailment": 0.9931,
+      "max_contradiction": 0.9996,
+      "evidence": "Watery loose stools."
+    },
+    {
+      "fact": "Patient reports decreased appetite.",
+      "status": "accurate",
+      "max_entailment": 0.9551,
+      "max_contradiction": 0.999,
+      "evidence": "Started with vomiting."
+    },
+    {
+      "fact": "Patient had a low-grade fever at the beginning of the illness but is now afebrile.",
+      "status": "accurate",
+      "max_entailment": 0.9641,
+      "max_contradiction": 0.0088,
+      "evidence": "Feels a bit feverish."
+    },
+    {
+      "fact": "Patient feels very weak.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9996,
+      "evidence": "Not been able to work at present."
+    },
+    {
+      "fact": "Patient denies headaches and muscle pains.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No headache/headaches/muscle pains."
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No recent unwell with diarrhoea."
+    },
+    {
+      "fact": "Patient denies recent consumption of takeaway or restaurant food.",
+      "status": "accurate",
+      "max_entailment": 0.9197,
+      "max_contradiction": 0.9985,
+      "evidence": "No recent unwell with diarrhoea."
+    },
+    {
+      "fact": "Patient denies known recent exposure to anyone with diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "No recent unwell with diarrhoea."
+    },
+    {
+      "fact": "Patient has a past medical history of asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Asthma."
+    },
+    {
+      "fact": "Patient uses an inhaler infrequently as needed for asthma.",
+      "status": "omitted",
+      "max_entailment": 0.2202,
+      "max_contradiction": 0.869,
+      "evidence": "Asthma inhalers."
+    },
+    {
+      "fact": "Patient reports no other regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9788,
+      "max_contradiction": 0.976,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.999,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0021,
+      "evidence": "Father has high blood pressure, bowel cancer."
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0019,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient's mother has type 2 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0416,
+      "evidence": "Mother has type 2 diabetes."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4344,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient works as a software engineer.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9994,
+      "evidence": "Asthma inhalers."
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "status": "omitted",
+      "max_entailment": 0.0128,
+      "max_contradiction": 0.0005,
+      "evidence": "Not been able to work at present."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9981,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient drinks alcohol infrequently, socially.",
+      "status": "omitted",
+      "max_entailment": 0.4852,
+      "max_contradiction": 0.9937,
+      "evidence": "Currently at home - in a private location to talk."
+    }
+  ]
+}

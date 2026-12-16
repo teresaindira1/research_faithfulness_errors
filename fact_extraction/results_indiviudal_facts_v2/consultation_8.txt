@@ -1,0 +1,162 @@
+[
+  {
+    "fact": "Patient is 26 years old.",
+    "transcript_span": "my name's Itha, and I'm twenty six.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports increased work-related stress for the past few days.",
+    "transcript_span": "I've been really stressed at work for the past few days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has dry, itchy skin.",
+    "transcript_span": "I've realised that I've got, really dry itchy skin.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's skin involvement is on the arms and hands.",
+    "transcript_span": "All over my arms, um, and my hands mainly.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies previous episodes of similar skin condition.",
+    "transcript_span": "Uh, no. Never had .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports skin symptoms started a few days ago.",
+    "transcript_span": "I think it started a few days ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's skin is red.",
+    "transcript_span": "my skin's quite red, um, and I'm using coconut butter for the past few days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has been using coconut butter on the skin for the past few days.",
+    "transcript_span": "my skin's quite red, um, and I'm using coconut butter for the past few days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having spots on the skin.",
+    "transcript_span": "I don't have any spots, and no fever , and I'm not sweating either.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies fever.",
+    "transcript_span": "I don't have any spots, and no fever , and I'm not sweating either.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies sweating.",
+    "transcript_span": "I don't have any spots, and no fever , and I'm not sweating either.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports coconut butter has not helped the itch.",
+    "transcript_span": "No, .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works as a primary school teacher.",
+    "transcript_span": "I work as a teacher.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient went swimming a few days ago.",
+    "transcript_span": "I went swimming a few days ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports symptoms started after swimming.",
+    "transcript_span": "Uh, yes, .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies loose stools.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports normal urine output.",
+    "transcript_span": "Yep.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient states they are not on any medication.",
+    "transcript_span": "I'm not on any medication.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is taking Microgynon (combined oral contraceptive).",
+    "transcript_span": "I'm currently taking . Microgynon.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not know what Microgynon is.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient denies taking any other medications.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies past skin problems such as eczema or dermatitis.",
+    "transcript_span": "Uh, no, I think it might just be the weather.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient suspects lactose intolerance.",
+    "transcript_span": "I think, um, I might be lactose intolerant.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient's father has asthma.",
+    "transcript_span": "my dad has asthma, and, my mum has hayfever.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has hay fever.",
+    "transcript_span": "my dad has asthma, and, my mum has hayfever.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives alone.",
+    "transcript_span": "it's just me.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "Uh, no, I don't smoke.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not drink alcohol.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not use recreational drugs.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient believes stress may be related to the skin symptoms.",
+    "transcript_span": "I don't. I certainly think so.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is aware of dermatitis condition.",
+    "transcript_span": "I have, yeah.",
+    "is_uncertainty_fact": false
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "fact": "Patient is unsure of the exact onset of anxiety, estimating it began about two months ago, coinciding with starting a new job.",
+    "transcript_span": "Um, I guess so, I think um, I would say maybe about two months or so, I've been feeling like this, and that probably coincides with, me starting a new job, um.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient works as a head office team member for a fashion retailer.",
+    "transcript_span": "Um, so I work for a, a, a fashion retailer, in um, the head office team, and it's just a brand new sector.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient dreads going to work and feels worried about speaking to the boss and about performance.",
+    "transcript_span": "But I also think that, it's just been, I just really dread, going there. I just hate, speaking to her, I hate like seeing everyone and, really worried about whether I'm doing well or not.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has difficulty getting out of bed in the morning due to anxiety.",
+    "transcript_span": "I, I, I've, as I say like, I don't want to go to work in the morning, so I just find no way of, I can't get out of bed.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has trouble falling asleep, lying awake all night.",
+    "transcript_span": "Not for ages, I'm, I'm lying awake all night",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient goes to bed around 10-11 pm.",
+    "transcript_span": "About ten, eleven, probably.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient gets only about three to four hours of shallow sleep per night.",
+    "transcript_span": "I just, I can't even tell because I feel like I'm, even when I'm in sleep it's such a shallow sleep, but maybe, three, four hours, I'm getting now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient wakes up before the alarm because of a racing heart and panic about being late.",
+    "transcript_span": "So I find my, my heart kind of racing, and then I'm just like panicking that I'm gonna be late, and that that's gonna make work even more stressful. So I do have an alarm, but I find myself waking up before that, 'cause I'm just my heart is racing.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences irregular palpitations that can last a few minutes up to ten minutes, but is unsure of the exact duration.",
+    "transcript_span": "Irregular, I think. ... Ohh it can be anything, I think couple of minutes, or the other day I was actually just, sort of lying there for like, holding my hand on my chest for like ten minutes.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient reports chest pain when the heart beats fast.",
+    "transcript_span": "No, um, well yeah it's painful to , when the heart, when my heart is beating fast but, but, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports low energy and lack of enjoyment during the day.",
+    "transcript_span": "It's just, really, really low, I mean I, I'm finding now that I'm just, I find no enjoyment at all.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports feeling down and unhappy most of the time.",
+    "transcript_span": "I'm pretty much, down like, I don't enjoy, being and not just my day at all 'cause. ... it's just the, kind of like constant, feeling of just being a bit, down, a bit unhappy.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having suicidal thoughts.",
+    "transcript_span": "I haven't had any suicidal thoughts or any, thoughts that have been that extreme like, I haven't.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient avoids friends and social activities.",
+    "transcript_span": "I avoid them insomuch that I, feel like I'm. ... I know that I'm not gonna have fun, because I don't want to, go out and, do things that I would normally have done.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has reduced participation in exercise such as running and tennis.",
+    "transcript_span": "I did used to like to like go running, and. ... And to play tennis and stuff, but now it's just not, I'm just not enjoying it, I'm not, I'm not like, I'm not going out to do that quite so much.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient finds public transport stressful, especially the tube.",
+    "transcript_span": "I find public transport really stressful anyway, especially being on the tube it's, 'cause it's quite, getting warmer so it's just really airless.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having missed work due to anxiety.",
+    "transcript_span": "No, 'cause I think that would just add to the tension, but I do like pretty much every morning I think, ohh I should call in sick or like, just not go.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having panic attacks.",
+    "transcript_span": "No I wouldn't say so, I think, I've always managed to make it to work.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having previous similar episodes of anxiety.",
+    "transcript_span": "Not really I, I'm, no, I would say. I mean everybody always has a bit of tension, a bit of anxiety but, I've never felt, anything this bad before.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has a history of depression.",
+    "transcript_span": "I talk to my mum, because she also suffers from, well she's , suffered from like depression in the past.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his parents.",
+    "transcript_span": "I live with my parents, just my parents.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is unsure about the amount of alcohol consumed weekly, estimates drinking a lot on Fridays and Saturdays and a glass of wine during the week, possibly exceeding limits.",
+    "transcript_span": "Um, ooh I don't know, probably quite a lot on the Friday or Saturday, just because, that, that's kind of normal, um. ... maybe I do have like a bit during the week. ... I probably go over my limit just on those days, anyway, and then like, maybe a glass of wine during the week.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient occasionally smokes, tries not to, but does smoke occasionally.",
+    "transcript_span": "Um, I try not to smoke, but I do, occasionally, but I don't take drugs.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not use recreational drugs.",
+    "transcript_span": "but I don't take drugs.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is willing to try one-to-one therapy.",
+    "transcript_span": "Yeah I think, yeah I think so. I've never done that before, but yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was unable to specify when they last felt low mood.",
+    "transcript_span": "When do you think you last felt yourself? I don't know, that's a good question, I can't really, I can't really put a on that at all.",
+    "is_uncertainty_fact": true
+  }
+]

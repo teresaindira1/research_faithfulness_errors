@@ -1,0 +1,132 @@
+{
+  "consultation": 40,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Diarrhoea, abdominal pain, vomiting\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "3 weeks diarrhoea.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Frequent bowel movements, unable to work, needs to be near toilet constantly.",
+      "category": "accurate",
+      "evidence": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Abdominal pain central, below umbilicus, alleviates slightly after toilet.",
+      "category": "accurate",
+      "evidence": "Patient experiences abdominal pain when pressing on the tummy.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "Vomiting this morning after eating fruit (strawberries) for breakfast.",
+      "category": "accurate",
+      "evidence": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No blood in vomit (attributed to strawberries).",
+      "category": "accurate",
+      "evidence": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No blood in stool.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in vomit.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mild abdominal tenderness on palpation.",
+      "category": "accurate",
+      "evidence": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking but limiting food intake due to frequent toileting.",
+      "category": "accurate",
+      "evidence": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Denies worsening or improvement of diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "score": 0.9896
+    },
+    {
+      "note_sentence": "Denies adequate water intake.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Walking and talking OK but limited by need for frequent toileting.",
+      "category": "accurate",
+      "evidence": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "Mild sweating over last 4 days, denies fever but uncertain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Asthma.",
+      "category": "accurate",
+      "evidence": "Patient has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies (NKDA).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Inhaler for asthma.",
+      "category": "accurate",
+      "evidence": "Patient uses an inhaler for asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Recently changed to new brand inhaler (patient concerned this may have caused symptoms).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father died of bowel cancer 10 years ago.",
+      "category": "accurate",
+      "evidence": "Patient's father died of bowel cancer about ten years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works but unable to attend due to symptoms.",
+      "category": "accurate",
+      "evidence": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Foreign national.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

@@ -1,0 +1,139 @@
+{
+  "consultation": 40,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "max_entailment": 0.005,
+      "max_contradiction": 0.1154,
+      "evidence": "Drinking plenty of water."
+    },
+    {
+      "fact": "Patient has diarrhea lasting three days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0033,
+      "evidence": "Diarrhoea for 3 days."
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Some abdominal cramping."
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9903,
+      "evidence": "Pain on defecation and some vomiting for the past 3 days."
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "status": "omitted",
+      "max_entailment": 0.2738,
+      "max_contradiction": 0.9994,
+      "evidence": "Last vomited this morning."
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Last vomited this morning."
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.001,
+      "evidence": "Asthma, hayfever."
+    },
+    {
+      "fact": "Patient uses an inhaler for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0008,
+      "evidence": "Salbutamol, no known drug allergies."
+    },
+    {
+      "fact": "Patient reports no known drug allergies (NKDA).",
+      "status": "accurate",
+      "max_entailment": 0.9988,
+      "max_contradiction": 0.9997,
+      "evidence": "Salbutamol, no known drug allergies."
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0035,
+      "evidence": "Calling from Babylon."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood when vomited."
+    },
+    {
+      "fact": "Patient denies blood in vomit.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood when vomited."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9971,
+      "max_contradiction": 0.4291,
+      "evidence": "\"diarrhoea\"."
+    },
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8957,
+      "evidence": "\"diarrhoea\"."
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0855,
+      "evidence": "No fever/sweats."
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9989,
+      "max_contradiction": 0.9188,
+      "evidence": "\"diarrhoea\"."
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9003,
+      "evidence": "Talking and walking ok."
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "status": "omitted",
+      "max_entailment": 0.4079,
+      "max_contradiction": 0.9964,
+      "evidence": "Calling from Babylon."
+    }
+  ]
+}

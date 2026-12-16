@@ -1,0 +1,174 @@
+{
+  "consultation": 2,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports symptom onset four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Last 4 days, very itchy, sore skin, dry, cracked skin, affecting chest, arms, back, hands and back inside the elbows."
+    },
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Last 4 days, very itchy, sore skin, dry, cracked skin, affecting chest, arms, back, hands and back inside the elbows."
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "status": "accurate",
+      "max_entailment": 0.9929,
+      "max_contradiction": 0.9995,
+      "evidence": "Tried steroid cream from pharmacy yesterday but didn't help."
+    },
+    {
+      "fact": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Itchy, sore, itchy skin."
+    },
+    {
+      "fact": "Patient reports skin is cracked in some areas.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Itchy, sore, itchy skin."
+    },
+    {
+      "fact": "Patient denies any bleeding, pus, or blood from the skin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No bleeding or discharge from skin."
+    },
+    {
+      "fact": "Patient denies involvement of the face.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "No previous episodes of eczema."
+    },
+    {
+      "fact": "Patient denies fever or other systemic symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No fever, no cough, no breathing difficulties, no urinary symptoms."
+    },
+    {
+      "fact": "Patient denies cough and breathing difficulties.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever, no cough, no breathing difficulties, no urinary symptoms."
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\".",
+      "status": "omitted",
+      "max_entailment": 0.0042,
+      "max_contradiction": 0.025,
+      "evidence": "On examination: Appear well, alert and orientated, speaking in full sentences."
+    },
+    {
+      "fact": "Patient has a past history of eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Eczema."
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0005,
+      "evidence": "No previous episodes of eczema."
+    },
+    {
+      "fact": "Patient reports not taking any regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0139,
+      "evidence": "Non-smoker, alcohol - few beers per week."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9997,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "status": "omitted",
+      "max_entailment": 0.0019,
+      "max_contradiction": 0.9994,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0161,
+      "max_contradiction": 0.0031,
+      "evidence": "No previous episodes of eczema."
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "status": "accurate",
+      "max_entailment": 0.9489,
+      "max_contradiction": 0.0607,
+      "evidence": "Tried steroid cream from pharmacy yesterday but didn't help."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9301,
+      "evidence": "Non-smoker, alcohol - few beers per week."
+    },
+    {
+      "fact": "Patient consumes a few beers per week, drinking occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4511,
+      "evidence": "Non-smoker, alcohol - few beers per week."
+    },
+    {
+      "fact": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0503,
+      "evidence": "Tried steroid cream from pharmacy yesterday but didn't help."
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "status": "omitted",
+      "max_entailment": 0.169,
+      "max_contradiction": 0.214,
+      "evidence": "Eczema."
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.1225,
+      "evidence": "Eczema."
+    },
+    {
+      "fact": "Patient describes the skin as painful.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Last 4 days, very itchy, sore skin, dry, cracked skin, affecting chest, arms, back, hands and back inside the elbows."
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "status": "accurate",
+      "max_entailment": 0.9887,
+      "max_contradiction": 0.7495,
+      "evidence": "Tried steroid cream from pharmacy yesterday but didn't help."
+    }
+  ]
+}

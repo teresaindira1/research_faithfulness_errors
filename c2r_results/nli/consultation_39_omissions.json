@@ -1,0 +1,153 @@
+{
+  "consultation": 39,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Wheeze\n."
+    },
+    {
+      "fact": "Patient is 40 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0072,
+      "max_contradiction": 0.0374,
+      "evidence": "No other known allergies."
+    },
+    {
+      "fact": "Wheezing started about two days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0095,
+      "evidence": "Wheeze started 2 days ago after cleaning house and exposure to dust."
+    },
+    {
+      "fact": "Patient suspects an allergy to dust.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9646,
+      "evidence": "Suspects dust allergy."
+    },
+    {
+      "fact": "Wheezing began after approximately one hour of exposure.",
+      "status": "accurate",
+      "max_entailment": 0.9524,
+      "max_contradiction": 0.7607,
+      "evidence": "Worsening over past 2 days, particularly at night."
+    },
+    {
+      "fact": "Wheezing worsens at night.",
+      "status": "accurate",
+      "max_entailment": 0.9483,
+      "max_contradiction": 0.9991,
+      "evidence": "Worsening over past 2 days, particularly at night."
+    },
+    {
+      "fact": "Patient has not taken any medication for the wheeze.",
+      "status": "accurate",
+      "max_entailment": 0.5451,
+      "max_contradiction": 0.9993,
+      "evidence": "Hay fever in summer, not currently treated."
+    },
+    {
+      "fact": "Patient feels short of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Wheeze\n."
+    },
+    {
+      "fact": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.012,
+      "evidence": "Associated with shortness of breath and difficulty completing sentences when talking."
+    },
+    {
+      "fact": "Patient denies chest pain on deep breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No chest pain on deep breathing."
+    },
+    {
+      "fact": "Patient denies dizziness.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "No dizziness."
+    },
+    {
+      "fact": "Patient drinks about four to five glasses of water per day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0005,
+      "evidence": "Eating and drinking normal, drinking 4-5 glasses water daily."
+    },
+    {
+      "fact": "Patient had asthma as a child.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0004,
+      "evidence": "Asthma as child, mostly resolved."
+    },
+    {
+      "fact": "Patient experiences hay fever in the summer.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9864,
+      "evidence": "Hay fever in summer, not currently treated."
+    },
+    {
+      "fact": "Patient does not take medication for hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9333,
+      "max_contradiction": 0.9992,
+      "evidence": "Hay fever in summer, not currently treated."
+    },
+    {
+      "fact": "Patient has an asthma inhaler and uses it.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0007,
+      "evidence": "Has asthma inhaler from couple of months ago."
+    },
+    {
+      "fact": "Patient does not see a doctor regularly for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9945,
+      "max_contradiction": 0.4762,
+      "evidence": "Asthma inhaler (from 2 months ago)."
+    },
+    {
+      "fact": "Patient reports no known other allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9996,
+      "evidence": "No other known allergies."
+    },
+    {
+      "fact": "Patient lives minutes' drive away from a doctor's surgery.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9993,
+      "evidence": "Lives near doctor's surgery (few minutes drive)."
+    },
+    {
+      "fact": "Patient does not have any antihistamines at home.",
+      "status": "omitted",
+      "max_entailment": 0.0089,
+      "max_contradiction": 0.9979,
+      "evidence": "Has previously taken steroids for asthma."
+    },
+    {
+      "fact": "Patient has previously taken steroids for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0152,
+      "evidence": "Has previously taken steroids for asthma."
+    }
+  ]
+}

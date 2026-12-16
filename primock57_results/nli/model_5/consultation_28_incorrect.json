@@ -1,0 +1,174 @@
+{
+  "consultation": 28,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You are in Babylon.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You are somewhere private and able to have a discussion confidentially.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Current problem: not having much appetite and little energy.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started a while back.",
+      "category": "accurate",
+      "evidence": "Patient reports intermittent nausea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Shortness of breath, out of energy.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appetite reduced.",
+      "category": "accurate",
+      "evidence": "Patient reports chronic shortness of breath and low energy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels out of place, low in mood.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Work is ok.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You like your work.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Loss of appetite.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No weight loss.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "3.5 months ago.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "6 months ago.",
+      "category": "accurate",
+      "evidence": "Patient reports weight loss of less than a stone (approximately 14 pounds) over about six months.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lost approximately 1 stone.",
+      "category": "accurate",
+      "evidence": "Patient reports weight loss of less than a stone (approximately 14 pounds) over about six months.",
+      "score": 0.9976
+    },
+    {
+      "note_sentence": "Bowels ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Bowels ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Bowels ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Bowels ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No blood.",
+      "category": "accurate",
+      "evidence": "Patient has not had a blood test in a long time.",
+      "score": 0.9962
+    },
+    {
+      "note_sentence": "No mucus.",
+      "category": "accurate",
+      "evidence": "Patient denies mucus in stool.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient experiences shortness of breath and palpitations when in an elevator.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No cough.",
+      "category": "accurate",
+      "evidence": "Patient denies cough.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No palpitations.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Past medical history: hypothyroidism.",
+      "category": "accurate",
+      "evidence": "Patient has a history of underactive thyroid (hypothyroidism).",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Thyroxine.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

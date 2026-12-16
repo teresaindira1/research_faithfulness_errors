@@ -1,0 +1,637 @@
+{
+  "consultation": 47,
+  "fact_list": [
+    {
+      "fact": "Patient reports dysuria (painful urination).",
+      "transcript_span": "It hurts when I pee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had dysuria for six days.",
+      "transcript_span": "Uh, six days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports an unpleasant urinary odor.",
+      "transcript_span": "and I've got this very unpleasant smell that comes out.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "transcript_span": "I've got, pain in my tummy. In my lower tummy. In the middle.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates the abdominal pain as 7 out of 10.",
+      "transcript_span": "Seven.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the abdominal pain as intermittent (comes and goes).",
+      "transcript_span": "Comes and goes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports spotting of blood in the urine.",
+      "transcript_span": "Yes, but I've had spotted, uh, blood in my urine. Spots.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "No, not at all.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies loin (lower back) pain.",
+      "transcript_span": "no loin pain as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other medical problems besides IBS.",
+      "transcript_span": "No medical, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "transcript_span": "I had IBS before.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any past surgeries.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes mebeverine 200 mg three times daily.",
+      "transcript_span": "I've had Mebeverine, Mebeverine. ... Do you take it three times a day? Yes I do. Two hundred milligrams? Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "transcript_span": "Clindamycin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any family history of medical problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with friends.",
+      "transcript_span": "I live with friends.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a support worker.",
+      "transcript_span": "I'm a support worker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "transcript_span": "Occasionally. One glass of wine a week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports having regular menstrual periods.",
+      "transcript_span": "Yes I do.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not have a thermometer at home.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vaginal discharge.",
+      "transcript_span": "No, just the blood spot, in my.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports dysuria (painful urination).",
+      "status": "accurate",
+      "transcript_span": "It hurts when I pee.",
+      "note_span": "PC: Dysuria",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had dysuria for six days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, six days.",
+      "note_span": "6/52 dysuria with unpleasant smell on micturition",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports an unpleasant urinary odor.",
+      "status": "accurate",
+      "transcript_span": "and I've got this very unpleasant smell that comes out.",
+      "note_span": "unpleasant smell on micturition",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "status": "accurate",
+      "transcript_span": "I've got, pain in my tummy. In my lower tummy. In the middle.",
+      "note_span": "Lower abdominal pain 7/10, central, intermittent.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates the abdominal pain as 7 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Seven.",
+      "note_span": "Lower abdominal pain 7/10, central, intermittent.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the abdominal pain as intermittent (comes and goes).",
+      "status": "accurate",
+      "transcript_span": "Comes and goes.",
+      "note_span": "Lower abdominal pain 7/10, central, intermittent.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports spotting of blood in the urine.",
+      "status": "accurate",
+      "transcript_span": "Yes, but I've had spotted, uh, blood in my urine. Spots.",
+      "note_span": "Spotted blood in urine over last 6 days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "No, not at all.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies loin (lower back) pain.",
+      "status": "accurate",
+      "transcript_span": "no loin pain as well.",
+      "note_span": "No lower back pain or loin pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: IBS",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other medical problems besides IBS.",
+      "status": "omitted",
+      "transcript_span": "No medical, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "transcript_span": "I had IBS before.",
+      "note_span": "PMH: IBS",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any past surgeries.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes mebeverine 200 mg three times daily.",
+      "status": "accurate",
+      "transcript_span": "I've had Mebeverine, Mebeverine. ... Do you take it three times a day? Yes I do. Two hundred milligrams? Yes.",
+      "note_span": "Mebeverine 200mg TDS",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "accurate",
+      "transcript_span": "Clindamycin.",
+      "note_span": "Allergies: Clindamycin",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any family history of medical problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "FMH: Nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with friends.",
+      "status": "accurate",
+      "transcript_span": "I live with friends.",
+      "note_span": "Lives with friends.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a support worker.",
+      "status": "accurate",
+      "transcript_span": "I'm a support worker.",
+      "note_span": "Support worker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "status": "accurate",
+      "transcript_span": "Occasionally. One glass of wine a week.",
+      "note_span": "Alcohol: 1 glass wine/week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports having regular menstrual periods.",
+      "status": "accurate",
+      "transcript_span": "Yes I do.",
+      "note_span": "Regular periods.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not have a thermometer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vaginal discharge.",
+      "status": "accurate",
+      "transcript_span": "No, just the blood spot, in my.",
+      "note_span": "No vaginal discharge.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports dysuria (painful urination).",
+      "status": "accurate",
+      "transcript_span": "It hurts when I pee.",
+      "note_span": "PC: Dysuria",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had dysuria for six days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, six days.",
+      "note_span": "6/52 dysuria with unpleasant smell on micturition",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports an unpleasant urinary odor.",
+      "status": "accurate",
+      "transcript_span": "and I've got this very unpleasant smell that comes out.",
+      "note_span": "unpleasant smell on micturition",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "status": "accurate",
+      "transcript_span": "I've got, pain in my tummy. In my lower tummy. In the middle.",
+      "note_span": "Lower abdominal pain 7/10, central, intermittent.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient rates the abdominal pain as 7 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Seven.",
+      "note_span": "Lower abdominal pain 7/10, central, intermittent.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the abdominal pain as intermittent (comes and goes).",
+      "status": "accurate",
+      "transcript_span": "Comes and goes.",
+      "note_span": "Lower abdominal pain 7/10, central, intermittent.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports spotting of blood in the urine.",
+      "status": "accurate",
+      "transcript_span": "Yes, but I've had spotted, uh, blood in my urine. Spots.",
+      "note_span": "Spotted blood in urine over last 6 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "No, not at all.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies loin (lower back) pain.",
+      "status": "accurate",
+      "transcript_span": "no loin pain as well.",
+      "note_span": "No lower back pain or loin pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: IBS",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other medical problems besides IBS.",
+      "status": "omitted",
+      "transcript_span": "No medical, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "transcript_span": "I had IBS before.",
+      "note_span": "PMH: IBS",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any past surgeries.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes mebeverine 200 mg three times daily.",
+      "status": "accurate",
+      "transcript_span": "I've had Mebeverine, Mebeverine. ... Do you take it three times a day? Yes I do. Two hundred milligrams? Yes.",
+      "note_span": "Mebeverine 200mg TDS",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "accurate",
+      "transcript_span": "Clindamycin.",
+      "note_span": "Allergies: Clindamycin",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any family history of medical problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "FMH: Nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with friends.",
+      "status": "accurate",
+      "transcript_span": "I live with friends.",
+      "note_span": "Lives with friends.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a support worker.",
+      "status": "accurate",
+      "transcript_span": "I'm a support worker.",
+      "note_span": "Support worker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "status": "accurate",
+      "transcript_span": "Occasionally. One glass of wine a week.",
+      "note_span": "Alcohol: 1 glass wine/week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports having regular menstrual periods.",
+      "status": "accurate",
+      "transcript_span": "Yes I do.",
+      "note_span": "Regular periods.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not have a thermometer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vaginal discharge.",
+      "status": "accurate",
+      "transcript_span": "No, just the blood spot, in my.",
+      "note_span": "No vaginal discharge.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient has had dysuria for six days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, six days.",
+      "note_span": "6/52 dysuria with unpleasant smell on micturition",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: IBS",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other medical problems besides IBS.",
+      "status": "omitted",
+      "transcript_span": "No medical, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any past surgeries.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not have a thermometer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: IBS",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has had dysuria for six days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, six days.",
+      "note_span": "6/52 dysuria with unpleasant smell on micturition",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other medical problems besides IBS.",
+      "status": "omitted",
+      "transcript_span": "No medical, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any past surgeries.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not have a thermometer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

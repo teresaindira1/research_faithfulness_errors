@@ -1,0 +1,152 @@
+[
+  {
+    "fact": "Patient's name is Tracy Chapman.",
+    "transcript_span": "my name is, Tracy Chapman",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's name is Doris.",
+    "transcript_span": "Doris",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is 45 years old.",
+    "transcript_span": "I'm forty five",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's address first line is 15 Babylon Street, postcode W65.",
+    "transcript_span": "fifteen Babylon Street. Um, W six five",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports shortness of breath.",
+    "transcript_span": "feeling very sort of breathless recently",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences right-sided back pain on deep breathing.",
+    "transcript_span": "whenever I like breathe deeply, I, it sort of catches in, in the, right-hand side of my back",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's symptoms started today.",
+    "transcript_span": "Just, just today really",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a slight fever.",
+    "transcript_span": "I've got a bit of slight fever",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient coughed up blood on two occasions.",
+    "transcript_span": "I coughed up a bit of blood on, on two occasions",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was unable to determine if heart rate is faster than normal; reports feeling heart beating.",
+    "transcript_span": "I don't know I can just sort of feel it, more , you know",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient feels tired at work.",
+    "transcript_span": "I've been feeling a bit, like a bit tired at work",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient finds exercise difficult due to fatigue.",
+    "transcript_span": "Haven't really been, like exercising has been a bit difficult, because I've been feeling tired",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports difficulty performing daily activities.",
+    "transcript_span": "performing daily activities has, has been a bit harder than usual",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's fatigue and reduced exercise have been present for a couple of weeks.",
+    "transcript_span": "only for a couple of weeks or so",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works in an office (desk job).",
+    "transcript_span": "I work in an office, just a, desk job",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives alone.",
+    "transcript_span": "Uh, yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives in a flat.",
+    "transcript_span": "Flat.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a cat.",
+    "transcript_span": "Cat.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is taking methotrexate.",
+    "transcript_span": "Methotrexate, Methotrexate",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has systemic lupus erythematosus (SLE).",
+    "transcript_span": "I've got SLE",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies other diagnoses.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies drug allergies.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies other allergies.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient took methotrexate this morning.",
+    "transcript_span": "this morning",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports neck glands feel normal (no enlarged glands).",
+    "transcript_span": "No, they feel pretty normal to me",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies recent long-haul flight.",
+    "transcript_span": "No, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies known blood clots in legs or lungs.",
+    "transcript_span": "Not that I know of, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies family history of blood clots.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies antibiotic allergies.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  }
+]

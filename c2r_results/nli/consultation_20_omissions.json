@@ -1,0 +1,258 @@
+{
+  "consultation": 20,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 32 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0837,
+      "max_contradiction": 0.0355,
+      "evidence": "No visual problems."
+    },
+    {
+      "fact": "Patient reports experiencing weird symptoms for about a month.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "1-2 months of weird symptoms."
+    },
+    {
+      "fact": "Patient is unsure what is causing the symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0027,
+      "evidence": "Sometimes nausea and lack of motivation."
+    },
+    {
+      "fact": "Patient experienced feeling very tired for a couple of days at the start of symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Initially fatigue for couple of days, then resolved."
+    },
+    {
+      "fact": "Patient reports pins and needles sensation in the right hand.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9983,
+      "evidence": "Then developed pins and needles in R hand with arm weakness lasting few days then resolving."
+    },
+    {
+      "fact": "Patient reports pins and needles only in the right hand.",
+      "status": "accurate",
+      "max_entailment": 0.9604,
+      "max_contradiction": 0.9992,
+      "evidence": "Then developed pins and needles in R hand with arm weakness lasting few days then resolving."
+    },
+    {
+      "fact": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.651,
+      "evidence": "Then developed pins and needles in R hand with arm weakness lasting few days then resolving."
+    },
+    {
+      "fact": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "status": "accurate",
+      "max_entailment": 0.9661,
+      "max_contradiction": 0.9941,
+      "evidence": "Recently (last couple days) unable to hold cup of coffee and difficulty drinking coffee - only during episodes."
+    },
+    {
+      "fact": "Patient reports feeling generally tired and weak.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9977,
+      "evidence": "Episodic weakness, numbness and altered gait\n."
+    },
+    {
+      "fact": "Patient reports occasional nausea and lack of desire to do anything.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0503,
+      "evidence": "Sometimes nausea and lack of motivation."
+    },
+    {
+      "fact": "Patient reports episodes have increased to a couple of times a day, previously once a week to once a month.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "1-2 months of weird symptoms."
+    },
+    {
+      "fact": "Patient estimates symptoms started about one and a half to two months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9983,
+      "evidence": "1-2 months of weird symptoms."
+    },
+    {
+      "fact": "Patient reports difficulty holding a cup of coffee during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Recently (last couple days) unable to hold cup of coffee and difficulty drinking coffee - only during episodes."
+    },
+    {
+      "fact": "Patient reports it is slightly harder to drink coffee during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.996,
+      "max_contradiction": 0.9835,
+      "evidence": "Recently (last couple days) unable to hold cup of coffee and difficulty drinking coffee - only during episodes."
+    },
+    {
+      "fact": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Recently (last couple days) unable to hold cup of coffee and difficulty drinking coffee - only during episodes."
+    },
+    {
+      "fact": "Patient denies current difficulty swallowing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "No difficulty swallowing currently or during episodes."
+    },
+    {
+      "fact": "Patient feels like there is something in the throat during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9884,
+      "evidence": "Sometimes nausea and lack of motivation."
+    },
+    {
+      "fact": "Patient denies difficulty speaking during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.8922,
+      "max_contradiction": 0.9996,
+      "evidence": "No difficulty speaking."
+    },
+    {
+      "fact": "Patient is unsure about having visual problems.",
+      "status": "accurate",
+      "max_entailment": 0.9977,
+      "max_contradiction": 0.0148,
+      "evidence": "No visual problems."
+    },
+    {
+      "fact": "Patient's father had a neck operation to reduce risk of stroke.",
+      "status": "accurate",
+      "max_entailment": 0.992,
+      "max_contradiction": 0.315,
+      "evidence": "Father - stroke risk, had carotid artery operation."
+    },
+    {
+      "fact": "Patient reports cholesterol was fine.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "Recent blood tests (post father's operation) showed normal cholesterol, blood pressure, and glucose."
+    },
+    {
+      "fact": "Patient reports blood pressure was fine.",
+      "status": "accurate",
+      "max_entailment": 0.9652,
+      "max_contradiction": 0.9997,
+      "evidence": "Recent blood tests (post father's operation) showed normal cholesterol, blood pressure, and glucose."
+    },
+    {
+      "fact": "Patient reports diabetes was fine.",
+      "status": "omitted",
+      "max_entailment": 0.1221,
+      "max_contradiction": 0.9997,
+      "evidence": "No difficulty swallowing currently or during episodes."
+    },
+    {
+      "fact": "Patient denies any other illnesses.",
+      "status": "accurate",
+      "max_entailment": 0.845,
+      "max_contradiction": 0.9993,
+      "evidence": "Abnormal gait only during episodes, normally faecal immunochemical test and well."
+    },
+    {
+      "fact": "Patient takes aspirin 75 mg once daily.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9917,
+      "evidence": "Aspirin 75mg once daily (self-initiated after father's operation, not GP prescribed)."
+    },
+    {
+      "fact": "Patient believes aspirin reduces risk of stroke and heart attack.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0325,
+      "evidence": "Aspirin 75mg once daily (self-initiated after father's operation, not GP prescribed)."
+    },
+    {
+      "fact": "Patient started taking aspirin after his father's operation.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9966,
+      "evidence": "Aspirin 75mg once daily (self-initiated after father's operation, not GP prescribed)."
+    },
+    {
+      "fact": "Patient reports GP has not discussed aspirin risks with him.",
+      "status": "accurate",
+      "max_entailment": 0.9898,
+      "max_contradiction": 0.9988,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient works as a medical doctor in plastic surgery.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.0446,
+      "evidence": "Works as plastic surgeon."
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0033,
+      "evidence": "Penicillin allergy."
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Lives with wife."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9984,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient reports being perfectly fine at the moment.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No difficulty swallowing currently or during episodes."
+    },
+    {
+      "fact": "Patient has no idea what is causing the symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0052,
+      "evidence": "Sometimes nausea and lack of motivation."
+    },
+    {
+      "fact": "Patient reports leg feels weaker during episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Episodic weakness, numbness and altered gait\n."
+    },
+    {
+      "fact": "Patient denies abnormal gait outside episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9911,
+      "max_contradiction": 0.9996,
+      "evidence": "Episodes initially once weekly/monthly, now occurring couple times daily."
+    }
+  ]
+}

@@ -1,0 +1,186 @@
+{
+  "consultation": 6,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Suffering from shortness of breath for the past few months.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Worse over the last couple of weeks.",
+      "category": "accurate",
+      "evidence": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last 2 days has become quite difficult.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Can walk to the shops but now has to sit down and catch her breath.",
+      "category": "accurate",
+      "evidence": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Worried as has heart failure and was told this a while ago.",
+      "category": "accurate",
+      "evidence": "Patient reports prior episodes of ankle swelling associated with his heart failure.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Has a bit of a dry cough.",
+      "category": "accurate",
+      "evidence": "Patient reports a dry cough that is not very troublesome.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "General Health: feeling a bit rundown.",
+      "category": "accurate",
+      "evidence": "Patient feels a little run-down but otherwise feels normal.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Noticed ankles are bigger.",
+      "category": "accurate",
+      "evidence": "Patient has bilateral ankle swelling that started in the last few days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Both ankles.",
+      "category": "accurate",
+      "evidence": "Patient has bilateral ankle swelling that started in the last few days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Noticed this last few days.",
+      "category": "accurate",
+      "evidence": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Has had before in the past when had heart failure.",
+      "category": "accurate",
+      "evidence": "Patient reports prior episodes of ankle swelling associated with his heart failure.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No palpitations.",
+      "category": "accurate",
+      "evidence": "Patient denies palpitations.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No fevers.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9973
+    },
+    {
+      "note_sentence": "Appetite ok.",
+      "category": "accurate",
+      "evidence": "Patient reports that his appetite is fine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "score": 0.998
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "score": 0.998
+    },
+    {
+      "note_sentence": "Past medical history: heart failure, small chest attack 5 years ago.",
+      "category": "accurate",
+      "evidence": "Patient had a myocardial infarction (described as a small heart attack) about five years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Aspirin.",
+      "category": "accurate",
+      "evidence": "Patient is taking aspirin.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies any drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Father - heart attack.",
+      "category": "accurate",
+      "evidence": "Patient's father died of a heart attack in his early sixties.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Mother - osteoporosis.",
+      "category": "accurate",
+      "evidence": "Patient's mother has osteoporosis and is still living.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone with cats.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works as lorry driver.",
+      "category": "accurate",
+      "evidence": "Patient works part-time as a lorry driver.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does a lot of anti-social driving at the weekend.",
+      "category": "accurate",
+      "evidence": "Patient works part-time as a lorry driver.",
+      "score": 0.9393
+    },
+    {
+      "note_sentence": "No night shifts.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Ex smoker.",
+      "category": "accurate",
+      "evidence": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "1 pack a day.",
+      "category": "accurate",
+      "evidence": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Alcohol - once a day.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Used to do a lot of exercise.",
+      "category": "accurate",
+      "evidence": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "score": 0.9994
+    }
+  ]
+}

@@ -1,0 +1,251 @@
+{
+  "consultation": 5,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has lower abdominal pain located below the belly button.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9944,
+      "evidence": "2 weeks lower abdominal pain below belly button."
+    },
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9996,
+      "evidence": "2 weeks lower abdominal pain below belly button."
+    },
+    {
+      "fact": "Patient states that the abdominal pain started about two days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9944,
+      "evidence": "2 weeks lower abdominal pain below belly button."
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Gradual onset, getting worse."
+    },
+    {
+      "fact": "Patient characterises the pain as burning.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "Burning pain, constant but patient still able to walk and function."
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Burning pain, constant but patient still able to walk and function."
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "status": "omitted",
+      "max_entailment": 0.2506,
+      "max_contradiction": 0.9996,
+      "evidence": "2 weeks lower abdominal pain below belly button."
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Hot and sweaty feeling."
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0049,
+      "evidence": "Recent constipation last week now resolved, bowels normal."
+    },
+    {
+      "fact": "Patient reports current bowel movements are normal.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Recent constipation last week now resolved, bowels normal."
+    },
+    {
+      "fact": "Patient notes that his urine is pink in colour.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Pink-tinged urine noted, no dysuria or stinging."
+    },
+    {
+      "fact": "Patient denies burning or stinging sensation when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Pink-tinged urine noted, no dysuria or stinging."
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Increased urinary frequency but has been drinking lots of fluids."
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1112,
+      "evidence": "Pink-tinged urine noted, no dysuria or stinging."
+    },
+    {
+      "fact": "Patient reports slight nausea and denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9993,
+      "evidence": "Mild nausea, no vomiting."
+    },
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9843,
+      "evidence": "No fever measured but felt hot and sweaty."
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Sexually active with same partner x 4 days ago."
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9422,
+      "max_contradiction": 0.9714,
+      "evidence": "Sexually active with same partner x 4 days ago."
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0785,
+      "evidence": "Last STD screen normal 6 months ago."
+    },
+    {
+      "fact": "Patient denies having any other sexual partners.",
+      "status": "accurate",
+      "max_entailment": 0.9975,
+      "max_contradiction": 0.9988,
+      "evidence": "Implanon only."
+    },
+    {
+      "fact": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7352,
+      "evidence": "On Implanon for 1 year."
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "status": "omitted",
+      "max_entailment": 0.396,
+      "max_contradiction": 0.9997,
+      "evidence": "No other barrier contraception used."
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.38,
+      "evidence": "Sexually active with same partner x 4 days ago."
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0017,
+      "evidence": "On Implanon for 1 year."
+    },
+    {
+      "fact": "Patient reports no surgical history.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "No surgical history, no previous operations."
+    },
+    {
+      "fact": "Patient reports no medications other than the Implanon.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9777,
+      "evidence": "No other barrier contraception used."
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No chest pain/shortness of breath/cough/palpitations/headaches/visual problems."
+    },
+    {
+      "fact": "Patient reports no known family history of relevant conditions.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.8818,
+      "evidence": "No relevant family history."
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9732,
+      "evidence": "Lives in share house with 2 roommates."
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9443,
+      "evidence": "Accountant."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.002,
+      "evidence": "Drinks socially."
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain/shortness of breath/cough/palpitations/headaches/visual problems."
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No chest pain/shortness of breath/cough/palpitations/headaches/visual problems."
+    },
+    {
+      "fact": "Patient denies headaches and vision problems.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No chest pain/shortness of breath/cough/palpitations/headaches/visual problems."
+    }
+  ]
+}

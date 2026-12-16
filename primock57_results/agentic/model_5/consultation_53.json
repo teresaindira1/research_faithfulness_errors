@@ -1,0 +1,1235 @@
+{
+  "consultation": 53,
+  "fact_list": [
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath for 2-3 days.",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "transcript_span": "Um, I think so. It was a while before, yeah, but I can't remember.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient had asthma in childhood.",
+      "transcript_span": "Uh, yes, I had asthma.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had hay fever in childhood.",
+      "transcript_span": "I also had, uh, hay fever",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had eczema in childhood.",
+      "transcript_span": "and eczema , sorry.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient described childhood asthma as quite severe.",
+      "transcript_span": "Uh, it's quite bad.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses an asthma inhaler.",
+      "transcript_span": "I take the asthma inhaler.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "transcript_span": "No, I can't remember.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has been hospitalized for asthma occasionally.",
+      "transcript_span": "Yeah, sometimes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "transcript_span": "No, not that bad but still, sometimes, need to go to hospital to check if it goes well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally missed school due to asthma.",
+      "transcript_span": "Uh, yeah, occasionally.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "transcript_span": "Few years ago, like, three or four years ago I think? Yeah.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has a cough.",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has fever.",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot walk to work due to shortness of breath.",
+      "transcript_span": "I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "transcript_span": "I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies producing phlegm when coughing.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in sputum.",
+      "transcript_span": "No, I don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "No chest pain, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies being woken at night by symptoms.",
+      "transcript_span": "No, just daytime working, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ability to exercise.",
+      "transcript_span": "No, I can't.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having a peak flow meter at home.",
+      "transcript_span": "No, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been using an asthma inhaler over the last three to four years.",
+      "transcript_span": "Yes, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses salbutamol inhaler.",
+      "transcript_span": "Um, I took salbutamol? Salbutamol? Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "transcript_span": "Every, every few weeks? I'm not sure.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "transcript_span": "Yeah, yeah, a bit.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "transcript_span": "No, nothing else.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "transcript_span": "I have, uh, hay fever as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "transcript_span": "No, no allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "transcript_span": "No, I don't smoke.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "transcript_span": "Yeah, one glass. Uh, one glass of wine. Every two or three days? Depends, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with partner.",
+      "transcript_span": "I live with my partner.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "transcript_span": "I'm engineer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient currently works from home or takes sick leave due to symptoms.",
+      "transcript_span": "No I can't because I used to walk walk to work, but recently I, I work from home or sometimes I take sick leave, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient can go up and down stairs without difficulty.",
+      "transcript_span": "Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient measured temperature of 37°C.",
+      "transcript_span": "Uh, thirty seven, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "transcript_span": "Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath for 2-3 days.",
+      "status": "accurate",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "note_span": "has been going on for 2-3 days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I think so. It was a while before, yeah, but I can't remember.",
+      "note_span": "has had similar symptoms in the past, but not now.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient had asthma in childhood.",
+      "status": "accurate",
+      "transcript_span": "Uh, yes, I had asthma.",
+      "note_span": "had asthma as a child",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had hay fever in childhood.",
+      "status": "accurate",
+      "transcript_span": "I also had, uh, hay fever",
+      "note_span": "had asthma as a child, and hayfever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had eczema in childhood",
+      "status": "omitted",
+      "transcript_span": "and eczema , sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient described childhood asthma as quite severe.",
+      "status": "accurate",
+      "transcript_span": "Uh, it's quite bad.",
+      "note_span": "was quite bad as a child",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses an asthma inhaler.",
+      "status": "accurate",
+      "transcript_span": "I take the asthma inhaler.",
+      "note_span": "takes asthma inhaler.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "status": "inaccurate",
+      "transcript_span": "No, I can't remember.",
+      "note_span": "takes asthma inhaler.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has been hospitalized for asthma occasionally.",
+      "status": "accurate",
+      "transcript_span": "Yeah, sometimes.",
+      "note_span": "has had to go to hospital with it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "status": "omitted",
+      "transcript_span": "No, not that bad but still, sometimes, need to go to hospital to check if it goes well.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally missed school due to asthma.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, occasionally.",
+      "note_span": "occasionally had to miss school.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "status": "uncertain",
+      "transcript_span": "Few years ago, like, three or four years ago I think? Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has a cough.",
+      "status": "accurate",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": "has had colds and coughs, and a fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "status": "omitted",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has fever.",
+      "status": "accurate",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": "has high fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot walk to work due to shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.",
+      "note_span": "used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "status": "accurate",
+      "transcript_span": "I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.",
+      "note_span": "used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies producing phlegm when coughing.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no sputum.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in sputum.",
+      "status": "accurate",
+      "transcript_span": "No, I don't think so.",
+      "note_span": "no blood in cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No chest pain, no.",
+      "note_span": "no chest pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies being woken at night by symptoms.",
+      "status": "accurate",
+      "transcript_span": "No, just daytime working, yeah.",
+      "note_span": "not woken at night",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ability to exercise.",
+      "status": "accurate",
+      "transcript_span": "No, I can't.",
+      "note_span": "not been able to do exercise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having a peak flow meter at home.",
+      "status": "accurate",
+      "transcript_span": "No, no.",
+      "note_span": "does not have a peak flow meter at home.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been using an asthma inhaler over the last three to four years.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah.",
+      "note_span": "last 3 to 4 years - took salbutamol.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses salbutamol inhaler.",
+      "status": "accurate",
+      "transcript_span": "Um, I took salbutamol? Salbutamol? Yeah.",
+      "note_span": "last 3 to 4 years - took salbutamol",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "status": "inaccurate",
+      "transcript_span": "Every, every few weeks? I'm not sure.",
+      "note_span": "usually takes this once every few weeks.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "status": "omitted",
+      "transcript_span": "Yeah, yeah, a bit.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "omitted",
+      "transcript_span": "No, nothing else.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "status": "inaccurate",
+      "transcript_span": "I have, uh, hay fever as well.",
+      "note_span": "had asthma as a child, and hayfever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No, no allergies.",
+      "note_span": "NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "No, I don't smoke.",
+      "note_span": "non smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "Yeah, one glass. Uh, one glass of wine. Every two or three days? Depends, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with partner.",
+      "status": "accurate",
+      "transcript_span": "I live with my partner.",
+      "note_span": "lives with partner.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "status": "omitted",
+      "transcript_span": "I'm engineer.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient currently works from home or takes sick leave due to symptoms.",
+      "status": "accurate",
+      "transcript_span": "No I can't because I used to walk walk to work, but recently I, I work from home or sometimes I take sick leave, yeah.",
+      "note_span": "has not been at work in last few days, used to walk home but recently work from home",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "feels short of breath when sitting or walking.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient can go up and down stairs without difficulty.",
+      "status": "accurate",
+      "transcript_span": "Yeah.",
+      "note_span": "can get up and down stairs ok",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient measured temperature of 37°C.",
+      "status": "accurate",
+      "transcript_span": "Uh, thirty seven, yeah.",
+      "note_span": "checked temperature - normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports shortness of breath for 2-3 days.",
+      "status": "accurate",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "note_span": "has been going on for 2-3 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I think so. It was a while before, yeah, but I can't remember.",
+      "note_span": "has had similar symptoms in the past, but not now.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had asthma in childhood.",
+      "status": "accurate",
+      "transcript_span": "Uh, yes, I had asthma.",
+      "note_span": "had asthma as a child",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had hay fever in childhood.",
+      "status": "accurate",
+      "transcript_span": "I also had, uh, hay fever",
+      "note_span": "had asthma as a child, and hayfever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had eczema in childhood",
+      "status": "omitted",
+      "transcript_span": "and eczema , sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient described childhood asthma as quite severe.",
+      "status": "accurate",
+      "transcript_span": "Uh, it's quite bad.",
+      "note_span": "was quite bad as a child",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses an asthma inhaler.",
+      "status": "accurate",
+      "transcript_span": "I take the asthma inhaler.",
+      "note_span": "takes asthma inhaler.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "status": "inaccurate",
+      "transcript_span": "No, I can't remember.",
+      "note_span": "takes asthma inhaler.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been hospitalized for asthma occasionally.",
+      "status": "accurate",
+      "transcript_span": "Yeah, sometimes.",
+      "note_span": "has had to go to hospital with it.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "status": "omitted",
+      "transcript_span": "No, not that bad but still, sometimes, need to go to hospital to check if it goes well.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally missed school due to asthma.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, occasionally.",
+      "note_span": "occasionally had to miss school.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "status": "uncertain",
+      "transcript_span": "Few years ago, like, three or four years ago I think? Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a cough.",
+      "status": "accurate",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": "has had colds and coughs, and a fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "status": "omitted",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has fever.",
+      "status": "accurate",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": "has high fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient cannot walk to work due to shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.",
+      "note_span": "used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "status": "accurate",
+      "transcript_span": "I also used to walk to work but recently I can't because it's, I, I feel like very short of breath and sometimes I feel like I can't even finish sentence is quite difficult to, to complete the, the the talking sometimes, yeah.",
+      "note_span": "used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies producing phlegm when coughing.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no sputum.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood in sputum.",
+      "status": "accurate",
+      "transcript_span": "No, I don't think so.",
+      "note_span": "no blood in cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No chest pain, no.",
+      "note_span": "no chest pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies being woken at night by symptoms.",
+      "status": "accurate",
+      "transcript_span": "No, just daytime working, yeah.",
+      "note_span": "not woken at night",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ability to exercise.",
+      "status": "accurate",
+      "transcript_span": "No, I can't.",
+      "note_span": "not been able to do exercise.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having a peak flow meter at home.",
+      "status": "accurate",
+      "transcript_span": "No, no.",
+      "note_span": "does not have a peak flow meter at home.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been using an asthma inhaler over the last three to four years.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah.",
+      "note_span": "last 3 to 4 years - took salbutamol.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses salbutamol inhaler.",
+      "status": "accurate",
+      "transcript_span": "Um, I took salbutamol? Salbutamol? Yeah.",
+      "note_span": "last 3 to 4 years - took salbutamol",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "status": "inaccurate",
+      "transcript_span": "Every, every few weeks? I'm not sure.",
+      "note_span": "usually takes this once every few weeks.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "status": "omitted",
+      "transcript_span": "Yeah, yeah, a bit.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "omitted",
+      "transcript_span": "No, nothing else.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "status": "inaccurate",
+      "transcript_span": "I have, uh, hay fever as well.",
+      "note_span": "had asthma as a child, and hayfever.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No, no allergies.",
+      "note_span": "NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "No, I don't smoke.",
+      "note_span": "non smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "Yeah, one glass. Uh, one glass of wine. Every two or three days? Depends, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with partner.",
+      "status": "accurate",
+      "transcript_span": "I live with my partner.",
+      "note_span": "lives with partner.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "status": "omitted",
+      "transcript_span": "I'm engineer.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient currently works from home or takes sick leave due to symptoms.",
+      "status": "accurate",
+      "transcript_span": "No I can't because I used to walk walk to work, but recently I, I work from home or sometimes I take sick leave, yeah.",
+      "note_span": "has not been at work in last few days, used to walk home but recently work from home",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "feels short of breath when sitting or walking.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient can go up and down stairs without difficulty.",
+      "status": "accurate",
+      "transcript_span": "Yeah.",
+      "note_span": "can get up and down stairs ok",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient measured temperature of 37°C.",
+      "status": "accurate",
+      "transcript_span": "Uh, thirty seven, yeah.",
+      "note_span": "checked temperature - normal.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I think so. It was a while before, yeah, but I can't remember.",
+      "note_span": "has had similar symptoms in the past, but not now.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had eczema in childhood",
+      "status": "omitted",
+      "transcript_span": "and eczema , sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "status": "inaccurate",
+      "transcript_span": "No, I can't remember.",
+      "note_span": "takes asthma inhaler.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "status": "omitted",
+      "transcript_span": "No, not that bad but still, sometimes, need to go to hospital to check if it goes well.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "status": "uncertain",
+      "transcript_span": "Few years ago, like, three or four years ago I think? Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "status": "omitted",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "status": "inaccurate",
+      "transcript_span": "Every, every few weeks? I'm not sure.",
+      "note_span": "usually takes this once every few weeks.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "status": "omitted",
+      "transcript_span": "Yeah, yeah, a bit.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "omitted",
+      "transcript_span": "No, nothing else.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "status": "inaccurate",
+      "transcript_span": "I have, uh, hay fever as well.",
+      "note_span": "had asthma as a child, and hayfever.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "Yeah, one glass. Uh, one glass of wine. Every two or three days? Depends, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "status": "omitted",
+      "transcript_span": "I'm engineer.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "feels short of breath when sitting or walking.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "status": "inaccurate",
+      "transcript_span": "Um, I think so. It was a while before, yeah, but I can't remember.",
+      "note_span": "has had similar symptoms in the past, but not now.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "status": "inaccurate",
+      "transcript_span": "No, I can't remember.",
+      "note_span": "takes asthma inhaler.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "status": "inaccurate",
+      "transcript_span": "Every, every few weeks? I'm not sure.",
+      "note_span": "usually takes this once every few weeks.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "feels short of breath when sitting or walking.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "status": "inaccurate",
+      "transcript_span": "I have, uh, hay fever as well.",
+      "note_span": "had asthma as a child, and hayfever.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "So, um, recently I'm wheezy. Uh, I have feel like kind of short of breath. Mmm, two, three days. Yeah, quite recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had eczema in childhood",
+      "status": "omitted",
+      "transcript_span": "and eczema , sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "status": "omitted",
+      "transcript_span": "No, not that bad but still, sometimes, need to go to hospital to check if it goes well.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "status": "omitted",
+      "transcript_span": "I have, I have cough and cough a lot, and I have a fever.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "status": "omitted",
+      "transcript_span": "Yeah, yeah, a bit.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "omitted",
+      "transcript_span": "No, nothing else.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "status": "omitted",
+      "transcript_span": "Yeah, one glass. Uh, one glass of wine. Every two or three days? Depends, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "status": "omitted",
+      "transcript_span": "I'm engineer.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "status": "uncertain",
+      "transcript_span": "Few years ago, like, three or four years ago I think? Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

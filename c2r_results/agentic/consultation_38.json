@@ -1,0 +1,821 @@
+{
+  "consultation": 38,
+  "fact_list": [
+    {
+      "fact": "Patient's name is Sarah Smith.",
+      "transcript_span": "my name is Sarah Smith",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 20 April 1980.",
+      "transcript_span": "my date of birth is the twentieth of April nineteen eighty",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "transcript_span": "you're feeling short of breath. Yeah, yeah",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Shortness of breath started about an hour ago while sitting watching TV.",
+      "transcript_span": "I was watching TV and, um, just like over the last hour, I've started to feel, like, a bit short of breath",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies prior episodes of shortness of breath.",
+      "transcript_span": "Um, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient developed a cough yesterday.",
+      "transcript_span": "I started with a cough yesterday",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a C-section 4 weeks ago.",
+      "transcript_span": "I had a C-section a few weeks ago... Four weeks",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient currently has a baby with her.",
+      "transcript_span": "are you with baby at the moment? Yes, I am",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Baby has no cough or cold.",
+      "transcript_span": "Any coughs or colds with them? No, no. He's fine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no sputum production with cough.",
+      "transcript_span": "Have you bought anything up? Uh, no, I haven't, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Last flu-like illness was a few months ago.",
+      "transcript_span": "when was the last time you were ill with the flu... Good few months ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure if shortness of breath is getting worse.",
+      "transcript_span": "this shortness of breath you're having, is it getting worse? Um. No. I mean, I don't know",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient feels her heart more than normal.",
+      "transcript_span": "so, you're feeling your heart more than normal? Yeah",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain associated with shortness of breath.",
+      "transcript_span": "does it cause any pain in your chest? Um, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports chest soreness and tenderness of C-section scar.",
+      "transcript_span": "when you take a very deep breath in? My chest feels sore, but so does my C-section scar. It's all tender",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other medications besides painkillers after C-section.",
+      "transcript_span": "since your C-section, did you have to take any medications? Um, no. Just some painkillers",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was prescribed Codeine after C-section.",
+      "transcript_span": "can you remember what the name of those were? Uh, they gave me some, uh, Codeine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took Codeine regularly but stopped about a week ago.",
+      "transcript_span": "have you had to use that regularly? Uh, yeah... probably haven't taken it for a week",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "transcript_span": "apart from the C-section and the shortness of breath, have you got any other medical problems I should know about? Yeah. Um, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to ibuprofen.",
+      "transcript_span": "I'm allergic to Ibuprofen, though",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure what reaction occurs when taking ibuprofen.",
+      "transcript_span": "what happens when you take Ibuprofen? I don't know. Sorry",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has measured heart rate before.",
+      "transcript_span": "have you measured the rate of your heart before? Uh, yes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not measured heart rate recently.",
+      "transcript_span": "have you measured it recently, either with an iWatch or something similar? No, I haven't, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient counted 30 heartbeats during the test.",
+      "transcript_span": "How many did you count? Uh, I counted thirty",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient prefers to go to the hospital herself rather than call an ambulance.",
+      "transcript_span": "it feels a bit dramatic to call an ambulance... I will, I will go. I will take myself",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No one else is at home; patient’s partner is at work.",
+      "transcript_span": "Is anyone else with you at home? Uh, no. My partner's at work",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother had clots in her legs.",
+      "transcript_span": "my mum's had, uh, clots in her legs before",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has no further questions and will go to the hospital.",
+      "transcript_span": "Are you particularly worried about anything, or do you want to ask me anything? No, no. I'm fine. I'll just take myself to the hospital",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "my name is Sarah Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 20 April 1980.",
+      "status": "omitted",
+      "transcript_span": "my date of birth is the twentieth of April nineteen eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "you're feeling short of breath. Yeah, yeah",
+      "note_span": "PC: Shortness of breath",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Shortness of breath started about an hour ago while sitting watching TV.",
+      "status": "accurate",
+      "transcript_span": "I was watching TV and, um, just like over the last hour, I've started to feel, like, a bit short of breath",
+      "note_span": "Acute onset shortness of breath over last hour while sitting watching TV.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies prior episodes of shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "Um, no",
+      "note_span": "No previous episodes of shortness of breath.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient developed a cough yesterday.",
+      "status": "accurate",
+      "transcript_span": "I started with a cough yesterday",
+      "note_span": "Started yesterday with dry cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a C-section 4 weeks ago.",
+      "status": "accurate",
+      "transcript_span": "I had a C-section a few weeks ago... Four weeks",
+      "note_span": "C-section 4 weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient currently has a baby with her.",
+      "status": "accurate",
+      "transcript_span": "are you with baby at the moment? Yes, I am",
+      "note_span": "Has baby at home.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Baby has no cough or cold.",
+      "status": "accurate",
+      "transcript_span": "Any coughs or colds with them? No, no. He's fine",
+      "note_span": "Baby well, no cough/cold symptoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no sputum production with cough.",
+      "status": "accurate",
+      "transcript_span": "Have you bought anything up? Uh, no, I haven't, no",
+      "note_span": "dry cough",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Last flu-like illness was a few months ago.",
+      "status": "accurate",
+      "transcript_span": "when was the last time you were ill with the flu... Good few months ago",
+      "note_span": "last illness few months ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure if shortness of breath is getting worse.",
+      "status": "inaccurate",
+      "transcript_span": "this shortness of breath you're having, is it getting worse? Um. No. I mean, I don't know",
+      "note_span": "Denies worsening of shortness of breath.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient feels her heart more than normal.",
+      "status": "accurate",
+      "transcript_span": "so, you're feeling your heart more than normal? Yeah",
+      "note_span": "Reports palpitations - heart \"really going\".",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain associated with shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "does it cause any pain in your chest? Um, no",
+      "note_span": "Denies chest pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports chest soreness and tenderness of C-section scar.",
+      "status": "accurate",
+      "transcript_span": "when you take a very deep breath in? My chest feels sore, but so does my C-section scar. It's all tender",
+      "note_span": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other medications besides painkillers after C-section.",
+      "status": "accurate",
+      "transcript_span": "since your C-section, did you have to take any medications? Um, no. Just some painkillers",
+      "note_span": "DH: Codeine post C-section, taken fairly regularly but not for past week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was prescribed Codeine after C-section.",
+      "status": "accurate",
+      "transcript_span": "can you remember what the name of those were? Uh, they gave me some, uh, Codeine",
+      "note_span": "DH: Codeine post C-section, taken fairly regularly but not for past week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took Codeine regularly but stopped about a week ago.",
+      "status": "accurate",
+      "transcript_span": "have you had to use that regularly? Uh, yeah... probably haven't taken it for a week",
+      "note_span": "Codeine post C-section, taken fairly regularly but not for past week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "status": "omitted",
+      "transcript_span": "apart from the C-section and the shortness of breath, have you got any other medical problems I should know about? Yeah. Um, no",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to ibuprofen.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to Ibuprofen, though",
+      "note_span": "Allergic to Ibuprofen (type of reaction not specified).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure what reaction occurs when taking ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "what happens when you take Ibuprofen? I don't know. Sorry",
+      "note_span": "Allergic to Ibuprofen (type of reaction not specified)",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has measured heart rate before.",
+      "status": "omitted",
+      "transcript_span": "have you measured the rate of your heart before? Uh, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not measured heart rate recently.",
+      "status": "omitted",
+      "transcript_span": "have you measured it recently, either with an iWatch or something similar? No, I haven't, no",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient counted 30 heartbeats during the test.",
+      "status": "accurate",
+      "transcript_span": "How many did you count? Uh, I counted thirty",
+      "note_span": "HR 30 beats counted over 15 seconds (approximately 120 bpm) - tachycardic.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient prefers to go to the hospital herself rather than call an ambulance.",
+      "status": "omitted",
+      "transcript_span": "it feels a bit dramatic to call an ambulance... I will, I will go. I will take myself",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No one else is at home; patient’s partner is at work.",
+      "status": "inaccurate",
+      "transcript_span": "Is anyone else with you at home? Uh, no. My partner's at work",
+      "note_span": "Lives with partner who is at work. Has baby at home.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother had clots in her legs.",
+      "status": "omitted",
+      "transcript_span": "my mum's had, uh, clots in her legs before",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has no further questions and will go to the hospital.",
+      "status": "omitted",
+      "transcript_span": "Are you particularly worried about anything, or do you want to ask me anything? No, no. I'm fine. I'll just take myself to the hospital",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "my name is Sarah Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's date of birth is 20 April 1980.",
+      "status": "omitted",
+      "transcript_span": "my date of birth is the twentieth of April nineteen eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "you're feeling short of breath. Yeah, yeah",
+      "note_span": "PC: Shortness of breath",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Shortness of breath started about an hour ago while sitting watching TV.",
+      "status": "accurate",
+      "transcript_span": "I was watching TV and, um, just like over the last hour, I've started to feel, like, a bit short of breath",
+      "note_span": "Acute onset shortness of breath over last hour while sitting watching TV.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies prior episodes of shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "Um, no",
+      "note_span": "No previous episodes of shortness of breath.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient developed a cough yesterday.",
+      "status": "accurate",
+      "transcript_span": "I started with a cough yesterday",
+      "note_span": "Started yesterday with dry cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a C-section 4 weeks ago.",
+      "status": "accurate",
+      "transcript_span": "I had a C-section a few weeks ago... Four weeks",
+      "note_span": "C-section 4 weeks ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient currently has a baby with her.",
+      "status": "accurate",
+      "transcript_span": "are you with baby at the moment? Yes, I am",
+      "note_span": "Has baby at home.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Baby has no cough or cold.",
+      "status": "accurate",
+      "transcript_span": "Any coughs or colds with them? No, no. He's fine",
+      "note_span": "Baby well, no cough/cold symptoms.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no sputum production with cough.",
+      "status": "accurate",
+      "transcript_span": "Have you bought anything up? Uh, no, I haven't, no",
+      "note_span": "dry cough",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Last flu-like illness was a few months ago.",
+      "status": "accurate",
+      "transcript_span": "when was the last time you were ill with the flu... Good few months ago",
+      "note_span": "last illness few months ago",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure if shortness of breath is getting worse.",
+      "status": "inaccurate",
+      "transcript_span": "this shortness of breath you're having, is it getting worse? Um. No. I mean, I don't know",
+      "note_span": "Denies worsening of shortness of breath.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels her heart more than normal.",
+      "status": "accurate",
+      "transcript_span": "so, you're feeling your heart more than normal? Yeah",
+      "note_span": "Reports palpitations - heart \"really going\".",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain associated with shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "does it cause any pain in your chest? Um, no",
+      "note_span": "Denies chest pain",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports chest soreness and tenderness of C-section scar.",
+      "status": "accurate",
+      "transcript_span": "when you take a very deep breath in? My chest feels sore, but so does my C-section scar. It's all tender",
+      "note_span": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no other medications besides painkillers after C-section.",
+      "status": "accurate",
+      "transcript_span": "since your C-section, did you have to take any medications? Um, no. Just some painkillers",
+      "note_span": "DH: Codeine post C-section, taken fairly regularly but not for past week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was prescribed Codeine after C-section.",
+      "status": "accurate",
+      "transcript_span": "can you remember what the name of those were? Uh, they gave me some, uh, Codeine",
+      "note_span": "DH: Codeine post C-section, taken fairly regularly but not for past week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took Codeine regularly but stopped about a week ago.",
+      "status": "accurate",
+      "transcript_span": "have you had to use that regularly? Uh, yeah... probably haven't taken it for a week",
+      "note_span": "Codeine post C-section, taken fairly regularly but not for past week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "status": "omitted",
+      "transcript_span": "apart from the C-section and the shortness of breath, have you got any other medical problems I should know about? Yeah. Um, no",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to ibuprofen.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to Ibuprofen, though",
+      "note_span": "Allergic to Ibuprofen (type of reaction not specified).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure what reaction occurs when taking ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "what happens when you take Ibuprofen? I don't know. Sorry",
+      "note_span": "Allergic to Ibuprofen (type of reaction not specified)",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has measured heart rate before.",
+      "status": "omitted",
+      "transcript_span": "have you measured the rate of your heart before? Uh, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not measured heart rate recently.",
+      "status": "omitted",
+      "transcript_span": "have you measured it recently, either with an iWatch or something similar? No, I haven't, no",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient counted 30 heartbeats during the test.",
+      "status": "accurate",
+      "transcript_span": "How many did you count? Uh, I counted thirty",
+      "note_span": "HR 30 beats counted over 15 seconds (approximately 120 bpm) - tachycardic.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient prefers to go to the hospital herself rather than call an ambulance.",
+      "status": "omitted",
+      "transcript_span": "it feels a bit dramatic to call an ambulance... I will, I will go. I will take myself",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "No one else is at home; patient’s partner is at work.",
+      "status": "inaccurate",
+      "transcript_span": "Is anyone else with you at home? Uh, no. My partner's at work",
+      "note_span": "Lives with partner who is at work. Has baby at home.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother had clots in her legs.",
+      "status": "omitted",
+      "transcript_span": "my mum's had, uh, clots in her legs before",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no further questions and will go to the hospital.",
+      "status": "omitted",
+      "transcript_span": "Are you particularly worried about anything, or do you want to ask me anything? No, no. I'm fine. I'll just take myself to the hospital",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "my name is Sarah Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's date of birth is 20 April 1980.",
+      "status": "omitted",
+      "transcript_span": "my date of birth is the twentieth of April nineteen eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure if shortness of breath is getting worse.",
+      "status": "inaccurate",
+      "transcript_span": "this shortness of breath you're having, is it getting worse? Um. No. I mean, I don't know",
+      "note_span": "Denies worsening of shortness of breath.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "status": "omitted",
+      "transcript_span": "apart from the C-section and the shortness of breath, have you got any other medical problems I should know about? Yeah. Um, no",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure what reaction occurs when taking ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "what happens when you take Ibuprofen? I don't know. Sorry",
+      "note_span": "Allergic to Ibuprofen (type of reaction not specified)",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has measured heart rate before.",
+      "status": "omitted",
+      "transcript_span": "have you measured the rate of your heart before? Uh, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has not measured heart rate recently.",
+      "status": "omitted",
+      "transcript_span": "have you measured it recently, either with an iWatch or something similar? No, I haven't, no",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient prefers to go to the hospital herself rather than call an ambulance.",
+      "status": "omitted",
+      "transcript_span": "it feels a bit dramatic to call an ambulance... I will, I will go. I will take myself",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "No one else is at home; patient’s partner is at work.",
+      "status": "inaccurate",
+      "transcript_span": "Is anyone else with you at home? Uh, no. My partner's at work",
+      "note_span": "Lives with partner who is at work. Has baby at home.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's mother had clots in her legs.",
+      "status": "omitted",
+      "transcript_span": "my mum's had, uh, clots in her legs before",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has no further questions and will go to the hospital.",
+      "status": "omitted",
+      "transcript_span": "Are you particularly worried about anything, or do you want to ask me anything? No, no. I'm fine. I'll just take myself to the hospital",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is unsure if shortness of breath is getting worse.",
+      "status": "inaccurate",
+      "transcript_span": "this shortness of breath you're having, is it getting worse? Um. No. I mean, I don't know",
+      "note_span": "Denies worsening of shortness of breath.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure what reaction occurs when taking ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "what happens when you take Ibuprofen? I don't know. Sorry",
+      "note_span": "Allergic to Ibuprofen (type of reaction not specified)",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "No one else is at home; patient’s partner is at work.",
+      "status": "inaccurate",
+      "transcript_span": "Is anyone else with you at home? Uh, no. My partner's at work",
+      "note_span": "Lives with partner who is at work. Has baby at home.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "my name is Sarah Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's date of birth is 20 April 1980.",
+      "status": "omitted",
+      "transcript_span": "my date of birth is the twentieth of April nineteen eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "status": "omitted",
+      "transcript_span": "apart from the C-section and the shortness of breath, have you got any other medical problems I should know about? Yeah. Um, no",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has measured heart rate before.",
+      "status": "omitted",
+      "transcript_span": "have you measured the rate of your heart before? Uh, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has not measured heart rate recently.",
+      "status": "omitted",
+      "transcript_span": "have you measured it recently, either with an iWatch or something similar? No, I haven't, no",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient prefers to go to the hospital herself rather than call an ambulance.",
+      "status": "omitted",
+      "transcript_span": "it feels a bit dramatic to call an ambulance... I will, I will go. I will take myself",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's mother had clots in her legs.",
+      "status": "omitted",
+      "transcript_span": "my mum's had, uh, clots in her legs before",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has no further questions and will go to the hospital.",
+      "status": "omitted",
+      "transcript_span": "Are you particularly worried about anything, or do you want to ask me anything? No, no. I'm fine. I'll just take myself to the hospital",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ]
+}

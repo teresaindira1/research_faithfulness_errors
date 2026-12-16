@@ -1,0 +1,174 @@
+{
+  "consultation": 25,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Left-sided headache\n.",
+      "category": "accurate",
+      "evidence": "Patient has a severe left-sided headache.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Woke at 5:30am with severe left-sided headache.",
+      "category": "accurate",
+      "evidence": "Patient has a severe left-sided headache.",
+      "score": 0.9938
+    },
+    {
+      "note_sentence": "Normally wakes at 7am.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Headache still present.",
+      "category": "accurate",
+      "evidence": "Headache is ongoing at the time of consultation.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "History of headaches but less severe and typically frontal/bilateral, not unilateral.",
+      "category": "accurate",
+      "evidence": "Patient has a prior history of headaches that were less severe and usually involved the front of the head bilaterally.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No neck stiffness/fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mild photosensitivity (eyes a bit sore but tolerable).",
+      "category": "accurate",
+      "evidence": "Patient reports mild photophobia, with eyes feeling sore in bright light.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Initial dizziness on waking, now subsided.",
+      "category": "accurate",
+      "evidence": "Patient experienced brief dizziness on waking, which has since subsided.",
+      "score": 0.998
+    },
+    {
+      "note_sentence": "Denies nausea.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Worse initially when lying down but improves with rest.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional anxiety at work but not severe.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Took Paracetamol this morning with no relief.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Work stress for ~2 months with late nights and backlog of work.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No FMH of migraines.",
+      "category": "accurate",
+      "evidence": "Patient denies family history of migraines.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Anxiety for 2 years.",
+      "category": "accurate",
+      "evidence": "Patient has been diagnosed with anxiety for about two years.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Sertraline.",
+      "category": "accurate",
+      "evidence": "Patient is currently taking sertraline.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Paracetamol this morning.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives with partner.",
+      "category": "accurate",
+      "evidence": "Patient lives with his partner.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient is a non-smoker.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has cat.",
+      "category": "accurate",
+      "evidence": "Patient has a cat as a pet.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Exercises (running) 3x/week.",
+      "category": "accurate",
+      "evidence": "Patient tries to run at least three times per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Diet adequate, not unhealthy.",
+      "category": "accurate",
+      "evidence": "Patient reports diet is not unhealthy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mental Health: On Sertraline for anxiety.",
+      "category": "accurate",
+      "evidence": "Patient is currently taking sertraline.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels some work-related anxiety but not massively anxious overall.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional anxiety at work but not severe.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Denies suicidal ideation.",
+      "category": "accurate",
+      "evidence": "Patient denies suicidal thoughts.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mood fluctuates with frustration during day but generally stable.",
+      "category": "accurate",
+      "evidence": "Patient reports mood fluctuates with occasional frustration but not persistent anger or moodiness.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Mother has history of anxiety.",
+      "category": "accurate",
+      "evidence": "Patient's mother has a history of anxiety.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No physical illnesses.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    }
+  ]
+}

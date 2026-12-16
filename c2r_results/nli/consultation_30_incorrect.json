@@ -1,0 +1,150 @@
+{
+  "consultation": 30,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Dizziness and nausea\n.",
+      "category": "accurate",
+      "evidence": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "score": 0.9971
+    },
+    {
+      "note_sentence": "Onset 2 hours ago while making breakfast.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Sudden onset of dizziness with room spinning sensation.",
+      "category": "accurate",
+      "evidence": "Patient reports dizziness with a sensation that the room is spinning.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feeling very sick/nauseous.",
+      "category": "accurate",
+      "evidence": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Unable to walk straight due to sensation of room moving, but legs and arms working fine with no weakness.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Ears buzzing but no ear pain or discharge.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Continuous symptoms since onset.",
+      "category": "accurate",
+      "evidence": "Patient reports the dizziness is continuous and present for the whole time.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Similar episode 1 month ago lasting 5-10 minutes which settled quickly.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No recent viral illness/cough/cold.",
+      "category": "accurate",
+      "evidence": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies having a fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No hearing loss, able to hear normally apart from buzzing noise.",
+      "category": "accurate",
+      "evidence": "Patient denies hearing problems.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No vomiting.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No recent weakness of arms/legs.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness of arms and legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Premature ovarian failure.",
+      "category": "accurate",
+      "evidence": "Patient has premature ovarian failure.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On hormone replacement therapy.",
+      "category": "accurate",
+      "evidence": "Patient has taken hormone replacement therapy (HRT).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hormone replacement therapy.",
+      "category": "accurate",
+      "evidence": "Patient has taken hormone replacement therapy (HRT).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives with husband.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No temperature noted.",
+      "category": "accurate",
+      "evidence": "Patient denies having a fever.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No ear discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies ear discharge.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Normal hearing apart from tinnitus.",
+      "category": "accurate",
+      "evidence": "Patient denies hearing problems.",
+      "score": 0.9925
+    },
+    {
+      "note_sentence": "No weakness arms/legs.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness of arms and legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Gait unsteady due to vertigo.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Likely labyrinthitis - inflammation of middle ear with crystal imbalance causing vertigo.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

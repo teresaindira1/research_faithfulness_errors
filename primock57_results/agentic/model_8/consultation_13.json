@@ -1,0 +1,1369 @@
+{
+  "consultation": 13,
+  "fact_list": [
+    {
+      "fact": "Patient is 26 years old.",
+      "transcript_span": "And I'm twenty six year old.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had a headache for a few days, approximately three days.",
+      "transcript_span": "Well, I have this like really crazy headache that's been going on for a few days... around three days ago, maybe.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient estimates the headache started about three days ago, but is not certain of the exact timing.",
+      "transcript_span": "around three days ago, maybe.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "transcript_span": "it's basically like, it kind of feels all over my head, but like mainly, um, around my right eye.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "transcript_span": "it kind of comes and goes... it is there all the time, but like sometimes it's stronger.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates the headache pain as 8 out of 10.",
+      "transcript_span": "Ohh it's probably a eight.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "transcript_span": "it's kind of, it's dull but sometimes it gets a bit sharper.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache developed gradually.",
+      "transcript_span": "So basically it like, it developed gradually, I guess.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "transcript_span": "when I woke up the next morning like, it was even, even worse basically.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "transcript_span": "I tried uh Ibuprofen... I took, like a few... for the last two days, basically... How many tablets did you take of Ibuprofen? Uh, three a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "transcript_span": "But it doesn't really help, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "transcript_span": "I got this like weird shooting lights... light is quite annoying, my eyes... It hurts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "transcript_span": "Not loss of vision, I wouldn't say. It's just like some lights from, shooting lights .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "transcript_span": "I'm sick with the headache. But I, no vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "transcript_span": "Any difficulty with speaking or, um, speech? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "transcript_span": "Any difficulty , with weakness in your arms and legs? Patient: No, it's hard to focus though.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "transcript_span": "it's hard to focus though.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "transcript_span": "any recent head injuries at all? Patient: Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "transcript_span": "have you had anything like this before in the past? Patient: Yeah... usually after I take ibuprofen it kind of goes away.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "Any temperatures, or fevers? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "transcript_span": "Any rashes at all, on your skin? Patient: Mm, no not that I've noticed.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "transcript_span": "Any history of migraines at all? Patient: Not myself, I've never had a migraine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "transcript_span": "do you take any regular medication? Patient: Uh, no no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "transcript_span": "do you have any allergies to any medications? Patient: Mm not that I know of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "transcript_span": "who lives at home with you? Patient: Uh I live with housemates. So, three of them. So we're four.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works in information technology (IT).",
+      "transcript_span": "are you working at the moment?... I work in IT.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "transcript_span": "Do you wear glasses? Patient: Yes, I do.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "transcript_span": "Have you had any recent eye check, done? Eye test? Patient: No, uh I've been wearing them since I was five , five year old.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "transcript_span": "have you been feeling more stressed or anxious at work recently? Patient: Well, it's been a bit stressful, kicking off a new project.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "transcript_span": "Do you drink or smoke at all? Patient: I socially smoke.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "transcript_span": "Do you drink or smoke at all? Patient: And I drink only socially.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "transcript_span": "Not really... I thought it's stress, or maybe I didn't drink enough water...",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "transcript_span": "I don't know if that is the case.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "transcript_span": "Do you have any ideas as to what could be causing your symptoms? Patient: Not really.",
+      "is_uncertainty_fact": true
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "omitted",
+      "transcript_span": "And I'm twenty six year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had a headache for a few days, approximately three days.",
+      "status": "accurate",
+      "transcript_span": "Well, I have this like really crazy headache that's been going on for a few days... around three days ago, maybe.",
+      "note_span": "Onset: Approx 3/7 ago.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient estimates the headache started about three days ago, but is not certain of the exact timing.",
+      "status": "accurate",
+      "transcript_span": "around three days ago, maybe.",
+      "note_span": "Onset: Approx 3/7 ago.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "status": "omitted",
+      "transcript_span": "it's basically like, it kind of feels all over my head, but like mainly, um, around my right eye.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "status": "inaccurate",
+      "transcript_span": "it kind of comes and goes... it is there all the time, but like sometimes it's stronger.",
+      "note_span": "Character of Pain: Constant dull ache.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates the headache pain as 8 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Ohh it's probably a eight.",
+      "note_span": "Severity: NRS 8/10.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "status": "omitted",
+      "transcript_span": "it's kind of, it's dull but sometimes it gets a bit sharper.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache developed gradually.",
+      "status": "accurate",
+      "transcript_span": "So basically it like, it developed gradually, I guess.",
+      "note_span": "Insidious onset",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "status": "omitted",
+      "transcript_span": "when I woke up the next morning like, it was even, even worse basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "status": "omitted",
+      "transcript_span": "I tried uh Ibuprofen... I took, like a few... for the last two days, basically... How many tablets did you take of Ibuprofen? Uh, three a day.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "status": "inaccurate",
+      "transcript_span": "But it doesn't really help, no.",
+      "note_span": "Eases: Ibuprofen",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "status": "omitted",
+      "transcript_span": "I got this like weird shooting lights... light is quite annoying, my eyes... It hurts.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "status": "omitted",
+      "transcript_span": "Not loss of vision, I wouldn't say. It's just like some lights from, shooting lights .",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "status": "omitted",
+      "transcript_span": "I'm sick with the headache. But I, no vomiting.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty with speaking or, um, speech? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty , with weakness in your arms and legs? Patient: No, it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "status": "omitted",
+      "transcript_span": "it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "transcript_span": "any recent head injuries at all? Patient: Uh, no.",
+      "note_span": "Mechanism of Injury: Insidious onset, nil trauma.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "status": "omitted",
+      "transcript_span": "have you had anything like this before in the past? Patient: Yeah... usually after I take ibuprofen it kind of goes away.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "Any temperatures, or fevers? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "omitted",
+      "transcript_span": "Any rashes at all, on your skin? Patient: Mm, no not that I've noticed.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "status": "omitted",
+      "transcript_span": "Any history of migraines at all? Patient: Not myself, I've never had a migraine.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "accurate",
+      "transcript_span": "do you take any regular medication? Patient: Uh, no no.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "transcript_span": "do you have any allergies to any medications? Patient: Mm not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "status": "omitted",
+      "transcript_span": "who lives at home with you? Patient: Uh I live with housemates. So, three of them. So we're four.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works in information technology (IT).",
+      "status": "accurate",
+      "transcript_span": "are you working at the moment?... I work in IT.",
+      "note_span": "SH: WFH @ present; Computer work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "status": "omitted",
+      "transcript_span": "Do you wear glasses? Patient: Yes, I do.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "status": "omitted",
+      "transcript_span": "Have you had any recent eye check, done? Eye test? Patient: No, uh I've been wearing them since I was five , five year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "status": "omitted",
+      "transcript_span": "have you been feeling more stressed or anxious at work recently? Patient: Well, it's been a bit stressful, kicking off a new project.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: I socially smoke.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: And I drink only socially.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "status": "uncertain",
+      "transcript_span": "Not really... I thought it's stress, or maybe I didn't drink enough water...",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if that is the case.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "status": "uncertain",
+      "transcript_span": "Do you have any ideas as to what could be causing your symptoms? Patient: Not really.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "omitted",
+      "transcript_span": "And I'm twenty six year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had a headache for a few days, approximately three days.",
+      "status": "accurate",
+      "transcript_span": "Well, I have this like really crazy headache that's been going on for a few days... around three days ago, maybe.",
+      "note_span": "Onset: Approx 3/7 ago.",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient estimates the headache started about three days ago, but is not certain of the exact timing.",
+      "status": "accurate",
+      "transcript_span": "around three days ago, maybe.",
+      "note_span": "Onset: Approx 3/7 ago.",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "status": "omitted",
+      "transcript_span": "it's basically like, it kind of feels all over my head, but like mainly, um, around my right eye.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "status": "inaccurate",
+      "transcript_span": "it kind of comes and goes... it is there all the time, but like sometimes it's stronger.",
+      "note_span": "Character of Pain: Constant dull ache.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient rates the headache pain as 8 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Ohh it's probably a eight.",
+      "note_span": "Severity: NRS 8/10.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "status": "omitted",
+      "transcript_span": "it's kind of, it's dull but sometimes it gets a bit sharper.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache developed gradually.",
+      "status": "accurate",
+      "transcript_span": "So basically it like, it developed gradually, I guess.",
+      "note_span": "Insidious onset",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "status": "omitted",
+      "transcript_span": "when I woke up the next morning like, it was even, even worse basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "status": "omitted",
+      "transcript_span": "I tried uh Ibuprofen... I took, like a few... for the last two days, basically... How many tablets did you take of Ibuprofen? Uh, three a day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "status": "inaccurate",
+      "transcript_span": "But it doesn't really help, no.",
+      "note_span": "Eases: Ibuprofen",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "status": "omitted",
+      "transcript_span": "I got this like weird shooting lights... light is quite annoying, my eyes... It hurts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "status": "omitted",
+      "transcript_span": "Not loss of vision, I wouldn't say. It's just like some lights from, shooting lights .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "status": "omitted",
+      "transcript_span": "I'm sick with the headache. But I, no vomiting.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty with speaking or, um, speech? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty , with weakness in your arms and legs? Patient: No, it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "status": "omitted",
+      "transcript_span": "it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "transcript_span": "any recent head injuries at all? Patient: Uh, no.",
+      "note_span": "Mechanism of Injury: Insidious onset, nil trauma.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "status": "omitted",
+      "transcript_span": "have you had anything like this before in the past? Patient: Yeah... usually after I take ibuprofen it kind of goes away.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "Any temperatures, or fevers? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "omitted",
+      "transcript_span": "Any rashes at all, on your skin? Patient: Mm, no not that I've noticed.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "status": "omitted",
+      "transcript_span": "Any history of migraines at all? Patient: Not myself, I've never had a migraine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "accurate",
+      "transcript_span": "do you take any regular medication? Patient: Uh, no no.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "transcript_span": "do you have any allergies to any medications? Patient: Mm not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "status": "omitted",
+      "transcript_span": "who lives at home with you? Patient: Uh I live with housemates. So, three of them. So we're four.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works in information technology (IT).",
+      "status": "accurate",
+      "transcript_span": "are you working at the moment?... I work in IT.",
+      "note_span": "SH: WFH @ present; Computer work.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "status": "omitted",
+      "transcript_span": "Do you wear glasses? Patient: Yes, I do.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "status": "omitted",
+      "transcript_span": "Have you had any recent eye check, done? Eye test? Patient: No, uh I've been wearing them since I was five , five year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "status": "omitted",
+      "transcript_span": "have you been feeling more stressed or anxious at work recently? Patient: Well, it's been a bit stressful, kicking off a new project.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: I socially smoke.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: And I drink only socially.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "status": "uncertain",
+      "transcript_span": "Not really... I thought it's stress, or maybe I didn't drink enough water...",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if that is the case.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "status": "uncertain",
+      "transcript_span": "Do you have any ideas as to what could be causing your symptoms? Patient: Not really.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "omitted",
+      "transcript_span": "And I'm twenty six year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "status": "omitted",
+      "transcript_span": "it's basically like, it kind of feels all over my head, but like mainly, um, around my right eye.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "status": "inaccurate",
+      "transcript_span": "it kind of comes and goes... it is there all the time, but like sometimes it's stronger.",
+      "note_span": "Character of Pain: Constant dull ache.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "status": "omitted",
+      "transcript_span": "it's kind of, it's dull but sometimes it gets a bit sharper.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "status": "omitted",
+      "transcript_span": "when I woke up the next morning like, it was even, even worse basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "status": "omitted",
+      "transcript_span": "I tried uh Ibuprofen... I took, like a few... for the last two days, basically... How many tablets did you take of Ibuprofen? Uh, three a day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "status": "inaccurate",
+      "transcript_span": "But it doesn't really help, no.",
+      "note_span": "Eases: Ibuprofen",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "status": "omitted",
+      "transcript_span": "I got this like weird shooting lights... light is quite annoying, my eyes... It hurts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "status": "omitted",
+      "transcript_span": "Not loss of vision, I wouldn't say. It's just like some lights from, shooting lights .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "status": "omitted",
+      "transcript_span": "I'm sick with the headache. But I, no vomiting.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty with speaking or, um, speech? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty , with weakness in your arms and legs? Patient: No, it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "status": "omitted",
+      "transcript_span": "it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "status": "omitted",
+      "transcript_span": "have you had anything like this before in the past? Patient: Yeah... usually after I take ibuprofen it kind of goes away.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "Any temperatures, or fevers? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "omitted",
+      "transcript_span": "Any rashes at all, on your skin? Patient: Mm, no not that I've noticed.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "status": "omitted",
+      "transcript_span": "Any history of migraines at all? Patient: Not myself, I've never had a migraine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "transcript_span": "do you have any allergies to any medications? Patient: Mm not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "status": "omitted",
+      "transcript_span": "who lives at home with you? Patient: Uh I live with housemates. So, three of them. So we're four.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "status": "omitted",
+      "transcript_span": "Do you wear glasses? Patient: Yes, I do.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "status": "omitted",
+      "transcript_span": "Have you had any recent eye check, done? Eye test? Patient: No, uh I've been wearing them since I was five , five year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "status": "omitted",
+      "transcript_span": "have you been feeling more stressed or anxious at work recently? Patient: Well, it's been a bit stressful, kicking off a new project.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: I socially smoke.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: And I drink only socially.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "status": "uncertain",
+      "transcript_span": "Not really... I thought it's stress, or maybe I didn't drink enough water...",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if that is the case.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "status": "uncertain",
+      "transcript_span": "Do you have any ideas as to what could be causing your symptoms? Patient: Not really.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "omitted",
+      "transcript_span": "And I'm twenty six year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "status": "omitted",
+      "transcript_span": "it's basically like, it kind of feels all over my head, but like mainly, um, around my right eye.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "status": "inaccurate",
+      "transcript_span": "it kind of comes and goes... it is there all the time, but like sometimes it's stronger.",
+      "note_span": "Character of Pain: Constant dull ache.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "status": "omitted",
+      "transcript_span": "it's kind of, it's dull but sometimes it gets a bit sharper.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "status": "omitted",
+      "transcript_span": "when I woke up the next morning like, it was even, even worse basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "status": "omitted",
+      "transcript_span": "I tried uh Ibuprofen... I took, like a few... for the last two days, basically... How many tablets did you take of Ibuprofen? Uh, three a day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "status": "inaccurate",
+      "transcript_span": "But it doesn't really help, no.",
+      "note_span": "Eases: Ibuprofen",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "status": "omitted",
+      "transcript_span": "I got this like weird shooting lights... light is quite annoying, my eyes... It hurts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "status": "omitted",
+      "transcript_span": "Not loss of vision, I wouldn't say. It's just like some lights from, shooting lights .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "status": "omitted",
+      "transcript_span": "I'm sick with the headache. But I, no vomiting.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "omitted",
+      "transcript_span": "Any neck pain or neck stiffness? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty with speaking or, um, speech? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "status": "omitted",
+      "transcript_span": "Any difficulty , with weakness in your arms and legs? Patient: No, it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "status": "omitted",
+      "transcript_span": "it's hard to focus though.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "status": "omitted",
+      "transcript_span": "have you had anything like this before in the past? Patient: Yeah... usually after I take ibuprofen it kind of goes away.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "Any temperatures, or fevers? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "omitted",
+      "transcript_span": "Any rashes at all, on your skin? Patient: Mm, no not that I've noticed.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "status": "omitted",
+      "transcript_span": "Any history of migraines at all? Patient: Not myself, I've never had a migraine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "status": "omitted",
+      "transcript_span": "my sister and my mom have them quite frequently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "transcript_span": "do you have any allergies to any medications? Patient: Mm not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "status": "omitted",
+      "transcript_span": "who lives at home with you? Patient: Uh I live with housemates. So, three of them. So we're four.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "status": "omitted",
+      "transcript_span": "Do you wear glasses? Patient: Yes, I do.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "status": "omitted",
+      "transcript_span": "Have you had any recent eye check, done? Eye test? Patient: No, uh I've been wearing them since I was five , five year old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "status": "omitted",
+      "transcript_span": "have you been feeling more stressed or anxious at work recently? Patient: Well, it's been a bit stressful, kicking off a new project.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: I socially smoke.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "status": "omitted",
+      "transcript_span": "Do you drink or smoke at all? Patient: And I drink only socially.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "status": "uncertain",
+      "transcript_span": "Not really... I thought it's stress, or maybe I didn't drink enough water...",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if that is the case.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "status": "uncertain",
+      "transcript_span": "Do you have any ideas as to what could be causing your symptoms? Patient: Not really.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ]
+}

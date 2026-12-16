@@ -1,0 +1,230 @@
+{
+  "consultation": 15,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Laura Parkinson.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9906,
+      "evidence": "No known drug allergies"
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "max_entailment": 0.1247,
+      "max_contradiction": 0.7882,
+      "evidence": "Switched jobs 4 months ago."
+    },
+    {
+      "fact": "Patient has soreness in the fingers.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0355,
+      "evidence": "Hand dermatitis\n."
+    },
+    {
+      "fact": "Patient has cracked skin on the hands.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0018,
+      "evidence": "3-4 months of soreness in fingers and cracked skin on hands."
+    },
+    {
+      "fact": "Patient reports dryness of the skin on the hands.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.5607,
+      "evidence": "Hand dermatitis\n."
+    },
+    {
+      "fact": "Patient reports mild dryness of the skin on the legs.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.335,
+      "evidence": "General dryness also noted on legs but not severe."
+    },
+    {
+      "fact": "Patient experiences intermittent itching in the palms.",
+      "status": "accurate",
+      "max_entailment": 0.9958,
+      "max_contradiction": 0.0853,
+      "evidence": "3-4 months of soreness in fingers and cracked skin on hands."
+    },
+    {
+      "fact": "Patient reports occasional bleeding when scratching the skin on the hands.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4256,
+      "evidence": "Bleeds when scratched."
+    },
+    {
+      "fact": "Patient denies spontaneous bleeding without scratching.",
+      "status": "omitted",
+      "max_entailment": 0.1415,
+      "max_contradiction": 0.9986,
+      "evidence": "Bleeds when scratched."
+    },
+    {
+      "fact": "Symptoms began approximately three to four months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0081,
+      "evidence": "Recently changed jobs 4 months ago."
+    },
+    {
+      "fact": "Symptoms are painful and have interfered with the patient's ability to work.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "3-4 months of soreness in fingers and cracked skin on hands."
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days because of the hand symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9723,
+      "max_contradiction": 0.0163,
+      "evidence": "Has taken 3 days off work in past week."
+    },
+    {
+      "fact": "Patient works as a housekeeper.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4459,
+      "evidence": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors)."
+    },
+    {
+      "fact": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0054,
+      "evidence": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors)."
+    },
+    {
+      "fact": "Patient changed jobs four months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0525,
+      "evidence": "Switched jobs 4 months ago."
+    },
+    {
+      "fact": "Patient does not consistently wear gloves while cleaning.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1182,
+      "evidence": "Not always wearing gloves when cleaning."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "max_entailment": 0.0049,
+      "max_contradiction": 0.9996,
+      "evidence": "Diabetes\n."
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "omitted",
+      "max_entailment": 0.0063,
+      "max_contradiction": 0.9996,
+      "evidence": "Diabetes\n."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "max_entailment": 0.0082,
+      "max_contradiction": 0.9996,
+      "evidence": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors)."
+    },
+    {
+      "fact": "Patient denies bowel problems.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.9997,
+      "evidence": "Uses cleaning products."
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "max_entailment": 0.0016,
+      "max_contradiction": 0.9997,
+      "evidence": "Metformin\n."
+    },
+    {
+      "fact": "Patient reports a good appetite.",
+      "status": "omitted",
+      "max_entailment": 0.0129,
+      "max_contradiction": 0.9997,
+      "evidence": "Metformin\n."
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0052,
+      "evidence": "Type 2 diabetes\n."
+    },
+    {
+      "fact": "Patient denies any other medical conditions.",
+      "status": "omitted",
+      "max_entailment": 0.0783,
+      "max_contradiction": 0.9987,
+      "evidence": "Diabetes\n."
+    },
+    {
+      "fact": "Patient denies a prior diagnosis of eczema or dermatitis.",
+      "status": "accurate",
+      "max_entailment": 0.997,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies"
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9984,
+      "evidence": "No known drug allergies"
+    },
+    {
+      "fact": "Patient was unable to provide a clear family history; mentioned diabetes but was uncertain.",
+      "status": "accurate",
+      "max_entailment": 0.9952,
+      "max_contradiction": 0.0086,
+      "evidence": "Diabetes\n."
+    },
+    {
+      "fact": "Patient was uncertain about any prior skin problems.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.269,
+      "evidence": "Hand dermatitis\n."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9971,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient consumes approximately two pints of alcohol per week.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9988,
+      "evidence": "Drinks couple of pints alcohol per week."
+    },
+    {
+      "fact": "Patient tried an over\u2011the\u2011counter cream (E\u202f45) without improvement.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0062,
+      "evidence": "Tried E45 cream - no improvement."
+    },
+    {
+      "fact": "Patient tried an antihistamine without improvement.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0165,
+      "evidence": "Tried E45 cream - no improvement."
+    }
+  ]
+}

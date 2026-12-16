@@ -1,0 +1,144 @@
+{
+  "consultation": 10,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Burning pain when passing urine, dysuria, frequency and frequency of micturition.",
+      "category": "accurate",
+      "evidence": "Patient reports painful, burning urination for just under a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last 3 days, burning stinging when passing urine when passing urine.",
+      "category": "accurate",
+      "evidence": "Patient reports painful, burning urination for just under a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No blood or discolouration of urine.",
+      "category": "accurate",
+      "evidence": "Patient denies any genital discharge.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Today urine was a bit pink.",
+      "category": "accurate",
+      "evidence": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No blood.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No new urine for a week.",
+      "category": "accurate",
+      "evidence": "Patient's last menstrual period was two weeks ago.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Also has some crampy pain at the bottom of tummy.",
+      "category": "accurate",
+      "evidence": "Patient experiences aching lower abdominal pain that worsens when urinating.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No radiation of pain to back or sides.",
+      "category": "accurate",
+      "evidence": "Patient denies radiation of pain to the back or sides.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No nausea/vomiting/fever/nausea/paraesthesia.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea and vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No urinary frequency/discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea and vomiting.",
+      "score": 0.9957
+    },
+    {
+      "note_sentence": "Currently sexually active.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Last menstrual period: 1.5 weeks ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "On COCP.",
+      "category": "accurate",
+      "evidence": "Patient is taking a combined oral contraceptive pill.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Last unprotected sex 1.5 years ago.",
+      "category": "accurate",
+      "evidence": "Patient is sexually active and has a long\u2011term boyfriend.",
+      "score": 0.9686
+    },
+    {
+      "note_sentence": "IBS.",
+      "category": "accurate",
+      "evidence": "Patient believes they have irritable bowel syndrome (IBS).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "COCP, omeprazole.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies any genital discharge.",
+      "score": 0.9963
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies any genital discharge.",
+      "score": 0.9963
+    },
+    {
+      "note_sentence": "Lives with flatmate, lives outside London.",
+      "category": "accurate",
+      "evidence": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Smokes weed occasionally, drinks occasionally.",
+      "category": "accurate",
+      "evidence": "Patient smoked weed for the first time about a week and a half ago.",
+      "score": 0.853
+    }
+  ]
+}

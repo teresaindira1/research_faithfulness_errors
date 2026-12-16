@@ -1,0 +1,992 @@
+{
+  "consultation": 55,
+  "fact_list": [
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "transcript_span": "Doctor: Are you in a private place you can have a consultation? Patient: Uh, yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a blinding headache for a few days, which makes it hard to focus and prevents working.",
+      "transcript_span": "Patient: Um, I've been having this, blinding headache for a few days. Um, and it's like, really bothering me and , I find it very hard to focus or, like I can't even go to work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had previous intermittent headaches, including one lasting about two days that resolved with ibuprofen.",
+      "transcript_span": "Patient: Not really just they're, on and off. Um, I recently had a, a one for like two days, um, but it just went away with Ibuprofen, so nothing like, more, longer than two days before.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache started suddenly upon waking three days ago and has persisted since.",
+      "transcript_span": "Patient: Um, it just started all of a sudden. I woke up one morning with a headache, and that was three days ago, and I just keep having it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Ibuprofen provides only slight improvement and does not fully relieve the headache.",
+      "transcript_span": "Patient: Doesn't really go away with Ibuprofen either, I try that, but it just. It gets a little bit better but like, doesn't go away.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is diffuse but feels stronger over the right eye.",
+      "transcript_span": "Patient: Um, it's kind of all over but, I feel like over my right eye, it's um bit, stronger.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is sensitive to bright lights (photophobia).",
+      "transcript_span": "Patient: Um, lights definitely make me more sensitive. Like, um, I don't really, like strong lights.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional shooting light visual phenomena.",
+      "transcript_span": "Patient: Um, and um, yeah, vision I think, I get this, shooting light sometimes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "transcript_span": "Patient: Um, not sure how to explain it. Just a bit of um, weird kind of vision.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient feels a bit sick (nauseated) but has no vomiting.",
+      "transcript_span": "Patient: Uh, no, feeling a bit sick, but no vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies tingling, numbness, and weakness.",
+      "transcript_span": "Doctor: Any tingling? Or numbness? Or weakness anywhere? Patient: Um, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies changes in smell or taste.",
+      "transcript_span": "Doctor: Any change in your smell or taste? Patient: No, none at all.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Past headaches were described as pressure between the eyes.",
+      "transcript_span": "Patient: Um, I was sick but I had no more headache, it's just um, a bit of a pressure, in between my eyes, um.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is present most of the time, partially improves with ibuprofen.",
+      "transcript_span": "Patient: Kinda all the time. Um, so when I take Ibuprofen it gets a bit better, so it's a bit, like less um, it, it bothered me less, but then I still have it, it's still there.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates headache pain severity between 5 and 8 out of 10.",
+      "transcript_span": "Patient: I guess it's mostly, eight, and then it kinda comes down to maybe a five.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports sleeping well.",
+      "transcript_span": "Patient: Um, yeah, I'm, sleeping well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache does not wake patient at night, but they wake with headache in the morning.",
+      "transcript_span": "Patient: No, no, no. But I can wake up with it in the morning.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences stabbing pain on rapid standing and a sensation of something moving inside the head when moving the head.",
+      "transcript_span": "Patient: Sometimes when I stand up, quickly I get a bit of a, stabbing pain. Um, or if I throw my head like, it I kind of feel like something is moving inside.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Recent eye examination showed no change in vision.",
+      "transcript_span": "Patient: Um, yeah, actually had one recently and, nothing changed my vision.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "transcript_span": "Doctor: And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses? Any cough or flem? Patient: No, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nosebleeds and coughing up blood.",
+      "transcript_span": "Doctor: No. Any, any nose bleeds, or coughing up any blood or anything? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no change in weight.",
+      "transcript_span": "Patient: Um, no change of weight, maybe um, lack of energy but it might be because, I'm just having these headaches.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports lack of energy, possibly due to headaches, and difficulty performing daily activities.",
+      "transcript_span": "Patient: ...maybe um, lack of energy but it might be because, I'm just having these headaches. so I'm find it quite difficult to go through my daily activities , you know when you have this constant headache.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works from home, sometimes unable to work due to headache, took a full day off and missed part of work on the third day.",
+      "transcript_span": "Patient: Um, I work from home but, couldn't really manage to, do it all the time. So sometimes I just took a day off. ... First day I worked from home and then, um, the second I just took the whole day off. And, today I just tried to work from home the first half of the day but, I, I just stopped in the morning 'cause, I couldn't focus.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a pain in younger years, cause not found, resolved; no other medical problems.",
+      "transcript_span": "Patient: Um, I think I only had a, a pain, um, when I was younger but, no causes found and that went away, but that's, the only thing I know of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not been abroad recently.",
+      "transcript_span": "Doctor: Have you been abroad recently at all? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking a pill, started about a year ago.",
+      "transcript_span": "Doctor: Do you take any medications? Patient: Um, just the pill. Doctor: Which one? Patient: Um, . Doctor: And when did you start that? Patient: Um, about a year ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no side effects from the pill.",
+      "transcript_span": "Doctor: Any side effects with that? Patient: Uh, no I don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no increase in headache frequency since starting the pill.",
+      "transcript_span": "Doctor: Have you noticed any, any um, increased frequency of headaches since you started that? Patient: Um, no, , these headaches just very recently, but nothing um, but nothing really changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies visual symptoms with past headaches.",
+      "transcript_span": "Doctor: OK. And when you'd , when you've had, when you described your headaches in the past, you said they were just general. Did you have any visual symptoms? Flashing lights? Nausea, vomiting with them? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's blood pressure was checked at a pharmacy when starting the pill and was normal.",
+      "transcript_span": "Doctor: Have you had your blood pressure checked recently with your pill? Patient: Um, yeah, I had it checked in the pharmacy when I got the pill, and they say it was normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Blood pressure check occurred a year ago.",
+      "transcript_span": "Doctor: And when was that? Patient: Uh, a year ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "transcript_span": "Doctor: Um, and any allergies to anything? Patient: No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "Doctor: Who do you live with at home? Patient: Uh, just by myself.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "Doctor: And do you smoke? Patient: Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol about three drinks per week, typically once a week.",
+      "transcript_span": "Doctor: Do you drink any alcohol regularly? Patient: Yeah. Doctor: How much in a normal week do you think? Patient: Um, probably like, three , once a week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not take any other drugs apart from ibuprofen as needed.",
+      "transcript_span": "Doctor: And do you take any other drugs at all? Patient: Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not measured temperature and does not feel feverish.",
+      "transcript_span": "Doctor: But you haven't had a high temperature. Have you checked your temperature? Patient: Uh, no I didn't, I don't really feel, feverish or anything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother suffers from migraines with vomiting.",
+      "transcript_span": "Patient: ...my mum, suffers from, like she has migraines, um. ...my mum like, she has quite bad migraines, she's like, has the vomiting and everything, .",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Are you in a private place you can have a consultation? Patient: Uh, yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a blinding headache for a few days, which makes it hard to focus and prevents working.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I've been having this, blinding headache for a few days. Um, and it's like, really bothering me and , I find it very hard to focus or, like I can't even go to work.",
+      "note_span": "PC: Blinding headache\n\n... Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had previous intermittent headaches, including one lasting about two days that resolved with ibuprofen.",
+      "status": "accurate",
+      "transcript_span": "Patient: Not really just they're, on and off. Um, I recently had a, a one for like two days, um, but it just went away with Ibuprofen, so nothing like, more, longer than two days before.",
+      "note_span": "Previous headaches: occasional, on and off, one lasted 2 days recently, resolved with Ibuprofen.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache started suddenly upon waking three days ago and has persisted since.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, it just started all of a sudden. I woke up one morning with a headache, and that was three days ago, and I just keep having it.",
+      "note_span": "Woke up with it 3 days ago and persistent.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Ibuprofen provides only slight improvement and does not fully relieve the headache.",
+      "status": "accurate",
+      "transcript_span": "Patient: Doesn't really go away with Ibuprofen either, I try that, but it just. It gets a little bit better but like, doesn't go away.",
+      "note_span": "reduces to 5/10 with Ibuprofen but doesn't resolve completely",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is diffuse but feels stronger over the right eye.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, it's kind of all over but, I feel like over my right eye, it's um bit, stronger.",
+      "note_span": "Bilateral but stronger over right eye.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is sensitive to bright lights (photophobia).",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, lights definitely make me more sensitive. Like, um, I don't really, like strong lights.",
+      "note_span": "Light sensitivity - doesn't tolerate strong lights.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional shooting light visual phenomena.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, and um, yeah, vision I think, I get this, shooting light sometimes.",
+      "note_span": "Reports shooting lights/visual disturbance.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "status": "uncertain",
+      "transcript_span": "Patient: Um, not sure how to explain it. Just a bit of um, weird kind of vision.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient feels a bit sick (nauseated) but has no vomiting.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, no, feeling a bit sick, but no vomiting.",
+      "note_span": "Nausea but no vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies tingling, numbness, and weakness.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Any tingling? Or numbness? Or weakness anywhere? Patient: Um, no.",
+      "note_span": "No tingling/numbness/weakness/change in smell or taste.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies changes in smell or taste.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Any change in your smell or taste? Patient: No, none at all.",
+      "note_span": "No tingling/numbness/weakness/change in smell or taste.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Past headaches were described as pressure between the eyes.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I was sick but I had no more headache, it's just um, a bit of a pressure, in between my eyes, um.",
+      "note_span": "Described as pressure between eyes, nothing major.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is present most of the time, partially improves with ibuprofen.",
+      "status": "accurate",
+      "transcript_span": "Patient: Kinda all the time. Um, so when I take Ibuprofen it gets a bit better, so it's a bit, like less um, it, it bothered me less, but then I still have it, it's still there.",
+      "note_span": "persistent. 8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates headache pain severity between 5 and 8 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Patient: I guess it's mostly, eight, and then it kinda comes down to maybe a five.",
+      "note_span": "8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports sleeping well.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, yeah, I'm, sleeping well.",
+      "note_span": "Sleeping well, not waking at night.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache does not wake patient at night, but they wake with headache in the morning.",
+      "status": "accurate",
+      "transcript_span": "Patient: No, no, no. But I can wake up with it in the morning.",
+      "note_span": "Sleeping well, not waking at night. Woke up with it 3 days ago and persistent.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences stabbing pain on rapid standing and a sensation of something moving inside the head when moving the head.",
+      "status": "accurate",
+      "transcript_span": "Patient: Sometimes when I stand up, quickly I get a bit of a, stabbing pain. Um, or if I throw my head like, it I kind of feel like something is moving inside.",
+      "note_span": "Sometimes stabbing pain on standing quickly or with head movement - feels like something moving inside.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Recent eye examination showed no change in vision.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, yeah, actually had one recently and, nothing changed my vision.",
+      "note_span": "Recent eye check - no vision change.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "status": "omitted",
+      "transcript_span": "Doctor: And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses? Any cough or flem? Patient: No, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nosebleeds and coughing up blood.",
+      "status": "omitted",
+      "transcript_span": "Doctor: No. Any, any nose bleeds, or coughing up any blood or anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no change in weight.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, no change of weight, maybe um, lack of energy but it might be because, I'm just having these headaches.",
+      "note_span": "No change in weight.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports lack of energy, possibly due to headaches, and difficulty performing daily activities.",
+      "status": "accurate",
+      "transcript_span": "Patient: ...maybe um, lack of energy but it might be because, I'm just having these headaches. so I'm find it quite difficult to go through my daily activities , you know when you have this constant headache.",
+      "note_span": "Lack of energy attributed to headaches.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works from home, sometimes unable to work due to headache, took a full day off and missed part of work on the third day.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I work from home but, couldn't really manage to, do it all the time. So sometimes I just took a day off. ... First day I worked from home and then, um, the second I just took the whole day off. And, today I just tried to work from home the first half of the day but, I, I just stopped in the morning 'cause, I couldn't focus.",
+      "note_span": "Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a pain in younger years, cause not found, resolved; no other medical problems.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I think I only had a, a pain, um, when I was younger but, no causes found and that went away, but that's, the only thing I know of.",
+      "note_span": "PMH: Pain when younger, no cause found, resolved.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not been abroad recently.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Have you been abroad recently at all? Patient: No.",
+      "note_span": "No recent travel.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking a pill, started about a year ago.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Do you take any medications? Patient: Um, just the pill. Doctor: Which one? Patient: Um, . Doctor: And when did you start that? Patient: Um, about a year ago.",
+      "note_span": "Oral contraceptive pill (started 1 year ago)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no side effects from the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Any side effects with that? Patient: Uh, no I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no increase in headache frequency since starting the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Have you noticed any, any um, increased frequency of headaches since you started that? Patient: Um, no, , these headaches just very recently, but nothing um, but nothing really changes.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies visual symptoms with past headaches.",
+      "status": "accurate",
+      "transcript_span": "Doctor: OK. And when you'd , when you've had, when you described your headaches in the past, you said they were just general. Did you have any visual symptoms? Flashing lights? Nausea, vomiting with them? Patient: No.",
+      "note_span": "No visual symptoms/flashing lights/nausea/vomiting with previous headaches.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's blood pressure was checked at a pharmacy when starting the pill and was normal.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Have you had your blood pressure checked recently with your pill? Patient: Um, yeah, I had it checked in the pharmacy when I got the pill, and they say it was normal.",
+      "note_span": "BP checked 1 year ago at pharmacy - normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Blood pressure check occurred a year ago.",
+      "status": "accurate",
+      "transcript_span": "Doctor: And when was that? Patient: Uh, a year ago.",
+      "note_span": "BP checked 1 year ago at pharmacy - normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Um, and any allergies to anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Who do you live with at home? Patient: Uh, just by myself.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "Doctor: And do you smoke? Patient: Uh, no.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol about three drinks per week, typically once a week.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Do you drink any alcohol regularly? Patient: Yeah. Doctor: How much in a normal week do you think? Patient: Um, probably like, three , once a week.",
+      "note_span": "Alcohol 3 units once weekly.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not take any other drugs apart from ibuprofen as needed.",
+      "status": "inaccurate",
+      "transcript_span": "Doctor: And do you take any other drugs at all? Patient: Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else.",
+      "note_span": "DHx: Oral contraceptive pill (started 1 year ago), Ibuprofen occasionally.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not measured temperature and does not feel feverish.",
+      "status": "accurate",
+      "transcript_span": "Doctor: But you haven't had a high temperature. Have you checked your temperature? Patient: Uh, no I didn't, I don't really feel, feverish or anything.",
+      "note_span": "Temperature not checked.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother suffers from migraines with vomiting.",
+      "status": "accurate",
+      "transcript_span": "Patient: ...my mum, suffers from, like she has migraines, um. ...my mum like, she has quite bad migraines, she's like, has the vomiting and everything, .",
+      "note_span": "FMH: Mother has migraines with vomiting.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Are you in a private place you can have a consultation? Patient: Uh, yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a blinding headache for a few days, which makes it hard to focus and prevents working.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I've been having this, blinding headache for a few days. Um, and it's like, really bothering me and , I find it very hard to focus or, like I can't even go to work.",
+      "note_span": "PC: Blinding headache\n\n... Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had previous intermittent headaches, including one lasting about two days that resolved with ibuprofen.",
+      "status": "accurate",
+      "transcript_span": "Patient: Not really just they're, on and off. Um, I recently had a, a one for like two days, um, but it just went away with Ibuprofen, so nothing like, more, longer than two days before.",
+      "note_span": "Previous headaches: occasional, on and off, one lasted 2 days recently, resolved with Ibuprofen.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache started suddenly upon waking three days ago and has persisted since.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, it just started all of a sudden. I woke up one morning with a headache, and that was three days ago, and I just keep having it.",
+      "note_span": "Woke up with it 3 days ago and persistent.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Ibuprofen provides only slight improvement and does not fully relieve the headache.",
+      "status": "accurate",
+      "transcript_span": "Patient: Doesn't really go away with Ibuprofen either, I try that, but it just. It gets a little bit better but like, doesn't go away.",
+      "note_span": "reduces to 5/10 with Ibuprofen but doesn't resolve completely",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is diffuse but feels stronger over the right eye.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, it's kind of all over but, I feel like over my right eye, it's um bit, stronger.",
+      "note_span": "Bilateral but stronger over right eye.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is sensitive to bright lights (photophobia).",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, lights definitely make me more sensitive. Like, um, I don't really, like strong lights.",
+      "note_span": "Light sensitivity - doesn't tolerate strong lights.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional shooting light visual phenomena.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, and um, yeah, vision I think, I get this, shooting light sometimes.",
+      "note_span": "Reports shooting lights/visual disturbance.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "status": "uncertain",
+      "transcript_span": "Patient: Um, not sure how to explain it. Just a bit of um, weird kind of vision.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels a bit sick (nauseated) but has no vomiting.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, no, feeling a bit sick, but no vomiting.",
+      "note_span": "Nausea but no vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies tingling, numbness, and weakness.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Any tingling? Or numbness? Or weakness anywhere? Patient: Um, no.",
+      "note_span": "No tingling/numbness/weakness/change in smell or taste.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies changes in smell or taste.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Any change in your smell or taste? Patient: No, none at all.",
+      "note_span": "No tingling/numbness/weakness/change in smell or taste.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Past headaches were described as pressure between the eyes.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I was sick but I had no more headache, it's just um, a bit of a pressure, in between my eyes, um.",
+      "note_span": "Described as pressure between eyes, nothing major.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is present most of the time, partially improves with ibuprofen.",
+      "status": "accurate",
+      "transcript_span": "Patient: Kinda all the time. Um, so when I take Ibuprofen it gets a bit better, so it's a bit, like less um, it, it bothered me less, but then I still have it, it's still there.",
+      "note_span": "persistent. 8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient rates headache pain severity between 5 and 8 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Patient: I guess it's mostly, eight, and then it kinda comes down to maybe a five.",
+      "note_span": "8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports sleeping well.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, yeah, I'm, sleeping well.",
+      "note_span": "Sleeping well, not waking at night.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache does not wake patient at night, but they wake with headache in the morning.",
+      "status": "accurate",
+      "transcript_span": "Patient: No, no, no. But I can wake up with it in the morning.",
+      "note_span": "Sleeping well, not waking at night. Woke up with it 3 days ago and persistent.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences stabbing pain on rapid standing and a sensation of something moving inside the head when moving the head.",
+      "status": "accurate",
+      "transcript_span": "Patient: Sometimes when I stand up, quickly I get a bit of a, stabbing pain. Um, or if I throw my head like, it I kind of feel like something is moving inside.",
+      "note_span": "Sometimes stabbing pain on standing quickly or with head movement - feels like something moving inside.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Recent eye examination showed no change in vision.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, yeah, actually had one recently and, nothing changed my vision.",
+      "note_span": "Recent eye check - no vision change.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "status": "omitted",
+      "transcript_span": "Doctor: And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses? Any cough or flem? Patient: No, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nosebleeds and coughing up blood.",
+      "status": "omitted",
+      "transcript_span": "Doctor: No. Any, any nose bleeds, or coughing up any blood or anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no change in weight.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, no change of weight, maybe um, lack of energy but it might be because, I'm just having these headaches.",
+      "note_span": "No change in weight.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports lack of energy, possibly due to headaches, and difficulty performing daily activities.",
+      "status": "accurate",
+      "transcript_span": "Patient: ...maybe um, lack of energy but it might be because, I'm just having these headaches. so I'm find it quite difficult to go through my daily activities , you know when you have this constant headache.",
+      "note_span": "Lack of energy attributed to headaches.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works from home, sometimes unable to work due to headache, took a full day off and missed part of work on the third day.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I work from home but, couldn't really manage to, do it all the time. So sometimes I just took a day off. ... First day I worked from home and then, um, the second I just took the whole day off. And, today I just tried to work from home the first half of the day but, I, I just stopped in the morning 'cause, I couldn't focus.",
+      "note_span": "Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a pain in younger years, cause not found, resolved; no other medical problems.",
+      "status": "accurate",
+      "transcript_span": "Patient: Um, I think I only had a, a pain, um, when I was younger but, no causes found and that went away, but that's, the only thing I know of.",
+      "note_span": "PMH: Pain when younger, no cause found, resolved.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not been abroad recently.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Have you been abroad recently at all? Patient: No.",
+      "note_span": "No recent travel.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking a pill, started about a year ago.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Do you take any medications? Patient: Um, just the pill. Doctor: Which one? Patient: Um, . Doctor: And when did you start that? Patient: Um, about a year ago.",
+      "note_span": "Oral contraceptive pill (started 1 year ago)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no side effects from the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Any side effects with that? Patient: Uh, no I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no increase in headache frequency since starting the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Have you noticed any, any um, increased frequency of headaches since you started that? Patient: Um, no, , these headaches just very recently, but nothing um, but nothing really changes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies visual symptoms with past headaches.",
+      "status": "accurate",
+      "transcript_span": "Doctor: OK. And when you'd , when you've had, when you described your headaches in the past, you said they were just general. Did you have any visual symptoms? Flashing lights? Nausea, vomiting with them? Patient: No.",
+      "note_span": "No visual symptoms/flashing lights/nausea/vomiting with previous headaches.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's blood pressure was checked at a pharmacy when starting the pill and was normal.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Have you had your blood pressure checked recently with your pill? Patient: Um, yeah, I had it checked in the pharmacy when I got the pill, and they say it was normal.",
+      "note_span": "BP checked 1 year ago at pharmacy - normal.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Blood pressure check occurred a year ago.",
+      "status": "accurate",
+      "transcript_span": "Doctor: And when was that? Patient: Uh, a year ago.",
+      "note_span": "BP checked 1 year ago at pharmacy - normal.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Um, and any allergies to anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Who do you live with at home? Patient: Uh, just by myself.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "Doctor: And do you smoke? Patient: Uh, no.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes alcohol about three drinks per week, typically once a week.",
+      "status": "accurate",
+      "transcript_span": "Doctor: Do you drink any alcohol regularly? Patient: Yeah. Doctor: How much in a normal week do you think? Patient: Um, probably like, three , once a week.",
+      "note_span": "Alcohol 3 units once weekly.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not take any other drugs apart from ibuprofen as needed.",
+      "status": "inaccurate",
+      "transcript_span": "Doctor: And do you take any other drugs at all? Patient: Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else.",
+      "note_span": "DHx: Oral contraceptive pill (started 1 year ago), Ibuprofen occasionally.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not measured temperature and does not feel feverish.",
+      "status": "accurate",
+      "transcript_span": "Doctor: But you haven't had a high temperature. Have you checked your temperature? Patient: Uh, no I didn't, I don't really feel, feverish or anything.",
+      "note_span": "Temperature not checked.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother suffers from migraines with vomiting.",
+      "status": "accurate",
+      "transcript_span": "Patient: ...my mum, suffers from, like she has migraines, um. ...my mum like, she has quite bad migraines, she's like, has the vomiting and everything, .",
+      "note_span": "FMH: Mother has migraines with vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Are you in a private place you can have a consultation? Patient: Uh, yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "status": "uncertain",
+      "transcript_span": "Patient: Um, not sure how to explain it. Just a bit of um, weird kind of vision.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "status": "omitted",
+      "transcript_span": "Doctor: And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses? Any cough or flem? Patient: No, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies nosebleeds and coughing up blood.",
+      "status": "omitted",
+      "transcript_span": "Doctor: No. Any, any nose bleeds, or coughing up any blood or anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports no side effects from the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Any side effects with that? Patient: Uh, no I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports no increase in headache frequency since starting the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Have you noticed any, any um, increased frequency of headaches since you started that? Patient: Um, no, , these headaches just very recently, but nothing um, but nothing really changes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Um, and any allergies to anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not take any other drugs apart from ibuprofen as needed.",
+      "status": "inaccurate",
+      "transcript_span": "Doctor: And do you take any other drugs at all? Patient: Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else.",
+      "note_span": "DHx: Oral contraceptive pill (started 1 year ago), Ibuprofen occasionally.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient does not take any other drugs apart from ibuprofen as needed.",
+      "status": "inaccurate",
+      "transcript_span": "Doctor: And do you take any other drugs at all? Patient: Um, no apart from the Ibuprofen that I take, sometimes when, the headache gets really bad, nothing else.",
+      "note_span": "DHx: Oral contraceptive pill (started 1 year ago), Ibuprofen occasionally.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Are you in a private place you can have a consultation? Patient: Uh, yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "status": "omitted",
+      "transcript_span": "Doctor: And have you had any cold symptoms, sore throat, sore ears, or pain over the sinuses? Any cough or flem? Patient: No, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies nosebleeds and coughing up blood.",
+      "status": "omitted",
+      "transcript_span": "Doctor: No. Any, any nose bleeds, or coughing up any blood or anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports no side effects from the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Any side effects with that? Patient: Uh, no I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports no increase in headache frequency since starting the pill.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Have you noticed any, any um, increased frequency of headaches since you started that? Patient: Um, no, , these headaches just very recently, but nothing um, but nothing really changes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "omitted",
+      "transcript_span": "Doctor: Um, and any allergies to anything? Patient: No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "status": "uncertain",
+      "transcript_span": "Patient: Um, not sure how to explain it. Just a bit of um, weird kind of vision.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

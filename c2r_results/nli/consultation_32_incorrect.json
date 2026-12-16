@@ -1,0 +1,108 @@
+{
+  "consultation": 32,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Eczema flare\n.",
+      "category": "accurate",
+      "evidence": "Patient is not currently taking antihistamines.",
+      "score": 0.9934
+    },
+    {
+      "note_sentence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area).",
+      "category": "accurate",
+      "evidence": "Patient reports skin soreness.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Very itchy and dry all over body.",
+      "category": "accurate",
+      "evidence": "Patient has a history of eczema.",
+      "score": 0.9982
+    },
+    {
+      "note_sentence": "Has history of eczema.",
+      "category": "accurate",
+      "evidence": "Patient has a history of eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "States current flare is worse than usual.",
+      "category": "accurate",
+      "evidence": "Patient states the inside of the elbows is the worst area.",
+      "score": 0.9979
+    },
+    {
+      "note_sentence": "Skin has cracks in some areas.",
+      "category": "accurate",
+      "evidence": "Patient reports rash on inside of elbows.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No weeping/discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies weeping fluid from skin lesions.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No scratch marks despite itchiness.",
+      "category": "accurate",
+      "evidence": "Patient denies weeping fluid from skin lesions.",
+      "score": 0.9961
+    },
+    {
+      "note_sentence": "No thickened or darkened skin.",
+      "category": "accurate",
+      "evidence": "Patient denies weeping fluid from skin lesions.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "category": "accurate",
+      "evidence": "Patient uses diprobase cream and Dermal soap daily.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Previously used steroids (hydrocortisone) which did not help.",
+      "category": "accurate",
+      "evidence": "Patient has used steroids for eczema in the past.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Previously tried over-the-counter antihistamine (cetirizine) which did not work.",
+      "category": "accurate",
+      "evidence": "Patient has tried over-the-counter cetirizine antihistamine, which was ineffective.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No fever, no joint pains, feeling well otherwise.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Asthma (uses blue inhaler on and off during flares, breathing OK).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mother has migraine and hypothyroidism.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Diprobase cream daily, dermal soap daily, hydrocortisone (steroid), previously tried cetirizine.",
+      "category": "accurate",
+      "evidence": "Patient is currently using over-the-counter hydrocortisone.",
+      "score": 0.9983
+    },
+    {
+      "note_sentence": "No allergies to medications.",
+      "category": "accurate",
+      "evidence": "Patient denies any drug allergies.",
+      "score": 0.9997
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "consultation": 8,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Stressed at work and realized has dry itchy itchy skin.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Dry itchy skin on face, no signs of cellulitis or bacterial skin infection.",
+      "category": "accurate",
+      "evidence": "Patient has dry, itchy skin.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Itchy dry skin on arms and hands for past few days.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No signs of bacterial skin infection or dry skin.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of similar skin condition.",
+      "score": 0.9974
+    },
+    {
+      "note_sentence": "Started few days ago.",
+      "category": "accurate",
+      "evidence": "Patient reports increased work-related stress for the past few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Using coconut cream.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever, no sweating.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works as a teacher.",
+      "category": "accurate",
+      "evidence": "Patient works as a primary school teacher.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Children annoying.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Has been before.",
+      "category": "accurate",
+      "evidence": "Patient has been using coconut butter on the skin for the past few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms came on after going swimming.",
+      "category": "accurate",
+      "evidence": "Patient went swimming a few days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No fevers.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9973
+    },
+    {
+      "note_sentence": "No vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies vomiting.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Eating and drinking normally.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No problems with vomiting or loose stools.",
+      "category": "accurate",
+      "evidence": "Patient denies loose stools.",
+      "score": 0.9974
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Past medical history: nil.",
+      "category": "accurate",
+      "evidence": "Patient states they are not on any medication.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Past medical history: nil.",
+      "category": "accurate",
+      "evidence": "Patient states they are not on any medication.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Quetiapine.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Live alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Alcohol - nil.",
+      "category": "accurate",
+      "evidence": "Patient does not drink alcohol.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Work as a primary school teacher.",
+      "category": "accurate",
+      "evidence": "Patient works as a primary school teacher.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No symptoms of eczema or dermatitis.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of similar skin condition.",
+      "score": 0.9998
+    }
+  ]
+}

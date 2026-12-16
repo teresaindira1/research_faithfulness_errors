@@ -1,0 +1,156 @@
+{
+  "consultation": 13,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headache\n.",
+      "category": "accurate",
+      "evidence": "Patient has had a headache for a few days, approximately three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "3 weeks headache.",
+      "category": "accurate",
+      "evidence": "Patient estimates the headache started about three days ago, but is not certain of the exact timing.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Onset at work, gradually worsened over 3 days.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "8/10 severity.",
+      "category": "accurate",
+      "evidence": "Patient rates the headache pain as 8 out of 10.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Diffuse but mainly around right eye.",
+      "category": "accurate",
+      "evidence": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dull pain with occasional sharp exacerbations.",
+      "category": "accurate",
+      "evidence": "Pain quality is described as dull, with occasional sharper sensations.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Comes and goes but present most of the time.",
+      "category": "accurate",
+      "evidence": "Pain quality is described as dull, with occasional sharper sensations.",
+      "score": 0.9976
+    },
+    {
+      "note_sentence": "Associated with photophobia - bright lights hurt eyes.",
+      "category": "accurate",
+      "evidence": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Shooting lights noted at onset.",
+      "category": "accurate",
+      "evidence": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Nausea but no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseated (sick) but has no vomiting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Difficulty concentrating - took 2 days off work.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Reduced screen brightness at work.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Tried Ibuprofen 3 tablets daily for 2 days with no relief (previously effective for headaches).",
+      "category": "accurate",
+      "evidence": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No neck stiffness/pain, no weakness in arms/legs, no speech difficulty, no fever, no rash, no recent head injury.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No migraines personally.",
+      "category": "accurate",
+      "evidence": "Patient reports no personal history of migraine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sister has migraines (well-controlled, rare).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mother has frequent migraines (worse with season changes, lasts several days).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil regular medications.",
+      "category": "accurate",
+      "evidence": "Patient is not taking any regular medications.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Not on pill.",
+      "category": "accurate",
+      "evidence": "Patient is not taking any regular medications.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lives with 3 housemates.",
+      "category": "accurate",
+      "evidence": "Patient lives with three housemates (four people total).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works in IT with computers.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Some work stress from new project but nothing out of ordinary.",
+      "category": "accurate",
+      "evidence": "Patient reports work-related stress due to a new project.",
+      "score": 0.998
+    },
+    {
+      "note_sentence": "Socially smokes and drinks socially only.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Wears glasses since age 5, no recent eye test.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

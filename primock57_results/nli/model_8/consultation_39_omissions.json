@@ -1,0 +1,153 @@
+{
+  "consultation": 39,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9969,
+      "evidence": "Wheezing."
+    },
+    {
+      "fact": "Patient is 40 years old.",
+      "status": "omitted",
+      "max_entailment": 0.031,
+      "max_contradiction": 0.0339,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Wheezing started about two days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0011,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient suspects an allergy to dust.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7943,
+      "evidence": "History of asthma as a child, gets hayfever in the summer, asthma resolved as a child."
+    },
+    {
+      "fact": "Wheezing began after approximately one hour of exposure.",
+      "status": "omitted",
+      "max_entailment": 0.0783,
+      "max_contradiction": 0.006,
+      "evidence": "Wheezing."
+    },
+    {
+      "fact": "Wheezing worsens at night.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9977,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient has not taken any medication for the wheeze.",
+      "status": "omitted",
+      "max_entailment": 0.1426,
+      "max_contradiction": 0.9995,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient feels short of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0004,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0016,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient denies chest pain on deep breath.",
+      "status": "accurate",
+      "max_entailment": 0.9717,
+      "max_contradiction": 0.9995,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient denies dizziness.",
+      "status": "accurate",
+      "max_entailment": 0.9962,
+      "max_contradiction": 0.9997,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient drinks about four to five glasses of water per day.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.9989,
+      "evidence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath."
+    },
+    {
+      "fact": "Patient had asthma as a child.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0004,
+      "evidence": "History of asthma as a child, gets hayfever in the summer, asthma resolved as a child."
+    },
+    {
+      "fact": "Patient experiences hay fever in the summer.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.998,
+      "evidence": "History of asthma as a child, gets hayfever in the summer, asthma resolved as a child."
+    },
+    {
+      "fact": "Patient does not take medication for hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9796,
+      "max_contradiction": 0.9993,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient has an asthma inhaler and uses it.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.2797,
+      "evidence": "Asthma inhalers."
+    },
+    {
+      "fact": "Patient does not see a doctor regularly for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9967,
+      "max_contradiction": 0.9986,
+      "evidence": "Wheezing."
+    },
+    {
+      "fact": "Patient reports no known other allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0432,
+      "max_contradiction": 0.9994,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient lives minutes' drive away from a doctor's surgery.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.002,
+      "evidence": "Currently at home - in a private location to talk."
+    },
+    {
+      "fact": "Patient does not have any antihistamines at home.",
+      "status": "omitted",
+      "max_entailment": 0.2995,
+      "max_contradiction": 0.9914,
+      "evidence": "Asthma inhalers."
+    },
+    {
+      "fact": "Patient has previously taken steroids for asthma.",
+      "status": "omitted",
+      "max_entailment": 0.4217,
+      "max_contradiction": 0.9826,
+      "evidence": "Asthma inhalers."
+    }
+  ]
+}

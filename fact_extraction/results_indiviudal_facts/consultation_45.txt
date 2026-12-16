@@ -1,0 +1,122 @@
+[
+  {
+    "fact": "Patient has been feeling hot and sweaty for the past two to three days.",
+    "transcript_span": "Um, and I've had a bit of a temperature, so feeling quite like hot and sweaty.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports nausea for the past two days.",
+    "transcript_span": "Um, so yeah, no just nauseous, no vomiting yet, luckily.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient describes a constant dull ache below the belly button in the lower abdomen for the past two days.",
+    "transcript_span": "it's like below my belly button... it's aching... a dull ache.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "transcript_span": "no vomiting yet, luckily.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies pain when urinating.",
+    "transcript_span": "Um, no, no pain.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies urgency to urinate.",
+    "transcript_span": "No, there's no urgency. Um, yeah, no pain or urgency.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies foul‑smelling urine.",
+    "transcript_span": "Um, no, nothing, nothing I can think of, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies vaginal or genital discharge.",
+    "transcript_span": "Uh, no, no, no discharge.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports increased frequency of urination.",
+    "transcript_span": "Yes, yeah I'd say so. I, I tend to drink a lot of water anyway but, I feel like I'm going to the toilet, more.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+    "transcript_span": "I'm going , I'm going to the loo a little bit more often than usual.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experienced constipation about a week ago, which has now resolved.",
+    "transcript_span": "I don't know constipated I guess, uh. About a week ago, but I'm OK now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is allergic to amoxicillin.",
+    "transcript_span": "I'm um, allergic to Amoxicillin.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no other drug allergies.",
+    "transcript_span": "No, that's it.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no other medical problems.",
+    "transcript_span": "No, not that I'm aware of.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is not taking any regular medications.",
+    "transcript_span": "Um, no, no medications, but I'm on the implants.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses a contraceptive implant (Implanon).",
+    "transcript_span": "I think it's called um, Implanon.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is sexually active.",
+    "transcript_span": "Yes, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+    "transcript_span": "Um. Ooh, I don't know. ... Um, probably not, I don't think so. I'm very careful.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient's last menstrual period was approximately three and a half weeks ago.",
+    "transcript_span": "around a month ago, yeah, three and a, three and a bit weeks ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient noticed a small amount of pink discoloration in her urine, which she thought might be spotting.",
+    "transcript_span": "my pee is like a little, I suppose. I think I thought it was my period, it's like a little bit, pink.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with her boyfriend.",
+    "transcript_span": "With my boyfriend.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's brother has type 1 diabetes.",
+    "transcript_span": "my brother is a type one diabetic.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies feeling light‑headed or faint.",
+    "transcript_span": "No, no, not like I'm gonna faint.",
+    "is_uncertainty_fact": false
+  }
+]

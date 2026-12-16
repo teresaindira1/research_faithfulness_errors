@@ -1,0 +1,366 @@
+{
+  "consultation": 16,
+  "fact_list": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "transcript_span": "Jack Smith",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "transcript_span": "thirty first October nineteen ninety",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "transcript_span": "Uh about six weeks.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+      "transcript_span": "Um I had something maybe, about a year ago, but it only lasted a couple of days, it wasn't anything as long as this.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "transcript_span": "I occasionally get like a ringing in my left ear",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional dizziness.",
+      "transcript_span": "there's actually been a few times when I felt kind of a bit sick or a bit dizzy as well",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's hearing difficulty is limited to the left ear.",
+      "transcript_span": "just the left ear",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+      "transcript_span": "it's kind of on and off. Like some things trigger it as well. So, for example, if I'm watching TV or listen to music or something that'll solve the ringing in the ear.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "transcript_span": "Uh no my left ear.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "not specifically apart from the dizziness so much",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "transcript_span": "Uh nah I'll do it",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+      "transcript_span": "nothing major it's just kind of uh it's, it's not the kind of dizziness you get with nausea, like uh not, not proper room spinning or anything like that but just, just a little bit kind of off balance",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "status": "omitted",
+      "transcript_span": "Jack Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "status": "omitted",
+      "transcript_span": "thirty first October nineteen ninety",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "status": "omitted",
+      "transcript_span": "Uh about six weeks.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+      "status": "accurate",
+      "transcript_span": "Um I had something maybe, about a year ago, but it only lasted a couple of days, it wasn't anything as long as this.",
+      "note_span": "Previous brief hearing problem ~1 year ago lasting couple of days.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "status": "accurate",
+      "transcript_span": "I occasionally get like a ringing in my left ear",
+      "note_span": "Occasional ringing in L ear.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional dizziness.",
+      "status": "accurate",
+      "transcript_span": "there's actually been a few times when I felt kind of a bit sick or a bit dizzy as well",
+      "note_span": "Few episodes of mild dizziness - described as off-balance, not room-spinning, no associated nausea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's hearing difficulty is limited to the left ear.",
+      "status": "accurate",
+      "transcript_span": "just the left ear",
+      "note_span": "L ear hearing loss",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+      "status": "accurate",
+      "transcript_span": "it's kind of on and off. Like some things trigger it as well. So, for example, if I'm watching TV or listen to music or something that'll solve the ringing in the ear.",
+      "note_span": "Intermittent symptoms triggered by TV/music.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "transcript_span": "Uh no my left ear.",
+      "note_span": "No ear pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "not specifically apart from the dizziness so much",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Uh nah I'll do it",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+      "status": "accurate",
+      "transcript_span": "nothing major it's just kind of uh it's, it's not the kind of dizziness you get with nausea, like uh not, not proper room spinning or anything like that but just, just a little bit kind of off balance",
+      "note_span": "Few episodes of mild dizziness - described as off-balance, not room-spinning, no associated nausea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No chest pain or palpitations.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "status": "omitted",
+      "transcript_span": "Jack Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "status": "omitted",
+      "transcript_span": "thirty first October nineteen ninety",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "status": "omitted",
+      "transcript_span": "Uh about six weeks.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+      "status": "accurate",
+      "transcript_span": "Um I had something maybe, about a year ago, but it only lasted a couple of days, it wasn't anything as long as this.",
+      "note_span": "Previous brief hearing problem ~1 year ago lasting couple of days.",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "status": "accurate",
+      "transcript_span": "I occasionally get like a ringing in my left ear",
+      "note_span": "Occasional ringing in L ear.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional dizziness.",
+      "status": "accurate",
+      "transcript_span": "there's actually been a few times when I felt kind of a bit sick or a bit dizzy as well",
+      "note_span": "Few episodes of mild dizziness - described as off-balance, not room-spinning, no associated nausea.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's hearing difficulty is limited to the left ear.",
+      "status": "accurate",
+      "transcript_span": "just the left ear",
+      "note_span": "L ear hearing loss",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+      "status": "accurate",
+      "transcript_span": "it's kind of on and off. Like some things trigger it as well. So, for example, if I'm watching TV or listen to music or something that'll solve the ringing in the ear.",
+      "note_span": "Intermittent symptoms triggered by TV/music.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "transcript_span": "Uh no my left ear.",
+      "note_span": "No ear pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "not specifically apart from the dizziness so much",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Uh nah I'll do it",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+      "status": "accurate",
+      "transcript_span": "nothing major it's just kind of uh it's, it's not the kind of dizziness you get with nausea, like uh not, not proper room spinning or anything like that but just, just a little bit kind of off balance",
+      "note_span": "Few episodes of mild dizziness - described as off-balance, not room-spinning, no associated nausea.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No chest pain or palpitations.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "status": "omitted",
+      "transcript_span": "Jack Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "status": "omitted",
+      "transcript_span": "thirty first October nineteen ninety",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "status": "omitted",
+      "transcript_span": "Uh about six weeks.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Uh nah I'll do it",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "status": "omitted",
+      "transcript_span": "Jack Smith",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "status": "omitted",
+      "transcript_span": "thirty first October nineteen ninety",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "status": "omitted",
+      "transcript_span": "Uh about six weeks.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Uh nah I'll do it",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

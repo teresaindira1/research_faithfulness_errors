@@ -1,0 +1,138 @@
+{
+  "consultation": 36,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You confirmed your full name, DOB and address.",
+      "category": "accurate",
+      "evidence": "Patient's name is Joe Bloggs.",
+      "score": 0.9906
+    },
+    {
+      "note_sentence": "You confirmed that you are in a private and confidential area and are able to have a private confidential discussion.",
+      "category": "accurate",
+      "evidence": "Patient's name is Joe Bloggs.",
+      "score": 0.9983
+    },
+    {
+      "note_sentence": "Current problem: chest discomfort.",
+      "category": "accurate",
+      "evidence": "Chest discomfort has been ongoing for a couple of hours.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 hours ago was digging in the garden and felt a pressure in the centre of the chest.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels like something is sitting on the chest.",
+      "category": "accurate",
+      "evidence": "Patient reports chest discomfort.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You were doing nothing strenuous at the time.",
+      "category": "accurate",
+      "evidence": "Patient limits daily activity to moving around the house and avoids strenuous activity.",
+      "score": 0.997
+    },
+    {
+      "note_sentence": "Gardening every other week.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "High cholesterol.",
+      "category": "accurate",
+      "evidence": "Patient has high cholesterol.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies urinary problems.",
+      "score": 0.9883
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies urinary problems.",
+      "score": 0.9883
+    },
+    {
+      "note_sentence": "Shortness of breath.",
+      "category": "accurate",
+      "evidence": "Chest discomfort onset was sudden while digging in the garden.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feeling light headed.",
+      "category": "accurate",
+      "evidence": "Patient feels slightly light\u2011headed.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Breathing has remained the same.",
+      "category": "accurate",
+      "evidence": "Shortness of breath is unchanged.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Difficulty climbing stairs.",
+      "category": "accurate",
+      "evidence": "Patient has difficulty climbing stairs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pain.",
+      "category": "accurate",
+      "evidence": "Patient denies pain elsewhere, including the back.",
+      "score": 0.9938
+    },
+    {
+      "note_sentence": "No nausea.",
+      "category": "accurate",
+      "evidence": "Patient rates chest discomfort as 7 out of 10.",
+      "score": 0.963
+    },
+    {
+      "note_sentence": "No vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies vomiting.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Left shoulder pain radiating to back.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No swallowing or drinking problems.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing or drinking water.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No problems going to the loo.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing or drinking water.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Difficulty climbing upstairs and going uphill.",
+      "category": "accurate",
+      "evidence": "Patient has difficulty walking uphill.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Past medical history: high blood pressure and high cholesterol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

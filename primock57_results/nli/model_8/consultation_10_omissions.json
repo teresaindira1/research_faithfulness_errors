@@ -1,0 +1,188 @@
+{
+  "consultation": 10,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0032,
+      "evidence": "No nausea/vomiting/fever/nausea/paraesthesia."
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.0035,
+      "evidence": "On COCP."
+    },
+    {
+      "fact": "Patient reports painful, burning urination for just under a week.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9993,
+      "evidence": "Also has some crampy pain at the bottom of tummy."
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, needing to use the toilet much more often.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Burning pain when passing urine, dysuria, frequency and frequency of micturition."
+    },
+    {
+      "fact": "Patient experiences aching lower abdominal pain that worsens when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9969,
+      "max_contradiction": 0.9996,
+      "evidence": "Also has some crampy pain at the bottom of tummy."
+    },
+    {
+      "fact": "Patient denies radiation of pain to the back or sides.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "No radiation of pain to back or sides."
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No nausea/vomiting/fever/nausea/paraesthesia."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9939,
+      "max_contradiction": 0.9997,
+      "evidence": "No nausea/vomiting/fever/nausea/paraesthesia."
+    },
+    {
+      "fact": "Patient believes they have irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9704,
+      "evidence": "IBS."
+    },
+    {
+      "fact": "Patient reports frequent bowel movements and variable stool consistency, sometimes softer and sometimes harder.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9987,
+      "evidence": "Burning pain when passing urine, dysuria, frequency and frequency of micturition."
+    },
+    {
+      "fact": "Patient reports no change in bowel symptoms compared with their usual pattern.",
+      "status": "accurate",
+      "max_entailment": 0.9989,
+      "max_contradiction": 0.9995,
+      "evidence": "No new urine for a week."
+    },
+    {
+      "fact": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9983,
+      "evidence": "Today urine was a bit pink."
+    },
+    {
+      "fact": "Patient is sexually active and has a long\u2011term boyfriend.",
+      "status": "accurate",
+      "max_entailment": 0.7237,
+      "max_contradiction": 0.9969,
+      "evidence": "Currently sexually active."
+    },
+    {
+      "fact": "Patient does not use condoms with their boyfriend.",
+      "status": "omitted",
+      "max_entailment": 0.1885,
+      "max_contradiction": 0.8204,
+      "evidence": "Last unprotected sex 1.5 years ago."
+    },
+    {
+      "fact": "Patient denies any genital discharge.",
+      "status": "omitted",
+      "max_entailment": 0.0368,
+      "max_contradiction": 0.9997,
+      "evidence": "Last unprotected sex 1.5 years ago."
+    },
+    {
+      "fact": "Patient is taking a combined oral contraceptive pill.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0006,
+      "evidence": "On COCP."
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.811,
+      "max_contradiction": 0.9993,
+      "evidence": "On COCP."
+    },
+    {
+      "fact": "Patient is uncertain about the timing of the last unprotected sexual intercourse, estimating it may have been a week or two ago.",
+      "status": "accurate",
+      "max_entailment": 0.9319,
+      "max_contradiction": 0.3645,
+      "evidence": "Last menstrual period: 1.5 weeks ago."
+    },
+    {
+      "fact": "Patient smoked weed for the first time about a week and a half ago.",
+      "status": "omitted",
+      "max_entailment": 0.0097,
+      "max_contradiction": 0.9952,
+      "evidence": "On COCP."
+    },
+    {
+      "fact": "Patient denies tobacco smoking.",
+      "status": "omitted",
+      "max_entailment": 0.0023,
+      "max_contradiction": 0.9991,
+      "evidence": "COCP, omeprazole."
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally in social settings with friends.",
+      "status": "accurate",
+      "max_entailment": 0.9978,
+      "max_contradiction": 0.255,
+      "evidence": "On COCP."
+    },
+    {
+      "fact": "Patient reports an allergy to the antibiotic clindamycin, which caused an adverse reaction.",
+      "status": "omitted",
+      "max_entailment": 0.0033,
+      "max_contradiction": 0.9876,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient takes a medication for IBS that begins with the letter M.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0194,
+      "evidence": "COCP, omeprazole."
+    },
+    {
+      "fact": "Patient denies any family history of bladder or kidney problems.",
+      "status": "omitted",
+      "max_entailment": 0.0021,
+      "max_contradiction": 0.9985,
+      "evidence": "Currently sexually active."
+    },
+    {
+      "fact": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "Lives with flatmate, lives outside London."
+    },
+    {
+      "fact": "Patient is studying English at university.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.9987,
+      "evidence": "Nil."
+    }
+  ]
+}

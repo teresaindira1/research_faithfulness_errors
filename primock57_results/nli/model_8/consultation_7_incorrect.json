@@ -1,0 +1,114 @@
+{
+  "consultation": 7,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Not feeling well for a few days.",
+      "category": "accurate",
+      "evidence": "Patient has a cough that is mostly dry and worse in the morning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels rundown, has a cough, sniffles, dry cough.",
+      "category": "accurate",
+      "evidence": "Patient has a cough that is mostly dry and worse in the morning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dry cough with no sputum.",
+      "category": "accurate",
+      "evidence": "Patient has a cough that is mostly dry and worse in the morning.",
+      "score": 0.9777
+    },
+    {
+      "note_sentence": "Sore throat.",
+      "category": "accurate",
+      "evidence": "Patient has a sore throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No sore throat.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No white spots or redness at back of throat.",
+      "category": "accurate",
+      "evidence": "Patient has been feeling unwell for a good few days.",
+      "score": 0.9659
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Feels more short of breath, no chest pain, no fever, feeling hot and cold and sweaty, keeping wife up at night.",
+      "category": "accurate",
+      "evidence": "Patient has been feeling unwell for a good few days.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No nausea/vomiting/nausea/diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea, vomiting, and abdominal pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No abdominal pain/stiffness.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea, vomiting, and abdominal pain.",
+      "score": 0.9975
+    },
+    {
+      "note_sentence": "Has noticed when bending down when bending elbows/knees and knees, feels a bit stiffer than normal.",
+      "category": "accurate",
+      "evidence": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "On examination: Looks well, alert, talking in full sentences, no resp distress.",
+      "category": "accurate",
+      "evidence": "Patient is overweight, describing a spare tyre around his midriff.",
+      "score": 0.9309
+    }
+  ]
+}

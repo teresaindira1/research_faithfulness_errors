@@ -1,0 +1,120 @@
+{
+  "consultation": 47,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Dysuria\n.",
+      "category": "accurate",
+      "evidence": "Patient reports dysuria (painful urination).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "6 weeks dysuria with unpleasant smell on micturition.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lower abdominal pain 7/10, central, intermittent.",
+      "category": "accurate",
+      "evidence": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Spotted blood in urine over last 6 days.",
+      "category": "accurate",
+      "evidence": "Patient has had dysuria for six days.",
+      "score": 0.9738
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No lower back pain or loin pain.",
+      "category": "accurate",
+      "evidence": "Patient denies loin (lower back) pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No vaginal discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies vaginal discharge.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Regular periods.",
+      "category": "accurate",
+      "evidence": "Patient reports having regular menstrual periods.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Able to pass urine and eat/drink normally.",
+      "category": "accurate",
+      "evidence": "Patient denies other gastrointestinal or bowel problems.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "No recent exercise, dehydration, or sexual intercourse.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No previous episodes.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "IBS\n.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mebeverine 200mg three times a day\n.",
+      "category": "accurate",
+      "evidence": "Patient takes mebeverine 200\u202fmg three times daily.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Clindamycin\n.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to clindamycin.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies other gastrointestinal or bowel problems.",
+      "score": 0.994
+    },
+    {
+      "note_sentence": "Lives with friends.",
+      "category": "accurate",
+      "evidence": "Patient lives with friends.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Support worker.",
+      "category": "accurate",
+      "evidence": "Patient works as a support worker.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Alcohol: 1 glass wine/week.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    }
+  ]
+}

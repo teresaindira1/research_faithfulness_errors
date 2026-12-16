@@ -1,0 +1,118 @@
+{
+  "consultation": 31,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Jonathan Irving.",
+      "status": "omitted",
+      "max_entailment": 0.004,
+      "max_contradiction": 0.8778,
+      "evidence": "Stung by wasp 15 minutes ago whilst gardening."
+    },
+    {
+      "fact": "Patient's date of birth is 6/12/80.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0011,
+      "evidence": "Wasp sting with acute allergic reaction\n."
+    },
+    {
+      "fact": "Patient's address is 62 Lewin Road, Streatham, SW16 6JT.",
+      "status": "omitted",
+      "max_entailment": 0.0029,
+      "max_contradiction": 0.9565,
+      "evidence": "Antihistamines available at home (used for flying/aerosinusitis)."
+    },
+    {
+      "fact": "Patient was stung by a wasp approximately 15 minutes ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9231,
+      "evidence": "Stung by wasp 15 minutes ago whilst gardening."
+    },
+    {
+      "fact": "Patient is experiencing shallow breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9964,
+      "evidence": "Since then developed shallow breathing, tingling in lips, chest tightness, and blotching rash on body."
+    },
+    {
+      "fact": "Patient feels a tingling sensation in the lips.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9989,
+      "evidence": "Stung by wasp 15 minutes ago whilst gardening."
+    },
+    {
+      "fact": "Patient denies previous similar episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No previous similar reactions to insect stings."
+    },
+    {
+      "fact": "Patient feels chest tightness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Since then developed shallow breathing, tingling in lips, chest tightness, and blotching rash on body."
+    },
+    {
+      "fact": "Patient has eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0004,
+      "evidence": "Eczema."
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "Penicillin allergy."
+    },
+    {
+      "fact": "Patient has a rash (blotching) on the body.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.998,
+      "evidence": "Since then developed shallow breathing, tingling in lips, chest tightness, and blotching rash on body."
+    },
+    {
+      "fact": "Patient has used antihistamines for flying.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0019,
+      "evidence": "Antihistamines available at home (used for flying/aerosinusitis)."
+    },
+    {
+      "fact": "Patient has a history of aerosinusitis.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Antihistamines available at home (used for flying/aerosinusitis)."
+    },
+    {
+      "fact": "Patient has antihistamines at home.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0003,
+      "evidence": "Antihistamines available at home (used for flying/aerosinusitis)."
+    },
+    {
+      "fact": "Patient's wife can take him to the emergency room.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.0708,
+      "evidence": "Antihistamines available at home (used for flying/aerosinusitis)."
+    },
+    {
+      "fact": "Patient's wife will call an ambulance.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0093,
+      "evidence": "Stung by wasp 15 minutes ago whilst gardening."
+    }
+  ]
+}

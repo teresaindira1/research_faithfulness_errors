@@ -1,0 +1,132 @@
+{
+  "consultation": 3,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headache\n.",
+      "category": "accurate",
+      "evidence": "Patient has a terrible headache that started at midday.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "L sided throbbing headache started mid-day few hours ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Preceded by zig-zag lines in vision and blurred vision (both eyes) a few minutes before headache onset.",
+      "category": "accurate",
+      "evidence": "Patient experienced visual zig\u2011zag lines a few minutes before the headache started.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Nausea and vomited twice.",
+      "category": "accurate",
+      "evidence": "Patient vomited twice.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Headache worse on movement, particularly leaning forward or moving head/neck.",
+      "category": "accurate",
+      "evidence": "Patient reports headache worsens with movement (leaning forward, moving head or neck).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Photophobia - wearing sunglasses due to light hurting eyes.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient does not have fever.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No rash.",
+      "category": "accurate",
+      "evidence": "Patient denies skin rash.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "category": "accurate",
+      "evidence": "Patient took a couple of days off work due to the headache.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Not normally prone to headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies radiation of headache to other locations.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Breathing OK, not breathless.",
+      "category": "accurate",
+      "evidence": "Patient's mother has an underactive thyroid.",
+      "score": 0.9959
+    },
+    {
+      "note_sentence": "High anxiety regarding headache - concerned about brain cancer after googling and friend's mother recently died of brain tumour.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies alcohol consumption.",
+      "score": 0.9983
+    },
+    {
+      "note_sentence": "Microgynon (pill) for 3 months for contraception\n.",
+      "category": "accurate",
+      "evidence": "Patient has been taking Microgynon for three months.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother has migraines and underactive thyroid\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works in fashion industry - currently very stressful with manager pressure.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No exercise.",
+      "category": "accurate",
+      "evidence": "Patient denies regular exercise.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No stress relief activities.",
+      "category": "accurate",
+      "evidence": "Patient denies regular exercise.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies smoking and alcohol use.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

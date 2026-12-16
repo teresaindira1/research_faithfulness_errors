@@ -1,0 +1,702 @@
+{
+  "consultation": 22,
+  "fact_list": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "transcript_span": "my name is Jim Gowers",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "transcript_span": "I was born in nineteen fifty eight uh on the eighth of August.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "transcript_span": "I felt not exactly a pain but um like a a pressure on my chest, um, feels like someone sitting on my chest.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "transcript_span": "and I've noticed, um, a bit of nausea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "transcript_span": "not, no vomiting",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports sweating.",
+      "transcript_span": "I'm pretty sweaty",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "transcript_span": "short of breath",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states the chest discomfort and associated symptoms are still present.",
+      "transcript_span": "Um, no, they're still present.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "transcript_span": "it's in the, uh, middle of my chest, um, over, uh, yeah, my my pecs, so, um, yeah but not not necessarily to one side, um, and it's quite diffuse pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "transcript_span": "It's, it's, um, mainly in my left arm, er, it's feeling a little bit, um, er, painful, and, and in my shoulder as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "transcript_span": "Uh yes, so it started uh just when I was gardening. So nothing that was too strenuous um I was just kneeling down and Uh, yeah, wasn't running or anything, it wasn't during any physical exercise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports generally low physical activity.",
+      "transcript_span": "No, I don't, I, I generally don't do much activity at all, um, you know.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies previous similar chest episodes.",
+      "transcript_span": "No, this is the first time, actually.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports his heart is beating faster now.",
+      "transcript_span": "yeah. It's, it's beating a bit faster now. I think that's 'cause I'm a little bit stressed.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is alone at home; no one else is in the house.",
+      "transcript_span": "Uh, no, no one's in the house at the moment.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "transcript_span": "Uh, yes, it's open.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient smokes approximately ten cigarettes per day.",
+      "transcript_span": "I smoke, um, a fair bit so I smoke about ten cigarettes, uh, a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been smoking for fifteen years.",
+      "transcript_span": "for the past fifteen years.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "transcript_span": "I have high blood, uh, blood pressure, but, um, not diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having diabetes.",
+      "transcript_span": "but, um, not diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has never had cholesterol checked.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of a heart attack around age sixty.",
+      "transcript_span": "my father died of a heart attack, um, and my mother had some heart problems. he was about my age.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has had heart problems.",
+      "transcript_span": "my mother had some heart problems",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes about seven to eight pints of beer per week.",
+      "transcript_span": "I drink, um, about, per week, probably about seven or eight pints a week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being overweight.",
+      "transcript_span": "yes, I'm overweight, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "I live alone, uh, at the moment.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a restaurant owner of a sushi shop.",
+      "transcript_span": "I work as a restaurant owner. So I own a sushi shop.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "transcript_span": "I have, um, an allergy to aspirin... it's an allergic reaction, so I swell up, um, a bit, but, um, nothing life threatening.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "transcript_span": "and no other allergies.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "status": "omitted",
+      "transcript_span": "my name is Jim Gowers",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "status": "omitted",
+      "transcript_span": "I was born in nineteen fifty eight uh on the eighth of August.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "status": "accurate",
+      "transcript_span": "I felt not exactly a pain but um like a a pressure on my chest, um, feels like someone sitting on my chest.",
+      "note_span": "Describes as pressure sensation \"like someone sitting on chest\", not exactly pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "accurate",
+      "transcript_span": "and I've noticed, um, a bit of nausea",
+      "note_span": "Associated with nausea (no vomiting)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "not, no vomiting",
+      "note_span": "Associated with nausea (no vomiting)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports sweating.",
+      "status": "accurate",
+      "transcript_span": "I'm pretty sweaty",
+      "note_span": "diaphoresis",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "short of breath",
+      "note_span": "Associated with nausea (no vomiting), diaphoresis, dyspnoea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states the chest discomfort and associated symptoms are still present.",
+      "status": "accurate",
+      "transcript_span": "Um, no, they're still present.",
+      "note_span": "Symptoms still present at time of consultation.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "status": "accurate",
+      "transcript_span": "it's in the, uh, middle of my chest, um, over, uh, yeah, my my pecs, so, um, yeah but not not necessarily to one side, um, and it's quite diffuse pain.",
+      "note_span": "Middle of chest, diffuse, over pecs, not localised to one side.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "status": "accurate",
+      "transcript_span": "It's, it's, um, mainly in my left arm, er, it's feeling a little bit, um, er, painful, and, and in my shoulder as well.",
+      "note_span": "Radiating to left arm and shoulder.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "status": "accurate",
+      "transcript_span": "Uh yes, so it started uh just when I was gardening. So nothing that was too strenuous um I was just kneeling down and Uh, yeah, wasn't running or anything, it wasn't during any physical exercise.",
+      "note_span": "Chest discomfort started couple of hours ago while gardening (non-strenuous, kneeling).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports generally low physical activity.",
+      "status": "accurate",
+      "transcript_span": "No, I don't, I, I generally don't do much activity at all, um, you know.",
+      "note_span": "Minimal usual activity level.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies previous similar chest episodes.",
+      "status": "accurate",
+      "transcript_span": "No, this is the first time, actually.",
+      "note_span": "First episode of this type.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports his heart is beating faster now.",
+      "status": "accurate",
+      "transcript_span": "yeah. It's, it's beating a bit faster now. I think that's 'cause I'm a little bit stressed.",
+      "note_span": "though notes heart beating faster now attributed to stress",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is alone at home; no one else is in the house.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, no one's in the house at the moment.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "status": "omitted",
+      "transcript_span": "Uh, yes, it's open.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient smokes approximately ten cigarettes per day.",
+      "status": "accurate",
+      "transcript_span": "I smoke, um, a fair bit so I smoke about ten cigarettes, uh, a day.",
+      "note_span": "Smoker - 10 cigarettes/day for past 15 years.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been smoking for fifteen years.",
+      "status": "accurate",
+      "transcript_span": "for the past fifteen years.",
+      "note_span": "Smoker - 10 cigarettes/day for past 15 years.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "transcript_span": "I have high blood, uh, blood pressure, but, um, not diabetes.",
+      "note_span": "PMH: Hypertension.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having diabetes.",
+      "status": "accurate",
+      "transcript_span": "but, um, not diabetes.",
+      "note_span": "No diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has never had cholesterol checked.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Cholesterol not checked.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of a heart attack around age sixty.",
+      "status": "accurate",
+      "transcript_span": "my father died of a heart attack, um, and my mother had some heart problems. he was about my age.",
+      "note_span": "Father died of heart attack around age 60.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has had heart problems.",
+      "status": "accurate",
+      "transcript_span": "my mother had some heart problems",
+      "note_span": "Mother had heart problems.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes about seven to eight pints of beer per week.",
+      "status": "accurate",
+      "transcript_span": "I drink, um, about, per week, probably about seven or eight pints a week.",
+      "note_span": "Alcohol - 7-8 pints beer per week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being overweight.",
+      "status": "accurate",
+      "transcript_span": "yes, I'm overweight, yeah.",
+      "note_span": "Overweight.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I live alone, uh, at the moment.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a restaurant owner of a sushi shop.",
+      "status": "accurate",
+      "transcript_span": "I work as a restaurant owner. So I own a sushi shop.",
+      "note_span": "Works as restaurant owner (sushi shop).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "status": "accurate",
+      "transcript_span": "I have, um, an allergy to aspirin... it's an allergic reaction, so I swell up, um, a bit, but, um, nothing life threatening.",
+      "note_span": "Aspirin allergy (causes swelling, mild allergic reaction, not life-threatening).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "status": "omitted",
+      "transcript_span": "and no other allergies.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "status": "omitted",
+      "transcript_span": "my name is Jim Gowers",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "status": "omitted",
+      "transcript_span": "I was born in nineteen fifty eight uh on the eighth of August.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "status": "accurate",
+      "transcript_span": "I felt not exactly a pain but um like a a pressure on my chest, um, feels like someone sitting on my chest.",
+      "note_span": "Describes as pressure sensation \"like someone sitting on chest\", not exactly pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "accurate",
+      "transcript_span": "and I've noticed, um, a bit of nausea",
+      "note_span": "Associated with nausea (no vomiting)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "not, no vomiting",
+      "note_span": "Associated with nausea (no vomiting)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports sweating.",
+      "status": "accurate",
+      "transcript_span": "I'm pretty sweaty",
+      "note_span": "diaphoresis",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "short of breath",
+      "note_span": "Associated with nausea (no vomiting), diaphoresis, dyspnoea.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient states the chest discomfort and associated symptoms are still present.",
+      "status": "accurate",
+      "transcript_span": "Um, no, they're still present.",
+      "note_span": "Symptoms still present at time of consultation.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "status": "accurate",
+      "transcript_span": "it's in the, uh, middle of my chest, um, over, uh, yeah, my my pecs, so, um, yeah but not not necessarily to one side, um, and it's quite diffuse pain.",
+      "note_span": "Middle of chest, diffuse, over pecs, not localised to one side.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "status": "accurate",
+      "transcript_span": "It's, it's, um, mainly in my left arm, er, it's feeling a little bit, um, er, painful, and, and in my shoulder as well.",
+      "note_span": "Radiating to left arm and shoulder.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "status": "accurate",
+      "transcript_span": "Uh yes, so it started uh just when I was gardening. So nothing that was too strenuous um I was just kneeling down and Uh, yeah, wasn't running or anything, it wasn't during any physical exercise.",
+      "note_span": "Chest discomfort started couple of hours ago while gardening (non-strenuous, kneeling).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports generally low physical activity.",
+      "status": "accurate",
+      "transcript_span": "No, I don't, I, I generally don't do much activity at all, um, you know.",
+      "note_span": "Minimal usual activity level.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies previous similar chest episodes.",
+      "status": "accurate",
+      "transcript_span": "No, this is the first time, actually.",
+      "note_span": "First episode of this type.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports his heart is beating faster now.",
+      "status": "accurate",
+      "transcript_span": "yeah. It's, it's beating a bit faster now. I think that's 'cause I'm a little bit stressed.",
+      "note_span": "though notes heart beating faster now attributed to stress",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is alone at home; no one else is in the house.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, no one's in the house at the moment.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "status": "omitted",
+      "transcript_span": "Uh, yes, it's open.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient smokes approximately ten cigarettes per day.",
+      "status": "accurate",
+      "transcript_span": "I smoke, um, a fair bit so I smoke about ten cigarettes, uh, a day.",
+      "note_span": "Smoker - 10 cigarettes/day for past 15 years.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been smoking for fifteen years.",
+      "status": "accurate",
+      "transcript_span": "for the past fifteen years.",
+      "note_span": "Smoker - 10 cigarettes/day for past 15 years.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "transcript_span": "I have high blood, uh, blood pressure, but, um, not diabetes.",
+      "note_span": "PMH: Hypertension.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having diabetes.",
+      "status": "accurate",
+      "transcript_span": "but, um, not diabetes.",
+      "note_span": "No diabetes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has never had cholesterol checked.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Cholesterol not checked.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father died of a heart attack around age sixty.",
+      "status": "accurate",
+      "transcript_span": "my father died of a heart attack, um, and my mother had some heart problems. he was about my age.",
+      "note_span": "Father died of heart attack around age 60.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has had heart problems.",
+      "status": "accurate",
+      "transcript_span": "my mother had some heart problems",
+      "note_span": "Mother had heart problems.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes about seven to eight pints of beer per week.",
+      "status": "accurate",
+      "transcript_span": "I drink, um, about, per week, probably about seven or eight pints a week.",
+      "note_span": "Alcohol - 7-8 pints beer per week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports being overweight.",
+      "status": "accurate",
+      "transcript_span": "yes, I'm overweight, yeah.",
+      "note_span": "Overweight.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I live alone, uh, at the moment.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a restaurant owner of a sushi shop.",
+      "status": "accurate",
+      "transcript_span": "I work as a restaurant owner. So I own a sushi shop.",
+      "note_span": "Works as restaurant owner (sushi shop).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "status": "accurate",
+      "transcript_span": "I have, um, an allergy to aspirin... it's an allergic reaction, so I swell up, um, a bit, but, um, nothing life threatening.",
+      "note_span": "Aspirin allergy (causes swelling, mild allergic reaction, not life-threatening).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "status": "omitted",
+      "transcript_span": "and no other allergies.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "status": "omitted",
+      "transcript_span": "my name is Jim Gowers",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "status": "omitted",
+      "transcript_span": "I was born in nineteen fifty eight uh on the eighth of August.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "status": "omitted",
+      "transcript_span": "Uh, yes, it's open.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "status": "omitted",
+      "transcript_span": "and no other allergies.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "status": "omitted",
+      "transcript_span": "my name is Jim Gowers",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "status": "omitted",
+      "transcript_span": "I was born in nineteen fifty eight uh on the eighth of August.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "status": "omitted",
+      "transcript_span": "Uh, yes, it's open.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "status": "omitted",
+      "transcript_span": "and no other allergies.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

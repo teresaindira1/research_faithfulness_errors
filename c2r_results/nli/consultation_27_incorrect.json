@@ -1,0 +1,138 @@
+{
+  "consultation": 27,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headache and fever\n.",
+      "category": "accurate",
+      "evidence": "Headache preceded the fever.",
+      "score": 0.9985
+    },
+    {
+      "note_sentence": "4 weeks severe headache.",
+      "category": "accurate",
+      "evidence": "Patient has had a severe headache for the past four days.",
+      "score": 0.9804
+    },
+    {
+      "note_sentence": "Fever started after headache.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels hot, subjective fever (not measured).",
+      "category": "accurate",
+      "evidence": "Patient reports feeling hot and thinks they have a fever, but has not measured temperature.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Also experiencing general body aching/muscle aches all over, not localized to neck.",
+      "category": "accurate",
+      "evidence": "Patient denies neck pain.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No neck pain on movement.",
+      "category": "accurate",
+      "evidence": "Patient denies neck pain.",
+      "score": 0.9594
+    },
+    {
+      "note_sentence": "No photophobia.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No nausea/vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies being sick (no nausea or vomiting).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No cough.",
+      "category": "accurate",
+      "evidence": "Patient denies cough.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No earache.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pins and needles.",
+      "category": "accurate",
+      "evidence": "Patient denies pins and needles in face, arms and legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No muscle weakness.",
+      "category": "accurate",
+      "evidence": "Patient denies muscle weakness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Generalized red and itchy rash all over body, non-localized.",
+      "category": "accurate",
+      "evidence": "Patient has a diffuse red itchy rash over the body.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Rash blanches on glass test.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels cold but denies shivering.",
+      "category": "accurate",
+      "evidence": "Patient feels cold frequently but denies shivering.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Paracetamol and Ibuprofen taken but not helping.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Recent travel to Thailand 1 week ago with mosquito bites.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Friend also unwell.",
+      "category": "accurate",
+      "evidence": "Rash blanches on pressure.",
+      "score": 0.9976
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies neck pain.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Recently travelled to Thailand\n.",
+      "category": "accurate",
+      "evidence": "Patient traveled to Thailand about a week ago.",
+      "score": 0.9918
+    },
+    {
+      "note_sentence": "Nil regular medications\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil",
+      "category": "accurate",
+      "evidence": "Patient denies neck pain.",
+      "score": 0.9997
+    }
+  ]
+}

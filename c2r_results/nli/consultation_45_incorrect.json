@@ -1,0 +1,132 @@
+{
+  "consultation": 45,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Lower abdominal pain and nausea\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "2 weeks lower abdominal pain and nausea.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feeling hot and sweaty.",
+      "category": "accurate",
+      "evidence": "Patient has been feeling hot and sweaty for the past two to three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dull ache below belly button, constant over last 2 days, onset gradual.",
+      "category": "accurate",
+      "evidence": "Patient describes a constant dull ache below the belly button in the lower abdomen for the past two days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated nausea but no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient reports nausea for the past two days.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "No pain on passing urine, no urgency, no foul smelling urine.",
+      "category": "accurate",
+      "evidence": "Patient denies pain when urinating.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Increased frequency of urination (drinks lots of water normally).",
+      "category": "accurate",
+      "evidence": "Patient reports increased frequency of urination.",
+      "score": 0.9736
+    },
+    {
+      "note_sentence": "History of constipation 1 weeks ago, now resolved - last bowel motion yesterday, now having regular bowel motions.",
+      "category": "accurate",
+      "evidence": "Patient experienced constipation about a week ago, which has now resolved.",
+      "score": 0.9833
+    },
+    {
+      "note_sentence": "No diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient experienced constipation about a week ago, which has now resolved.",
+      "score": 0.9473
+    },
+    {
+      "note_sentence": "No discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies foul\u2011smelling urine.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Last menstrual period 3-4 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient's last menstrual period was approximately three and a half weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sexually active, using contraceptive implant (Implanon).",
+      "category": "accurate",
+      "evidence": "Patient uses a contraceptive implant (Implanon).",
+      "score": 0.948
+    },
+    {
+      "note_sentence": "Denies pregnancy but reports slight pink discolouration in urine last couple of days, thought possibly related to expected period.",
+      "category": "accurate",
+      "evidence": "Patient noticed a small amount of pink discoloration in her urine, which she thought might be spotting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other concerning symptoms.",
+      "category": "accurate",
+      "evidence": "Patient reports no other medical problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Denies light-headedness/syncope.",
+      "category": "accurate",
+      "evidence": "Patient denies feeling light\u2011headed or faint.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil reported\n.",
+      "category": "accurate",
+      "evidence": "Patient denies foul\u2011smelling urine.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Contraceptive implant (Implanon).",
+      "category": "accurate",
+      "evidence": "Patient uses a contraceptive implant (Implanon).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies except Amoxicillin allergy.",
+      "category": "accurate",
+      "evidence": "Patient reports no other drug allergies.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Lives with boyfriend.",
+      "category": "accurate",
+      "evidence": "Patient lives with her boyfriend.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Brother type 1 diabetes.",
+      "category": "accurate",
+      "evidence": "Patient's brother has type 1 diabetes.",
+      "score": 0.9998
+    }
+  ]
+}

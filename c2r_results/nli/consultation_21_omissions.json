@@ -1,0 +1,181 @@
+{
+  "consultation": 21,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Wasp/bee sting with difficulty breathing and lip swelling\n."
+    },
+    {
+      "fact": "Patient reports a rash on his arm at the site of the insect sting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Rash present on arm at site of sting - slightly red with visible puncture mark, blotchy appearance, no significant swelling noted."
+    },
+    {
+      "fact": "Patient reports mild swelling of the right side of his lip.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9993,
+      "evidence": "Wasp/bee sting with difficulty breathing and lip swelling\n."
+    },
+    {
+      "fact": "Patient reports a sensation of his tongue feeling weird.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Stung by wasp or bee on arm a few minutes ago."
+    },
+    {
+      "fact": "Patient reports that the insect sting occurred a few minutes ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Stung by wasp or bee on arm a few minutes ago."
+    },
+    {
+      "fact": "Patient is uncertain whether the injury was a bite or a sting.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0005,
+      "evidence": "Stung by wasp or bee on arm a few minutes ago."
+    },
+    {
+      "fact": "Patient is uncertain whether the insect was a bee or a wasp.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0006,
+      "evidence": "Wasp/bee sting with difficulty breathing and lip swelling\n."
+    },
+    {
+      "fact": "Patient describes the rash as slightly red with a puncture mark.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Rash present on arm at site of sting - slightly red with visible puncture mark, blotchy appearance, no significant swelling noted."
+    },
+    {
+      "fact": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Rash present on arm at site of sting - slightly red with visible puncture mark, blotchy appearance, no significant swelling noted."
+    },
+    {
+      "fact": "Patient reports feeling slightly anxious about his breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Reports difficulty breathing and anxiety about potential worsening."
+    },
+    {
+      "fact": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "No antihistamines taken yet."
+    },
+    {
+      "fact": "Patient has a past medical history of eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9639,
+      "max_contradiction": 0.2992,
+      "evidence": "Eczema\n."
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.9996,
+      "evidence": "Penicillin\n."
+    },
+    {
+      "fact": "Patient denies a history of anaphylaxis.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No evidence of anaphylaxis or life-threatening allergic reaction at present."
+    },
+    {
+      "fact": "Patient has never been given an EpiPen.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "No antihistamines taken yet."
+    },
+    {
+      "fact": "Patient denies any food allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0068,
+      "max_contradiction": 0.9996,
+      "evidence": "Has a cat at home."
+    },
+    {
+      "fact": "Patient denies any pet allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0069,
+      "max_contradiction": 0.9992,
+      "evidence": "Has a cat at home."
+    },
+    {
+      "fact": "Patient experiences occasional anxiety or panic attacks.",
+      "status": "accurate",
+      "max_entailment": 0.9945,
+      "max_contradiction": 0.9995,
+      "evidence": "Has a cat at home."
+    },
+    {
+      "fact": "Patient denies having taken medication for anxiety.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No antihistamines taken yet."
+    },
+    {
+      "fact": "Patient is currently employed.",
+      "status": "omitted",
+      "max_entailment": 0.0021,
+      "max_contradiction": 0.9997,
+      "evidence": "Works as computer scientist."
+    },
+    {
+      "fact": "Patient works as a computer scientist.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9986,
+      "evidence": "Works as computer scientist."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9641,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient has a cat at home.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0005,
+      "evidence": "Has a cat at home."
+    },
+    {
+      "fact": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9995,
+      "evidence": "No evidence of anaphylaxis or life-threatening allergic reaction at present."
+    },
+    {
+      "fact": "Patient reports no other medical conditions.",
+      "status": "omitted",
+      "max_entailment": 0.0021,
+      "max_contradiction": 0.9997,
+      "evidence": "No evidence of anaphylaxis or life-threatening allergic reaction at present."
+    }
+  ]
+}

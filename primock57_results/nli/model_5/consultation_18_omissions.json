@@ -1,0 +1,202 @@
+{
+  "consultation": 18,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports reduced hearing.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "\"I have been having problems with my hearing and face feeling numb for a couple of days."
+    },
+    {
+      "fact": "Patient has left-sided hearing loss.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9882,
+      "evidence": "Hearing has gone out of left ear."
+    },
+    {
+      "fact": "Patient reports facial numbness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "N face has been feeling numb."
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "status": "accurate",
+      "max_entailment": 0.8465,
+      "max_contradiction": 0.9994,
+      "evidence": "N face has been feeling numb."
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9965,
+      "evidence": "Has been ongoing for 3 weeks."
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "status": "accurate",
+      "max_entailment": 0.9984,
+      "max_contradiction": 0.9996,
+      "evidence": "Sometimes gets ringing in the ear when galloping."
+    },
+    {
+      "fact": "Patient reports occasional ringing in the ear (tinnitus).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Sometimes gets ringing in the ear when galloping."
+    },
+    {
+      "fact": "Patient denies weakness or numbness elsewhere in the body.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No weakness or numbness elsewhere in body."
+    },
+    {
+      "fact": "Patient denies difficulty swallowing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No difficulty swallowing."
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No difficulty speaking."
+    },
+    {
+      "fact": "Patient denies visual problems.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No vision problems."
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "N face has been feeling numb."
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9978,
+      "max_contradiction": 0.9997,
+      "evidence": "No pain in the air or from the ear."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No pain in the air or from the ear."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9996,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "status": "accurate",
+      "max_entailment": 0.8698,
+      "max_contradiction": 0.9989,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient has a history of nasal polyps.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3934,
+      "evidence": "Past medical history - polyps in the nose."
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9579,
+      "evidence": "Sometimes gets ringing in the ear when galloping."
+    },
+    {
+      "fact": "Patient uses a nasal spray as needed for nasal polyps.",
+      "status": "omitted",
+      "max_entailment": 0.0049,
+      "max_contradiction": 0.199,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "status": "omitted",
+      "max_entailment": 0.0035,
+      "max_contradiction": 0.9952,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is not taking any other regular medication.",
+      "status": "omitted",
+      "max_entailment": 0.3845,
+      "max_contradiction": 0.0269,
+      "evidence": "Drug history - nasal spray."
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9992,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's brother has neurofibromatosis.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0053,
+      "evidence": "Brother had neurofibromatosis."
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "status": "omitted",
+      "max_entailment": 0.1416,
+      "max_contradiction": 0.9995,
+      "evidence": "Sometimes gets ringing in the ear when galloping."
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "status": "omitted",
+      "max_entailment": 0.1923,
+      "max_contradiction": 0.9995,
+      "evidence": "Sometimes gets ringing in the ear when galloping."
+    },
+    {
+      "fact": "Patient lives with a partner.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9993,
+      "evidence": "Works as a horse jockey."
+    },
+    {
+      "fact": "Patient denies having pets.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "No pets."
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "status": "omitted",
+      "max_entailment": 0.477,
+      "max_contradiction": 0.3216,
+      "evidence": "Drug history - nasal spray."
+    }
+  ]
+}

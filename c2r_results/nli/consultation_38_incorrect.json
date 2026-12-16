@@ -1,0 +1,102 @@
+{
+  "consultation": 38,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Shortness of breath\n.",
+      "category": "accurate",
+      "evidence": "Patient reports shortness of breath.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Acute onset shortness of breath over last hour while sitting watching TV.",
+      "category": "accurate",
+      "evidence": "Shortness of breath started about an hour ago while sitting watching TV.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "Started yesterday with dry cough.",
+      "category": "accurate",
+      "evidence": "Patient developed a cough yesterday.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No previous episodes of shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient denies prior episodes of shortness of breath.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain associated with shortness of breath.",
+      "score": 0.982
+    },
+    {
+      "note_sentence": "Reports palpitations - heart \"really going\".",
+      "category": "accurate",
+      "evidence": "Patient counted 30 heartbeats during the test.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies worsening of shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient reports no sputum production with cough.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "C-section 4 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient had a C-section 4 weeks ago.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Baby well, no cough/cold symptoms.",
+      "category": "accurate",
+      "evidence": "Baby has no cough or cold.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Gets coughs and colds frequently, last illness few months ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "On examination: heart rate 30 beats counted over 15 seconds (approximately 120 bpm) - heart rate elevated.",
+      "category": "accurate",
+      "evidence": "Patient counted 30 heartbeats during the test.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "C-section 4 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient had a C-section 4 weeks ago.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Codeine post C-section, taken fairly regularly but not for past week.",
+      "category": "accurate",
+      "evidence": "Patient reports no other medications besides painkillers after C-section.",
+      "score": 0.9897
+    },
+    {
+      "note_sentence": "Allergic to Ibuprofen (type of reaction not specified).",
+      "category": "accurate",
+      "evidence": "Patient is allergic to ibuprofen.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Lives with partner who is at work.",
+      "category": "accurate",
+      "evidence": "No one else is at home; patient\u2019s partner is at work.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has baby at home.",
+      "category": "accurate",
+      "evidence": "Patient currently has a baby with her.",
+      "score": 0.9997
+    }
+  ]
+}

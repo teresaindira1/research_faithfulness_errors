@@ -1,0 +1,216 @@
+{
+  "consultation": 53,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Location - at home, is in a private place in which to consult, and confirmed place of privicay for consultation, and happy to continue with consultation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Has been going on for 2-3 days.",
+      "category": "accurate",
+      "evidence": "Patient reports wheezing for 2-3 days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has had similar symptoms in the past, but not now.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Had asthma as a child, and hayfever.",
+      "category": "accurate",
+      "evidence": "Patient had asthma in childhood.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Was quite bad as a child.",
+      "category": "accurate",
+      "evidence": "Patient described childhood asthma as quite severe.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Takes asthma inhaler.",
+      "category": "accurate",
+      "evidence": "Patient uses an asthma inhaler.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has had to go to hospital with it.",
+      "category": "accurate",
+      "evidence": "Patient has been hospitalized for asthma occasionally.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Occasionally had to miss school.",
+      "category": "accurate",
+      "evidence": "Patient occasionally missed school due to asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Meds stopped at age of *.",
+      "category": "accurate",
+      "evidence": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Has had colds and coughs, and a fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences.",
+      "category": "accurate",
+      "evidence": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "score": 0.9944
+    },
+    {
+      "note_sentence": "No sputum.",
+      "category": "accurate",
+      "evidence": "Patient denies producing phlegm when coughing.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No blood in cough.",
+      "category": "accurate",
+      "evidence": "Patient denies producing phlegm when coughing.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Not woken at night.",
+      "category": "accurate",
+      "evidence": "Patient denies being woken at night by symptoms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Not been able to do exercise.",
+      "category": "accurate",
+      "evidence": "Patient occasionally missed school due to asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does not have a peak flow meter at home.",
+      "category": "accurate",
+      "evidence": "Patient denies having a peak flow meter at home.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Usually takes aspirin, but stopped this 3-4 years ago.",
+      "category": "accurate",
+      "evidence": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last 3 to 4 years - took salbutamol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Usually takes this once every few weeks.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Usually uses inhalers.",
+      "category": "accurate",
+      "evidence": "Patient uses an asthma inhaler.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Has high fever.",
+      "category": "accurate",
+      "evidence": "Patient has fever.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No energy.",
+      "category": "accurate",
+      "evidence": "Patient denies producing phlegm when coughing.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinking alcohol regularly.",
+      "category": "accurate",
+      "evidence": "Patient drinks one glass of wine every 2-3 days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "One glass of wine.",
+      "category": "accurate",
+      "evidence": "Patient drinks one glass of wine every 2-3 days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with partner.",
+      "category": "accurate",
+      "evidence": "Patient lives with partner.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Has not been at work in last few days, used to walk home but recently work from home.",
+      "category": "accurate",
+      "evidence": "Patient currently works from home or takes sick leave due to symptoms.",
+      "score": 0.9601
+    },
+    {
+      "note_sentence": "Feels short of breath when sitting or walking.",
+      "category": "accurate",
+      "evidence": "Patient cannot walk to work due to shortness of breath.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Can get up and down stairs ok.",
+      "category": "accurate",
+      "evidence": "Patient can go up and down stairs without difficulty.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feels well in self.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in sputum.",
+      "score": 0.9266
+    },
+    {
+      "note_sentence": "Has been feeling short of breath for a few days.",
+      "category": "accurate",
+      "evidence": "Patient reports wheezing for 2-3 days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Can find it hard to complete sentences.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Checked temperature - normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies drug allergies.",
+      "score": 0.9996
+    }
+  ]
+}

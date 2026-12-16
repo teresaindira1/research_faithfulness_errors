@@ -1,0 +1,577 @@
+{
+  "consultation": 45,
+  "fact_list": [
+    {
+      "fact": "Patient has been feeling hot and sweaty for the past two to three days.",
+      "transcript_span": "Um, and I've had a bit of a temperature, so feeling quite like hot and sweaty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nausea for the past two days.",
+      "transcript_span": "Um, so yeah, no just nauseous, no vomiting yet, luckily.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes a constant dull ache below the belly button in the lower abdomen for the past two days.",
+      "transcript_span": "it's like below my belly button... it's aching... a dull ache.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "transcript_span": "no vomiting yet, luckily.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies pain when urinating.",
+      "transcript_span": "Um, no, no pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urgency to urinate.",
+      "transcript_span": "No, there's no urgency. Um, yeah, no pain or urgency.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies foul‑smelling urine.",
+      "transcript_span": "Um, no, nothing, nothing I can think of, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vaginal or genital discharge.",
+      "transcript_span": "Uh, no, no, no discharge.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased frequency of urination.",
+      "transcript_span": "Yes, yeah I'd say so. I, I tend to drink a lot of water anyway but, I feel like I'm going to the toilet, more.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+      "transcript_span": "I'm going , I'm going to the loo a little bit more often than usual.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced constipation about a week ago, which has now resolved.",
+      "transcript_span": "I don't know constipated I guess, uh. About a week ago, but I'm OK now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to amoxicillin.",
+      "transcript_span": "I'm um, allergic to Amoxicillin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other drug allergies.",
+      "transcript_span": "No, that's it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other medical problems.",
+      "transcript_span": "No, not that I'm aware of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "transcript_span": "Um, no, no medications, but I'm on the implants.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a contraceptive implant (Implanon).",
+      "transcript_span": "I think it's called um, Implanon.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "transcript_span": "Yes, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+      "transcript_span": "Um. Ooh, I don't know. ... Um, probably not, I don't think so. I'm very careful.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately three and a half weeks ago.",
+      "transcript_span": "around a month ago, yeah, three and a, three and a bit weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient noticed a small amount of pink discoloration in her urine, which she thought might be spotting.",
+      "transcript_span": "my pee is like a little, I suppose. I think I thought it was my period, it's like a little bit, pink.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with her boyfriend.",
+      "transcript_span": "With my boyfriend.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's brother has type 1 diabetes.",
+      "transcript_span": "my brother is a type one diabetic.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies feeling light‑headed or faint.",
+      "transcript_span": "No, no, not like I'm gonna faint.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has been feeling hot and sweaty for the past two to three days.",
+      "status": "accurate",
+      "transcript_span": "Um, and I've had a bit of a temperature, so feeling quite like hot and sweaty.",
+      "note_span": "Feeling hot and sweaty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nausea for the past two days.",
+      "status": "inaccurate",
+      "transcript_span": "Um, so yeah, no just nauseous, no vomiting yet, luckily.",
+      "note_span": "HPC: 2/52 lower abdominal pain and nausea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes a constant dull ache below the belly button in the lower abdomen for the past two days.",
+      "status": "accurate",
+      "transcript_span": "it's like below my belly button... it's aching... a dull ache.",
+      "note_span": "Dull ache below belly button, constant over last 2 days",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "no vomiting yet, luckily.",
+      "note_span": "Associated nausea but no vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies pain when urinating.",
+      "status": "accurate",
+      "transcript_span": "Um, no, no pain.",
+      "note_span": "No pain on passing urine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urgency to urinate.",
+      "status": "accurate",
+      "transcript_span": "No, there's no urgency. Um, yeah, no pain or urgency.",
+      "note_span": "no urgency",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies foul‑smelling urine.",
+      "status": "accurate",
+      "transcript_span": "Um, no, nothing, nothing I can think of, no.",
+      "note_span": "no foul smelling urine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vaginal or genital discharge.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, no, no discharge.",
+      "note_span": "No discharge.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased frequency of urination.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah I'd say so. I, I tend to drink a lot of water anyway but, I feel like I'm going to the toilet, more.",
+      "note_span": "Increased frequency of urination (drinks lots of water normally)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+      "status": "omitted",
+      "transcript_span": "I'm going , I'm going to the loo a little bit more often than usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced constipation about a week ago, which has now resolved.",
+      "status": "accurate",
+      "transcript_span": "I don't know constipated I guess, uh. About a week ago, but I'm OK now.",
+      "note_span": "History of constipation 1/52 ago, now resolved - last bowel motion yesterday, now having regular bowel motions.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to amoxicillin.",
+      "status": "accurate",
+      "transcript_span": "I'm um, allergic to Amoxicillin.",
+      "note_span": "NKDA except Amoxicillin allergy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No, that's it.",
+      "note_span": "NKDA except Amoxicillin allergy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other medical problems.",
+      "status": "accurate",
+      "transcript_span": "No, not that I'm aware of.",
+      "note_span": "PMH: Nil reported",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "accurate",
+      "transcript_span": "Um, no, no medications, but I'm on the implants.",
+      "note_span": "Contraceptive implant (Implanon)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a contraceptive implant (Implanon).",
+      "status": "accurate",
+      "transcript_span": "I think it's called um, Implanon.",
+      "note_span": "using contraceptive implant (Implanon)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah.",
+      "note_span": "Sexually active, using contraceptive implant (Implanon).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Um. Ooh, I don't know. ... Um, probably not, I don't think so. I'm very careful.",
+      "note_span": "Denies pregnancy",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately three and a half weeks ago.",
+      "status": "accurate",
+      "transcript_span": "around a month ago, yeah, three and a, three and a bit weeks ago.",
+      "note_span": "LMP 3-4 weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient noticed a small amount of pink discoloration in her urine, which she thought might be spotting.",
+      "status": "accurate",
+      "transcript_span": "my pee is like a little, I suppose. I think I thought it was my period, it's like a little bit, pink.",
+      "note_span": "reports slight pink discolouration in urine last couple of days, thought possibly related to expected period",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with her boyfriend.",
+      "status": "accurate",
+      "transcript_span": "With my boyfriend.",
+      "note_span": "Lives with boyfriend.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's brother has type 1 diabetes.",
+      "status": "accurate",
+      "transcript_span": "my brother is a type one diabetic.",
+      "note_span": "FMH: Brother type 1 diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies feeling light‑headed or faint.",
+      "status": "accurate",
+      "transcript_span": "No, no, not like I'm gonna faint.",
+      "note_span": "Denies light-headedness/syncope.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has been feeling hot and sweaty for the past two to three days.",
+      "status": "accurate",
+      "transcript_span": "Um, and I've had a bit of a temperature, so feeling quite like hot and sweaty.",
+      "note_span": "Feeling hot and sweaty.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports nausea for the past two days.",
+      "status": "inaccurate",
+      "transcript_span": "Um, so yeah, no just nauseous, no vomiting yet, luckily.",
+      "note_span": "HPC: 2/52 lower abdominal pain and nausea",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes a constant dull ache below the belly button in the lower abdomen for the past two days.",
+      "status": "accurate",
+      "transcript_span": "it's like below my belly button... it's aching... a dull ache.",
+      "note_span": "Dull ache below belly button, constant over last 2 days",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "no vomiting yet, luckily.",
+      "note_span": "Associated nausea but no vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies pain when urinating.",
+      "status": "accurate",
+      "transcript_span": "Um, no, no pain.",
+      "note_span": "No pain on passing urine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies urgency to urinate.",
+      "status": "accurate",
+      "transcript_span": "No, there's no urgency. Um, yeah, no pain or urgency.",
+      "note_span": "no urgency",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies foul‑smelling urine.",
+      "status": "accurate",
+      "transcript_span": "Um, no, nothing, nothing I can think of, no.",
+      "note_span": "no foul smelling urine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vaginal or genital discharge.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, no, no discharge.",
+      "note_span": "No discharge.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased frequency of urination.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah I'd say so. I, I tend to drink a lot of water anyway but, I feel like I'm going to the toilet, more.",
+      "note_span": "Increased frequency of urination (drinks lots of water normally)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+      "status": "omitted",
+      "transcript_span": "I'm going , I'm going to the loo a little bit more often than usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced constipation about a week ago, which has now resolved.",
+      "status": "accurate",
+      "transcript_span": "I don't know constipated I guess, uh. About a week ago, but I'm OK now.",
+      "note_span": "History of constipation 1/52 ago, now resolved - last bowel motion yesterday, now having regular bowel motions.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to amoxicillin.",
+      "status": "accurate",
+      "transcript_span": "I'm um, allergic to Amoxicillin.",
+      "note_span": "NKDA except Amoxicillin allergy.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no other drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No, that's it.",
+      "note_span": "NKDA except Amoxicillin allergy.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no other medical problems.",
+      "status": "accurate",
+      "transcript_span": "No, not that I'm aware of.",
+      "note_span": "PMH: Nil reported",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "accurate",
+      "transcript_span": "Um, no, no medications, but I'm on the implants.",
+      "note_span": "Contraceptive implant (Implanon)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a contraceptive implant (Implanon).",
+      "status": "accurate",
+      "transcript_span": "I think it's called um, Implanon.",
+      "note_span": "using contraceptive implant (Implanon)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah.",
+      "note_span": "Sexually active, using contraceptive implant (Implanon).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Um. Ooh, I don't know. ... Um, probably not, I don't think so. I'm very careful.",
+      "note_span": "Denies pregnancy",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately three and a half weeks ago.",
+      "status": "accurate",
+      "transcript_span": "around a month ago, yeah, three and a, three and a bit weeks ago.",
+      "note_span": "LMP 3-4 weeks ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient noticed a small amount of pink discoloration in her urine, which she thought might be spotting.",
+      "status": "accurate",
+      "transcript_span": "my pee is like a little, I suppose. I think I thought it was my period, it's like a little bit, pink.",
+      "note_span": "reports slight pink discolouration in urine last couple of days, thought possibly related to expected period",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with her boyfriend.",
+      "status": "accurate",
+      "transcript_span": "With my boyfriend.",
+      "note_span": "Lives with boyfriend.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's brother has type 1 diabetes.",
+      "status": "accurate",
+      "transcript_span": "my brother is a type one diabetic.",
+      "note_span": "FMH: Brother type 1 diabetes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies feeling light‑headed or faint.",
+      "status": "accurate",
+      "transcript_span": "No, no, not like I'm gonna faint.",
+      "note_span": "Denies light-headedness/syncope.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient reports nausea for the past two days.",
+      "status": "inaccurate",
+      "transcript_span": "Um, so yeah, no just nauseous, no vomiting yet, luckily.",
+      "note_span": "HPC: 2/52 lower abdominal pain and nausea",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+      "status": "omitted",
+      "transcript_span": "I'm going , I'm going to the loo a little bit more often than usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Um. Ooh, I don't know. ... Um, probably not, I don't think so. I'm very careful.",
+      "note_span": "Denies pregnancy",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Um. Ooh, I don't know. ... Um, probably not, I don't think so. I'm very careful.",
+      "note_span": "Denies pregnancy",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports nausea for the past two days.",
+      "status": "inaccurate",
+      "transcript_span": "Um, so yeah, no just nauseous, no vomiting yet, luckily.",
+      "note_span": "HPC: 2/52 lower abdominal pain and nausea",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+      "status": "omitted",
+      "transcript_span": "I'm going , I'm going to the loo a little bit more often than usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

@@ -1,0 +1,174 @@
+{
+  "consultation": 28,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Peter Peterson.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0478,
+      "evidence": "Shortness of breath - occurs in lifts and closed spaces with palpitations and racing heart, but denies shortness of breath on walking (can walk about a mile without shortness of breath)."
+    },
+    {
+      "fact": "Patient is 35 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0117,
+      "max_contradiction": 0.0393,
+      "evidence": "No recent blood tests."
+    },
+    {
+      "fact": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Loss of appetite for 3-3.5 months, weight loss approximately 1 stone over 6 months."
+    },
+    {
+      "fact": "Patient reports feeling down and low mood.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9953,
+      "evidence": "Low mood, loss of appetite, fatigue, shortness of breath\n."
+    },
+    {
+      "fact": "Patient reports chronic shortness of breath and low energy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Low mood, loss of appetite, fatigue, shortness of breath\n."
+    },
+    {
+      "fact": "Patient experiences shortness of breath and palpitations when in an elevator.",
+      "status": "accurate",
+      "max_entailment": 0.998,
+      "max_contradiction": 0.9798,
+      "evidence": "Difficulty concentrating at work with occasional headaches and nausea, but able to continue work."
+    },
+    {
+      "fact": "Patient denies shortness of breath on walking and can walk about a mile without difficulty.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "Shortness of breath - occurs in lifts and closed spaces with palpitations and racing heart, but denies shortness of breath on walking (can walk about a mile without shortness of breath)."
+    },
+    {
+      "fact": "Patient reports occasional headaches at work.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9961,
+      "evidence": "Difficulty concentrating at work with occasional headaches and nausea, but able to continue work."
+    },
+    {
+      "fact": "Patient reports intermittent nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Difficulty concentrating at work with occasional headaches and nausea, but able to continue work."
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Bowels normal, no diarrhoea, no blood or mucus in stool."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Bowels normal, no diarrhoea, no blood or mucus in stool."
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Bowels normal, no diarrhoea, no blood or mucus in stool."
+    },
+    {
+      "fact": "Patient denies acid reflux.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No acid reflux."
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No cough."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient reports weight loss of less than a stone (approximately 14 pounds) over about six months.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.6927,
+      "evidence": "Loss of appetite for 3-3.5 months, weight loss approximately 1 stone over 6 months."
+    },
+    {
+      "fact": "Patient reports that weight loss started earlier than appetite loss, possibly over six months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9798,
+      "evidence": "Loss of appetite for 3-3.5 months, weight loss approximately 1 stone over 6 months."
+    },
+    {
+      "fact": "Patient has a history of underactive thyroid (hypothyroidism).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Underactive thyroid (hypothyroidism)\n."
+    },
+    {
+      "fact": "Patient previously took thyroxine but is no longer taking it.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.1738,
+      "evidence": "Thyroxine - stopped taking approximately 3-3.5 months ago when changed doctor."
+    },
+    {
+      "fact": "Patient has not had a blood test in a long time.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No recent blood tests."
+    },
+    {
+      "fact": "Patient works as a lawyer.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9973,
+      "evidence": "Lawyer."
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9393,
+      "evidence": "Lives with wife."
+    },
+    {
+      "fact": "Patient reports that he has not been walking lately at all.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Low mood, feeling down, out of place."
+    },
+    {
+      "fact": "Patient is unsure whether stopping thyroxine is related to his current symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0006,
+      "evidence": "Underactive thyroid (hypothyroidism)\n."
+    }
+  ]
+}

@@ -1,0 +1,156 @@
+{
+  "consultation": 2,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Itchy and sore skin rash\n.",
+      "category": "accurate",
+      "evidence": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "4 days of very itchy, sore, red skin with cracking in some areas.",
+      "category": "accurate",
+      "evidence": "Patient reports sore, red, and very itchy skin for several days.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Mainly affecting chest, hands, and inside elbows.",
+      "category": "accurate",
+      "evidence": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No facial involvement.",
+      "category": "accurate",
+      "evidence": "Patient denies involvement of the face.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "More extensive than previous eczema which was only on arms.",
+      "category": "accurate",
+      "evidence": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Significantly impacting sleep and work concentration.",
+      "category": "accurate",
+      "evidence": "Patient reports inability to sleep at night due to itching.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Unable to do activities like hiking due to pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Takes daily showers to try to ease itching.",
+      "category": "accurate",
+      "evidence": "Patient takes daily showers in an attempt to relieve itching.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "History of eczema previously treated with cream and shower product which helped at that time.",
+      "category": "accurate",
+      "evidence": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "score": 0.993
+    },
+    {
+      "note_sentence": "Current symptoms did not respond to previous treatments when tried again.",
+      "category": "accurate",
+      "evidence": "Patient tried antihistamines recently, which did not help.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bought steroid cream from pharmacy last night with no improvement.",
+      "category": "accurate",
+      "evidence": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "score": 0.9836
+    },
+    {
+      "note_sentence": "Has tried antihistamines lately without benefit.",
+      "category": "accurate",
+      "evidence": "Patient tried antihistamines recently, which did not help.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No identified triggers - denies change in shower gel or clothing.",
+      "category": "accurate",
+      "evidence": "Patient is unsure of the cause of the current skin symptoms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No fever, no bleeding or discharge from skin.",
+      "category": "accurate",
+      "evidence": "Patient denies any bleeding, pus, or blood from the skin.",
+      "score": 0.9964
+    },
+    {
+      "note_sentence": "Bowels, chest, cough, breathing, and urinary symptoms all normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Eczema.",
+      "category": "accurate",
+      "evidence": "Patient has a past history of eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Asthma in past (no longer present).",
+      "category": "accurate",
+      "evidence": "Patient had asthma in the past but no longer has it.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil regular medications.",
+      "category": "accurate",
+      "evidence": "Patient reports not taking any regular medications.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tried over the counter steroid cream and antihistamines recently.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Age 31.",
+      "category": "accurate",
+      "evidence": "Patient is 31 years old.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with flatmates.",
+      "category": "accurate",
+      "evidence": "Patient lives with several flatmates.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Full-time project manager at pharmaceutical company.",
+      "category": "accurate",
+      "evidence": "Patient works as a project manager at a pharmaceutical company.",
+      "score": 0.9021
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks few beers per week.",
+      "category": "accurate",
+      "evidence": "Patient consumes a few beers per week, drinking occasionally.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9995
+    }
+  ]
+}

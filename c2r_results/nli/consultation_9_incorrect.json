@@ -1,0 +1,144 @@
+{
+  "consultation": 9,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Dysuria\n.",
+      "category": "accurate",
+      "evidence": "Patient experiences pain when urinating.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "3 day history of stinging pain on passing urine.",
+      "category": "accurate",
+      "evidence": "The urinary pain is described as a stinging sensation.",
+      "score": 0.9849
+    },
+    {
+      "note_sentence": "Lower abdominal cramping pain when going to the toilet, not like period cramps.",
+      "category": "accurate",
+      "evidence": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No increased urinary frequency.",
+      "category": "accurate",
+      "evidence": "Patient denies increased urinary frequency.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Small amount of blood in urine earlier today.",
+      "category": "accurate",
+      "evidence": "Patient observed a small amount of blood in urine earlier today.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Urine has unusual smell.",
+      "category": "accurate",
+      "evidence": "Patient reports urine has a strange odor.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No radiation of pain to back/flanks.",
+      "category": "accurate",
+      "evidence": "Patient denies pain radiation to back or flank.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No nausea/vomiting/fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9937
+    },
+    {
+      "note_sentence": "Bowels working normally, no diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Sexually active with boyfriend for couple of months, using condoms.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No vaginal discharge noticed.",
+      "category": "accurate",
+      "evidence": "Patient denies genital discharge.",
+      "score": 0.997
+    },
+    {
+      "note_sentence": "Last period couple of weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient's last menstrual period was approximately two weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies pregnancy.",
+      "category": "accurate",
+      "evidence": "Patient uses condoms for contraception.",
+      "score": 0.9497
+    },
+    {
+      "note_sentence": "Tried over-the-counter bicarbonate of soda without improvement.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "IBS\n.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil regular.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Bicarbonate of soda (over the counter) - tried few days ago, not helpful.",
+      "category": "accurate",
+      "evidence": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Clindamycin (causes swelling)\n.",
+      "category": "accurate",
+      "evidence": "The allergic reaction to clindamycin includes swelling.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Nil relevant to kidneys/bladder/bowels\n.",
+      "category": "accurate",
+      "evidence": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives in flat near college with friends.",
+      "category": "accurate",
+      "evidence": "Patient lives in a flat near college with friends.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Student studying biology.",
+      "category": "accurate",
+      "evidence": "Patient is studying biology.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks alcohol socially on weekends.",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol on weekends.",
+      "score": 0.9997
+    }
+  ]
+}

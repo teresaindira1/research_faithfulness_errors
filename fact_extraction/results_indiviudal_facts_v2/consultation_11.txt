@@ -1,0 +1,117 @@
+[
+  {
+    "fact": "Patient is a 27-year-old male named Dan Choudhry.",
+    "transcript_span": "my name is uh Dan Choudhry. I am seven, twenty seven",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has watery diarrhea for about three days.",
+    "transcript_span": "I think it was about three, it's been about three days now",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient passes watery stools approximately hourly while awake.",
+    "transcript_span": "I feel like it's like almost every hour, when I'm awake",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports crampy abdominal pain located in the midline/bottom of the abdomen, which comes and goes.",
+    "transcript_span": "I feel a cramp... it's like at the bottom... I think it feels pretty, like in the middle... it comes and goes",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient rates the abdominal pain as 6-7 out of 10.",
+    "transcript_span": "maybe is that like a six, or a seven",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies blood in stool.",
+    "transcript_span": "no I don't, I don't remember anything, like, no I ... nothing like that",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels nauseous.",
+    "transcript_span": "I definitely feel kind of nauseous",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has vomited, especially after drinking milk.",
+    "transcript_span": "I've have vomited... whenever I have like milk... I just completely vomited it",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports vomiting is as prominent as diarrhea.",
+    "transcript_span": "Uh no, no it's not",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels hot all the time and thinks he is burning up, but has not measured his temperature.",
+    "transcript_span": "I feel kind of really hot all the time... I'm pretty sure I'm burning up... I haven't actually done any temperature reading",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient reports urination is somewhat less frequent but otherwise okay.",
+    "transcript_span": "yeah a bit, I guess less frequently maybe... it seems to be OK",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient cannot identify a trigger for his diarrhea.",
+    "transcript_span": "I can't think of what the trigger is for me",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient's brother has had a similar gastrointestinal illness for five days and may be improving, though the patient is unsure.",
+    "transcript_span": "my brother has had something like this for five days... I think he's getting better, but I'm not really sure",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient had lunch today, but the stool was still loose.",
+    "transcript_span": "I had some lunch today... but it just came out pretty loose",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no known past medical history.",
+    "transcript_span": "I can't think of any related medical history... I don't think so",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is not on any regular medication but has taken paracetamol recently.",
+    "transcript_span": "I've been taking some like Paracetamols and stuff like that lately. But I'm not on any regular medication",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has no known drug allergies.",
+    "transcript_span": "I don't have any allergies that I know of",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's father has colon cancer in the third stage.",
+    "transcript_span": "my dad actually has colon cancer... he's in his third stage",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his sister and mother.",
+    "transcript_span": "I live with my sister and my mum",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works in an office in Central London for the government.",
+    "transcript_span": "I work at an office in Central London... I work in government",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient smokes socially, usually on Fridays, but not regularly.",
+    "transcript_span": "I smoke socially, not regularly... on a Friday I might have a cigarette",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient drinks alcohol occasionally, having a beer on weekdays and more on Fridays, about once or twice a month.",
+    "transcript_span": "I might have a beer during weekdays... on Fridays I have more... maybe once or twice a month",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient states he is otherwise fit and well.",
+    "transcript_span": "I think otherwise I'm fit and well",
+    "is_uncertainty_fact": false
+  }
+]

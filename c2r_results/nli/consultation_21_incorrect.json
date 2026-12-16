@@ -1,0 +1,132 @@
+{
+  "consultation": 21,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Wasp/bee sting with difficulty breathing and lip swelling\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Stung by wasp or bee on arm a few minutes ago.",
+      "category": "accurate",
+      "evidence": "Patient reports that the insect sting occurred a few minutes ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Reports difficulty breathing and anxiety about potential worsening.",
+      "category": "accurate",
+      "evidence": "Patient reports a sensation of his tongue feeling weird.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Notes swelling on right side of lips and tongue feels \"a bit weird\".",
+      "category": "accurate",
+      "evidence": "Patient reports mild swelling of the right side of his lip.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Rash present on arm at site of sting - slightly red with visible puncture mark, blotchy appearance, no significant swelling noted.",
+      "category": "accurate",
+      "evidence": "Patient reports a rash on his arm at the site of the insect sting.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Denies current acute breathing difficulty.",
+      "category": "accurate",
+      "evidence": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "score": 0.9922
+    },
+    {
+      "note_sentence": "No antihistamines taken yet.",
+      "category": "accurate",
+      "evidence": "Patient has never been given an EpiPen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Eczema\n.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil current medications\n.",
+      "category": "accurate",
+      "evidence": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Penicillin\n.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to penicillin.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No relevant acute reaction history\n.",
+      "category": "accurate",
+      "evidence": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Works as computer scientist.",
+      "category": "accurate",
+      "evidence": "Patient works as a computer scientist.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has a cat at home.",
+      "category": "accurate",
+      "evidence": "Patient has a cat at home.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vital signs: Breathing appears normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lips do not appear swollen on examination.",
+      "category": "accurate",
+      "evidence": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "score": 0.9935
+    },
+    {
+      "note_sentence": "Mouth and throat examination - no swelling of lips, tissues inside mouth, or soft tissues of airway noted.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Arm sting site: slightly red with puncture mark, blotchy rash, no significant local swelling.",
+      "category": "accurate",
+      "evidence": "Patient reports a rash on his arm at the site of the insect sting.",
+      "score": 0.9123
+    },
+    {
+      "note_sentence": "Localised allergic reaction to insect bite.",
+      "category": "accurate",
+      "evidence": "Patient reports a rash on his arm at the site of the insect sting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No evidence of anaphylaxis or life-threatening allergic reaction at present.",
+      "category": "accurate",
+      "evidence": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Patient has history of anxiety which may be contributing to symptom perception.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling slightly anxious about his breathing.",
+      "score": 0.9998
+    }
+  ]
+}

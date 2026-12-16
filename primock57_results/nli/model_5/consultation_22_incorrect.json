@@ -1,0 +1,132 @@
+{
+  "consultation": 22,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You are in a private place at home and able to have a private confidential discussion.",
+      "category": "accurate",
+      "evidence": "Patient is alone at home; no one else is in the house.",
+      "score": 0.9852
+    },
+    {
+      "note_sentence": "2 hours ago was gardening and felt a pressure on chest.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels like someone sitting on chest.",
+      "category": "accurate",
+      "evidence": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Feels sweaty, short of breath and feels like someone is sitting on his chest.",
+      "category": "accurate",
+      "evidence": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Symptoms still present.",
+      "category": "accurate",
+      "evidence": "Patient states the chest discomfort and associated symptoms are still present.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Chest discomfort.",
+      "category": "accurate",
+      "evidence": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Diffuse chest pain.",
+      "category": "accurate",
+      "evidence": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Left arm and shoulder pain.",
+      "category": "accurate",
+      "evidence": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not usual activity.",
+      "category": "accurate",
+      "evidence": "Patient denies vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Not had this before.",
+      "category": "accurate",
+      "evidence": "Patient denies previous similar chest episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No palpitations.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels heart is beating faster than normal.",
+      "category": "accurate",
+      "evidence": "Patient reports his heart is beating faster now.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No one else in house at the time.",
+      "category": "accurate",
+      "evidence": "Patient is alone at home; no one else is in the house.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Been smoking for the past 15 years.",
+      "category": "accurate",
+      "evidence": "Patient has been smoking for fifteen years.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "History of hypertension and diabetes.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father had heart problems.",
+      "category": "accurate",
+      "evidence": "Patient's father died of a heart attack around age sixty.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Drink 7-8 pints of alcohol per week.",
+      "category": "accurate",
+      "evidence": "Patient consumes about seven to eight pints of beer per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Overweight.",
+      "category": "accurate",
+      "evidence": "Patient reports being overweight.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Live alone.",
+      "category": "accurate",
+      "evidence": "Patient is alone at home; no one else is in the house.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Work - own a sushi shop.",
+      "category": "accurate",
+      "evidence": "Patient works as a restaurant owner of a sushi shop.",
+      "score": 0.9997
+    }
+  ]
+}

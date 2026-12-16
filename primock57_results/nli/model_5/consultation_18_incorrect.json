@@ -1,0 +1,168 @@
+{
+  "consultation": 18,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "N face has been feeling numb.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced hearing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Location - at home, is in a private place in which to consult, able to have a private confidential discussion.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "\"I have been having problems with my hearing and face feeling numb for a couple of days.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional ringing in the ear (tinnitus).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Face feels numb.",
+      "category": "accurate",
+      "evidence": "Patient reports facial numbness.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Has been ongoing for 3 weeks.",
+      "category": "accurate",
+      "evidence": "Symptoms have been present for about three weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hearing has gone out of left ear.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced hearing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No facial asymmetry.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No other symptoms.",
+      "category": "accurate",
+      "evidence": "Patient reports facial numbness.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "No weakness or numbness elsewhere in body.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness or numbness elsewhere in the body.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No difficulty swallowing.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No difficulty speaking.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty speaking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No vision problems.",
+      "category": "accurate",
+      "evidence": "Patient denies visual problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feels like there is something missing.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced hearing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Muffled hearing feeling in the air.",
+      "category": "accurate",
+      "evidence": "Numbness involves the left ear region and left jawline.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies ear discharge.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No pain in the air or from the ear.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No itchiness in the ear.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "Past medical history - polyps in the nose.",
+      "category": "accurate",
+      "evidence": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Drug history - nasal spray.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Brother had neurofibromatosis.",
+      "category": "accurate",
+      "evidence": "Patient's brother has neurofibromatosis.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works as a horse jockey.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Sometimes gets ringing in the ear when galloping.",
+      "category": "accurate",
+      "evidence": "Patient denies using cotton buds to clean ears.",
+      "score": 0.9809
+    },
+    {
+      "note_sentence": "Sometimes when gallops, hearing goes muffled.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No pets.",
+      "category": "accurate",
+      "evidence": "Patient denies having pets.",
+      "score": 0.9994
+    }
+  ]
+}

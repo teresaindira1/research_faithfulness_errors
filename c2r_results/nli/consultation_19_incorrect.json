@@ -1,0 +1,138 @@
+{
+  "consultation": 19,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Shortness of breath and chest pain\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Onset today.",
+      "category": "accurate",
+      "evidence": "Patient's symptoms started today.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Shortness of breath with RHS back pain on deep breathing.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Cough productive of blood x2 occasions.",
+      "category": "accurate",
+      "evidence": "Patient coughed up blood on two occasions.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Subjective fever (checked with back of hand, not measured).",
+      "category": "accurate",
+      "evidence": "Patient has a slight fever.",
+      "score": 0.913
+    },
+    {
+      "note_sentence": "Palpitations - feels heart beating faster than normal.",
+      "category": "accurate",
+      "evidence": "Patient was unable to determine if heart rate is faster than normal; reports feeling heart beating.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Tiredness for couple of weeks, difficulty exercising, performing daily activities harder than usual.",
+      "category": "accurate",
+      "evidence": "Patient's fatigue and reduced exercise have been present for a couple of weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Yesterday was completely well apart from noticing heart beating.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "SLE\n.",
+      "category": "accurate",
+      "evidence": "Patient has systemic lupus erythematosus (SLE).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Methotrexate (took this morning)\n.",
+      "category": "accurate",
+      "evidence": "Patient took methotrexate this morning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Office worker, desk job.",
+      "category": "accurate",
+      "evidence": "Patient works in an office (desk job).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone in flat.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Has cat.",
+      "category": "accurate",
+      "evidence": "Patient has a cat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Heart rate 66-74 bpm (regular).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Good peripheral circulation.",
+      "category": "accurate",
+      "evidence": "Patient has a cat.",
+      "score": 0.991
+    },
+    {
+      "note_sentence": "Throat examination normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No cervical lymphadenopathy.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Appears clinically stable on limited remote examination.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Suspected chest infection/pneumonia.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Differential includes PE (though no recent long-haul flights, no personal/family history of venous thromboembolism).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lung cancer less likely given acute presentation over 1 day with fever, but cannot exclude without further investigation.",
+      "category": "accurate",
+      "evidence": "Patient denies known blood clots in legs or lungs.",
+      "score": 0.9325
+    }
+  ]
+}

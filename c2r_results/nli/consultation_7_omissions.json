@@ -1,0 +1,223 @@
+{
+  "consultation": 7,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0027,
+      "max_contradiction": 0.0532,
+      "evidence": "Lives with wife."
+    },
+    {
+      "fact": "Patient has been feeling unwell for a good few days.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9977,
+      "evidence": "5 days of symptoms starting Saturday after dinner out."
+    },
+    {
+      "fact": "Patient feels run-down.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Smokes occasionally, using e-cigarette to cut down."
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1625,
+      "evidence": "Dry cough, worse in morning, with some sputum."
+    },
+    {
+      "fact": "Patient reports having a cold.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Viral illness - cough, cold, malaise\n."
+    },
+    {
+      "fact": "Patient has a sore throat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0234,
+      "evidence": "Sore throat - attributes some to shouting at football."
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0051,
+      "evidence": "Bit of ear dullness but hearing otherwise OK."
+    },
+    {
+      "fact": "Patient experiences shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9946,
+      "evidence": "Shortness of breath - denies chest pain."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Shortness of breath - denies chest pain."
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Fever/night sweats - getting out of bed, changing blankets."
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "status": "accurate",
+      "max_entailment": 0.991,
+      "max_contradiction": 0.9995,
+      "evidence": "Bit of ear dullness but hearing otherwise OK."
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.2937,
+      "evidence": "Diarrhoea on first day only, now resolved."
+    },
+    {
+      "fact": "Patient denies ongoing diarrhoea.",
+      "status": "omitted",
+      "max_entailment": 0.0051,
+      "max_contradiction": 0.9996,
+      "evidence": "Appetite reasonable, maintaining fluids."
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9997,
+      "evidence": "Appetite reasonable, maintaining fluids."
+    },
+    {
+      "fact": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Muscle/joint stiffness in elbows and knees."
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9938,
+      "evidence": "5 days of symptoms starting Saturday after dinner out."
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4654,
+      "evidence": "Bit of ear dullness but hearing otherwise OK."
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0027,
+      "evidence": "Type 2 diabetes."
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0035,
+      "evidence": "Hypertension."
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "status": "omitted",
+      "max_entailment": 0.0078,
+      "max_contradiction": 0.9994,
+      "evidence": "Sore throat - attributes some to shouting at football."
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.1077,
+      "evidence": "Metformin, Lisinopril."
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "status": "accurate",
+      "max_entailment": 0.977,
+      "max_contradiction": 0.9456,
+      "evidence": "Metformin, Lisinopril."
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.7394,
+      "evidence": "Occasional aspirin."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9997,
+      "evidence": "No known drug allergies\n."
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "status": "accurate",
+      "max_entailment": 0.9942,
+      "max_contradiction": 0.9993,
+      "evidence": "Kids have left home."
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.4884,
+      "evidence": "Works in steel manufacturing factory."
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0011,
+      "evidence": "Drinks approximately 9 pints per week (4 on Saturday, similar on Sunday)."
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0007,
+      "evidence": "Smokes occasionally, using e-cigarette to cut down."
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.001,
+      "evidence": "Sore throat - attributes some to shouting at football."
+    },
+    {
+      "fact": "Patient experiences night sweats, keeping his wife awake.",
+      "status": "accurate",
+      "max_entailment": 0.9966,
+      "max_contradiction": 0.9904,
+      "evidence": "Fever/night sweats - getting out of bed, changing blankets."
+    },
+    {
+      "fact": "Patient denies nausea, vomiting, and abdominal pain.",
+      "status": "omitted",
+      "max_entailment": 0.0015,
+      "max_contradiction": 0.9996,
+      "evidence": "Lives with wife."
+    }
+  ]
+}

@@ -1,0 +1,945 @@
+{
+  "consultation": 15,
+  "fact_list": [
+    {
+      "fact": "Patient's name is Laura Parkinson.",
+      "transcript_span": "Uh yes. Um Laura Parkinson. And uh I'm forty five.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "transcript_span": "And uh I'm forty five.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has soreness in the fingers.",
+      "transcript_span": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has cracked skin on the hands.",
+      "transcript_span": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports dryness of the skin on the hands.",
+      "transcript_span": "I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild dryness of the skin on the legs.",
+      "transcript_span": "I have dryness, like you know, in other parts, like my legs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences intermittent itching in the palms.",
+      "transcript_span": "Yeah, it's itchy. Not all the time, but yeah, it does get itchy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional bleeding when scratching the skin on the hands.",
+      "transcript_span": "yeah I guess when I scratched it, yes it has bled sometimes but, yeah. Otherwise, it hasn't bled on its own.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies spontaneous bleeding without scratching.",
+      "transcript_span": "Um um I don't, I mean, no I don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Symptoms began approximately three to four months ago.",
+      "transcript_span": "Um, a couple of months ago. I got it three, four months ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Symptoms are painful and have interfered with the patient's ability to work.",
+      "transcript_span": "it's gotten to a point where, where it hurts a lot. And I can't really do my job.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days because of the hand symptoms.",
+      "transcript_span": "Uh, yeah like the past three days, I haven't been able to go to work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a housekeeper.",
+      "transcript_span": "I do work as a housekeeper.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "transcript_span": "At a hotel. I have to do the whole thing like bedrooms, bathrooms, .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient changed jobs four months ago.",
+      "transcript_span": "I switched jobs, uh four months ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not consistently wear gloves while cleaning.",
+      "transcript_span": "I'm not always very good about wearing gloves.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies bowel problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a good appetite.",
+      "transcript_span": "Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "transcript_span": "I have diabetes. Type two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other medical conditions.",
+      "transcript_span": "Um no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies a prior diagnosis of eczema or dermatitis.",
+      "transcript_span": "Not that I know of. No, I haven't been diagnosed.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to provide a clear family history; mentioned diabetes but was uncertain.",
+      "transcript_span": "Diabetes and what?",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient was uncertain about any prior skin problems.",
+      "transcript_span": "Any skin problems? Yeah. Uh no, not that I know of.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes approximately two pints of alcohol per week.",
+      "transcript_span": "pints a week. ... a couple of pints a week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried an over‑the‑counter cream (E 45) without improvement.",
+      "transcript_span": "I tried uh E forty five. ... yeah, no it didn't really do anything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried an antihistamine without improvement.",
+      "transcript_span": "I also tried an antihistamine, antihistamine. Uh but it didn't",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's name is Laura Parkinson.",
+      "status": "omitted",
+      "transcript_span": "Uh yes. Um Laura Parkinson. And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "transcript_span": "And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has soreness in the fingers.",
+      "status": "accurate",
+      "transcript_span": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "note_span": "3-4 months of soreness in fingers",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has cracked skin on the hands.",
+      "status": "accurate",
+      "transcript_span": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "note_span": "cracked skin on hands",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports dryness of the skin on the hands.",
+      "status": "omitted",
+      "transcript_span": "I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild dryness of the skin on the legs.",
+      "status": "accurate",
+      "transcript_span": "I have dryness, like you know, in other parts, like my legs.",
+      "note_span": "General dryness also noted on legs but not severe.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences intermittent itching in the palms.",
+      "status": "accurate",
+      "transcript_span": "Yeah, it's itchy. Not all the time, but yeah, it does get itchy.",
+      "note_span": "Itchy, not all the time.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional bleeding when scratching the skin on the hands.",
+      "status": "accurate",
+      "transcript_span": "yeah I guess when I scratched it, yes it has bled sometimes but, yeah. Otherwise, it hasn't bled on its own.",
+      "note_span": "Bleeds when scratched.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies spontaneous bleeding without scratching.",
+      "status": "accurate",
+      "transcript_span": "Um um I don't, I mean, no I don't think so.",
+      "note_span": "Bleeds when scratched",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Symptoms began approximately three to four months ago.",
+      "status": "accurate",
+      "transcript_span": "Um, a couple of months ago. I got it three, four months ago.",
+      "note_span": "3-4 months of soreness in fingers and cracked skin on hands.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Symptoms are painful and have interfered with the patient's ability to work.",
+      "status": "accurate",
+      "transcript_span": "it's gotten to a point where, where it hurts a lot. And I can't really do my job.",
+      "note_span": "Symptoms worsened recently to point of significant pain affecting ability to work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days because of the hand symptoms.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah like the past three days, I haven't been able to go to work.",
+      "note_span": "Has taken 3 days off work in past week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a housekeeper.",
+      "status": "accurate",
+      "transcript_span": "I do work as a housekeeper.",
+      "note_span": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "status": "accurate",
+      "transcript_span": "At a hotel. I have to do the whole thing like bedrooms, bathrooms, .",
+      "note_span": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient changed jobs four months ago.",
+      "status": "accurate",
+      "transcript_span": "I switched jobs, uh four months ago.",
+      "note_span": "Switched jobs 4 months ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not consistently wear gloves while cleaning.",
+      "status": "accurate",
+      "transcript_span": "I'm not always very good about wearing gloves.",
+      "note_span": "Not always wearing gloves when cleaning.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies bowel problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a good appetite.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "I have diabetes. Type two.",
+      "note_span": "PMH: Type 2 diabetes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "Um no.",
+      "note_span": "PMH: Type 2 diabetes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies a prior diagnosis of eczema or dermatitis.",
+      "status": "omitted",
+      "transcript_span": "Not that I know of. No, I haven't been diagnosed.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Allergies: NKDA",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to provide a clear family history; mentioned diabetes but was uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "Diabetes and what?",
+      "note_span": "FMH: Diabetes",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient was uncertain about any prior skin problems.",
+      "status": "uncertain",
+      "transcript_span": "Any skin problems? Yeah. Uh no, not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes approximately two pints of alcohol per week.",
+      "status": "accurate",
+      "transcript_span": "pints a week. ... a couple of pints a week.",
+      "note_span": "Drinks couple of pints alcohol per week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried an over‑the‑counter cream (E 45) without improvement.",
+      "status": "accurate",
+      "transcript_span": "I tried uh E forty five. ... yeah, no it didn't really do anything.",
+      "note_span": "Tried E45 cream - no improvement.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried an antihistamine without improvement.",
+      "status": "accurate",
+      "transcript_span": "I also tried an antihistamine, antihistamine. Uh but it didn't",
+      "note_span": "Tried antihistamine - no improvement.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's name is Laura Parkinson.",
+      "status": "omitted",
+      "transcript_span": "Uh yes. Um Laura Parkinson. And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "transcript_span": "And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has soreness in the fingers.",
+      "status": "accurate",
+      "transcript_span": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "note_span": "3-4 months of soreness in fingers",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has cracked skin on the hands.",
+      "status": "accurate",
+      "transcript_span": "I have uh soreness in my fingers, my finger, like, the skin on my hands is kind of cracked.",
+      "note_span": "cracked skin on hands",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports dryness of the skin on the hands.",
+      "status": "omitted",
+      "transcript_span": "I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports mild dryness of the skin on the legs.",
+      "status": "accurate",
+      "transcript_span": "I have dryness, like you know, in other parts, like my legs.",
+      "note_span": "General dryness also noted on legs but not severe.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences intermittent itching in the palms.",
+      "status": "accurate",
+      "transcript_span": "Yeah, it's itchy. Not all the time, but yeah, it does get itchy.",
+      "note_span": "Itchy, not all the time.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional bleeding when scratching the skin on the hands.",
+      "status": "accurate",
+      "transcript_span": "yeah I guess when I scratched it, yes it has bled sometimes but, yeah. Otherwise, it hasn't bled on its own.",
+      "note_span": "Bleeds when scratched.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies spontaneous bleeding without scratching.",
+      "status": "accurate",
+      "transcript_span": "Um um I don't, I mean, no I don't think so.",
+      "note_span": "Bleeds when scratched",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Symptoms began approximately three to four months ago.",
+      "status": "accurate",
+      "transcript_span": "Um, a couple of months ago. I got it three, four months ago.",
+      "note_span": "3-4 months of soreness in fingers and cracked skin on hands.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Symptoms are painful and have interfered with the patient's ability to work.",
+      "status": "accurate",
+      "transcript_span": "it's gotten to a point where, where it hurts a lot. And I can't really do my job.",
+      "note_span": "Symptoms worsened recently to point of significant pain affecting ability to work.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days because of the hand symptoms.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah like the past three days, I haven't been able to go to work.",
+      "note_span": "Has taken 3 days off work in past week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a housekeeper.",
+      "status": "accurate",
+      "transcript_span": "I do work as a housekeeper.",
+      "note_span": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "status": "accurate",
+      "transcript_span": "At a hotel. I have to do the whole thing like bedrooms, bathrooms, .",
+      "note_span": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient changed jobs four months ago.",
+      "status": "accurate",
+      "transcript_span": "I switched jobs, uh four months ago.",
+      "note_span": "Switched jobs 4 months ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not consistently wear gloves while cleaning.",
+      "status": "accurate",
+      "transcript_span": "I'm not always very good about wearing gloves.",
+      "note_span": "Not always wearing gloves when cleaning.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies bowel problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a good appetite.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "I have diabetes. Type two.",
+      "note_span": "PMH: Type 2 diabetes",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "Um no.",
+      "note_span": "PMH: Type 2 diabetes",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies a prior diagnosis of eczema or dermatitis.",
+      "status": "omitted",
+      "transcript_span": "Not that I know of. No, I haven't been diagnosed.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Allergies: NKDA",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to provide a clear family history; mentioned diabetes but was uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "Diabetes and what?",
+      "note_span": "FMH: Diabetes",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was uncertain about any prior skin problems.",
+      "status": "uncertain",
+      "transcript_span": "Any skin problems? Yeah. Uh no, not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes approximately two pints of alcohol per week.",
+      "status": "accurate",
+      "transcript_span": "pints a week. ... a couple of pints a week.",
+      "note_span": "Drinks couple of pints alcohol per week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient tried an over‑the‑counter cream (E 45) without improvement.",
+      "status": "accurate",
+      "transcript_span": "I tried uh E forty five. ... yeah, no it didn't really do anything.",
+      "note_span": "Tried E45 cream - no improvement.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient tried an antihistamine without improvement.",
+      "status": "accurate",
+      "transcript_span": "I also tried an antihistamine, antihistamine. Uh but it didn't",
+      "note_span": "Tried antihistamine - no improvement.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's name is Laura Parkinson.",
+      "status": "omitted",
+      "transcript_span": "Uh yes. Um Laura Parkinson. And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "transcript_span": "And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports dryness of the skin on the hands.",
+      "status": "omitted",
+      "transcript_span": "I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies bowel problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports a good appetite.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "Um no.",
+      "note_span": "PMH: Type 2 diabetes",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies a prior diagnosis of eczema or dermatitis.",
+      "status": "omitted",
+      "transcript_span": "Not that I know of. No, I haven't been diagnosed.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to provide a clear family history; mentioned diabetes but was uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "Diabetes and what?",
+      "note_span": "FMH: Diabetes",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was uncertain about any prior skin problems.",
+      "status": "uncertain",
+      "transcript_span": "Any skin problems? Yeah. Uh no, not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient denies any other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "Um no.",
+      "note_span": "PMH: Type 2 diabetes",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to provide a clear family history; mentioned diabetes but was uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "Diabetes and what?",
+      "note_span": "FMH: Diabetes",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's name is Laura Parkinson.",
+      "status": "omitted",
+      "transcript_span": "Uh yes. Um Laura Parkinson. And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "transcript_span": "And uh I'm forty five.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports dryness of the skin on the hands.",
+      "status": "omitted",
+      "transcript_span": "I haven't noticed. I mean, I have dryness, like you know, in other parts, like my legs.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies bowel problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports a good appetite.",
+      "status": "omitted",
+      "transcript_span": "Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies a prior diagnosis of eczema or dermatitis.",
+      "status": "omitted",
+      "transcript_span": "Not that I know of. No, I haven't been diagnosed.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was uncertain about any prior skin problems.",
+      "status": "uncertain",
+      "transcript_span": "Any skin problems? Yeah. Uh no, not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

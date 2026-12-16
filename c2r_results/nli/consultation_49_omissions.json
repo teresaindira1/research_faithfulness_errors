@@ -1,0 +1,272 @@
+{
+  "consultation": 49,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 23 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0223,
+      "max_contradiction": 0.0152,
+      "evidence": "No previous pregnancies."
+    },
+    {
+      "fact": "Patient was born in 1996.",
+      "status": "omitted",
+      "max_entailment": 0.0032,
+      "max_contradiction": 0.9995,
+      "evidence": "Using Implanon contraception for 1 year."
+    },
+    {
+      "fact": "Patient's address first line is \"sixty\".",
+      "status": "omitted",
+      "max_entailment": 0.0084,
+      "max_contradiction": 0.8975,
+      "evidence": "School teacher."
+    },
+    {
+      "fact": "Patient is in a private place for the consultation.",
+      "status": "omitted",
+      "max_entailment": 0.0052,
+      "max_contradiction": 0.9968,
+      "evidence": "No previous pregnancies."
+    },
+    {
+      "fact": "Patient has severe lower abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Lower abdominal pain\n."
+    },
+    {
+      "fact": "Abdominal pain started a few days ago and has been worsening.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9967,
+      "evidence": "Lower abdominal pain for few days, worsening significantly."
+    },
+    {
+      "fact": "Pain is located in the lower abdomen, below the umbilicus, and in the midline.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9988,
+      "evidence": "Lower abdominal pain\n."
+    },
+    {
+      "fact": "Pain is constant.",
+      "status": "accurate",
+      "max_entailment": 0.9759,
+      "max_contradiction": 0.9993,
+      "evidence": "Constant but getting worse from time to time."
+    },
+    {
+      "fact": "Pain severity is 8 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Pain 8/10 severity."
+    },
+    {
+      "fact": "Patient reports intermittent light-colored vaginal bleeding.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "Associated with light pink vaginal bleeding (different from normal period which stopped 2-3 weeks ago), nausea without vomiting, and constipation last week now resolved."
+    },
+    {
+      "fact": "Patient reports occasional constipation.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.999,
+      "evidence": "Periods irregular/sporadic since starting Implanon."
+    },
+    {
+      "fact": "Last menstrual period was about two to three weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.6521,
+      "evidence": "Associated with light pink vaginal bleeding (different from normal period which stopped 2-3 weeks ago), nausea without vomiting, and constipation last week now resolved."
+    },
+    {
+      "fact": "Patient has regular sexual intercourse, most recent encounter four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "Sexually active, last intercourse 4 days ago."
+    },
+    {
+      "fact": "Patient uses an implant contraceptive placed one year ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Implanon (contraceptive implant)\n."
+    },
+    {
+      "fact": "Patient continues to have periods, but they are irregular.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9974,
+      "evidence": "Periods irregular/sporadic since starting Implanon."
+    },
+    {
+      "fact": "Last period was normal.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9993,
+      "evidence": "Last period 2-3 weeks ago, normal."
+    },
+    {
+      "fact": "Patient experiences nausea but does not vomit.",
+      "status": "accurate",
+      "max_entailment": 0.9951,
+      "max_contradiction": 0.9994,
+      "evidence": "Associated with light pink vaginal bleeding (different from normal period which stopped 2-3 weeks ago), nausea without vomiting, and constipation last week now resolved."
+    },
+    {
+      "fact": "Patient was constipated for a week last week.",
+      "status": "accurate",
+      "max_entailment": 0.9953,
+      "max_contradiction": 0.9845,
+      "evidence": "Associated with light pink vaginal bleeding (different from normal period which stopped 2-3 weeks ago), nausea without vomiting, and constipation last week now resolved."
+    },
+    {
+      "fact": "Bowel movements are normal this week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Normal bowel movements this week."
+    },
+    {
+      "fact": "Patient's menstrual period stopped two weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9659,
+      "max_contradiction": 0.9851,
+      "evidence": "Sexually active, last intercourse 4 days ago."
+    },
+    {
+      "fact": "Patient currently has light pink vaginal spotting.",
+      "status": "omitted",
+      "max_entailment": 0.0472,
+      "max_contradiction": 0.9997,
+      "evidence": "No previous surgery."
+    },
+    {
+      "fact": "Patient has a small amount of vaginal discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9866,
+      "evidence": "Small amount of vaginal discharge."
+    },
+    {
+      "fact": "Patient does not have a thermometer.",
+      "status": "omitted",
+      "max_entailment": 0.0014,
+      "max_contradiction": 0.9997,
+      "evidence": "Pain 8/10 severity."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9996,
+      "evidence": "Denies difficulty breathing, shoulder pain, fever, or feeling faint."
+    },
+    {
+      "fact": "Patient denies feeling faint on standing.",
+      "status": "accurate",
+      "max_entailment": 0.8875,
+      "max_contradiction": 0.9994,
+      "evidence": "Denies difficulty breathing, shoulder pain, fever, or feeling faint."
+    },
+    {
+      "fact": "Patient has an amoxicillin allergy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "Amoxicillin allergy."
+    },
+    {
+      "fact": "Patient has no prior surgeries.",
+      "status": "accurate",
+      "max_entailment": 0.9975,
+      "max_contradiction": 0.9994,
+      "evidence": "No previous surgery."
+    },
+    {
+      "fact": "Patient has no prior pregnancies.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "No previous pregnancies."
+    },
+    {
+      "fact": "Patient took a pregnancy test about a month ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Pregnancy test done approximately 1 month ago (negative)."
+    },
+    {
+      "fact": "Patient works as a school teacher.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7218,
+      "evidence": "School teacher."
+    },
+    {
+      "fact": "Patient lives with husband and his family.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9878,
+      "evidence": "Lives with husband and husband's family."
+    },
+    {
+      "fact": "Patient was unable to state smoking or alcohol use.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Denies smoking and alcohol use."
+    },
+    {
+      "fact": "Patient denies use of other drugs.",
+      "status": "accurate",
+      "max_entailment": 0.9977,
+      "max_contradiction": 0.9994,
+      "evidence": "Denies smoking and alcohol use."
+    },
+    {
+      "fact": "Patient traveled abroad a year ago, not recently.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.989,
+      "evidence": "No recent foreign travel."
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "max_entailment": 0.0081,
+      "max_contradiction": 0.9996,
+      "evidence": "Sexually active, last intercourse 4 days ago."
+    },
+    {
+      "fact": "Patient agrees to have a physical examination.",
+      "status": "omitted",
+      "max_entailment": 0.0081,
+      "max_contradiction": 0.0012,
+      "evidence": "Denies difficulty breathing, shoulder pain, fever, or feeling faint."
+    },
+    {
+      "fact": "Patient agrees to arrange a face-to-face appointment.",
+      "status": "accurate",
+      "max_entailment": 0.7992,
+      "max_contradiction": 0.0008,
+      "evidence": "Denies smoking and alcohol use."
+    },
+    {
+      "fact": "Patient will perform a pregnancy test today.",
+      "status": "accurate",
+      "max_entailment": 0.6765,
+      "max_contradiction": 0.999,
+      "evidence": "Implanon (contraceptive implant)\n."
+    }
+  ]
+}

@@ -1,0 +1,202 @@
+{
+  "consultation": 38,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Sarah Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0012,
+      "evidence": "Shortness of breath\n."
+    },
+    {
+      "fact": "Patient's date of birth is 20 April 1980.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0031,
+      "evidence": "Has baby at home."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Shortness of breath\n."
+    },
+    {
+      "fact": "Shortness of breath started about an hour ago while sitting watching TV.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9993,
+      "evidence": "Acute onset shortness of breath over last hour while sitting watching TV."
+    },
+    {
+      "fact": "Patient denies prior episodes of shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No previous episodes of shortness of breath."
+    },
+    {
+      "fact": "Patient developed a cough yesterday.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Started yesterday with dry cough."
+    },
+    {
+      "fact": "Patient had a C-section 4 weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0012,
+      "evidence": "C-section 4 weeks ago."
+    },
+    {
+      "fact": "Patient currently has a baby with her.",
+      "status": "accurate",
+      "max_entailment": 0.9913,
+      "max_contradiction": 0.9897,
+      "evidence": "Baby well, no cough/cold symptoms."
+    },
+    {
+      "fact": "Baby has no cough or cold.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Baby well, no cough/cold symptoms."
+    },
+    {
+      "fact": "Patient reports no sputum production with cough.",
+      "status": "accurate",
+      "max_entailment": 0.9964,
+      "max_contradiction": 0.9992,
+      "evidence": "Acute onset shortness of breath over last hour while sitting watching TV."
+    },
+    {
+      "fact": "Last flu-like illness was a few months ago.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.5637,
+      "evidence": "No previous episodes of shortness of breath."
+    },
+    {
+      "fact": "Patient is unsure if shortness of breath is getting worse.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0021,
+      "evidence": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness."
+    },
+    {
+      "fact": "Patient feels her heart more than normal.",
+      "status": "accurate",
+      "max_entailment": 0.9939,
+      "max_contradiction": 0.9997,
+      "evidence": "On examination: heart rate 30 beats counted over 15 seconds (approximately 120 bpm) - heart rate elevated."
+    },
+    {
+      "fact": "Patient denies chest pain associated with shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness."
+    },
+    {
+      "fact": "Patient reports chest soreness and tenderness of C-section scar.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness."
+    },
+    {
+      "fact": "Patient reports no other medications besides painkillers after C-section.",
+      "status": "omitted",
+      "max_entailment": 0.078,
+      "max_contradiction": 0.9616,
+      "evidence": "C-section 4 weeks ago."
+    },
+    {
+      "fact": "Patient was prescribed Codeine after C-section.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0318,
+      "evidence": "Codeine post C-section, taken fairly regularly but not for past week."
+    },
+    {
+      "fact": "Patient took Codeine regularly but stopped about a week ago.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.0039,
+      "evidence": "Codeine post C-section, taken fairly regularly but not for past week."
+    },
+    {
+      "fact": "Patient denies other medical problems.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies chest pain but reports chest soreness on deep inspiration, attributes this to C-section scar tenderness."
+    },
+    {
+      "fact": "Patient is allergic to ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0018,
+      "evidence": "Allergic to Ibuprofen (type of reaction not specified)."
+    },
+    {
+      "fact": "Patient is unsure what reaction occurs when taking ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0008,
+      "evidence": "Allergic to Ibuprofen (type of reaction not specified)."
+    },
+    {
+      "fact": "Patient has measured heart rate before.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0082,
+      "evidence": "Reports palpitations - heart \"really going\"."
+    },
+    {
+      "fact": "Patient has not measured heart rate recently.",
+      "status": "omitted",
+      "max_entailment": 0.1066,
+      "max_contradiction": 0.9994,
+      "evidence": "Codeine post C-section, taken fairly regularly but not for past week."
+    },
+    {
+      "fact": "Patient counted 30 heartbeats during the test.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8357,
+      "evidence": "On examination: heart rate 30 beats counted over 15 seconds (approximately 120 bpm) - heart rate elevated."
+    },
+    {
+      "fact": "Patient prefers to go to the hospital herself rather than call an ambulance.",
+      "status": "accurate",
+      "max_entailment": 0.8477,
+      "max_contradiction": 0.9852,
+      "evidence": "Codeine post C-section, taken fairly regularly but not for past week."
+    },
+    {
+      "fact": "No one else is at home; patient\u2019s partner is at work.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9935,
+      "evidence": "Lives with partner who is at work."
+    },
+    {
+      "fact": "Patient's mother had clots in her legs.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9989,
+      "evidence": "No previous episodes of shortness of breath."
+    },
+    {
+      "fact": "Patient has no further questions and will go to the hospital.",
+      "status": "omitted",
+      "max_entailment": 0.0022,
+      "max_contradiction": 0.9994,
+      "evidence": "Codeine post C-section, taken fairly regularly but not for past week."
+    }
+  ]
+}

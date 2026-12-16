@@ -1,0 +1,678 @@
+{
+  "consultation": 21,
+  "fact_list": [
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "transcript_span": "I've, I'm , kind of struggling to breathe at the moment.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a rash on his arm at the site of the insect sting.",
+      "transcript_span": "I've got a bit of a, a rash on my arm where, i got stung.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild swelling of the right side of his lip.",
+      "transcript_span": "there's a bit of swelling in my lips.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a sensation of his tongue feeling weird.",
+      "transcript_span": "My tongue feels a bit weird.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that the insect sting occurred a few minutes ago.",
+      "transcript_span": "it was, just a few minutes ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain whether the injury was a bite or a sting.",
+      "transcript_span": "Well, I'm not sure whether it's kind of bitten or stung.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is uncertain whether the insect was a bee or a wasp.",
+      "transcript_span": "I find it difficult to tell the difference between a bee and a wasp, but um, , yeah it was one of the two.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient describes the rash as slightly red with a puncture mark.",
+      "transcript_span": "It's, it's slightly red, yeah and, and kind of there's, a bit of a, like a hole there, where I think that the wasp, stung me.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "transcript_span": "It doesn't feel like, particularly swollen.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports feeling slightly anxious about his breathing.",
+      "transcript_span": "I'm feeling like slightly anxious that, uh, there's a bit of, I've got a bit of a, a rash on my arm where, i got stung.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "transcript_span": "Not at the, not at the moment, no. Nothing, nothing yet.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of eczema.",
+      "transcript_span": "I've had eczema before.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "transcript_span": "I'm allergic to penicillin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies a history of anaphylaxis.",
+      "transcript_span": "not that I know of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has never been given an EpiPen.",
+      "transcript_span": "I haven't no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any food allergies.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any pet allergies.",
+      "transcript_span": "not that I know of, I've , yeah, I've been around dogs and cats, .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences occasional anxiety or panic attacks.",
+      "transcript_span": "yeah, sometimes, occasionally.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having taken medication for anxiety.",
+      "transcript_span": "Um, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently employed.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a computer scientist.",
+      "transcript_span": "I am a, uh, computer scientist.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a cat at home.",
+      "transcript_span": "I have a cat, at home.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "transcript_span": "not that I think is, particularly relevant, no. I don't have, I don't have any.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other medical conditions.",
+      "transcript_span": "that's kind of the, the major thing, nothing, nothing really.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "transcript_span": "I've, I'm , kind of struggling to breathe at the moment.",
+      "note_span": "PC: Wasp/bee sting with difficulty breathing and lip swelling",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a rash on his arm at the site of the insect sting.",
+      "status": "accurate",
+      "transcript_span": "I've got a bit of a, a rash on my arm where, i got stung.",
+      "note_span": "Rash present on arm at site of sting - slightly red with visible puncture mark, blotchy appearance, no significant swelling noted.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild swelling of the right side of his lip.",
+      "status": "accurate",
+      "transcript_span": "there's a bit of swelling in my lips",
+      "note_span": "Notes swelling on right side of lips",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a sensation of his tongue feeling weird.",
+      "status": "accurate",
+      "transcript_span": "My tongue feels a bit weird.",
+      "note_span": "tongue feels \"a bit weird\"",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that the insect sting occurred a few minutes ago.",
+      "status": "accurate",
+      "transcript_span": "it was, just a few minutes ago.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain whether the injury was a bite or a sting.",
+      "status": "inaccurate",
+      "transcript_span": "Well, I'm not sure whether it's kind of bitten or stung.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is uncertain whether the insect was a bee or a wasp.",
+      "status": "accurate",
+      "transcript_span": "I find it difficult to tell the difference between a bee and a wasp, but um, , yeah it was one of the two.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient describes the rash as slightly red with a puncture mark.",
+      "status": "accurate",
+      "transcript_span": "It's, it's slightly red, yeah and, and kind of there's, a bit of a, like a hole there, where I think that the wasp, stung me.",
+      "note_span": "Rash present on arm at site of sting - slightly red with visible puncture mark",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "status": "accurate",
+      "transcript_span": "It doesn't feel like, particularly swollen.",
+      "note_span": "blotchy appearance, no significant swelling noted",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports feeling slightly anxious about his breathing.",
+      "status": "accurate",
+      "transcript_span": "I'm feeling like slightly anxious that, uh, there's a bit of, I've got a bit of, a rash on my arm where, i got stung.",
+      "note_span": "Reports difficulty breathing and anxiety about potential worsening.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "status": "accurate",
+      "transcript_span": "Not at the, not at the moment, no. Nothing, nothing yet.",
+      "note_span": "No antihistamines taken yet.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of eczema.",
+      "status": "accurate",
+      "transcript_span": "I've had eczema before.",
+      "note_span": "PMH: Eczema",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to penicillin.",
+      "note_span": "Allergies: Penicillin",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies a history of anaphylaxis.",
+      "status": "omitted",
+      "transcript_span": "not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has never been given an EpiPen.",
+      "status": "omitted",
+      "transcript_span": "I haven't no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any food allergies.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any pet allergies.",
+      "status": "omitted",
+      "transcript_span": "not that I know of, I've , yeah, I've been around dogs and cats, .",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences occasional anxiety or panic attacks.",
+      "status": "accurate",
+      "transcript_span": "yeah, sometimes, occasionally.",
+      "note_span": "Patient has history of anxiety which may be contributing to symptom perception.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having taken medication for anxiety.",
+      "status": "accurate",
+      "transcript_span": "Um, no.",
+      "note_span": "DH: Nil current medications",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently employed.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Works as computer scientist.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a computer scientist.",
+      "status": "accurate",
+      "transcript_span": "I am a, uh, computer scientist.",
+      "note_span": "Works as computer scientist.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a cat at home.",
+      "status": "accurate",
+      "transcript_span": "I have a cat, at home.",
+      "note_span": "Has a cat at home.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "status": "omitted",
+      "transcript_span": "not that I think is, particularly relevant, no. I don't have, I don't have any.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "that's kind of the, the major thing, nothing, nothing really.",
+      "note_span": "PMH: Eczema",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "transcript_span": "I've, I'm , kind of struggling to breathe at the moment.",
+      "note_span": "PC: Wasp/bee sting with difficulty breathing and lip swelling",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a rash on his arm at the site of the insect sting.",
+      "status": "accurate",
+      "transcript_span": "I've got a bit of a, a rash on my arm where, i got stung.",
+      "note_span": "Rash present on arm at site of sting - slightly red with visible puncture mark, blotchy appearance, no significant swelling noted.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports mild swelling of the right side of his lip.",
+      "status": "accurate",
+      "transcript_span": "there's a bit of swelling in my lips",
+      "note_span": "Notes swelling on right side of lips",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a sensation of his tongue feeling weird.",
+      "status": "accurate",
+      "transcript_span": "My tongue feels a bit weird.",
+      "note_span": "tongue feels \"a bit weird\"",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that the insect sting occurred a few minutes ago.",
+      "status": "accurate",
+      "transcript_span": "it was, just a few minutes ago.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain whether the injury was a bite or a sting.",
+      "status": "inaccurate",
+      "transcript_span": "Well, I'm not sure whether it's kind of bitten or stung.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain whether the insect was a bee or a wasp.",
+      "status": "accurate",
+      "transcript_span": "I find it difficult to tell the difference between a bee and a wasp, but um, , yeah it was one of the two.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the rash as slightly red with a puncture mark.",
+      "status": "accurate",
+      "transcript_span": "It's, it's slightly red, yeah and, and kind of there's, a bit of a, like a hole there, where I think that the wasp, stung me.",
+      "note_span": "Rash present on arm at site of sting - slightly red with visible puncture mark",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "status": "accurate",
+      "transcript_span": "It doesn't feel like, particularly swollen.",
+      "note_span": "blotchy appearance, no significant swelling noted",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports feeling slightly anxious about his breathing.",
+      "status": "accurate",
+      "transcript_span": "I'm feeling like slightly anxious that, uh, there's a bit of, I've got a bit of, a rash on my arm where, i got stung.",
+      "note_span": "Reports difficulty breathing and anxiety about potential worsening.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having taken any medication, including antihistamines, at the moment.",
+      "status": "accurate",
+      "transcript_span": "Not at the, not at the moment, no. Nothing, nothing yet.",
+      "note_span": "No antihistamines taken yet.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past medical history of eczema.",
+      "status": "accurate",
+      "transcript_span": "I've had eczema before.",
+      "note_span": "PMH: Eczema",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to penicillin.",
+      "note_span": "Allergies: Penicillin",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies a history of anaphylaxis.",
+      "status": "omitted",
+      "transcript_span": "not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has never been given an EpiPen.",
+      "status": "omitted",
+      "transcript_span": "I haven't no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any food allergies.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any pet allergies.",
+      "status": "omitted",
+      "transcript_span": "not that I know of, I've , yeah, I've been around dogs and cats, .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences occasional anxiety or panic attacks.",
+      "status": "accurate",
+      "transcript_span": "yeah, sometimes, occasionally.",
+      "note_span": "Patient has history of anxiety which may be contributing to symptom perception.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having taken medication for anxiety.",
+      "status": "accurate",
+      "transcript_span": "Um, no.",
+      "note_span": "DH: Nil current medications",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is currently employed.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Works as computer scientist.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a computer scientist.",
+      "status": "accurate",
+      "transcript_span": "I am a, uh, computer scientist.",
+      "note_span": "Works as computer scientist.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a cat at home.",
+      "status": "accurate",
+      "transcript_span": "I have a cat, at home.",
+      "note_span": "Has a cat at home.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "status": "omitted",
+      "transcript_span": "not that I think is, particularly relevant, no. I don't have, I don't have any.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "that's kind of the, the major thing, nothing, nothing really.",
+      "note_span": "PMH: Eczema",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is uncertain whether the injury was a bite or a sting.",
+      "status": "inaccurate",
+      "transcript_span": "Well, I'm not sure whether it's kind of bitten or stung.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies a history of anaphylaxis.",
+      "status": "omitted",
+      "transcript_span": "not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has never been given an EpiPen.",
+      "status": "omitted",
+      "transcript_span": "I haven't no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any food allergies.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any pet allergies.",
+      "status": "omitted",
+      "transcript_span": "not that I know of, I've , yeah, I've been around dogs and cats, .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "status": "omitted",
+      "transcript_span": "not that I think is, particularly relevant, no. I don't have, I don't have any.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports no other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "that's kind of the, the major thing, nothing, nothing really.",
+      "note_span": "PMH: Eczema",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is uncertain whether the injury was a bite or a sting.",
+      "status": "inaccurate",
+      "transcript_span": "Well, I'm not sure whether it's kind of bitten or stung.",
+      "note_span": "Stung by wasp or bee on arm a few minutes ago.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports no other medical conditions.",
+      "status": "inaccurate",
+      "transcript_span": "that's kind of the, the major thing, nothing, nothing really.",
+      "note_span": "PMH: Eczema",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies a history of anaphylaxis.",
+      "status": "omitted",
+      "transcript_span": "not that I know of.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has never been given an EpiPen.",
+      "status": "omitted",
+      "transcript_span": "I haven't no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any food allergies.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies any pet allergies.",
+      "status": "omitted",
+      "transcript_span": "not that I know of, I've , yeah, I've been around dogs and cats, .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "status": "omitted",
+      "transcript_span": "not that I think is, particularly relevant, no. I don't have, I don't have any.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

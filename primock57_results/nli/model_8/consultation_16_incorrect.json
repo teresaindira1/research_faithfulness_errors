@@ -1,0 +1,60 @@
+{
+  "consultation": 16,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Consultation carried out during time of Covid-19 pandemic.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Management decisions taken in line with necessity and NHS advice at this time which may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Completed 3 point ID check.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Location is from home and confirmed place of privacy for consultation.",
+      "category": "accurate",
+      "evidence": "Patient uses cotton buds to clean ears.",
+      "score": 0.996
+    },
+    {
+      "note_sentence": "6 weeks history of ringing in left ear and feeling dizzy and nauseous.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "On and off for 6 weeks.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No pain, no discharge, no fever, no itchy ear.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No chest pain, palpitations or palpitations, no chest pain, no palpitations.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9943
+    },
+    {
+      "note_sentence": "Has been using cotton buds to clean wax from ear.",
+      "category": "accurate",
+      "evidence": "Patient uses cotton buds to clean ears.",
+      "score": 0.9996
+    }
+  ]
+}

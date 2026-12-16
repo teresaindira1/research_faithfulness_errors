@@ -1,0 +1,108 @@
+{
+  "consultation": 5,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain located below the belly button.",
+      "score": 0.9807
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "score": 0.9843
+    },
+    {
+      "note_sentence": "Pain in the lower part of the tummy.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain located below the belly button.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain below the belly button.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain located below the belly button.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last couple of days, burning pain in the lower abdomen, getting worse, some pink urine but no burning or stinging pain, bowels are working, some nausea but no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient states that the abdominal pain started about two days ago.",
+      "score": 0.9683
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No palpitations, no palpitations.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No headaches, no visual disturbance.",
+      "category": "accurate",
+      "evidence": "Patient denies headaches and vision problems.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest tightness.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No shortness of breath, no chest tightness, no shortness of breath at night, no chest pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies shortness of breath and cough.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "Implanon inserted 1 year ago, no known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil relevant.",
+      "category": "accurate",
+      "evidence": "Patient denies shortness of breath and cough.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Non-smoker, social smoker, no alcohol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently sexually active, same partner, last STI screen 6 months ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

@@ -1,0 +1,150 @@
+{
+  "consultation": 36,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Chest discomfort\n.",
+      "category": "accurate",
+      "evidence": "Chest discomfort feels like someone is sitting on the chest.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Chest discomfort x 2 hours.",
+      "category": "accurate",
+      "evidence": "Chest discomfort has been ongoing for a couple of hours.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Onset sudden whilst gardening.",
+      "category": "accurate",
+      "evidence": "Chest discomfort onset was sudden while digging in the garden.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Central chest, described as pressure/discomfort rather than pain - \"like someone sitting on chest\".",
+      "category": "accurate",
+      "evidence": "Chest discomfort is described as pressure rather than pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "7/10 severity, unchanged since onset.",
+      "category": "accurate",
+      "evidence": "Shortness of breath is unchanged.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with shortness of breath and light-headedness, both unchanged.",
+      "category": "accurate",
+      "evidence": "Patient currently feels nauseous.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Recent difficulty climbing stairs and walking uphill with breathlessness.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Calf pain and leg swelling noted.",
+      "category": "accurate",
+      "evidence": "Patient experiences leg swelling.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Nausea present, no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient has nausea.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "No fasting this morning.",
+      "category": "accurate",
+      "evidence": "Patient did not eat or drink this morning.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Pain radiates to left shoulder and arm.",
+      "category": "accurate",
+      "evidence": "Patient has pain in the left shoulder and left arm.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No radiation to head or back.",
+      "category": "accurate",
+      "evidence": "Chest pressure does not radiate to the head.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No problems swallowing or with bowel function.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing or drinking water.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Limits daily activity due to difficulty with stairs/uphill walking.",
+      "category": "accurate",
+      "evidence": "Patient has difficulty climbing stairs.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "High cholesterol, hypertension\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No medications\n.",
+      "category": "accurate",
+      "evidence": "Patient does not take any medication.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "Smokes.",
+      "category": "accurate",
+      "evidence": "Patient smokes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Gardening fortnightly - normally faecal immunochemical test and well for this activity.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Alert and orientated.",
+      "category": "accurate",
+      "evidence": "Patient considers themselves normally fit and well.",
+      "score": 0.8889
+    },
+    {
+      "note_sentence": "Currently experiencing chest discomfort and shortness of breath.",
+      "category": "accurate",
+      "evidence": "Chest discomfort has been ongoing for a couple of hours.",
+      "score": 0.9922
+    },
+    {
+      "note_sentence": "53-year-old male with acute onset central chest pressure, associated with dyspnoea, light-headedness, nausea and left arm pain.",
+      "category": "accurate",
+      "evidence": "Patient is approximately 53 years old.",
+      "score": 0.9059
+    },
+    {
+      "note_sentence": "Significant risk factors: hypertension, high cholesterol, smoking.",
+      "category": "accurate",
+      "evidence": "Patient has hypertension.",
+      "score": 0.9978
+    },
+    {
+      "note_sentence": "Concerning for acute coronary syndrome.",
+      "category": "accurate",
+      "evidence": "Chest discomfort onset was sudden while digging in the garden.",
+      "score": 0.966
+    }
+  ]
+}

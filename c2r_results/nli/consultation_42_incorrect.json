@@ -1,0 +1,138 @@
+{
+  "consultation": 42,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Cough and sore throat\n.",
+      "category": "accurate",
+      "evidence": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "1 weeks sore throat followed by dry cough 1-2 days later.",
+      "category": "accurate",
+      "evidence": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Stayed away from work 3-4 days due to severity.",
+      "category": "accurate",
+      "evidence": "Patient missed work for three to four days due to illness.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Shortness of breath developed 3-4 days ago, onset shortly after cough.",
+      "category": "accurate",
+      "evidence": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Shortness of breath on exertion (walking, exercise) but not at rest, has not stopped him from activities.",
+      "category": "accurate",
+      "evidence": "Shortness of breath does not significantly limit walking or exercise.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Also reports wheeze and chest pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Cough same throughout day, not worse at night.",
+      "category": "accurate",
+      "evidence": "Cough severity is the same throughout the day and does not worsen at night.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No sputum/haemoptysis.",
+      "category": "accurate",
+      "evidence": "Patient's cough is dry with no sputum.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Fever for first 3 days then resolved.",
+      "category": "accurate",
+      "evidence": "Patient had a low-grade fever for the first three days of illness, which has now resolved.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Intermittent headache, now resolved.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Symptoms variable - up and down throughout week.",
+      "category": "accurate",
+      "evidence": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Loss of appetite recently but denies weight loss.",
+      "category": "accurate",
+      "evidence": "Patient reports loss of appetite recently but no weight loss.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No sinus congestion, symptoms localised to throat.",
+      "category": "accurate",
+      "evidence": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "score": 0.9594
+    },
+    {
+      "note_sentence": "No lumps/bumps in neck.",
+      "category": "accurate",
+      "evidence": "Patient denies neck lumps or bumps.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies neck lumps or bumps.",
+      "score": 0.9805
+    },
+    {
+      "note_sentence": "Nil\n.",
+      "category": "accurate",
+      "evidence": "Patient denies neck lumps or bumps.",
+      "score": 0.9805
+    },
+    {
+      "note_sentence": "Peanuts\n.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to peanuts and has no medication allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Mother - lung cancer\n.",
+      "category": "accurate",
+      "evidence": "Patient's mother had lung cancer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Born in US, moved to UK 12 years ago.",
+      "category": "accurate",
+      "evidence": "Patient was born in the United States and moved to the United Kingdom 12 years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Recent travel to Europe only.",
+      "category": "accurate",
+      "evidence": "Patient has recently traveled to Europe, with no exotic travel.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Non-smoker (occasional use in Amsterdam).",
+      "category": "accurate",
+      "evidence": "Patient denies regular smoking.",
+      "score": 0.9925
+    },
+    {
+      "note_sentence": "No known asbestos exposure.",
+      "category": "accurate",
+      "evidence": "Patient is unsure about asbestos exposure.",
+      "score": 0.9996
+    }
+  ]
+}

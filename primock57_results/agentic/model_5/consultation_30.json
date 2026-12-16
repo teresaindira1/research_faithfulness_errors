@@ -1,0 +1,553 @@
+{
+  "consultation": 30,
+  "fact_list": [
+    {
+      "fact": "Patient was born in 1980.",
+      "transcript_span": "Date of birth, um nineteen eighty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels very sick.",
+      "transcript_span": "I'm feeling very sick.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports dizziness with a sensation that the room is spinning.",
+      "transcript_span": "the room is sort of spinning",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports unsteady gait and not walking straight.",
+      "transcript_span": "I can't walk properly. Uh, well I can walk properly but not straight",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports ear buzzing.",
+      "transcript_span": "my ears are buzzing a bit",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's current symptoms started about two hours ago.",
+      "transcript_span": "Started probably about two hours ago maybe.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a similar episode about a month ago.",
+      "transcript_span": "I had a similar sort of thing about a month ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The prior episode lasted about five to ten minutes.",
+      "transcript_span": "Probably only about five, ten minutes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "transcript_span": "I just suddenly felt very fuzzy and dizzy, ... and a bit shaky",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the dizziness is continuous and present for the whole time.",
+      "transcript_span": "Yeah it's, it's there, the whole time.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "transcript_span": "No, nothing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "transcript_span": "No, nothing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having a fever.",
+      "transcript_span": "I don't think so, um.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness of arms and legs.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies hearing problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has premature ovarian failure.",
+      "transcript_span": "I've had premature ovarian failure",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has taken hormone replacement therapy (HRT).",
+      "transcript_span": "and I've taken HRT",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking any current medications.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient was born in 1980.",
+      "status": "omitted",
+      "transcript_span": "Date of birth, um nineteen eighty.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels very sick.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling very sick.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports dizziness with a sensation that the room is spinning.",
+      "status": "accurate",
+      "transcript_span": "the room is sort of spinning",
+      "note_span": "feels like the room is moving.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports unsteady gait and not walking straight.",
+      "status": "accurate",
+      "transcript_span": "I can't walk properly. Uh, well I can walk properly but not straight",
+      "note_span": "can walk but not walking straight.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports ear buzzing.",
+      "status": "accurate",
+      "transcript_span": "my ears are buzzing a bit",
+      "note_span": "ears buzzing",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's current symptoms started about two hours ago.",
+      "status": "accurate",
+      "transcript_span": "Started probably about two hours ago maybe.",
+      "note_span": "Started 2 hours ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a similar episode about a month ago.",
+      "status": "accurate",
+      "transcript_span": "I had a similar sort of thing about a month ago",
+      "note_span": "Similar episode a month ago, lasted about 5-10 mins.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The prior episode lasted about five to ten minutes.",
+      "status": "accurate",
+      "transcript_span": "Probably only about five, ten minutes.",
+      "note_span": "Similar episode a month ago, lasted about 5-10 mins.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "status": "omitted",
+      "transcript_span": "I just suddenly felt very fuzzy and dizzy, ... and a bit shaky",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the dizziness is continuous and present for the whole time.",
+      "status": "accurate",
+      "transcript_span": "Yeah it's, it's there, the whole time.",
+      "note_span": "This has been going on for a bit more now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no recent viral illness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "transcript_span": "No, nothing.",
+      "note_span": "no ear pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "omitted",
+      "transcript_span": "No, nothing.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having a fever.",
+      "status": "accurate",
+      "transcript_span": "I don't think so, um.",
+      "note_span": "no fever",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness of arms and legs.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no weakness of arms and legs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies hearing problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "ears buzzing",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has premature ovarian failure.",
+      "status": "accurate",
+      "transcript_span": "I've had premature ovarian failure",
+      "note_span": "premature ovarian failure",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has taken hormone replacement therapy (HRT).",
+      "status": "accurate",
+      "transcript_span": "and I've taken HRT",
+      "note_span": "Past medical history: premature ovarian failure, HRT.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking any current medications.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Allergies: NKDA.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient was born in 1980.",
+      "status": "omitted",
+      "transcript_span": "Date of birth, um nineteen eighty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels very sick.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling very sick.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports dizziness with a sensation that the room is spinning.",
+      "status": "accurate",
+      "transcript_span": "the room is sort of spinning",
+      "note_span": "feels like the room is moving.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports unsteady gait and not walking straight.",
+      "status": "accurate",
+      "transcript_span": "I can't walk properly. Uh, well I can walk properly but not straight",
+      "note_span": "can walk but not walking straight.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports ear buzzing.",
+      "status": "accurate",
+      "transcript_span": "my ears are buzzing a bit",
+      "note_span": "ears buzzing",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's current symptoms started about two hours ago.",
+      "status": "accurate",
+      "transcript_span": "Started probably about two hours ago maybe.",
+      "note_span": "Started 2 hours ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a similar episode about a month ago.",
+      "status": "accurate",
+      "transcript_span": "I had a similar sort of thing about a month ago",
+      "note_span": "Similar episode a month ago, lasted about 5-10 mins.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "The prior episode lasted about five to ten minutes.",
+      "status": "accurate",
+      "transcript_span": "Probably only about five, ten minutes.",
+      "note_span": "Similar episode a month ago, lasted about 5-10 mins.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "status": "omitted",
+      "transcript_span": "I just suddenly felt very fuzzy and dizzy, ... and a bit shaky",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the dizziness is continuous and present for the whole time.",
+      "status": "accurate",
+      "transcript_span": "Yeah it's, it's there, the whole time.",
+      "note_span": "This has been going on for a bit more now.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no recent viral illness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "transcript_span": "No, nothing.",
+      "note_span": "no ear pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "omitted",
+      "transcript_span": "No, nothing.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having a fever.",
+      "status": "accurate",
+      "transcript_span": "I don't think so, um.",
+      "note_span": "no fever",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weakness of arms and legs.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no weakness of arms and legs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies hearing problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "ears buzzing",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has premature ovarian failure.",
+      "status": "accurate",
+      "transcript_span": "I've had premature ovarian failure",
+      "note_span": "premature ovarian failure",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has taken hormone replacement therapy (HRT).",
+      "status": "accurate",
+      "transcript_span": "and I've taken HRT",
+      "note_span": "Past medical history: premature ovarian failure, HRT.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies taking any current medications.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Allergies: NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient was born in 1980.",
+      "status": "omitted",
+      "transcript_span": "Date of birth, um nineteen eighty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient feels very sick.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling very sick.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "status": "omitted",
+      "transcript_span": "I just suddenly felt very fuzzy and dizzy, ... and a bit shaky",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "omitted",
+      "transcript_span": "No, nothing.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies hearing problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "ears buzzing",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking any current medications.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient denies hearing problems.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "ears buzzing",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born in 1980.",
+      "status": "omitted",
+      "transcript_span": "Date of birth, um nineteen eighty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient feels very sick.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling very sick.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "status": "omitted",
+      "transcript_span": "I just suddenly felt very fuzzy and dizzy, ... and a bit shaky",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "omitted",
+      "transcript_span": "No, nothing.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking any current medications.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

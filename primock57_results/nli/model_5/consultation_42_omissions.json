@@ -1,0 +1,209 @@
+{
+  "consultation": 42,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 9 May 2016.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0004,
+      "evidence": "Calling from Babylon."
+    },
+    {
+      "fact": "Patient has had a sore throat for about one week, onset approximately last Thursday or Friday.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "\"Cough and sore throat for a week\"."
+    },
+    {
+      "fact": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9994,
+      "evidence": "Started with sore throat 1 week ago, developed into dry cough 3-4 days ago."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Started with sore throat 1 week ago, developed into dry cough 3-4 days ago."
+    },
+    {
+      "fact": "Patient reports wheeze.",
+      "status": "accurate",
+      "max_entailment": 0.71,
+      "max_contradiction": 0.9997,
+      "evidence": "Started with sore throat 1 week ago, developed into dry cough 3-4 days ago."
+    },
+    {
+      "fact": "Patient reports chest pain.",
+      "status": "omitted",
+      "max_entailment": 0.1503,
+      "max_contradiction": 0.9996,
+      "evidence": "Started with sore throat 1 week ago, developed into dry cough 3-4 days ago."
+    },
+    {
+      "fact": "Patient's cough is dry with no sputum.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Dry cough."
+    },
+    {
+      "fact": "Cough severity is the same throughout the day and does not worsen at night.",
+      "status": "accurate",
+      "max_entailment": 0.586,
+      "max_contradiction": 0.9994,
+      "evidence": "No shortness of breath."
+    },
+    {
+      "fact": "Shortness of breath does not significantly limit walking or exercise.",
+      "status": "omitted",
+      "max_entailment": 0.4707,
+      "max_contradiction": 0.9993,
+      "evidence": "No shortness of breath."
+    },
+    {
+      "fact": "Patient has no past medical history.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No history of asthma."
+    },
+    {
+      "fact": "Patient does not have asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.969,
+      "evidence": "No history of asthma."
+    },
+    {
+      "fact": "Patient's mother had lung cancer.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Mother had lung cancer."
+    },
+    {
+      "fact": "Patient denies regular smoking.",
+      "status": "accurate",
+      "max_entailment": 0.7581,
+      "max_contradiction": 0.9903,
+      "evidence": "Started with sore throat 1 week ago, developed into dry cough 3-4 days ago."
+    },
+    {
+      "fact": "Patient reports having smoked once or twice in Amsterdam.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9958,
+      "evidence": "Ex smoker - Amsterdam."
+    },
+    {
+      "fact": "Patient is unsure about asbestos exposure.",
+      "status": "omitted",
+      "max_entailment": 0.0118,
+      "max_contradiction": 0.0024,
+      "evidence": "\"Cough and sore throat for a week\"."
+    },
+    {
+      "fact": "Patient is not taking any medications.",
+      "status": "omitted",
+      "max_entailment": 0.0038,
+      "max_contradiction": 0.9995,
+      "evidence": "Meds nil."
+    },
+    {
+      "fact": "Patient is allergic to peanuts and has no medication allergies.",
+      "status": "accurate",
+      "max_entailment": 0.8057,
+      "max_contradiction": 0.9549,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient was born in the United States and moved to the United Kingdom 12 years ago.",
+      "status": "omitted",
+      "max_entailment": 0.0016,
+      "max_contradiction": 0.9996,
+      "evidence": "Looks well."
+    },
+    {
+      "fact": "Patient has recently traveled to Europe, with no exotic travel.",
+      "status": "omitted",
+      "max_entailment": 0.0709,
+      "max_contradiction": 0.9959,
+      "evidence": "Calling from Babylon."
+    },
+    {
+      "fact": "Patient had a low-grade fever for the first three days of illness, which has now resolved.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0009,
+      "evidence": "No recent travel to Europe."
+    },
+    {
+      "fact": "Patient experiences intermittent headaches.",
+      "status": "omitted",
+      "max_entailment": 0.0452,
+      "max_contradiction": 0.9994,
+      "evidence": "Meds nil."
+    },
+    {
+      "fact": "Patient reports loss of appetite recently but no weight loss.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5082,
+      "evidence": "Appetite ok, no weight loss."
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "No significant weight loss."
+    },
+    {
+      "fact": "Patient denies rashes.",
+      "status": "accurate",
+      "max_entailment": 0.9981,
+      "max_contradiction": 0.9996,
+      "evidence": "No rashes."
+    },
+    {
+      "fact": "Patient denies neck lumps or bumps.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No lumps or bumps around the neck."
+    },
+    {
+      "fact": "Patient missed work for three to four days due to illness.",
+      "status": "accurate",
+      "max_entailment": 0.9904,
+      "max_contradiction": 0.2819,
+      "evidence": "\"Cough and sore throat for a week\"."
+    },
+    {
+      "fact": "Patient requests a sick note to extend time off work.",
+      "status": "accurate",
+      "max_entailment": 0.9492,
+      "max_contradiction": 0.9514,
+      "evidence": "\"Cough and sore throat for a week\"."
+    },
+    {
+      "fact": "Patient requests paracetamol for symptom relief.",
+      "status": "accurate",
+      "max_entailment": 0.9399,
+      "max_contradiction": 0.9961,
+      "evidence": "Has been using over the counter cough medicine but not helping much."
+    },
+    {
+      "fact": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9958,
+      "evidence": "Sore throat came first then after day or two the cough started."
+    }
+  ]
+}

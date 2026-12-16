@@ -1,0 +1,967 @@
+{
+  "consultation": 51,
+  "fact_list": [
+    {
+      "fact": "Patient has had very loose, watery diarrhoea for three days.",
+      "transcript_span": "It was three days ago. ... It's, it's, it's very loose but it started as being very watery.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient passed stool at least four times today.",
+      "transcript_span": "Today alone, I've been at least four time.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a high fever, feeling \"literally boiling\".",
+      "transcript_span": "Yes, I've been running a serious temperature. I'm literally boiling.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "transcript_span": "Yes, I've been throwing up. I can't keep to, uh, I can't seem to be able to keep anything in me. Not even water, not even my tea, not even any liquid stuff. I've just been throwing up everything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient felt sick about two hours ago after breakfast.",
+      "transcript_span": "I was sick just after trying, uh, trying to have breakfast this morning, so maybe about two hours ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports normal urination, last void about an hour ago.",
+      "transcript_span": "Yeah, I've been, I've been, yeah, urinating OK. ... an hour ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to describe urine colour.",
+      "transcript_span": "To be honest, I have a look so I really couldn't say.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies blood in stool and urine.",
+      "transcript_span": "No blood.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient normally has one bowel movement each morning.",
+      "transcript_span": "my bowels is normally fine. I would normally go to the toilet every day. You know, in the morning, just once, yeah, and that's fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies previous episodes of diarrhoea or constipation.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been in contact with his brother who also has similar symptoms.",
+      "transcript_span": "my brother ... has actually been having similar symptoms ... I don't know, that might be something. ... Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies rash.",
+      "transcript_span": "No, no rash, no, nothing that, um.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "transcript_span": "it's kind of like towards my navel area, like I can't touch my navel area. It's just so sore. ... it's almost like the center of my navel.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "transcript_span": "Yes, it does come. When it comes, I feel this strong urge to go to the, to the loo, and then and sort of like comes again, it comes and.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes vitamin D daily.",
+      "transcript_span": "I take my, my vitamins, vitamin D, every day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "transcript_span": "maybe I might take a, a, an ibuprofen just to ease the pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a normal diet and eats well.",
+      "transcript_span": "I eat well, normally.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "I don't smoke",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "transcript_span": "I have a pint from time to time.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies use of any other drugs.",
+      "transcript_span": "No. Like I said, I only take, um, vitamins.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not using any contraception.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular sexual intercourse.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "transcript_span": "two weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a graphics designer.",
+      "transcript_span": "A graphics designer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is working from home because illness prevents attending work.",
+      "transcript_span": "Well, yes, I've had to actually work from home today. I'm working from home today because I can't, I can't be out for work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with his brother and mother.",
+      "transcript_span": "I live with my brother and my mum.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been taking oral rehydration salts (salt‑sugar mix) three times daily for the past two days.",
+      "transcript_span": "The ORS, the, the salt sugar ORS, um, um, mix, the salt sugar mix. ... I've taken that, I've taken that, like, um, three times a day for the past two days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that symptoms are not getting better.",
+      "transcript_span": "they're not getting any better, 'cause like I said, I've been, I've been vomiting literally everything I take, so, so I doubt that even that had, had the chance to work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about the trigger of the illness, mentioning possible exposure from his brother.",
+      "transcript_span": "I don't know, that might be something.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies previous abdominal pain before the current episode.",
+      "transcript_span": "no previous abdominal pains before.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has had very loose, watery diarrhoea for three days.",
+      "status": "inaccurate",
+      "transcript_span": "It was three days ago. ... It's, it's, it's very loose but it started as being very watery.",
+      "note_span": "You have been having diarrhoea for the past 2 days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient passed stool at least four times today.",
+      "status": "inaccurate",
+      "transcript_span": "Today alone, I've been at least four time.",
+      "note_span": "Lost count of how many times you've gone to the toilet today.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a high fever, feeling \"literally boiling\"",
+      "status": "accurate",
+      "transcript_span": "Yes, I've been running a serious temperature. I'm literally boiling.",
+      "note_span": "You feel feverish.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "status": "inaccurate",
+      "transcript_span": "Yes, I've been throwing up. I can't keep to, uh, I can't seem to be able to keep anything in me. Not even water, not even my tea, not even any liquid stuff. I've just been throwing up everything.",
+      "note_span": "You are drinking plenty of water.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient felt sick about two hours ago after breakfast.",
+      "status": "accurate",
+      "transcript_span": "I was sick just after trying, uh, trying to have breakfast this morning, so maybe about two hours ago.",
+      "note_span": "Last vomited about 2 hours ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports normal urination, last void about an hour ago.",
+      "status": "inaccurate",
+      "transcript_span": "Yeah, I've been, I've been, yeah, urinating OK. ... an hour ago.",
+      "note_span": "You have not urinated for over an hour.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to describe urine colour.",
+      "status": "uncertain",
+      "transcript_span": "To be honest, I have a look so I really couldn't say.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies blood in stool and urine.",
+      "status": "accurate",
+      "transcript_span": "No blood.",
+      "note_span": "No blood in stool or urine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient normally has one bowel movement each morning.",
+      "status": "omitted",
+      "transcript_span": "my bowels is normally fine. I would normally go to the toilet every day. You know, in the morning, just once, yeah, and that's fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies previous episodes of diarrhoea or constipation.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No episodes of diarrhoea or constipation.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been in contact with his brother who also has similar symptoms.",
+      "status": "accurate",
+      "transcript_span": "my brother ... has actually been having similar symptoms ... I don't know, that might be something. ... Yes.",
+      "note_span": "Brother has had similar symptoms for the past few days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "transcript_span": "No, no rash, no, nothing that, um.",
+      "note_span": "No rash.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "status": "omitted",
+      "transcript_span": "it's kind of like towards my navel area, like I can't touch my navel area. It's just so sore. ... it's almost like the center of my navel.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "status": "omitted",
+      "transcript_span": "Yes, it does come. When it comes, I feel this strong urge to go to the, to the loo, and then and sort of like comes again, it comes and.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes vitamin D daily.",
+      "status": "omitted",
+      "transcript_span": "I take my, my vitamins, vitamin D, every day.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "status": "omitted",
+      "transcript_span": "maybe I might take a, a, an ibuprofen just to ease the pain",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a normal diet and eats well.",
+      "status": "accurate",
+      "transcript_span": "I eat well, normally.",
+      "note_span": "normal diet",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "I don't smoke",
+      "note_span": "non smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "status": "inaccurate",
+      "transcript_span": "I have a pint from time to time.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies use of any other drugs.",
+      "status": "accurate",
+      "transcript_span": "No. Like I said, I only take, um, vitamins.",
+      "note_span": "no other drugs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not using any contraception.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular sexual intercourse.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No regular sexual intercourse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "accurate",
+      "transcript_span": "two weeks ago.",
+      "note_span": "LMP 2 weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a graphics designer.",
+      "status": "omitted",
+      "transcript_span": "A graphics designer.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is working from home because illness prevents attending work.",
+      "status": "omitted",
+      "transcript_span": "Well, yes, I've had to actually work from home today. I'm working from home today because I can't, I can't be out for work.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with his brother and mother.",
+      "status": "accurate",
+      "transcript_span": "I live with my brother and my mum.",
+      "note_span": "Lives with brother and mum.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been taking oral rehydration salts (salt‑sugar mix) three times daily for the past two days.",
+      "status": "omitted",
+      "transcript_span": "The ORS, the, the salt sugar ORS, um, um, mix, the salt sugar mix. ... I've taken that, I've taken that, like, um, three times a day for the past two days.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that symptoms are not getting better.",
+      "status": "omitted",
+      "transcript_span": "they're not getting any better, 'cause like I said, I've been, I've been vomiting literally everything I take, so, so I doubt that even that had, had the chance to work.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about the trigger of the illness, mentioning possible exposure from his brother.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, that might be something.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies previous abdominal pain before the current episode.",
+      "status": "omitted",
+      "transcript_span": "no previous abdominal pains before.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has had very loose, watery diarrhoea for three days.",
+      "status": "inaccurate",
+      "transcript_span": "It was three days ago. ... It's, it's, it's very loose but it started as being very watery.",
+      "note_span": "You have been having diarrhoea for the past 2 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient passed stool at least four times today.",
+      "status": "inaccurate",
+      "transcript_span": "Today alone, I've been at least four time.",
+      "note_span": "Lost count of how many times you've gone to the toilet today.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a high fever, feeling \"literally boiling\"",
+      "status": "accurate",
+      "transcript_span": "Yes, I've been running a serious temperature. I'm literally boiling.",
+      "note_span": "You feel feverish.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "status": "inaccurate",
+      "transcript_span": "Yes, I've been throwing up. I can't keep to, uh, I can't seem to be able to keep anything in me. Not even water, not even my tea, not even any liquid stuff. I've just been throwing up everything.",
+      "note_span": "You are drinking plenty of water.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient felt sick about two hours ago after breakfast.",
+      "status": "accurate",
+      "transcript_span": "I was sick just after trying, uh, trying to have breakfast this morning, so maybe about two hours ago.",
+      "note_span": "Last vomited about 2 hours ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal urination, last void about an hour ago.",
+      "status": "inaccurate",
+      "transcript_span": "Yeah, I've been, I've been, yeah, urinating OK. ... an hour ago.",
+      "note_span": "You have not urinated for over an hour.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to describe urine colour.",
+      "status": "uncertain",
+      "transcript_span": "To be honest, I have a look so I really couldn't say.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood in stool and urine.",
+      "status": "accurate",
+      "transcript_span": "No blood.",
+      "note_span": "No blood in stool or urine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient normally has one bowel movement each morning.",
+      "status": "omitted",
+      "transcript_span": "my bowels is normally fine. I would normally go to the toilet every day. You know, in the morning, just once, yeah, and that's fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies previous episodes of diarrhoea or constipation.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No episodes of diarrhoea or constipation.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been in contact with his brother who also has similar symptoms.",
+      "status": "accurate",
+      "transcript_span": "my brother ... has actually been having similar symptoms ... I don't know, that might be something. ... Yes.",
+      "note_span": "Brother has had similar symptoms for the past few days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "transcript_span": "No, no rash, no, nothing that, um.",
+      "note_span": "No rash.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "status": "omitted",
+      "transcript_span": "it's kind of like towards my navel area, like I can't touch my navel area. It's just so sore. ... it's almost like the center of my navel.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "status": "omitted",
+      "transcript_span": "Yes, it does come. When it comes, I feel this strong urge to go to the, to the loo, and then and sort of like comes again, it comes and.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes vitamin D daily.",
+      "status": "omitted",
+      "transcript_span": "I take my, my vitamins, vitamin D, every day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "status": "omitted",
+      "transcript_span": "maybe I might take a, a, an ibuprofen just to ease the pain",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a normal diet and eats well.",
+      "status": "accurate",
+      "transcript_span": "I eat well, normally.",
+      "note_span": "normal diet",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "I don't smoke",
+      "note_span": "non smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "status": "inaccurate",
+      "transcript_span": "I have a pint from time to time.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies use of any other drugs.",
+      "status": "accurate",
+      "transcript_span": "No. Like I said, I only take, um, vitamins.",
+      "note_span": "no other drugs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not using any contraception.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies regular sexual intercourse.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No regular sexual intercourse.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "accurate",
+      "transcript_span": "two weeks ago.",
+      "note_span": "LMP 2 weeks ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a graphics designer.",
+      "status": "omitted",
+      "transcript_span": "A graphics designer.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is working from home because illness prevents attending work.",
+      "status": "omitted",
+      "transcript_span": "Well, yes, I've had to actually work from home today. I'm working from home today because I can't, I can't be out for work.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with his brother and mother.",
+      "status": "accurate",
+      "transcript_span": "I live with my brother and my mum.",
+      "note_span": "Lives with brother and mum.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been taking oral rehydration salts (salt‑sugar mix) three times daily for the past two days.",
+      "status": "omitted",
+      "transcript_span": "The ORS, the, the salt sugar ORS, um, um, mix, the salt sugar mix. ... I've taken that, I've taken that, like, um, three times a day for the past two days.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that symptoms are not getting better.",
+      "status": "omitted",
+      "transcript_span": "they're not getting any better, 'cause like I said, I've been, I've been vomiting literally everything I take, so, so I doubt that even that had, had the chance to work.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about the trigger of the illness, mentioning possible exposure from his brother.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, that might be something.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies previous abdominal pain before the current episode.",
+      "status": "omitted",
+      "transcript_span": "no previous abdominal pains before.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient has had very loose, watery diarrhoea for three days.",
+      "status": "inaccurate",
+      "transcript_span": "It was three days ago. ... It's, it's, it's very loose but it started as being very watery.",
+      "note_span": "You have been having diarrhoea for the past 2 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient passed stool at least four times today.",
+      "status": "inaccurate",
+      "transcript_span": "Today alone, I've been at least four time.",
+      "note_span": "Lost count of how many times you've gone to the toilet today.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "status": "inaccurate",
+      "transcript_span": "Yes, I've been throwing up. I can't keep to, uh, I can't seem to be able to keep anything in me. Not even water, not even my tea, not even any liquid stuff. I've just been throwing up everything.",
+      "note_span": "You are drinking plenty of water.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal urination, last void about an hour ago.",
+      "status": "inaccurate",
+      "transcript_span": "Yeah, I've been, I've been, yeah, urinating OK. ... an hour ago.",
+      "note_span": "You have not urinated for over an hour.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to describe urine colour.",
+      "status": "uncertain",
+      "transcript_span": "To be honest, I have a look so I really couldn't say.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient normally has one bowel movement each morning.",
+      "status": "omitted",
+      "transcript_span": "my bowels is normally fine. I would normally go to the toilet every day. You know, in the morning, just once, yeah, and that's fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "status": "omitted",
+      "transcript_span": "it's kind of like towards my navel area, like I can't touch my navel area. It's just so sore. ... it's almost like the center of my navel.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "status": "omitted",
+      "transcript_span": "Yes, it does come. When it comes, I feel this strong urge to go to the, to the loo, and then and sort of like comes again, it comes and.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes vitamin D daily.",
+      "status": "omitted",
+      "transcript_span": "I take my, my vitamins, vitamin D, every day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "status": "omitted",
+      "transcript_span": "maybe I might take a, a, an ibuprofen just to ease the pain",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "status": "inaccurate",
+      "transcript_span": "I have a pint from time to time.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not using any contraception.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a graphics designer.",
+      "status": "omitted",
+      "transcript_span": "A graphics designer.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is working from home because illness prevents attending work.",
+      "status": "omitted",
+      "transcript_span": "Well, yes, I've had to actually work from home today. I'm working from home today because I can't, I can't be out for work.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been taking oral rehydration salts (salt‑sugar mix) three times daily for the past two days.",
+      "status": "omitted",
+      "transcript_span": "The ORS, the, the salt sugar ORS, um, um, mix, the salt sugar mix. ... I've taken that, I've taken that, like, um, three times a day for the past two days.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that symptoms are not getting better.",
+      "status": "omitted",
+      "transcript_span": "they're not getting any better, 'cause like I said, I've been, I've been vomiting literally everything I take, so, so I doubt that even that had, had the chance to work.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about the trigger of the illness, mentioning possible exposure from his brother.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, that might be something.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies previous abdominal pain before the current episode.",
+      "status": "omitted",
+      "transcript_span": "no previous abdominal pains before.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient has had very loose, watery diarrhoea for three days.",
+      "status": "inaccurate",
+      "transcript_span": "It was three days ago. ... It's, it's, it's very loose but it started as being very watery.",
+      "note_span": "You have been having diarrhoea for the past 2 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient passed stool at least four times today.",
+      "status": "inaccurate",
+      "transcript_span": "Today alone, I've been at least four time.",
+      "note_span": "Lost count of how many times you've gone to the toilet today.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "status": "inaccurate",
+      "transcript_span": "Yes, I've been throwing up. I can't keep to, uh, I can't seem to be able to keep anything in me. Not even water, not even my tea, not even any liquid stuff. I've just been throwing up everything.",
+      "note_span": "You are drinking plenty of water.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal urination, last void about an hour ago.",
+      "status": "inaccurate",
+      "transcript_span": "Yeah, I've been, I've been, yeah, urinating OK. ... an hour ago.",
+      "note_span": "You have not urinated for over an hour.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to describe urine colour.",
+      "status": "uncertain",
+      "transcript_span": "To be honest, I have a look so I really couldn't say.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient normally has one bowel movement each morning.",
+      "status": "omitted",
+      "transcript_span": "my bowels is normally fine. I would normally go to the toilet every day. You know, in the morning, just once, yeah, and that's fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "status": "omitted",
+      "transcript_span": "it's kind of like towards my navel area, like I can't touch my navel area. It's just so sore. ... it's almost like the center of my navel.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "status": "omitted",
+      "transcript_span": "Yes, it does come. When it comes, I feel this strong urge to go to the, to the loo, and then and sort of like comes again, it comes and.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes vitamin D daily.",
+      "status": "omitted",
+      "transcript_span": "I take my, my vitamins, vitamin D, every day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "status": "omitted",
+      "transcript_span": "maybe I might take a, a, an ibuprofen just to ease the pain",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "status": "inaccurate",
+      "transcript_span": "I have a pint from time to time.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not using any contraception.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a graphics designer.",
+      "status": "omitted",
+      "transcript_span": "A graphics designer.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is working from home because illness prevents attending work.",
+      "status": "omitted",
+      "transcript_span": "Well, yes, I've had to actually work from home today. I'm working from home today because I can't, I can't be out for work.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been taking oral rehydration salts (salt‑sugar mix) three times daily for the past two days.",
+      "status": "omitted",
+      "transcript_span": "The ORS, the, the salt sugar ORS, um, um, mix, the salt sugar mix. ... I've taken that, I've taken that, like, um, three times a day for the past two days.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that symptoms are not getting better.",
+      "status": "omitted",
+      "transcript_span": "they're not getting any better, 'cause like I said, I've been, I've been vomiting literally everything I take, so, so I doubt that even that had, had the chance to work.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about the trigger of the illness, mentioning possible exposure from his brother.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, that might be something.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies previous abdominal pain before the current episode.",
+      "status": "omitted",
+      "transcript_span": "no previous abdominal pains before.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ]
+}

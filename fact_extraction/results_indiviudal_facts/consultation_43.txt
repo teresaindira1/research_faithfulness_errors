@@ -1,0 +1,112 @@
+[
+  {
+    "fact": "Patient's name is Brian.",
+    "transcript_span": "Patient: Name was Brian.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's date of birth is 8 August 1982.",
+    "transcript_span": "Patient: Yeah, my date of birth is the eighth of August, nineteen eighty two.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports low energy and fatigue for approximately two months.",
+    "transcript_span": "Patient: But I don't really feel like um, like, getting up in the morning's really difficult, and I don't have much energy at all, during the day, um. ... Patient: More like, two months, I would say, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has difficulty getting out of bed in the mornings.",
+    "transcript_span": "Patient: But I don't really feel like um, like, getting up in the morning's really difficult, and I don't have much energy at all, during the day, um.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports decreased appetite.",
+    "transcript_span": "Patient: Um, no it's quite hard to say like. Things like, I'm not, I'm not eating very much at the moment.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports difficulty performing usual activities that were previously easy.",
+    "transcript_span": "Patient: Yeah just like, doing most things that I would normally find, easy , is become quite difficult.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports difficulty concentrating and being easily distracted.",
+    "transcript_span": "Patient: Distracted, , I'd say. ... finding it really hard to, quite, difficult to keep focusing, I would say.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports a lower mood recently.",
+    "transcript_span": "Patient: Actually uh, now you, you, you mention it like, my, mood is a bit lower recently.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports decreased libido over the past few months.",
+    "transcript_span": "Patient: ... my sex drive has kind of decreased, um, a bit over the, the past few months as well.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports absence of morning erections.",
+    "transcript_span": "Patient: I haven't noticed anything like that, specifically, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is married.",
+    "transcript_span": "Patient: Yeah, I, I'm married, um, have been for, many years.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a history of hypothyroidism.",
+    "transcript_span": "Patient: I have a, a history of, hypothyroidism, um.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's father died by suicide approximately fifteen years ago.",
+    "transcript_span": "Patient: ... my father has commited suicide, um, about fifteen years ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother is alive and well.",
+    "transcript_span": "Patient: Yeah she's fine, um",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is an only child.",
+    "transcript_span": "Patient: ... I'm an only child.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is currently taking Thyroxine (Thyrocsin).",
+    "transcript_span": "Patient: I had a, a drug history of Thyroxine. ... Patient: Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has no known medication allergies.",
+    "transcript_span": "Patient: No, I have no uh, medication allergies, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies visual changes.",
+    "transcript_span": "Patient: No, no, nothing like that.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies suicidal thoughts.",
+    "transcript_span": "Patient: No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences shortness of breath on exertion (during sports) compared to a few months ago.",
+    "transcript_span": "Patient: I have some kind of like, shortness of breath um, when doing, sports, ... compared to maybe a couple of months ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no other specific medical diagnoses besides hypothyroidism.",
+    "transcript_span": "Patient: ... I haven't had any kind of specific, uh, medical diagnoses, along these lines.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies family history of medical or psychiatric conditions.",
+    "transcript_span": "Patient: No. ... Patient: Uh, nothing, nothing, that sort.",
+    "is_uncertainty_fact": false
+  }
+]

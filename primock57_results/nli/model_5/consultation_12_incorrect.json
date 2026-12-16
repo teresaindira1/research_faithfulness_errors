@@ -1,0 +1,156 @@
+{
+  "consultation": 12,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Diarrhoea for the past 3 days, loose for 3 days more or less.",
+      "category": "accurate",
+      "evidence": "Patient has had diarrhea for three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Very bad diarrhoea, keeps going back and forth to the toilet.",
+      "category": "accurate",
+      "evidence": "Patient feels very weak.",
+      "score": 0.9392
+    },
+    {
+      "note_sentence": "Started 3 days ago.",
+      "category": "accurate",
+      "evidence": "Patient has had diarrhea for three days.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Started with vomiting, couple of times, now diarrhoea is the main issue.",
+      "category": "accurate",
+      "evidence": "Patient had a couple of vomiting episodes that have resolved.",
+      "score": 0.9971
+    },
+    {
+      "note_sentence": "Going to the toilet very often, 5-6 times a day.",
+      "category": "accurate",
+      "evidence": "Patient passes stool five to six times per day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Watery loose stools.",
+      "category": "accurate",
+      "evidence": "Stool is watery and loose.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No blood.",
+      "category": "accurate",
+      "evidence": "Patient feels very weak.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Feels dehydrated.",
+      "category": "accurate",
+      "evidence": "Patient feels very dehydrated.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "E+D ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No abdominal pain.",
+      "category": "accurate",
+      "evidence": "Patient denies abdominal (tummy) pain.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No headache.",
+      "category": "accurate",
+      "evidence": "Patient denies headaches and muscle pains.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No muscle pains.",
+      "category": "accurate",
+      "evidence": "Patient denies headaches and muscle pains.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "3 days ago was at home, was working on the computer when symptoms started.",
+      "category": "accurate",
+      "evidence": "Patient works as a software engineer.",
+      "score": 0.9239
+    },
+    {
+      "note_sentence": "Had some take away food.",
+      "category": "accurate",
+      "evidence": "Patient had a couple of vomiting episodes that have resolved.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No one unwell with diarrhoea recently.",
+      "category": "accurate",
+      "evidence": "Patient denies known recent exposure to anyone with diarrhea.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Asthma.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Blue inhaler, no known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father has high blood pressure, bowel cancer.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Brother has diabetes.",
+      "category": "accurate",
+      "evidence": "Patient's mother has type 2 diabetes.",
+      "score": 0.9966
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Software engineer.",
+      "category": "accurate",
+      "evidence": "Patient works as a software engineer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Taking time off work recently.",
+      "category": "accurate",
+      "evidence": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not drinking socially.",
+      "category": "accurate",
+      "evidence": "Patient denies recent consumption of takeaway or restaurant food.",
+      "score": 0.9988
+    }
+  ]
+}

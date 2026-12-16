@@ -1,0 +1,156 @@
+{
+  "consultation": 6,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Shortness of breath\n.",
+      "category": "accurate",
+      "evidence": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Progressive shortness of breath over last 2 weeks, worsening significantly over last few days.",
+      "category": "accurate",
+      "evidence": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Now breathless on minimal exertion - previously could walk to shops without problem, now has to sit down to catch breath.",
+      "category": "accurate",
+      "evidence": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Breathless around the house.",
+      "category": "accurate",
+      "evidence": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Dry cough, not troublesome.",
+      "category": "accurate",
+      "evidence": "Patient reports a dry cough that is not very troublesome.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No palpitations/skipped heartbeat.",
+      "category": "accurate",
+      "evidence": "Patient denies palpitations.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Feeling a bit run-down otherwise.",
+      "category": "accurate",
+      "evidence": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bilateral ankle swelling noticed over past few days.",
+      "category": "accurate",
+      "evidence": "Patient has bilateral ankle swelling that started in the last few days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Eating and drinking normal.",
+      "category": "accurate",
+      "evidence": "Patient reports that his appetite is fine.",
+      "score": 0.961
+    },
+    {
+      "note_sentence": "Appetite normal.",
+      "category": "accurate",
+      "evidence": "Patient reports that his appetite is fine.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Polyuria since starting diuretics.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Heart failure (diagnosed previously, initially presented with breathlessness managed with medication).",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of heart failure.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Small heart attack 5 years ago - presented with chest pain, hospitalized for few days, described as more than angina but cannot recall specific diagnosis.",
+      "category": "accurate",
+      "evidence": "Patient's father died of a heart attack in his early sixties.",
+      "score": 0.9887
+    },
+    {
+      "note_sentence": "Otherwise well since.",
+      "category": "accurate",
+      "evidence": "Patient reports a dry cough that is not very troublesome.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Furosemide (dose unknown), Aspirin, Bisoprolol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies any drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lives alone with 2 cats (Polly and Tim).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works part-time as lorry driver, day shifts only.",
+      "category": "accurate",
+      "evidence": "Patient works part-time as a lorry driver.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ex-smoker - 1 pack/day for 25 years.",
+      "category": "accurate",
+      "evidence": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does not drink alcohol.",
+      "category": "accurate",
+      "evidence": "Patient does not drink alcohol.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Walks to shops at least once daily but now limited by shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Father died of heart attack in early sixties.",
+      "category": "accurate",
+      "evidence": "Patient's father died of a heart attack in his early sixties.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Mother has osteoporosis, still living.",
+      "category": "accurate",
+      "evidence": "Patient's mother has osteoporosis and is still living.",
+      "score": 0.9998
+    }
+  ]
+}

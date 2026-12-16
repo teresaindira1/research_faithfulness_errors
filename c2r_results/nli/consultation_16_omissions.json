@@ -1,0 +1,97 @@
+{
+  "consultation": 16,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.011,
+      "evidence": "Not documented\n."
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.0032,
+      "evidence": "Not documented\n."
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "6 weeks L ear hearing loss."
+    },
+    {
+      "fact": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0106,
+      "evidence": "Previous brief hearing problem ~1 year ago lasting couple of days."
+    },
+    {
+      "fact": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Occasional ringing in L ear."
+    },
+    {
+      "fact": "Patient reports occasional dizziness.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9996,
+      "evidence": "Occasional ringing in L ear."
+    },
+    {
+      "fact": "Patient's hearing difficulty is limited to the left ear.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9994,
+      "evidence": "6 weeks L ear hearing loss."
+    },
+    {
+      "fact": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Intermittent symptoms triggered by TV/music."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "No ear pain."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "status": "accurate",
+      "max_entailment": 0.8384,
+      "max_contradiction": 0.8698,
+      "evidence": "No ear pain."
+    },
+    {
+      "fact": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3564,
+      "evidence": "Few episodes of mild dizziness - described as off-balance, not room-spinning, no associated nausea."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No chest pain or palpitations."
+    }
+  ]
+}

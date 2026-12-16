@@ -1,0 +1,216 @@
+{
+  "consultation": 51,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has had very loose, watery diarrhoea for three days.",
+      "status": "accurate",
+      "max_entailment": 0.8474,
+      "max_contradiction": 0.9996,
+      "evidence": "Diarrhoea and vomiting\n."
+    },
+    {
+      "fact": "Patient passed stool at least four times today.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "At least 4 times to toilet today, lost count overall."
+    },
+    {
+      "fact": "Patient reports a high fever, feeling \"literally boiling\".",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "High fever - \"literally boiling\" to touch, no thermometer check."
+    },
+    {
+      "fact": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "3 weeks onset serious diarrhoea and vomiting."
+    },
+    {
+      "fact": "Patient felt sick about two hours ago after breakfast.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Last vomited 2 hours ago after breakfast."
+    },
+    {
+      "fact": "Patient reports normal urination, last void about an hour ago.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9998,
+      "evidence": "Urinating OK, last passed urine 1 hour ago, unable to comment on colour."
+    },
+    {
+      "fact": "Patient was unable to describe urine colour.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Urinating OK, last passed urine 1 hour ago, unable to comment on colour."
+    },
+    {
+      "fact": "Patient denies blood in stool and urine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No blood in stool or urine."
+    },
+    {
+      "fact": "Patient normally has one bowel movement each morning.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Bowels normally fine - once daily in morning."
+    },
+    {
+      "fact": "Patient denies previous episodes of diarrhoea or constipation.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No previous episodes of diarrhoea/constipation."
+    },
+    {
+      "fact": "Patient has been in contact with his brother who also has similar symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9994,
+      "evidence": "Lives with brother and mum."
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9997,
+      "evidence": "No rash."
+    },
+    {
+      "fact": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Abdominal pain around navel area - cannot touch, severe."
+    },
+    {
+      "fact": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Pain comes and goes with strong urge to defecate."
+    },
+    {
+      "fact": "Patient takes vitamin D daily.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0016,
+      "evidence": "Vitamin D daily."
+    },
+    {
+      "fact": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7951,
+      "evidence": "Ibuprofen occasionally for menstrual cramps."
+    },
+    {
+      "fact": "Patient reports a normal diet and eats well.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Bowels normally fine - once daily in morning."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9938,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Drinks alcohol occasionally (pint from time to time)."
+    },
+    {
+      "fact": "Patient denies use of any other drugs.",
+      "status": "accurate",
+      "max_entailment": 0.9986,
+      "max_contradiction": 0.9995,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient is not using any contraception.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9905,
+      "evidence": "Not on contraception."
+    },
+    {
+      "fact": "Patient denies regular sexual intercourse.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9984,
+      "evidence": "No regular sexual intercourse."
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "omitted",
+      "max_entailment": 0.0391,
+      "max_contradiction": 0.0076,
+      "evidence": "Not on contraception."
+    },
+    {
+      "fact": "Patient works as a graphics designer.",
+      "status": "accurate",
+      "max_entailment": 0.9378,
+      "max_contradiction": 0.0032,
+      "evidence": "Graphics designer."
+    },
+    {
+      "fact": "Patient is working from home because illness prevents attending work.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0009,
+      "evidence": "Tried ORS (oral rehydration salts) 3 times daily for past 2 days - symptoms not improving, vomiting prevents it working."
+    },
+    {
+      "fact": "Patient lives with his brother and mother.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9654,
+      "evidence": "Lives with brother and mum."
+    },
+    {
+      "fact": "Patient has been taking oral rehydration salts (salt\u2011sugar mix) three times daily for the past two days.",
+      "status": "accurate",
+      "max_entailment": 0.9968,
+      "max_contradiction": 0.993,
+      "evidence": "Tried ORS (oral rehydration salts) 3 times daily for past 2 days - symptoms not improving, vomiting prevents it working."
+    },
+    {
+      "fact": "Patient reports that symptoms are not getting better.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9934,
+      "evidence": "High fever - \"literally boiling\" to touch, no thermometer check."
+    },
+    {
+      "fact": "Patient is unsure about the trigger of the illness, mentioning possible exposure from his brother.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0192,
+      "evidence": "Patient in contact with brother."
+    },
+    {
+      "fact": "Patient denies previous abdominal pain before the current episode.",
+      "status": "omitted",
+      "max_entailment": 0.0056,
+      "max_contradiction": 0.9994,
+      "evidence": "Bowels normally fine - once daily in morning."
+    }
+  ]
+}

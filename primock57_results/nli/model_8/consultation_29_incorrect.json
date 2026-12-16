@@ -1,0 +1,84 @@
+{
+  "consultation": 29,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily.",
+      "category": "accurate",
+      "evidence": "Patient is taking Salbutamol.",
+      "score": 0.975
+    },
+    {
+      "note_sentence": "2-3 days of wheezing/shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient experienced shortness of breath while running two to three days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wheezing/coughing and shortness of breath when walking.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone.",
+      "category": "accurate",
+      "evidence": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "score": 0.9678
+    },
+    {
+      "note_sentence": "No sputum.",
+      "category": "accurate",
+      "evidence": "Patient denies producing sputum or phlegm.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Using clopidogrel twice a day.",
+      "category": "accurate",
+      "evidence": "Patient uses the preventer inhaler twice daily.",
+      "score": 0.9706
+    },
+    {
+      "note_sentence": "Last asthma review with honours 2 years ago.",
+      "category": "accurate",
+      "evidence": "Patient's last asthma review with a nurse was about two years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Peak flow reading: 380/min.",
+      "category": "accurate",
+      "evidence": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eczema, asthma, hayfever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.9964
+    }
+  ]
+}

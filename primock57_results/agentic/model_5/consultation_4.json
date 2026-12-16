@@ -1,0 +1,1231 @@
+{
+  "consultation": 4,
+  "fact_list": [
+    {
+      "fact": "Patient has been feeling unwell for the past four days.",
+      "transcript_span": "I've been feeling, I've been feeling kind of uh under the weather for the past four days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a sore throat that started four days ago.",
+      "transcript_span": "it started with the um, uh sore throat and runny nose",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a runny nose that started four days ago.",
+      "transcript_span": "it started with the um, uh sore throat and runny nose",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "transcript_span": "it was quite painful for a couple days, but then it was past.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced painful swallowing for one to two days.",
+      "transcript_span": "it was quite painful to swallow, for one or two days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient did not examine the back of his throat with a mirror.",
+      "transcript_span": "Um no, not really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "transcript_span": "No. Um I I didn't think about uh .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nasal discharge is clearing up (clear).",
+      "transcript_span": "yeah yeah, it's uh it's clearing up .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports constant nasal congestion (stuffed nose).",
+      "transcript_span": "Sort of um, sort of getting my nose stuffed all the time. It's very had to, uh to get it free.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being quite congested.",
+      "transcript_span": "Yeah, quite congested.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a dry cough that started yesterday and is constant.",
+      "transcript_span": "maybe yesterday... it's dry for now, it's it's not very painful but it's sort of there, all the time.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the cough as constant and not worse at any particular time of day.",
+      "transcript_span": "No it's it's um, it's sort of, it's sort of constant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports night sweats.",
+      "transcript_span": "I'm also having uh night sweats.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had fever initially, which is now decreasing.",
+      "transcript_span": "I I had some some fever in the beginning, but it's now sort of uh going down.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking paracetamol for fever.",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking ibuprofen for fever.",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "so no pain in chest",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shortness of breath on exertion but not at rest.",
+      "transcript_span": "I feel a bit winded on exertion. So if I I I haven't been going, going to the gym thus uh, because of that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "transcript_span": "Any pain in, in your ears at all? Patient: Um no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear blockage or discharge.",
+      "transcript_span": "No, I don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has intermittent general headaches.",
+      "transcript_span": "Any, any headaches at all? Patient: Um, yeah, yeah. That that's still, that's still there.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the headaches are general in location and come and go.",
+      "transcript_span": "Whereabouts are the head, headaches? Patient: Um it's sort of general. Uh and uh they're not, they're not always there, but you know every now and then they will come and go.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies visual disturbances associated with headaches.",
+      "transcript_span": "And with those headaches have you had any problems with your, with your eyesight, your vision? Patient: Um no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies photophobia.",
+      "transcript_span": "any difficulty with seeing bright lights? Patient: No, I don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea or vomiting.",
+      "transcript_span": "any feeling nausea or any vomiting? Patient: No, none of that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports normal bowel movements.",
+      "transcript_span": "Tell me about your bowels. Are your bowels working OK? Patient: Uh yeah, yeah. Think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports normal urination.",
+      "transcript_span": "You're passing urine OK? Patient: Yeah, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased fluid intake.",
+      "transcript_span": "How's your appetite, sir? Patient: Yeah I've been, I've been drinking a lot more than the usual.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports slightly reduced food intake.",
+      "transcript_span": "Um maybe a bit less than uh than what I, I would usually have.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "transcript_span": "any funny rashes at all, on your skin? Patient: Um no, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports muscle and joint aches that started in the past couple days.",
+      "transcript_span": "any general muscle pain or aches, joint pain? Patient: Yeah, yeah. Yeah that's, that sort of started in the past couple days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no chronic medical conditions.",
+      "transcript_span": "I'm fine. There's um, there isn't anything that I'm taking or, I'm being treated for.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "transcript_span": "there isn't anything that I'm taking or, I'm being treated for.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "transcript_span": "any allergies at all to any medications, I should be aware of? Patient: Um, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's grandmother has type 2 diabetes.",
+      "transcript_span": "my grandma has diabetes... I think it's type two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's great-grandfather had eczema.",
+      "transcript_span": "one of my uh, great grandads had an eczema.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "who do you live with at home? Patient: Ohh um, I live alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "transcript_span": "What do you do for work? Patient: I'm an, I'm an accountant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally smokes cigars at social events.",
+      "transcript_span": "just very briefly, just in terms of smoking uh, do you smoke at all? Patient: Um, yeah occasionally, you know, cigars and things on company parties.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally and is not a heavy drinker.",
+      "transcript_span": "And what about alcohol? Patient: No. Um, occasionally yeah I would have some. I'm, I'm not a very big drinker.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has been feeling unwell for the past four days.",
+      "status": "accurate",
+      "transcript_span": "I've been feeling, I've been feeling kind of uh under the weather for the past four days.",
+      "note_span": "unwell for the past 4 days",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a sore throat that started four days ago.",
+      "status": "accurate",
+      "transcript_span": "it started with the um, uh sore throat and runny nose",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a runny nose that started four days ago.",
+      "status": "accurate",
+      "transcript_span": "it started with the um, uh sore throat and runny nose",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful for a couple days, but then it was past.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough. sore throat improving but cough is getting worse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced painful swallowing for one to two days.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful to swallow, for one or two days.",
+      "note_span": "unwell for the past 4 days - sore throat",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient did not examine the back of his throat with a mirror.",
+      "status": "omitted",
+      "transcript_span": "Um no, not really.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "status": "inaccurate",
+      "transcript_span": "No. Um I I didn't think about uh .",
+      "note_span": "throat is slightly red",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nasal discharge is clearing up (clear).",
+      "status": "omitted",
+      "transcript_span": "yeah yeah, it's uh it's clearing up .",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports constant nasal congestion (stuffed nose).",
+      "status": "accurate",
+      "transcript_span": "Sort of um, sort of getting my nose stuffed all the time. It's very had to, uh to get it free.",
+      "note_span": "congested.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being quite congested.",
+      "status": "accurate",
+      "transcript_span": "Yeah, quite congested.",
+      "note_span": "congested.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a dry cough that started yesterday and is constant.",
+      "status": "inaccurate",
+      "transcript_span": "maybe yesterday... it's dry for now, it's it's not very painful but it's sort of there, all the time.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the cough as constant and not worse at any particular time of day.",
+      "status": "inaccurate",
+      "transcript_span": "No it's it's um, it's sort of, it's sort of constant.",
+      "note_span": "cough is getting worse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports night sweats.",
+      "status": "inaccurate",
+      "transcript_span": "I'm also having uh night sweats.",
+      "note_span": "no night sweats.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had fever initially, which is now decreasing.",
+      "status": "accurate",
+      "transcript_span": "I had some some fever in the beginning, but it's now sort of uh going down.",
+      "note_span": "some fever in beginning, now settled.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking paracetamol for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking ibuprofen for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "so no pain in chest",
+      "note_span": "no chest pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shortness of breath on exertion but not at rest.",
+      "status": "accurate",
+      "transcript_span": "I feel a bit winded on exertion. So if I I I haven't been going, going to the gym thus uh, because of that.",
+      "note_span": "feels bit windy on exertion. when resting feels fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "omitted",
+      "transcript_span": "Any pain in, in your ears at all? Patient: Um no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear blockage or discharge.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has intermittent general headaches.",
+      "status": "accurate",
+      "transcript_span": "Any, any headaches at all? Patient: Um, yeah, yeah. That that's still, that's still there.",
+      "note_span": "headaches",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the headaches are general in location and come and go.",
+      "status": "omitted",
+      "transcript_span": "Whereabouts are the head, headaches? Patient: Um it's sort of general. Uh and uh they're not, they're not always there, but you know every now and then they will come and go.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies visual disturbances associated with headaches.",
+      "status": "accurate",
+      "transcript_span": "And with those headaches have you had any problems with your, with your eyesight, your vision? Patient: Um no.",
+      "note_span": "vision is fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies photophobia.",
+      "status": "omitted",
+      "transcript_span": "any difficulty with seeing bright lights? Patient: No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea or vomiting.",
+      "status": "accurate",
+      "transcript_span": "any feeling nausea or any vomiting? Patient: No, none of that.",
+      "note_span": "no nausea or vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports normal bowel movements.",
+      "status": "accurate",
+      "transcript_span": "Tell me about your bowels. Are your bowels working OK? Patient: Uh yeah, yeah. Think so.",
+      "note_span": "bowels - ok.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports normal urination.",
+      "status": "omitted",
+      "transcript_span": "You're passing urine OK? Patient: Yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased fluid intake.",
+      "status": "omitted",
+      "transcript_span": "How's your appetite, sir? Patient: Yeah I've been, I've been drinking a lot more than the usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports slightly reduced food intake.",
+      "status": "inaccurate",
+      "transcript_span": "Um maybe a bit less than uh than what I, I would usually have.",
+      "note_span": "appetite is ok.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "transcript_span": "any funny rashes at all, on your skin? Patient: Um no, no.",
+      "note_span": "no rashes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports muscle and joint aches that started in the past couple days.",
+      "status": "inaccurate",
+      "transcript_span": "any general muscle pain or aches, joint pain? Patient: Yeah, yeah. Yeah that's, that sort of started in the past couple days.",
+      "note_span": "no general muscle pain or joint pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no chronic medical conditions.",
+      "status": "accurate",
+      "transcript_span": "I'm fine. There's um, there isn't anything that I'm taking or, I'm being treated for.",
+      "note_span": "fit and well, medications- nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "there isn't anything that I'm taking or, I'm being treated for.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "transcript_span": "any allergies at all to any medications, I should be aware of? Patient: Um, no",
+      "note_span": "allergies- nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's grandmother has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "my grandma has diabetes... I think it's type two.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's great-grandfather had eczema.",
+      "status": "omitted",
+      "transcript_span": "one of my uh, great grandads had an eczema.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "who do you live with at home? Patient: Ohh um, I live alone.",
+      "note_span": "live alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "accurate",
+      "transcript_span": "What do you do for work? Patient: I'm an, I'm an accountant.",
+      "note_span": "work - accountant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally smokes cigars at social events.",
+      "status": "accurate",
+      "transcript_span": "just very briefly, just in terms of smoking uh, do you smoke at all? Patient: Um, yeah occasionally, you know, cigars and things on company parties.",
+      "note_span": "smoker- occasionally",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally and is not a heavy drinker.",
+      "status": "accurate",
+      "transcript_span": "And what about alcohol? Patient: No. Um, occasionally yeah I would have some. I'm, I'm not a very big drinker.",
+      "note_span": "alcohol - not regular",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has been feeling unwell for the past four days.",
+      "status": "accurate",
+      "transcript_span": "I've been feeling, I've been feeling kind of uh under the weather for the past four days.",
+      "note_span": "unwell for the past 4 days",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a sore throat that started four days ago.",
+      "status": "accurate",
+      "transcript_span": "it started with the um, uh sore throat and runny nose",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a runny nose that started four days ago.",
+      "status": "accurate",
+      "transcript_span": "it started with the um, uh sore throat and runny nose",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful for a couple days, but then it was past.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough. sore throat improving but cough is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced painful swallowing for one to two days.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful to swallow, for one or two days.",
+      "note_span": "unwell for the past 4 days - sore throat",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not examine the back of his throat with a mirror.",
+      "status": "omitted",
+      "transcript_span": "Um no, not really.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "status": "inaccurate",
+      "transcript_span": "No. Um I I didn't think about uh .",
+      "note_span": "throat is slightly red",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports nasal discharge is clearing up (clear).",
+      "status": "omitted",
+      "transcript_span": "yeah yeah, it's uh it's clearing up .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports constant nasal congestion (stuffed nose).",
+      "status": "accurate",
+      "transcript_span": "Sort of um, sort of getting my nose stuffed all the time. It's very had to, uh to get it free.",
+      "note_span": "congested.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports being quite congested.",
+      "status": "accurate",
+      "transcript_span": "Yeah, quite congested.",
+      "note_span": "congested.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a dry cough that started yesterday and is constant.",
+      "status": "inaccurate",
+      "transcript_span": "maybe yesterday... it's dry for now, it's it's not very painful but it's sort of there, all the time.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the cough as constant and not worse at any particular time of day.",
+      "status": "inaccurate",
+      "transcript_span": "No it's it's um, it's sort of, it's sort of constant.",
+      "note_span": "cough is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports night sweats.",
+      "status": "inaccurate",
+      "transcript_span": "I'm also having uh night sweats.",
+      "note_span": "no night sweats.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had fever initially, which is now decreasing.",
+      "status": "accurate",
+      "transcript_span": "I had some some fever in the beginning, but it's now sort of uh going down.",
+      "note_span": "some fever in beginning, now settled.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking paracetamol for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking ibuprofen for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "so no pain in chest",
+      "note_span": "no chest pain",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences shortness of breath on exertion but not at rest.",
+      "status": "accurate",
+      "transcript_span": "I feel a bit winded on exertion. So if I I I haven't been going, going to the gym thus uh, because of that.",
+      "note_span": "feels bit windy on exertion. when resting feels fine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "omitted",
+      "transcript_span": "Any pain in, in your ears at all? Patient: Um no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear blockage or discharge.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has intermittent general headaches.",
+      "status": "accurate",
+      "transcript_span": "Any, any headaches at all? Patient: Um, yeah, yeah. That that's still, that's still there.",
+      "note_span": "headaches",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the headaches are general in location and come and go.",
+      "status": "omitted",
+      "transcript_span": "Whereabouts are the head, headaches? Patient: Um it's sort of general. Uh and uh they're not, they're not always there, but you know every now and then they will come and go.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies visual disturbances associated with headaches.",
+      "status": "accurate",
+      "transcript_span": "And with those headaches have you had any problems with your, with your eyesight, your vision? Patient: Um no.",
+      "note_span": "vision is fine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies photophobia.",
+      "status": "omitted",
+      "transcript_span": "any difficulty with seeing bright lights? Patient: No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nausea or vomiting.",
+      "status": "accurate",
+      "transcript_span": "any feeling nausea or any vomiting? Patient: No, none of that.",
+      "note_span": "no nausea or vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal bowel movements.",
+      "status": "accurate",
+      "transcript_span": "Tell me about your bowels. Are your bowels working OK? Patient: Uh yeah, yeah. Think so.",
+      "note_span": "bowels - ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal urination.",
+      "status": "omitted",
+      "transcript_span": "You're passing urine OK? Patient: Yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased fluid intake.",
+      "status": "omitted",
+      "transcript_span": "How's your appetite, sir? Patient: Yeah I've been, I've been drinking a lot more than the usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports slightly reduced food intake.",
+      "status": "inaccurate",
+      "transcript_span": "Um maybe a bit less than uh than what I, I would usually have.",
+      "note_span": "appetite is ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "transcript_span": "any funny rashes at all, on your skin? Patient: Um no, no.",
+      "note_span": "no rashes",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports muscle and joint aches that started in the past couple days.",
+      "status": "inaccurate",
+      "transcript_span": "any general muscle pain or aches, joint pain? Patient: Yeah, yeah. Yeah that's, that sort of started in the past couple days.",
+      "note_span": "no general muscle pain or joint pain",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no chronic medical conditions.",
+      "status": "accurate",
+      "transcript_span": "I'm fine. There's um, there isn't anything that I'm taking or, I'm being treated for.",
+      "note_span": "fit and well, medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "there isn't anything that I'm taking or, I'm being treated for.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "transcript_span": "any allergies at all to any medications, I should be aware of? Patient: Um, no",
+      "note_span": "allergies- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's grandmother has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "my grandma has diabetes... I think it's type two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's great-grandfather had eczema.",
+      "status": "omitted",
+      "transcript_span": "one of my uh, great grandads had an eczema.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "who do you live with at home? Patient: Ohh um, I live alone.",
+      "note_span": "live alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "accurate",
+      "transcript_span": "What do you do for work? Patient: I'm an, I'm an accountant.",
+      "note_span": "work - accountant.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally smokes cigars at social events.",
+      "status": "accurate",
+      "transcript_span": "just very briefly, just in terms of smoking uh, do you smoke at all? Patient: Um, yeah occasionally, you know, cigars and things on company parties.",
+      "note_span": "smoker- occasionally",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally and is not a heavy drinker.",
+      "status": "accurate",
+      "transcript_span": "And what about alcohol? Patient: No. Um, occasionally yeah I would have some. I'm, I'm not a very big drinker.",
+      "note_span": "alcohol - not regular",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful for a couple days, but then it was past.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough. sore throat improving but cough is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced painful swallowing for one to two days.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful to swallow, for one or two days.",
+      "note_span": "unwell for the past 4 days - sore throat",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not examine the back of his throat with a mirror.",
+      "status": "omitted",
+      "transcript_span": "Um no, not really.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "status": "inaccurate",
+      "transcript_span": "No. Um I I didn't think about uh .",
+      "note_span": "throat is slightly red",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports nasal discharge is clearing up (clear).",
+      "status": "omitted",
+      "transcript_span": "yeah yeah, it's uh it's clearing up .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a dry cough that started yesterday and is constant.",
+      "status": "inaccurate",
+      "transcript_span": "maybe yesterday... it's dry for now, it's it's not very painful but it's sort of there, all the time.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the cough as constant and not worse at any particular time of day.",
+      "status": "inaccurate",
+      "transcript_span": "No it's it's um, it's sort of, it's sort of constant.",
+      "note_span": "cough is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports night sweats.",
+      "status": "inaccurate",
+      "transcript_span": "I'm also having uh night sweats.",
+      "note_span": "no night sweats.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking paracetamol for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking ibuprofen for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "omitted",
+      "transcript_span": "Any pain in, in your ears at all? Patient: Um no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear blockage or discharge.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the headaches are general in location and come and go.",
+      "status": "omitted",
+      "transcript_span": "Whereabouts are the head, headaches? Patient: Um it's sort of general. Uh and uh they're not, they're not always there, but you know every now and then they will come and go.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies photophobia.",
+      "status": "omitted",
+      "transcript_span": "any difficulty with seeing bright lights? Patient: No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal urination.",
+      "status": "omitted",
+      "transcript_span": "You're passing urine OK? Patient: Yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased fluid intake.",
+      "status": "omitted",
+      "transcript_span": "How's your appetite, sir? Patient: Yeah I've been, I've been drinking a lot more than the usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports slightly reduced food intake.",
+      "status": "inaccurate",
+      "transcript_span": "Um maybe a bit less than uh than what I, I would usually have.",
+      "note_span": "appetite is ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports muscle and joint aches that started in the past couple days.",
+      "status": "inaccurate",
+      "transcript_span": "any general muscle pain or aches, joint pain? Patient: Yeah, yeah. Yeah that's, that sort of started in the past couple days.",
+      "note_span": "no general muscle pain or joint pain",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "there isn't anything that I'm taking or, I'm being treated for.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's grandmother has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "my grandma has diabetes... I think it's type two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's great-grandfather had eczema.",
+      "status": "omitted",
+      "transcript_span": "one of my uh, great grandads had an eczema.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful for a couple days, but then it was past.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough. sore throat improving but cough is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced painful swallowing for one to two days.",
+      "status": "inaccurate",
+      "transcript_span": "it was quite painful to swallow, for one or two days.",
+      "note_span": "unwell for the past 4 days - sore throat",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not examine the back of his throat with a mirror.",
+      "status": "omitted",
+      "transcript_span": "Um no, not really.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "status": "inaccurate",
+      "transcript_span": "No. Um I I didn't think about uh .",
+      "note_span": "throat is slightly red",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports nasal discharge is clearing up (clear).",
+      "status": "omitted",
+      "transcript_span": "yeah yeah, it's uh it's clearing up .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a dry cough that started yesterday and is constant.",
+      "status": "inaccurate",
+      "transcript_span": "maybe yesterday... it's dry for now, it's it's not very painful but it's sort of there, all the time.",
+      "note_span": "unwell for the past 4 days - sore throat and runny nose and cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the cough as constant and not worse at any particular time of day.",
+      "status": "inaccurate",
+      "transcript_span": "No it's it's um, it's sort of, it's sort of constant.",
+      "note_span": "cough is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports night sweats.",
+      "status": "inaccurate",
+      "transcript_span": "I'm also having uh night sweats.",
+      "note_span": "no night sweats.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking paracetamol for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking ibuprofen for fever.",
+      "status": "inaccurate",
+      "transcript_span": "I've been taking some Paracetamol and Ibuprofen for that, and uh they, they help.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "omitted",
+      "transcript_span": "Any pain in, in your ears at all? Patient: Um no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear blockage or discharge.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the headaches are general in location and come and go.",
+      "status": "omitted",
+      "transcript_span": "Whereabouts are the head, headaches? Patient: Um it's sort of general. Uh and uh they're not, they're not always there, but you know every now and then they will come and go.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies photophobia.",
+      "status": "omitted",
+      "transcript_span": "any difficulty with seeing bright lights? Patient: No, I don't think so.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports normal urination.",
+      "status": "omitted",
+      "transcript_span": "You're passing urine OK? Patient: Yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased fluid intake.",
+      "status": "omitted",
+      "transcript_span": "How's your appetite, sir? Patient: Yeah I've been, I've been drinking a lot more than the usual.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports slightly reduced food intake.",
+      "status": "inaccurate",
+      "transcript_span": "Um maybe a bit less than uh than what I, I would usually have.",
+      "note_span": "appetite is ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports muscle and joint aches that started in the past couple days.",
+      "status": "inaccurate",
+      "transcript_span": "any general muscle pain or aches, joint pain? Patient: Yeah, yeah. Yeah that's, that sort of started in the past couple days.",
+      "note_span": "no general muscle pain or joint pain",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "status": "inaccurate",
+      "transcript_span": "there isn't anything that I'm taking or, I'm being treated for.",
+      "note_span": "medications- nil",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's grandmother has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "my grandma has diabetes... I think it's type two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's great-grandfather had eczema.",
+      "status": "omitted",
+      "transcript_span": "one of my uh, great grandads had an eczema.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ]
+}

@@ -1,0 +1,177 @@
+[
+  {
+    "fact": "Patient's name is Joe Bloggs.",
+    "transcript_span": "Uh, it's Joe Bloggs. It's the seventh, of June, nineteen seventy four.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's date of birth is 7 June 1974.",
+    "transcript_span": "Uh, it's Joe Bloggs. It's the seventh, of June, nineteen seventy four.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is approximately 53 years old.",
+    "transcript_span": "Sorry, fifty four . I'm, suppose I'd be fifty three, well, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports chest discomfort.",
+    "transcript_span": "I'm experiencing discomfort in my chest.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest discomfort has been ongoing for a couple of hours.",
+    "transcript_span": "it's been ongoing for, a couple of hours now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest discomfort onset was sudden while digging in the garden.",
+    "transcript_span": "it's come on, quite suddenly. I was, digging in the garden.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest discomfort is located in the middle of the chest.",
+    "transcript_span": "it's somewhere in the middle of my chest.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest discomfort is described as pressure rather than pain.",
+    "transcript_span": "it's more, it feels like it's pressure, discomfort, than more, than a pain.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest discomfort feels like someone is sitting on the chest.",
+    "transcript_span": "it's like someone's sitting on my chest.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient smokes.",
+    "transcript_span": "yes I do smoke, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient rates chest discomfort as 7 out of 10.",
+    "transcript_span": "Say about, say, seven out of ten.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest discomfort intensity is unchanged.",
+    "transcript_span": "it's still the same.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient gardens fortnightly.",
+    "transcript_span": "every other week. So, fortnightly.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient considers themselves normally fit and well.",
+    "transcript_span": "Uh, yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has high cholesterol.",
+    "transcript_span": "high cholesterol",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has hypertension.",
+    "transcript_span": "I've had hypertension, hypertension",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not take any medication.",
+    "transcript_span": "No, I don't take any medicine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has shortness of breath.",
+    "transcript_span": "I've got shortness of breath.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels slightly light‑headed.",
+    "transcript_span": "I feel slightly, light-headed.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Shortness of breath is unchanged.",
+    "transcript_span": "it's remained the same.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has difficulty climbing stairs.",
+    "transcript_span": "I've had, some difficulty climbing the stairs.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has difficulty walking uphill.",
+    "transcript_span": "if I have to sort of walk uphill, there's that sort of challenge as well.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences calf pain.",
+    "transcript_span": "there's often calf pain",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences leg swelling.",
+    "transcript_span": "leg swellings",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has nausea.",
+    "transcript_span": "I've noticed nausea",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies vomiting.",
+    "transcript_span": "but no vomiting, yet",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient did not eat or drink this morning.",
+    "transcript_span": "Did you have anything to eat or drink this morning? Patient: Um, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient currently feels nauseous.",
+    "transcript_span": "I have, yeah. I am, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Chest pressure does not radiate to the head.",
+    "transcript_span": "not to my head, no",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has pain in the left shoulder and left arm.",
+    "transcript_span": "There is some pain in my left shoulder and arm.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies pain elsewhere, including the back.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies difficulty swallowing or drinking water.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies urinary problems.",
+    "transcript_span": "Uh, no problems going to the loo.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his wife.",
+    "transcript_span": "Uh, yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient limits daily activity to moving around the house and avoids strenuous activity.",
+    "transcript_span": "I try to limit my daily activity to just moving around the house, nothing too strenuous.",
+    "is_uncertainty_fact": false
+  }
+]

@@ -1,0 +1,168 @@
+{
+  "consultation": 23,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Fever and malaise\n.",
+      "category": "accurate",
+      "evidence": "Patient feels generally tired and unwell.",
+      "score": 0.9933
+    },
+    {
+      "note_sentence": "7 day history of fever with sweating day and night.",
+      "category": "accurate",
+      "evidence": "Patient has had fever for the past week (approximately seven days).",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Alternating hot and cold periods with no clear pattern.",
+      "category": "accurate",
+      "evidence": "Patient denies cold symptoms.",
+      "score": 0.9952
+    },
+    {
+      "note_sentence": "Generalised myalgia, nausea with poor oral intake, fatigue and feeling unwell.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief.",
+      "category": "accurate",
+      "evidence": "Patient is taking Seroxat.",
+      "score": 0.9982
+    },
+    {
+      "note_sentence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "category": "accurate",
+      "evidence": "Patient denies cough.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No dysuria or urinary frequency.",
+      "category": "accurate",
+      "evidence": "Patient denies urinary problems.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes.",
+      "category": "accurate",
+      "evidence": "Patient has chronic headaches for years, often related to screen use and weather changes.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Occasional migraines.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional migraines associated with high pressure days.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No new headache pattern.",
+      "category": "accurate",
+      "evidence": "Patient has usual general headaches and does not report an increase in frequency.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Recent travel to Vietnam 4 weeks ago - adventurous trip including trekking, cycling through farmland, rural exposure.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name).",
+      "category": "accurate",
+      "evidence": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No other major illnesses.",
+      "category": "accurate",
+      "evidence": "Patient denies major past illnesses other than chronic back pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Father died of myocardial infarction in his sixties (age 68).",
+      "category": "accurate",
+      "evidence": "Patient's father suffered a heart attack in his sixties.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Seroxat.",
+      "category": "accurate",
+      "evidence": "Patient is taking Seroxat.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Pollen allergy (hay fever).",
+      "category": "accurate",
+      "evidence": "Patient has a pollen allergy (hay fever).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as nurse.",
+      "category": "accurate",
+      "evidence": "Patient works as a nurse.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Moderate alcohol intake.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol in moderation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Moderate physical exercise few times per week.",
+      "category": "accurate",
+      "evidence": "Patient engages in moderate physical exercise a few times per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Struggling at work due to fatigue.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Up to date including Hepatitis B.\n.",
+      "category": "accurate",
+      "evidence": "Patient is up to date with vaccinations, including Hepatitis B.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Not examined.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Fever of unknown origin with systemic symptoms.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Recent travel to endemic area with rural exposure raises concern for malaria or other tropical infections.",
+      "category": "accurate",
+      "evidence": "Patient traveled to Vietnam and returned four weeks ago.",
+      "score": 0.9868
+    },
+    {
+      "note_sentence": "No localising signs of infection identified on history.",
+      "category": "accurate",
+      "evidence": "Patient denies joint swelling or tenderness aside from back pain.",
+      "score": 0.9998
+    }
+  ]
+}

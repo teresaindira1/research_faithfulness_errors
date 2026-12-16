@@ -1,0 +1,72 @@
+{
+  "consultation": 22,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "accurate",
+      "evidence": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "score": 0.9779
+    },
+    {
+      "note_sentence": "You are in a private place at home and able to speak to me confidentially.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "\"Chest discomfort\".",
+      "category": "accurate",
+      "evidence": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder.",
+      "category": "accurate",
+      "evidence": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No palpitations, feels a bit stressed about situation, no heart beat faster than usual today.",
+      "category": "accurate",
+      "evidence": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "Ex smoker- 10 cigarettes per day for the past 15 years.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father died of a heart attack and mother had some heart problems.",
+      "category": "accurate",
+      "evidence": "Patient's father died of a heart attack around age sixty.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ex smoker - 10 cigarettes a day.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Alcohol - 7-8 pints a week.",
+      "category": "accurate",
+      "evidence": "Patient consumes about seven to eight pints of beer per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Overweight.",
+      "category": "accurate",
+      "evidence": "Patient reports being overweight.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient is alone at home; no one else is in the house.",
+      "score": 0.9998
+    }
+  ]
+}

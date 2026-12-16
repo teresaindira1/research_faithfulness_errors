@@ -1,0 +1,114 @@
+{
+  "consultation": 21,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You are calling from Babylon.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You are in a private location for a confidential discussion.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You are somewhere private and able to have a discussion confidentially.",
+      "category": "accurate",
+      "evidence": "Patient works as a computer scientist.",
+      "score": 0.8832
+    },
+    {
+      "note_sentence": "Current problem: difficulty breathing.",
+      "category": "accurate",
+      "evidence": "Patient reports difficulty breathing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Stung by insect recently.",
+      "category": "accurate",
+      "evidence": "Patient reports a rash on his arm at the site of the insect sting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Rash on arm where stung.",
+      "category": "accurate",
+      "evidence": "Patient reports a rash on his arm at the site of the insect sting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Swelling in lips and tongue.",
+      "category": "accurate",
+      "evidence": "Patient reports mild swelling of the right side of his lip.",
+      "score": 0.9966
+    },
+    {
+      "note_sentence": "This occurred a few minutes ago.",
+      "category": "accurate",
+      "evidence": "Patient reports that the insect sting occurred a few minutes ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No history of anaphylaxis.",
+      "category": "accurate",
+      "evidence": "Patient denies a history of anaphylaxis.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Never been given an epipen.",
+      "category": "accurate",
+      "evidence": "Patient has never been given an EpiPen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No swelling of lips.",
+      "category": "accurate",
+      "evidence": "Patient reports that the rash is not markedly swollen, feeling only blotchy.",
+      "score": 0.9882
+    },
+    {
+      "note_sentence": "Past medical history: nil.",
+      "category": "accurate",
+      "evidence": "Patient reports no other medical conditions.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Penicillin.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to penicillin.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No family history of acute illness.",
+      "category": "accurate",
+      "evidence": "Patient denies any family history of acute reactions or relevant illnesses.",
+      "score": 0.9944
+    },
+    {
+      "note_sentence": "Anxiety.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling slightly anxious about his breathing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Social history: Work: works as computer scientist.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Living alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Cats.",
+      "category": "accurate",
+      "evidence": "Patient has a cat at home.",
+      "score": 0.9998
+    }
+  ]
+}

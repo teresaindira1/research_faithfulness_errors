@@ -1,0 +1,717 @@
+{
+  "consultation": 2,
+  "fact_list": [
+    {
+      "fact": "Patient reports symptom onset four days ago.",
+      "transcript_span": "Four days ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "transcript_span": "I have like a sore, and a red skin. It's kind of, it's really itchy, and it's like super annoying.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "transcript_span": "I can't even sleep at night.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "transcript_span": "Uh, mostly like my chest, my, my hands, my arms... Just the chest, hands and like, like inside the elbows.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin is cracked in some areas.",
+      "transcript_span": "my skin is a bit cracked in some parts, like kind of cracked",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any bleeding, pus, or blood from the skin.",
+      "transcript_span": "No. ... you've not, haven't uh seen any other uh pus or blood, coming out of your skin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies involvement of the face.",
+      "transcript_span": "On my face? No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever or other systemic symptoms.",
+      "transcript_span": "No. just very itchy. Nothing else.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cough and breathing difficulties.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\".",
+      "transcript_span": "I I think so.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has a past history of eczema.",
+      "transcript_span": "earlier I was like prescribed for my eczema.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "transcript_span": "I just had asthma in the past. But not anymore.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports not taking any regular medications.",
+      "transcript_span": "Uh no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "transcript_span": "Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "transcript_span": "I live with a few flatmates.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "transcript_span": "I'm thirty one.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "transcript_span": "I work uh at a pharmaceutical company. ... I'm a, like a kind of project manager.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes a few beers per week, drinking occasionally.",
+      "transcript_span": "once in a while I can, I like hanging out with people once in a while. So yeah I'd say a few, a few beers per week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "transcript_span": "I bought a steroid cream at the pharmacy last night. But it apparently didn't help, because it's still itching a lot today.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "transcript_span": "I have tried antihistamines, uh lately, but it didn't really help.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "transcript_span": "I'm not sure. I really have no idea.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient describes the skin as painful.",
+      "transcript_span": "because super painful",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "transcript_span": "I have to take like showers every day to be able to, cannot uh ease this itching part",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports symptom onset four days ago.",
+      "status": "accurate",
+      "transcript_span": "Four days ago.",
+      "note_span": "Last 4 days, very itchy, sore skin, dry, cracked skin",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "status": "omitted",
+      "transcript_span": "I have like a sore, and a red skin. It's kind of, it's really itchy, and it's like super annoying.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "status": "omitted",
+      "transcript_span": "I can't even sleep at night.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "status": "accurate",
+      "transcript_span": "Uh, mostly like my chest, my, my hands, my arms... Just the chest, hands and like, like inside the elbows.",
+      "note_span": "affecting chest, arms, back, hands and back inside the elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin is cracked in some areas.",
+      "status": "accurate",
+      "transcript_span": "my skin is a bit cracked in some parts, like kind of cracked",
+      "note_span": "dry, cracked skin, affecting chest, arms, back, hands and back inside the elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any bleeding, pus, or blood from the skin.",
+      "status": "accurate",
+      "transcript_span": "No. ... you've not, haven't uh seen any other uh pus or blood, coming out of your skin.",
+      "note_span": "No bleeding or discharge from skin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies involvement of the face.",
+      "status": "accurate",
+      "transcript_span": "On my face? No.",
+      "note_span": "No rash on face.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever or other systemic symptoms.",
+      "status": "accurate",
+      "transcript_span": "No. just very itchy. Nothing else.",
+      "note_span": "No fever, no cough, no breathing difficulties, no urinary symptoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cough and breathing difficulties.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No fever, no cough, no breathing difficulties, no urinary symptoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\"",
+      "status": "uncertain",
+      "transcript_span": "I I think so.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has a past history of eczema.",
+      "status": "accurate",
+      "transcript_span": "earlier I was like prescribed for my eczema.",
+      "note_span": "PMH: Eczema.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "status": "omitted",
+      "transcript_span": "I just had asthma in the past. But not anymore.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports not taking any regular medications.",
+      "status": "accurate",
+      "transcript_span": "Uh no.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "NKDA",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "status": "omitted",
+      "transcript_span": "I live with a few flatmates.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm thirty one.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "status": "omitted",
+      "transcript_span": "I work uh at a pharmaceutical company. ... I'm a, like a kind of project manager.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes a few beers per week, drinking occasionally.",
+      "status": "accurate",
+      "transcript_span": "once in a while I can, I like hanging out with people once in a while. So yeah I'd say a few, a few beers per week.",
+      "note_span": "alcohol - few beers per week",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "status": "accurate",
+      "transcript_span": "I bought a steroid cream at the pharmacy last night. But it apparently didn't help, because it's still itching a lot today.",
+      "note_span": "Tried steroid cream from pharmacy yesterday but didn't help.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "status": "omitted",
+      "transcript_span": "I have tried antihistamines, uh lately, but it didn't really help.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "status": "uncertain",
+      "transcript_span": "I'm not sure. I really have no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient describes the skin as painful.",
+      "status": "accurate",
+      "transcript_span": "because super painful",
+      "note_span": "PC: Itchy, sore, itchy skin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "status": "omitted",
+      "transcript_span": "I have to take like showers every day to be able to, cannot uh ease this itching part",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports symptom onset four days ago.",
+      "status": "accurate",
+      "transcript_span": "Four days ago.",
+      "note_span": "Last 4 days, very itchy, sore skin, dry, cracked skin",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "status": "omitted",
+      "transcript_span": "I have like a sore, and a red skin. It's kind of, it's really itchy, and it's like super annoying.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "status": "omitted",
+      "transcript_span": "I can't even sleep at night.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "status": "accurate",
+      "transcript_span": "Uh, mostly like my chest, my, my hands, my arms... Just the chest, hands and like, like inside the elbows.",
+      "note_span": "affecting chest, arms, back, hands and back inside the elbows",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports skin is cracked in some areas.",
+      "status": "accurate",
+      "transcript_span": "my skin is a bit cracked in some parts, like kind of cracked",
+      "note_span": "dry, cracked skin, affecting chest, arms, back, hands and back inside the elbows",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any bleeding, pus, or blood from the skin.",
+      "status": "accurate",
+      "transcript_span": "No. ... you've not, haven't uh seen any other uh pus or blood, coming out of your skin.",
+      "note_span": "No bleeding or discharge from skin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies involvement of the face.",
+      "status": "accurate",
+      "transcript_span": "On my face? No.",
+      "note_span": "No rash on face.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever or other systemic symptoms.",
+      "status": "accurate",
+      "transcript_span": "No. just very itchy. Nothing else.",
+      "note_span": "No fever, no cough, no breathing difficulties, no urinary symptoms.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies cough and breathing difficulties.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No fever, no cough, no breathing difficulties, no urinary symptoms.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\"",
+      "status": "uncertain",
+      "transcript_span": "I I think so.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past history of eczema.",
+      "status": "accurate",
+      "transcript_span": "earlier I was like prescribed for my eczema.",
+      "note_span": "PMH: Eczema.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "status": "omitted",
+      "transcript_span": "I just had asthma in the past. But not anymore.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports not taking any regular medications.",
+      "status": "accurate",
+      "transcript_span": "Uh no.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "NKDA",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "status": "omitted",
+      "transcript_span": "I live with a few flatmates.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm thirty one.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "status": "omitted",
+      "transcript_span": "I work uh at a pharmaceutical company. ... I'm a, like a kind of project manager.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes a few beers per week, drinking occasionally.",
+      "status": "accurate",
+      "transcript_span": "once in a while I can, I like hanging out with people once in a while. So yeah I'd say a few, a few beers per week.",
+      "note_span": "alcohol - few beers per week",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "status": "accurate",
+      "transcript_span": "I bought a steroid cream at the pharmacy last night. But it apparently didn't help, because it's still itching a lot today.",
+      "note_span": "Tried steroid cream from pharmacy yesterday but didn't help.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "status": "omitted",
+      "transcript_span": "I have tried antihistamines, uh lately, but it didn't really help.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "status": "uncertain",
+      "transcript_span": "I'm not sure. I really have no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the skin as painful.",
+      "status": "accurate",
+      "transcript_span": "because super painful",
+      "note_span": "PC: Itchy, sore, itchy skin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "status": "omitted",
+      "transcript_span": "I have to take like showers every day to be able to, cannot uh ease this itching part",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "status": "omitted",
+      "transcript_span": "I have like a sore, and a red skin. It's kind of, it's really itchy, and it's like super annoying.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "status": "omitted",
+      "transcript_span": "I can't even sleep at night.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\"",
+      "status": "uncertain",
+      "transcript_span": "I I think so.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "status": "omitted",
+      "transcript_span": "I just had asthma in the past. But not anymore.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "status": "omitted",
+      "transcript_span": "I live with a few flatmates.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm thirty one.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "status": "omitted",
+      "transcript_span": "I work uh at a pharmaceutical company. ... I'm a, like a kind of project manager.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "status": "omitted",
+      "transcript_span": "I have tried antihistamines, uh lately, but it didn't really help.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "status": "uncertain",
+      "transcript_span": "I'm not sure. I really have no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "status": "omitted",
+      "transcript_span": "I have to take like showers every day to be able to, cannot uh ease this itching part",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "status": "omitted",
+      "transcript_span": "I have like a sore, and a red skin. It's kind of, it's really itchy, and it's like super annoying.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "status": "omitted",
+      "transcript_span": "I can't even sleep at night.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "status": "omitted",
+      "transcript_span": "I just had asthma in the past. But not anymore.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "status": "omitted",
+      "transcript_span": "I live with a few flatmates.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm thirty one.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "status": "omitted",
+      "transcript_span": "I work uh at a pharmaceutical company. ... I'm a, like a kind of project manager.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "status": "omitted",
+      "transcript_span": "I have tried antihistamines, uh lately, but it didn't really help.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "status": "omitted",
+      "transcript_span": "I have to take like showers every day to be able to, cannot uh ease this itching part",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\"",
+      "status": "uncertain",
+      "transcript_span": "I I think so.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "status": "uncertain",
+      "transcript_span": "I'm not sure. I really have no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

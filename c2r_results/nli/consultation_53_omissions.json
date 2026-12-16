@@ -1,0 +1,300 @@
+{
+  "consultation": 53,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "2-3 days wheeziness and shortness of breath."
+    },
+    {
+      "fact": "Patient reports shortness of breath for 2-3 days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "2-3 days wheeziness and shortness of breath."
+    },
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9503,
+      "evidence": "Similar wheezing symptoms in adulthood previously but cannot recall when."
+    },
+    {
+      "fact": "Patient had asthma in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0042,
+      "evidence": "Childhood asthma (quite bad, required hospitalisation occasionally, missed school)."
+    },
+    {
+      "fact": "Patient had hay fever in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0262,
+      "evidence": "Also hay fever and eczema as child."
+    },
+    {
+      "fact": "Patient had eczema in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0034,
+      "evidence": "Also hay fever and eczema as child."
+    },
+    {
+      "fact": "Patient described childhood asthma as quite severe.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9995,
+      "evidence": "2-3 days wheeziness and shortness of breath."
+    },
+    {
+      "fact": "Patient uses an asthma inhaler.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0035,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "status": "omitted",
+      "max_entailment": 0.089,
+      "max_contradiction": 0.9102,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient has been hospitalized for asthma occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9849,
+      "evidence": "Childhood asthma (quite bad, required hospitalisation occasionally, missed school)."
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "status": "omitted",
+      "max_entailment": 0.1257,
+      "max_contradiction": 0.9992,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient occasionally missed school due to asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0349,
+      "evidence": "Childhood asthma (quite bad, required hospitalisation occasionally, missed school)."
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "status": "omitted",
+      "max_entailment": 0.4478,
+      "max_contradiction": 0.6512,
+      "evidence": "Asthma resolved 3-4 years ago."
+    },
+    {
+      "fact": "Patient has a cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0007,
+      "evidence": "Associated with cough and fever (37\u00b0C)."
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Associated with cough and fever (37\u00b0C)."
+    },
+    {
+      "fact": "Patient has fever.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9996,
+      "evidence": "Associated with cough and fever (37\u00b0C)."
+    },
+    {
+      "fact": "Patient cannot walk to work due to shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0612,
+      "evidence": "Unable to walk to work due to shortness of breath."
+    },
+    {
+      "fact": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.2245,
+      "evidence": "Unable to walk to work due to shortness of breath."
+    },
+    {
+      "fact": "Patient denies producing phlegm when coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9994,
+      "evidence": "Not woken at night."
+    },
+    {
+      "fact": "Patient denies blood in sputum.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No haemoptysis."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient denies being woken at night by symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9996,
+      "evidence": "Currently asymptomatic at rest."
+    },
+    {
+      "fact": "Patient denies ability to exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Unable to walk to work due to shortness of breath."
+    },
+    {
+      "fact": "Patient denies having a peak flow meter at home.",
+      "status": "accurate",
+      "max_entailment": 0.9975,
+      "max_contradiction": 0.9997,
+      "evidence": "Currently asymptomatic at rest."
+    },
+    {
+      "fact": "Patient has been using an asthma inhaler over the last three to four years.",
+      "status": "omitted",
+      "max_entailment": 0.0275,
+      "max_contradiction": 0.9356,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient uses salbutamol inhaler.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.45,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0077,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "omitted",
+      "max_entailment": 0.0138,
+      "max_contradiction": 0.9985,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9989,
+      "max_contradiction": 0.9993,
+      "evidence": "Also hay fever and eczema as child."
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "status": "omitted",
+      "max_entailment": 0.4482,
+      "max_contradiction": 0.9993,
+      "evidence": "Also hay fever and eczema as child."
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.002,
+      "max_contradiction": 0.9996,
+      "evidence": "Alcohol: one glass of wine every 2-3 days."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9896,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Alcohol: one glass of wine every 2-3 days."
+    },
+    {
+      "fact": "Patient lives with partner.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0035,
+      "evidence": "Lives with partner."
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.8832,
+      "evidence": "Engineer."
+    },
+    {
+      "fact": "Patient currently works from home or takes sick leave due to symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Recently working from home/on sick leave."
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Not woken at night."
+    },
+    {
+      "fact": "Patient can go up and down stairs without difficulty.",
+      "status": "accurate",
+      "max_entailment": 0.9969,
+      "max_contradiction": 0.9995,
+      "evidence": "Able to climb stairs."
+    },
+    {
+      "fact": "Patient measured temperature of 37\u00b0C.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Associated with cough and fever (37\u00b0C)."
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "status": "accurate",
+      "max_entailment": 0.7899,
+      "max_contradiction": 0.8137,
+      "evidence": "Salbutamol inhaler normally every few weeks, also used with exercise."
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "status": "omitted",
+      "max_entailment": 0.0868,
+      "max_contradiction": 0.9994,
+      "evidence": "Asthma resolved 3-4 years ago."
+    }
+  ]
+}

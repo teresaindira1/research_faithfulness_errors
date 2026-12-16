@@ -1,0 +1,1084 @@
+{
+  "consultation": 7,
+  "fact_list": [
+    {
+      "fact": "Patient is 50 years old.",
+      "transcript_span": "Patient: ... I'm fifty years old now ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been feeling unwell for a good few days.",
+      "transcript_span": "Patient: And I haven't been feeling well, for, a good few days, now",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels run-down.",
+      "transcript_span": "Patient: Uh, I just feel a bit, run-down, you know I've got, a cough, a cold.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "transcript_span": "Patient: Uh, yeah, yeah, mean, mostly, dry ... a wee bit in the morning it's a bit worse ... fairly dry",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports having a cold.",
+      "transcript_span": "Patient: Uh, I just feel a bit, run-down, you know I've got, a cough, a cold.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a sore throat.",
+      "transcript_span": "Patient: Yeah, ugh, yeah, yeah. I've, I've had a bit of a sore throat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "transcript_span": "Patient: ... my hearing's, you know it's not as good as it used to be ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shortness of breath.",
+      "transcript_span": "Patient: Yeah, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "Patient: No, no it's, it's, it's weird ... but it's not ... it's not pain, you know, as such.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "transcript_span": "Patient: Yeah, yeah that's, that's, that's, that's definitely something I've noticed ... get out and, get the blanket off, and put it back on again ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "transcript_span": "Patient: But uh, no I mean, no you know, you know, I can, I just feel it in my forehead but, I mean, I haven't, haven't, you know, used a thermometer or anything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "transcript_span": "Patient: Uh, the, the first, the first day I had, you know a wee bit ... of diarrhoea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ongoing diarrhoea.",
+      "transcript_span": "Patient: ... apart from that, , no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "transcript_span": "Patient: ... my appetite's been, been all right yeah, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "transcript_span": "Patient: ... when you're bending like, elbows and knees and just, just a wee bit, kinda stiff ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "transcript_span": "Patient: ... it would have been Saturday ... about five days ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "transcript_span": "Patient: I don't know whether it's like, you know, the restaurant we went to ... I don't know, you know. So, nothing that I can see.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "transcript_span": "Patient: ... I've got the diabetes. ... Patient: Uh, it's, it's uh, type, two, two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "transcript_span": "Patient: ... he took my blood pressure and that said that was, that was high, uh, high, higher than it should be.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "transcript_span": "Patient: I'm a wee bit, on the chunky side ... I've got a wee bit round the midriff, the spare tyre's, definitely there.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "transcript_span": "Patient: ... it's ... Metformin?",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "transcript_span": "Patient: ... Lisinopril? ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "transcript_span": "Patient: ... a wee bit of Aspirin or whatever every now and again.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "transcript_span": "Patient: Uh, not that I'm, not that I'm aware of ... No, nothing, nothing that I'm aware of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "transcript_span": "Patient: Uh, no, no, kids, the kids have uh, they've flown the nest. So uh, now it's just me and the missus.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "transcript_span": "Patient: ... it's one of the, there's a wee factory ... we just manufacture like ... steel parts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "transcript_span": "Patient: Nine, nine pints in a week, I would say.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "transcript_span": "Patient: ... a wee, every now and again, but I'm, I am trying to cut that down. I've got a wee ... vaporisers.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "transcript_span": "Patient: I'm not sure if that's related or not.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient experiences night sweats, keeping his wife awake.",
+      "transcript_span": "Patient: ... keeping her up at night ... it's not pleasant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea, vomiting, and abdominal pain.",
+      "transcript_span": "Patient: ... apart from that, no.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I'm fifty years old now ...",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been feeling unwell for a good few days.",
+      "status": "accurate",
+      "transcript_span": "Patient: And I haven't been feeling well, for, a good few days, now",
+      "note_span": "PC: Not feeling well for a few days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels run-down.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, I just feel a bit, run-down, you know I've got, a cough, a cold.",
+      "note_span": "Feels rundown, has a cough, sniffles, dry cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, yeah, yeah, mean, mostly, dry ... a wee bit in the morning it's a bit worse ... fairly dry",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports having a cold.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, I just feel a bit, run-down, you know I've got, a cough, a cold.",
+      "note_span": "Feels rundown, has a cough, sniffles, dry cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a sore throat.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, ugh, yeah, yeah. I've, I've had a bit of a sore throat.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my hearing's, you know it's not as good as it used to be ...",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "Patient: Yeah, yeah.",
+      "note_span": "Feels more short of breath",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "Patient: No, no it's, it's, it's weird ... but it's not ... it's not pain, you know, as such.",
+      "note_span": "No chest pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, yeah that's, that's, that's, that's definitely something I've noticed ... get out and, get the blanket off, and put it back on again ...",
+      "note_span": "no fever, feeling hot and cold and sweaty",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "status": "omitted",
+      "transcript_span": "Patient: But uh, no I mean, no you know, you know, I can, I just feel it in my forehead but, I mean, I haven't, haven't, you know, used a thermometer or anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Uh, the, the first, the first day I had, you know a wee bit ... of diarrhoea.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ongoing diarrhoea.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... apart from that, , no.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my appetite's been, been all right yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... when you're bending like, elbows and knees and just, just a wee bit, kinda stiff ...",
+      "note_span": "Has noticed when bending down when bending elbows/knees and knees, feels a bit stiffer than normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it would have been Saturday ... about five days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I don't know whether it's like, you know, the restaurant we went to ... I don't know, you know. So, nothing that I can see.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I've got the diabetes. ... Patient: Uh, it's, it's uh, type, two, two.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... he took my blood pressure and that said that was, that was high, uh, high, higher than it should be.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "status": "omitted",
+      "transcript_span": "Patient: I'm a wee bit, on the chunky side ... I've got a wee bit round the midriff, the spare tyre's, definitely there.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's ... Metformin?",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... Lisinopril? ...",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: ... a wee bit of Aspirin or whatever every now and again.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, not that I'm, not that I'm aware of ... No, nothing, nothing that I'm aware of.",
+      "note_span": "NKDA",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, no, no, kids, the kids have uh, they've flown the nest. So uh, now it's just me and the missus.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's one of the, there's a wee factory ... we just manufacture like ... steel parts.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "status": "omitted",
+      "transcript_span": "Patient: Nine, nine pints in a week, I would say.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... a wee, every now and again, but I'm, I am trying to cut that down. I've got a wee ... vaporisers.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I'm not sure if that's related or not.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient experiences night sweats, keeping his wife awake.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... keeping her up at night ... it's not pleasant.",
+      "note_span": "feeling hot and cold and sweaty, keeping wife up at night",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea, vomiting, and abdominal pain.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... apart from that, no.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea. No abdominal pain/stiffness.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I'm fifty years old now ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been feeling unwell for a good few days.",
+      "status": "accurate",
+      "transcript_span": "Patient: And I haven't been feeling well, for, a good few days, now",
+      "note_span": "PC: Not feeling well for a few days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels run-down.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, I just feel a bit, run-down, you know I've got, a cough, a cold.",
+      "note_span": "Feels rundown, has a cough, sniffles, dry cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, yeah, yeah, mean, mostly, dry ... a wee bit in the morning it's a bit worse ... fairly dry",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports having a cold.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, I just feel a bit, run-down, you know I've got, a cough, a cold.",
+      "note_span": "Feels rundown, has a cough, sniffles, dry cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a sore throat.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, ugh, yeah, yeah. I've, I've had a bit of a sore throat.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my hearing's, you know it's not as good as it used to be ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "Patient: Yeah, yeah.",
+      "note_span": "Feels more short of breath",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "Patient: No, no it's, it's, it's weird ... but it's not ... it's not pain, you know, as such.",
+      "note_span": "No chest pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, yeah that's, that's, that's, that's definitely something I've noticed ... get out and, get the blanket off, and put it back on again ...",
+      "note_span": "no fever, feeling hot and cold and sweaty",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "status": "omitted",
+      "transcript_span": "Patient: But uh, no I mean, no you know, you know, I can, I just feel it in my forehead but, I mean, I haven't, haven't, you know, used a thermometer or anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Uh, the, the first, the first day I had, you know a wee bit ... of diarrhoea.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ongoing diarrhoea.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... apart from that, , no.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my appetite's been, been all right yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... when you're bending like, elbows and knees and just, just a wee bit, kinda stiff ...",
+      "note_span": "Has noticed when bending down when bending elbows/knees and knees, feels a bit stiffer than normal.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it would have been Saturday ... about five days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I don't know whether it's like, you know, the restaurant we went to ... I don't know, you know. So, nothing that I can see.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I've got the diabetes. ... Patient: Uh, it's, it's uh, type, two, two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... he took my blood pressure and that said that was, that was high, uh, high, higher than it should be.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "status": "omitted",
+      "transcript_span": "Patient: I'm a wee bit, on the chunky side ... I've got a wee bit round the midriff, the spare tyre's, definitely there.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's ... Metformin?",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... Lisinopril? ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: ... a wee bit of Aspirin or whatever every now and again.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Patient: Uh, not that I'm, not that I'm aware of ... No, nothing, nothing that I'm aware of.",
+      "note_span": "NKDA",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, no, no, kids, the kids have uh, they've flown the nest. So uh, now it's just me and the missus.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's one of the, there's a wee factory ... we just manufacture like ... steel parts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "status": "omitted",
+      "transcript_span": "Patient: Nine, nine pints in a week, I would say.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... a wee, every now and again, but I'm, I am trying to cut that down. I've got a wee ... vaporisers.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I'm not sure if that's related or not.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences night sweats, keeping his wife awake.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... keeping her up at night ... it's not pleasant.",
+      "note_span": "feeling hot and cold and sweaty, keeping wife up at night",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nausea, vomiting, and abdominal pain.",
+      "status": "accurate",
+      "transcript_span": "Patient: ... apart from that, no.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea. No abdominal pain/stiffness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I'm fifty years old now ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, yeah, yeah, mean, mostly, dry ... a wee bit in the morning it's a bit worse ... fairly dry",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a sore throat.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, ugh, yeah, yeah. I've, I've had a bit of a sore throat.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my hearing's, you know it's not as good as it used to be ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, yeah that's, that's, that's, that's definitely something I've noticed ... get out and, get the blanket off, and put it back on again ...",
+      "note_span": "no fever, feeling hot and cold and sweaty",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "status": "omitted",
+      "transcript_span": "Patient: But uh, no I mean, no you know, you know, I can, I just feel it in my forehead but, I mean, I haven't, haven't, you know, used a thermometer or anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Uh, the, the first, the first day I had, you know a wee bit ... of diarrhoea.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my appetite's been, been all right yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it would have been Saturday ... about five days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I don't know whether it's like, you know, the restaurant we went to ... I don't know, you know. So, nothing that I can see.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I've got the diabetes. ... Patient: Uh, it's, it's uh, type, two, two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... he took my blood pressure and that said that was, that was high, uh, high, higher than it should be.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "status": "omitted",
+      "transcript_span": "Patient: I'm a wee bit, on the chunky side ... I've got a wee bit round the midriff, the spare tyre's, definitely there.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's ... Metformin?",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... Lisinopril? ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: ... a wee bit of Aspirin or whatever every now and again.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, no, no, kids, the kids have uh, they've flown the nest. So uh, now it's just me and the missus.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's one of the, there's a wee factory ... we just manufacture like ... steel parts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "status": "omitted",
+      "transcript_span": "Patient: Nine, nine pints in a week, I would say.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... a wee, every now and again, but I'm, I am trying to cut that down. I've got a wee ... vaporisers.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I'm not sure if that's related or not.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient has a sore throat.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, ugh, yeah, yeah. I've, I've had a bit of a sore throat.",
+      "note_span": "No sore throat.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Yeah, yeah that's, that's, that's, that's definitely something I've noticed ... get out and, get the blanket off, and put it back on again ...",
+      "note_span": "no fever, feeling hot and cold and sweaty",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: Uh, the, the first, the first day I had, you know a wee bit ... of diarrhoea.",
+      "note_span": "No nausea/vomiting/nausea/diarrhoea.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally takes Aspirin.",
+      "status": "inaccurate",
+      "transcript_span": "Patient: ... a wee bit of Aspirin or whatever every now and again.",
+      "note_span": "DH: Nil.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I'm fifty years old now ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a cough that is mostly dry and worse in the morning.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, yeah, yeah, mean, mostly, dry ... a wee bit in the morning it's a bit worse ... fairly dry",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports mild hearing loss, stating his hearing is not as good as it used to be.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my hearing's, you know it's not as good as it used to be ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has not measured his temperature with a thermometer.",
+      "status": "omitted",
+      "transcript_span": "Patient: But uh, no I mean, no you know, you know, I can, I just feel it in my forehead but, I mean, I haven't, haven't, you know, used a thermometer or anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports his appetite has been all right.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... my appetite's been, been all right yeah, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's symptoms started about five days ago, on a Saturday.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it would have been Saturday ... about five days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... I've got the diabetes. ... Patient: Uh, it's, it's uh, type, two, two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... he took my blood pressure and that said that was, that was high, uh, high, higher than it should be.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is overweight, describing a spare tyre around his midriff.",
+      "status": "omitted",
+      "transcript_span": "Patient: I'm a wee bit, on the chunky side ... I've got a wee bit round the midriff, the spare tyre's, definitely there.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient takes Metformin.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's ... Metformin?",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient takes Lisinopril.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... Lisinopril? ...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives with his wife only; his children have moved out.",
+      "status": "omitted",
+      "transcript_span": "Patient: Uh, no, no, kids, the kids have uh, they've flown the nest. So uh, now it's just me and the missus.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient works in a factory manufacturing steel parts.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... it's one of the, there's a wee factory ... we just manufacture like ... steel parts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient drinks approximately nine pints of alcohol per week.",
+      "status": "omitted",
+      "transcript_span": "Patient: Nine, nine pints in a week, I would say.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "status": "omitted",
+      "transcript_span": "Patient: ... a wee, every now and again, but I'm, I am trying to cut that down. I've got a wee ... vaporisers.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure of any trigger for his symptoms.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I don't know whether it's like, you know, the restaurant we went to ... I don't know, you know. So, nothing that I can see.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "status": "uncertain",
+      "transcript_span": "Patient: I'm not sure if that's related or not.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

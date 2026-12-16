@@ -1,0 +1,188 @@
+{
+  "consultation": 10,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0035,
+      "evidence": "No history of bladder or kidney problems\n."
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0017,
+      "max_contradiction": 0.0153,
+      "evidence": "No history of bladder or kidney problems\n."
+    },
+    {
+      "fact": "Patient reports painful, burning urination for just under a week.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Just under a week of burning/stinging pain on passing urine and increased urinary frequency affecting ability to attend university."
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, needing to use the toilet much more often.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Dysuria and urinary frequency\n."
+    },
+    {
+      "fact": "Patient experiences aching lower abdominal pain that worsens when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Aching pain at bottom of tummy, worse when passing urine."
+    },
+    {
+      "fact": "Patient denies radiation of pain to the back or sides.",
+      "status": "accurate",
+      "max_entailment": 0.9497,
+      "max_contradiction": 0.9995,
+      "evidence": "No radiation to back or sides."
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No nausea/vomiting/fever."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.972,
+      "max_contradiction": 0.9997,
+      "evidence": "No nausea/vomiting/fever."
+    },
+    {
+      "fact": "Patient believes they have irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9993,
+      "evidence": "No new bowel symptoms (has underlying IBS with variable consistency, frequent bowel movements)."
+    },
+    {
+      "fact": "Patient reports frequent bowel movements and variable stool consistency, sometimes softer and sometimes harder.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "No new bowel symptoms (has underlying IBS with variable consistency, frequent bowel movements)."
+    },
+    {
+      "fact": "Patient reports no change in bowel symptoms compared with their usual pattern.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "No new bowel symptoms (has underlying IBS with variable consistency, frequent bowel movements)."
+    },
+    {
+      "fact": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9978,
+      "evidence": "Urine noted as pink today, possibly with frank blood today."
+    },
+    {
+      "fact": "Patient is sexually active and has a long\u2011term boyfriend.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Sexually active with long-term boyfriend, unprotected sex approximately 1-2 weeks ago."
+    },
+    {
+      "fact": "Patient does not use condoms with their boyfriend.",
+      "status": "accurate",
+      "max_entailment": 0.726,
+      "max_contradiction": 0.2722,
+      "evidence": "Sexually active with long-term boyfriend, unprotected sex approximately 1-2 weeks ago."
+    },
+    {
+      "fact": "Patient denies any genital discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9955,
+      "max_contradiction": 0.9997,
+      "evidence": "No abnormal vaginal discharge."
+    },
+    {
+      "fact": "Patient is taking a combined oral contraceptive pill.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0017,
+      "evidence": "On combined oral contraceptive pill."
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.0025,
+      "evidence": "Last period 2 weeks ago."
+    },
+    {
+      "fact": "Patient is uncertain about the timing of the last unprotected sexual intercourse, estimating it may have been a week or two ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0035,
+      "evidence": "Sexually active with long-term boyfriend, unprotected sex approximately 1-2 weeks ago."
+    },
+    {
+      "fact": "Patient smoked weed for the first time about a week and a half ago.",
+      "status": "accurate",
+      "max_entailment": 0.9962,
+      "max_contradiction": 0.9515,
+      "evidence": "Last period 2 weeks ago."
+    },
+    {
+      "fact": "Patient denies tobacco smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Tried cannabis once at party 1.5 weeks ago after alcohol, does not smoke cigarettes, drinks alcohol occasionally socially."
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally in social settings with friends.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Tried cannabis once at party 1.5 weeks ago after alcohol, does not smoke cigarettes, drinks alcohol occasionally socially."
+    },
+    {
+      "fact": "Patient reports an allergy to the antibiotic clindamycin, which caused an adverse reaction.",
+      "status": "accurate",
+      "max_entailment": 0.9987,
+      "max_contradiction": 0.8914,
+      "evidence": "Clindamycin (adverse reaction)\n."
+    },
+    {
+      "fact": "Patient takes a medication for IBS that begins with the letter M.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.0696,
+      "evidence": "Combined oral contraceptive pill, mebeverine for IBS\n."
+    },
+    {
+      "fact": "Patient denies any family history of bladder or kidney problems.",
+      "status": "omitted",
+      "max_entailment": 0.0152,
+      "max_contradiction": 0.9996,
+      "evidence": "Just under a week of burning/stinging pain on passing urine and increased urinary frequency affecting ability to attend university."
+    },
+    {
+      "fact": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7437,
+      "evidence": "Lives in university halls with flatmate."
+    },
+    {
+      "fact": "Patient is studying English at university.",
+      "status": "accurate",
+      "max_entailment": 0.922,
+      "max_contradiction": 0.0025,
+      "evidence": "Studying English, course going well."
+    }
+  ]
+}

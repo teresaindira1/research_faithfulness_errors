@@ -1,0 +1,150 @@
+{
+  "consultation": 41,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headache with visual disturbance\n.",
+      "category": "accurate",
+      "evidence": "Patient was unable to describe whether the pain is behind the eye.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sudden onset left-sided headache this morning, 4 hours ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "6/10 severity (compares to previous kidney stone as 10/10).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Associated with blurred vision and zigzag lines.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nausea and vomited twice at onset of headache.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseated and has vomited twice.",
+      "score": 0.9987
+    },
+    {
+      "note_sentence": "Dizziness.",
+      "category": "accurate",
+      "evidence": "Patient feels dizzy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms worse on movement.",
+      "category": "accurate",
+      "evidence": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "score": 0.9562
+    },
+    {
+      "note_sentence": "Paracetamol taken 3 hours ago with no improvement.",
+      "category": "accurate",
+      "evidence": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Visual symptoms ongoing but slightly better.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Cannot tolerate screens.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No weakness in arms/legs.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness in arms or legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Walking fine.",
+      "category": "accurate",
+      "evidence": "Patient denies abnormal gait or walking difficulty.",
+      "score": 0.9753
+    },
+    {
+      "note_sentence": "No neurological symptoms.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "First time experiencing headache like this.",
+      "category": "accurate",
+      "evidence": "Patient describes the headache as located on the left side of the head.",
+      "score": 0.9985
+    },
+    {
+      "note_sentence": "Kidney stones\n.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of kidney stones.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother has migraines.",
+      "category": "accurate",
+      "evidence": "Patient's mother has a history of migraines.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hypothyroidism in family.",
+      "category": "accurate",
+      "evidence": "Patient's mother has hypothyroidism.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil regular medications\n.",
+      "category": "accurate",
+      "evidence": "Patient does not take any regular medications.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Denies\n.",
+      "category": "accurate",
+      "evidence": "Patient was unable to describe whether the pain is behind the eye.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Denies pregnancy\n.",
+      "category": "accurate",
+      "evidence": "Patient denies being pregnant.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Alert and oriented.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No focal neurological deficits.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Gait normal.",
+      "category": "accurate",
+      "evidence": "Patient denies abnormal gait or walking difficulty.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "No arm/leg weakness.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness in arms or legs.",
+      "score": 0.9998
+    }
+  ]
+}

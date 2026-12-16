@@ -1,0 +1,180 @@
+{
+  "consultation": 41,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Started in the morning.",
+      "category": "accurate",
+      "evidence": "Patient reports a strong headache that started this morning with sudden onset.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vision is a bit blurry, painful and blurred.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vision feels blurry and painful.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Getting concerned, especially as vision feels blurry.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vision feels like it is blurry.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feels like there is something wrong with the vision.",
+      "category": "accurate",
+      "evidence": "Patient feels dizzy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vision feels a bit blurry.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Came on suddenly.",
+      "category": "accurate",
+      "evidence": "Patient reports a strong headache that started this morning with sudden onset.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Worst pain in life - on a scale of 1-10.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Had kidney stone 6 months ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Never had a headache before.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Across the head.",
+      "category": "accurate",
+      "evidence": "Patient feels dizzy.",
+      "score": 0.998
+    },
+    {
+      "note_sentence": "Left side only.",
+      "category": "accurate",
+      "evidence": "Patient describes the headache as located on the left side of the head.",
+      "score": 0.9982
+    },
+    {
+      "note_sentence": "Tried co-codamol - didn't help.",
+      "category": "accurate",
+      "evidence": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Visual problems still on going.",
+      "category": "accurate",
+      "evidence": "Patient feels dizzy.",
+      "score": 0.9909
+    },
+    {
+      "note_sentence": "Feel a little bit dizzy.",
+      "category": "accurate",
+      "evidence": "Patient feels dizzy.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "When move head feels worse.",
+      "category": "accurate",
+      "evidence": "Patient reports blurred vision with zigzag lines.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Still feel nauseous and want to vomit.",
+      "category": "accurate",
+      "evidence": "Patient says she is about to vomit again.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Feels like about to vomit.",
+      "category": "accurate",
+      "evidence": "Patient says she is about to vomit again.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Kidney stones.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of kidney stones.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother has migraines.",
+      "category": "accurate",
+      "evidence": "Patient's mother has a history of migraines.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hypothyroidism in the family.",
+      "category": "accurate",
+      "evidence": "Patient's mother has hypothyroidism.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies abnormal gait or walking difficulty.",
+      "score": 0.9975
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Worried about brain injury or stroke.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No weakness in arms or legs.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness in arms or legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Walking in a straight line.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Woke up with headache 4 hours ago.",
+      "category": "accurate",
+      "evidence": "Patient reports a strong headache that started this morning with sudden onset.",
+      "score": 0.9784
+    },
+    {
+      "note_sentence": "Not behind the eye.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

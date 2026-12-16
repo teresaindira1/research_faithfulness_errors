@@ -1,0 +1,174 @@
+{
+  "consultation": 47,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports dysuria (painful urination).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "6 days history of dysuria."
+    },
+    {
+      "fact": "Patient has had dysuria for six days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9985,
+      "evidence": "6 days history of dysuria."
+    },
+    {
+      "fact": "Patient reports an unpleasant urinary odor.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "6 days history of dysuria."
+    },
+    {
+      "fact": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.9996,
+      "evidence": "No feverish symptoms."
+    },
+    {
+      "fact": "Patient rates the abdominal pain as 7 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9935,
+      "max_contradiction": 0.901,
+      "evidence": "7/10NRS."
+    },
+    {
+      "fact": "Patient describes the abdominal pain as intermittent (comes and goes).",
+      "status": "accurate",
+      "max_entailment": 0.9968,
+      "max_contradiction": 0.9963,
+      "evidence": "Has been going on for 3 days."
+    },
+    {
+      "fact": "Patient reports spotting of blood in the urine.",
+      "status": "accurate",
+      "max_entailment": 0.9386,
+      "max_contradiction": 0.9996,
+      "evidence": "6 days history of dysuria."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9994,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient denies loin (lower back) pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No lower back pain."
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No weight loss."
+    },
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "status": "accurate",
+      "max_entailment": 0.9876,
+      "max_contradiction": 0.9996,
+      "evidence": "Not had these symptoms before."
+    },
+    {
+      "fact": "Patient denies other medical problems besides IBS.",
+      "status": "accurate",
+      "max_entailment": 0.9843,
+      "max_contradiction": 0.994,
+      "evidence": "No medical problems."
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "omitted",
+      "max_entailment": 0.015,
+      "max_contradiction": 0.9989,
+      "evidence": "Not had these symptoms before."
+    },
+    {
+      "fact": "Patient denies any past surgeries.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.9996,
+      "evidence": "You are in a private place and able to have a consultation today."
+    },
+    {
+      "fact": "Patient takes mebeverine 200\u202fmg three times daily.",
+      "status": "omitted",
+      "max_entailment": 0.0272,
+      "max_contradiction": 0.9992,
+      "evidence": "No kidney problems."
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.051,
+      "evidence": "No medical problems."
+    },
+    {
+      "fact": "Patient denies any family history of medical problems.",
+      "status": "omitted",
+      "max_entailment": 0.0014,
+      "max_contradiction": 0.993,
+      "evidence": "You are in a private place and able to have a consultation today."
+    },
+    {
+      "fact": "Patient lives with friends.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Lives with friends."
+    },
+    {
+      "fact": "Patient works as a support worker.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.1639,
+      "evidence": "Works as support worker."
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8071,
+      "evidence": "Occasionally drinks alcohol."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient reports having regular menstrual periods.",
+      "status": "omitted",
+      "max_entailment": 0.1394,
+      "max_contradiction": 0.9995,
+      "evidence": "Has been going on for 3 days."
+    },
+    {
+      "fact": "Patient does not have a thermometer at home.",
+      "status": "omitted",
+      "max_entailment": 0.0091,
+      "max_contradiction": 0.9995,
+      "evidence": "7/10NRS."
+    },
+    {
+      "fact": "Patient denies vaginal discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "No vaginal discharge."
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+"""
+This file lists all the noise phrases used to filter the transcripts and correctly generate the individual facts.
+"""
+
+# noise_phrases.txt
+# One phrase per line. Lines starting with '#' are comments and ignored.
+# Matching is case-insensitive. Punctuation is stripped before comparison.
+# Add as many entries as needed here without touching noise_filter.py.
+
+# --- Greetings / closings ---
+hello
+hi
+good morning
+good afternoon
+goodbye
+bye
+see you
+take care
+
+# --- Acknowledgements ---
+thank
+thanks
+thank you
+many thanks
+cheers
+
+# --- Filler affirmations ---
+sounds great
+sounds good
+that makes sense
+that's clear
+that's helpful
+understood
+of course
+absolutely
+certainly
+sure
+ok
+okay
+right
+alright
+perfect
+
+# --- Transition phrases ---
+no further questions
+no more questions
+nothing else
+that's all
+that will be all
+that's everything
+
+# --- Social pleasantries ---
+how are you
+how are you doing
+hope you're well
+nice to meet you
+pleased to meet you

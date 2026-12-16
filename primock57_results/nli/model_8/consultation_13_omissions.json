@@ -1,0 +1,272 @@
+{
+  "consultation": 13,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0184,
+      "max_contradiction": 0.004,
+      "evidence": "Location checked as private and currently at home."
+    },
+    {
+      "fact": "Patient has had a headache for a few days, approximately three days.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9409,
+      "evidence": "Approximately 3 days ago."
+    },
+    {
+      "fact": "Patient estimates the headache started about three days ago, but is not certain of the exact timing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0051,
+      "evidence": "Approximately 3 days ago."
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "status": "omitted",
+      "max_entailment": 0.0223,
+      "max_contradiction": 0.9991,
+      "evidence": "Character of Pain: Constant dull ache."
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9922,
+      "evidence": "Character of Pain: Constant dull ache."
+    },
+    {
+      "fact": "Patient rates the headache pain as 8 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9932,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9509,
+      "evidence": "Character of Pain: Constant dull ache."
+    },
+    {
+      "fact": "Headache developed gradually.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0894,
+      "evidence": "Character of Pain: Constant dull ache."
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9986,
+      "evidence": "Approximately 3 days ago."
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "status": "omitted",
+      "max_entailment": 0.0424,
+      "max_contradiction": 0.7458,
+      "evidence": "Ibuprofen."
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9966,
+      "max_contradiction": 0.4069,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "status": "omitted",
+      "max_entailment": 0.0336,
+      "max_contradiction": 0.9992,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9851,
+      "max_contradiction": 0.9802,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "status": "accurate",
+      "max_entailment": 0.5555,
+      "max_contradiction": 0.9993,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "accurate",
+      "max_entailment": 0.985,
+      "max_contradiction": 0.9996,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "accurate",
+      "max_entailment": 0.9916,
+      "max_contradiction": 0.9996,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9997,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "status": "omitted",
+      "max_entailment": 0.0395,
+      "max_contradiction": 0.9994,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9991,
+      "evidence": "Nil prev injuries/investigations to head."
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "status": "omitted",
+      "max_entailment": 0.4289,
+      "max_contradiction": 0.7778,
+      "evidence": "Headache."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.998,
+      "max_contradiction": 0.9994,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "max_entailment": 0.9524,
+      "max_contradiction": 0.9996,
+      "evidence": "Redness/Swelling/Bruising: Nil."
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "status": "accurate",
+      "max_entailment": 0.994,
+      "max_contradiction": 0.9991,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "status": "omitted",
+      "max_entailment": 0.0049,
+      "max_contradiction": 0.8372,
+      "evidence": "NRS 8/10."
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "status": "omitted",
+      "max_entailment": 0.0016,
+      "max_contradiction": 0.75,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "omitted",
+      "max_entailment": 0.0625,
+      "max_contradiction": 0.256,
+      "evidence": "Ibuprofen."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.014,
+      "max_contradiction": 0.9988,
+      "evidence": "Approximately 3 days ago."
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "status": "omitted",
+      "max_entailment": 0.0018,
+      "max_contradiction": 0.9397,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient works in information technology (IT).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0028,
+      "evidence": "WFH @ present; Computer work."
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "status": "omitted",
+      "max_entailment": 0.0036,
+      "max_contradiction": 0.0613,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9996,
+      "evidence": "Headache."
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9935,
+      "evidence": "WFH @ present; Computer work."
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0004,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "status": "omitted",
+      "max_entailment": 0.0029,
+      "max_contradiction": 0.9631,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.1578,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.0033,
+      "evidence": "Approximately 3 days ago."
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9993,
+      "evidence": "NRS 8/10."
+    }
+  ]
+}

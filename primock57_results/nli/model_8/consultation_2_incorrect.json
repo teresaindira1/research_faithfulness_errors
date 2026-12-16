@@ -1,0 +1,96 @@
+{
+  "consultation": 2,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain whether urination is normal, stating \"I think so\".",
+      "score": 0.9628
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient tried antihistamines recently, which did not help.",
+      "score": 0.9972
+    },
+    {
+      "note_sentence": "Itchy, sore, itchy skin.",
+      "category": "accurate",
+      "evidence": "Patient reports sore, red, and very itchy skin for several days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last 4 days, very itchy, sore skin, dry, cracked skin, affecting chest, arms, back, hands and back inside the elbows.",
+      "category": "accurate",
+      "evidence": "Patient reports sore, red, and very itchy skin for several days.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No bleeding or discharge from skin.",
+      "category": "accurate",
+      "evidence": "Patient denies any bleeding, pus, or blood from the skin.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No rash on face.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever, no cough, no breathing difficulties, no urinary symptoms.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No previous episodes of eczema.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Tried steroid cream from pharmacy yesterday but didn't help.",
+      "category": "accurate",
+      "evidence": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Eczema.",
+      "category": "accurate",
+      "evidence": "Patient has a past history of eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies any bleeding, pus, or blood from the skin.",
+      "score": 0.9805
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Non-smoker, alcohol - few beers per week.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "On examination: Appear well, alert and orientated, speaking in full sentences.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

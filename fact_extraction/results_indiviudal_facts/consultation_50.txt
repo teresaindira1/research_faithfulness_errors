@@ -1,0 +1,132 @@
+[
+  {
+    "fact": "Patient has lower abdominal pain for the last two days.",
+    "transcript_span": "I have had a pain in my lower tummy the last two days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels hot and sweaty.",
+    "transcript_span": "I feel kind of hot and sweaty.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies prior similar abdominal pain.",
+    "transcript_span": "Uh, not yet, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports mild nausea and denies vomiting.",
+    "transcript_span": "I'm just a bit nausea but no vomiting.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was constipated last week but bowel movements are now normal.",
+    "transcript_span": "I had been constipated in, like, in the last, um, last week, but now it's fine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient last voided urine about two hours ago.",
+    "transcript_span": "like two hours ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports slight pink urine indicating some blood in the urine.",
+    "transcript_span": "Um, so there was some, like, slight, uh, blood in the urine, but, like, it was a little bit pink but.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies previous episodes of blood in urine.",
+    "transcript_span": "Um, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies pain when passing urine (no dysuria).",
+    "transcript_span": "Uh, no, that's fine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports increased urinary frequency.",
+    "transcript_span": "Uh, yeah, a little bit, but I wasn't drinking a lot in these days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports increased thirst.",
+    "transcript_span": "Uh, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient measured temperature around 37 °C.",
+    "transcript_span": "it's fine, like, around thirty seven.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies other episodes of raised temperature.",
+    "transcript_span": "Um, no, no, I just measured, like, one hour ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies genital discharge.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies significant past medical problems.",
+    "transcript_span": "Um, no, no, nothing sore. I mean, depends what, like, normal stuff like cold, flu.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is allergic to amoxicillin.",
+    "transcript_span": "Uh, yes, amoxycillin.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes no regular medications.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes no over‑the‑counter medications.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had an internal contraceptive implant for one year, now discontinued.",
+    "transcript_span": "I have had the just, the, uh, internal uh, contraceptive implant, but like, for one year, now, no more.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has regular menstrual periods.",
+    "transcript_span": "Uh, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies intermenstrual or post‑coital bleeding.",
+    "transcript_span": "Um, no, no, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother had breast cancer.",
+    "transcript_span": "my mom had the breast cancer.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his/her parents.",
+    "transcript_span": "Uh, with my parents.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "I don't smoke.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient drinks about one beer per occasion, four times per week.",
+    "transcript_span": "Four times per week... let's say a beer.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies back pain.",
+    "transcript_span": "Uh, no back pain. No, I typically don't suffer from back pain, so, no.",
+    "is_uncertainty_fact": false
+  }
+]

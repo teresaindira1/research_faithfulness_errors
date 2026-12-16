@@ -1,0 +1,150 @@
+{
+  "consultation": 20,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Episodic weakness, numbness and altered gait\n.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling generally tired and weak.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "1-2 months of weird symptoms.",
+      "category": "accurate",
+      "evidence": "Patient reports experiencing weird symptoms for about a month.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Initially fatigue for couple of days, then resolved.",
+      "category": "accurate",
+      "evidence": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Then developed pins and needles in R hand with arm weakness lasting few days then resolving.",
+      "category": "accurate",
+      "evidence": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "score": 0.9964
+    },
+    {
+      "note_sentence": "Colleague noted abnormal gait for 3-4 days at same time as arm symptoms.",
+      "category": "accurate",
+      "evidence": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "score": 0.9946
+    },
+    {
+      "note_sentence": "Leg weakness occurs simultaneously with arm symptoms.",
+      "category": "accurate",
+      "evidence": "Patient reports leg feels weaker during episodes.",
+      "score": 0.9226
+    },
+    {
+      "note_sentence": "Episodes initially once weekly/monthly, now occurring couple times daily.",
+      "category": "accurate",
+      "evidence": "Patient reports episodes have increased to a couple of times a day, previously once a week to once a month.",
+      "score": 0.9967
+    },
+    {
+      "note_sentence": "General tiredness and weakness.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling generally tired and weak.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sometimes nausea and lack of motivation.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling generally tired and weak.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Recently (last couple days) unable to hold cup of coffee and difficulty drinking coffee - only during episodes.",
+      "category": "accurate",
+      "evidence": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Feels something in throat during episodes.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional nausea and lack of desire to do anything.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No difficulty swallowing currently or during episodes.",
+      "category": "accurate",
+      "evidence": "Patient reports being perfectly fine at the moment.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No difficulty speaking.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty speaking during episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No visual problems.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Abnormal gait only during episodes, normally faecal immunochemical test and well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father had carotid artery operation to reduce stroke risk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Recent blood tests (post father's operation) showed normal cholesterol, blood pressure, and glucose.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Aspirin 75mg once daily (self-initiated after father's operation, not GP prescribed).",
+      "category": "accurate",
+      "evidence": "Patient started taking aspirin after his father's operation.",
+      "score": 0.9233
+    },
+    {
+      "note_sentence": "Penicillin allergy.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to penicillin.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as plastic surgeon.",
+      "category": "accurate",
+      "evidence": "Patient works as a medical doctor in plastic surgery.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Father - stroke risk, had carotid artery operation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Patient currently asymptomatic at time of consultation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

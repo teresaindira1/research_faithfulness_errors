@@ -1,0 +1,198 @@
+{
+  "consultation": 48,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Anxiety\n.",
+      "category": "accurate",
+      "evidence": "Patient is unsure of the exact onset of anxiety, estimating it began about two months ago, coinciding with starting a new job.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 weeks anxiety.",
+      "category": "accurate",
+      "evidence": "Patient wakes up before the alarm because of a racing heart and panic about being late.",
+      "score": 0.9875
+    },
+    {
+      "note_sentence": "Started coinciding with new job in fashion retail head office.",
+      "category": "accurate",
+      "evidence": "Patient works as a head office team member for a fashion retailer.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Describes boss as not nice, dreads going to work, worried about performance.",
+      "category": "accurate",
+      "evidence": "Patient dreads going to work and feels worried about speaking to the boss and about performance.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Goes to bed 10-11pm, takes hours to fall asleep, wakes early with racing heart and panic about being late.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Gets 3-4 hours shallow sleep per night.",
+      "category": "accurate",
+      "evidence": "Patient gets only about three to four hours of shallow sleep per night.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Cannot get out of bed, reluctant to leave house.",
+      "category": "accurate",
+      "evidence": "Patient has difficulty getting out of bed in the morning due to anxiety.",
+      "score": 0.986
+    },
+    {
+      "note_sentence": "Racing heart, usually in morning when realising may be late or waking in panic.",
+      "category": "accurate",
+      "evidence": "Patient wakes up before the alarm because of a racing heart and panic about being late.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Describes as irregular, lasts couple of minutes to 10 minutes.",
+      "category": "accurate",
+      "evidence": "Patient experiences irregular palpitations that can last a few minutes up to ten minutes, but is unsure of the exact duration.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Thought may be heart attack.",
+      "category": "accurate",
+      "evidence": "Patient wakes up before the alarm because of a racing heart and panic about being late.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain but discomfort with fast beating.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Very low energy, no enjoyment in activities.",
+      "category": "accurate",
+      "evidence": "Patient reports low energy and lack of enjoyment during the day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On edge whole time.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Previously enjoyed running and tennis but not doing these now.",
+      "category": "accurate",
+      "evidence": "Patient has reduced participation in exercise such as running and tennis.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Avoiding friends as doesn't want to go out.",
+      "category": "accurate",
+      "evidence": "Patient avoids friends and social activities.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not attending social activities previously enjoyed.",
+      "category": "accurate",
+      "evidence": "Patient avoids friends and social activities.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Down, unhappy, constant worry.",
+      "category": "accurate",
+      "evidence": "Patient dreads going to work and feels worried about speaking to the boss and about performance.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies suicidal ideation.",
+      "category": "accurate",
+      "evidence": "Patient denies having suicidal thoughts.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "States \"I don't wanna go on like this\".",
+      "category": "accurate",
+      "evidence": "Patient denies having previous similar episodes of anxiety.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hasn't felt herself for 2 months.",
+      "category": "accurate",
+      "evidence": "Patient is unsure of the exact onset of anxiety, estimating it began about two months ago, coinciding with starting a new job.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Hasn't missed work but thinks about calling in sick most mornings.",
+      "category": "accurate",
+      "evidence": "Patient wakes up before the alarm because of a racing heart and panic about being late.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No significant change, eating regularly.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Increased chocolate consumption due to feeling down.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Anxiety triggers: Work is main focus.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Also finds public transport/tube stressful due to warmth/airlessness.",
+      "category": "accurate",
+      "evidence": "Patient finds public transport stressful, especially the tube.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No previous episodes of this severity.",
+      "category": "accurate",
+      "evidence": "Patient denies having previous similar episodes of anxiety.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother suffered from depression in past.",
+      "category": "accurate",
+      "evidence": "Patient's mother has a history of depression.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil regular medications\n.",
+      "category": "accurate",
+      "evidence": "Patient does not use recreational drugs.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Lives with parents.",
+      "category": "accurate",
+      "evidence": "Patient lives with his parents.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works in fashion retail.",
+      "category": "accurate",
+      "evidence": "Patient works as a head office team member for a fashion retailer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Alcohol: quite a lot Friday/Saturday (goes over limit), occasional glass wine during week.",
+      "category": "accurate",
+      "evidence": "Patient is unsure about the amount of alcohol consumed weekly, estimates drinking a lot on Fridays and Saturdays and a glass of wine during the week, possibly exceeding limits.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Occasional smoking, no drugs.",
+      "category": "accurate",
+      "evidence": "Patient occasionally smokes, tries not to, but does smoke occasionally.",
+      "score": 0.9998
+    }
+  ]
+}

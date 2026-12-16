@@ -1,0 +1,216 @@
+{
+  "consultation": 6,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "status": "accurate",
+      "max_entailment": 0.9858,
+      "max_contradiction": 0.1832,
+      "evidence": "General Health: feeling a bit rundown."
+    },
+    {
+      "fact": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "status": "accurate",
+      "max_entailment": 0.9943,
+      "max_contradiction": 0.9946,
+      "evidence": "Can walk to the shops but now has to sit down and catch her breath."
+    },
+    {
+      "fact": "Patient reports a dry cough that is not very troublesome.",
+      "status": "accurate",
+      "max_entailment": 0.8907,
+      "max_contradiction": 0.9997,
+      "evidence": "Noticed this last few days."
+    },
+    {
+      "fact": "Patient feels a little run-down but otherwise feels normal.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1084,
+      "evidence": "Noticed this last few days."
+    },
+    {
+      "fact": "Patient has bilateral ankle swelling that started in the last few days.",
+      "status": "omitted",
+      "max_entailment": 0.0322,
+      "max_contradiction": 0.0035,
+      "evidence": "Both ankles."
+    },
+    {
+      "fact": "Patient reports prior episodes of ankle swelling associated with his heart failure.",
+      "status": "omitted",
+      "max_entailment": 0.0027,
+      "max_contradiction": 0.9996,
+      "evidence": "Has had before in the past when had heart failure."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No palpitations."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9996,
+      "evidence": "No fevers."
+    },
+    {
+      "fact": "Patient reports that his appetite is fine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Appetite ok."
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "status": "omitted",
+      "max_entailment": 0.0099,
+      "max_contradiction": 0.9992,
+      "evidence": "No palpitations."
+    },
+    {
+      "fact": "Patient has a past medical history of heart failure.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.3169,
+      "evidence": "Has had before in the past when had heart failure."
+    },
+    {
+      "fact": "Patient had a myocardial infarction (described as a small heart attack) about five years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9297,
+      "evidence": "Past medical history: heart failure, small chest attack 5 years ago."
+    },
+    {
+      "fact": "Patient was unable to recall the specific name of the diagnosis given for his prior heart attack.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9843,
+      "evidence": "Father - heart attack."
+    },
+    {
+      "fact": "Patient is taking furosemide.",
+      "status": "omitted",
+      "max_entailment": 0.0012,
+      "max_contradiction": 0.0014,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient was unable to recall the dose of furosemide he is taking.",
+      "status": "omitted",
+      "max_entailment": 0.0875,
+      "max_contradiction": 0.888,
+      "evidence": "1 pack a day."
+    },
+    {
+      "fact": "Patient is taking aspirin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.008,
+      "evidence": "Aspirin."
+    },
+    {
+      "fact": "Patient is taking bisoprolol.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0012,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's father died of a heart attack in his early sixties.",
+      "status": "omitted",
+      "max_entailment": 0.2994,
+      "max_contradiction": 0.5587,
+      "evidence": "Father - heart attack."
+    },
+    {
+      "fact": "Patient's mother has osteoporosis and is still living.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9599,
+      "evidence": "Mother - osteoporosis."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9977,
+      "evidence": "Lives alone with cats."
+    },
+    {
+      "fact": "Patient has two cats named Polly and Tim.",
+      "status": "accurate",
+      "max_entailment": 0.8491,
+      "max_contradiction": 0.9991,
+      "evidence": "Lives alone with cats."
+    },
+    {
+      "fact": "Patient works part-time as a lorry driver.",
+      "status": "omitted",
+      "max_entailment": 0.33,
+      "max_contradiction": 0.9983,
+      "evidence": "Does a lot of anti-social driving at the weekend."
+    },
+    {
+      "fact": "Patient does not work night shifts; he only takes day shifts.",
+      "status": "accurate",
+      "max_entailment": 0.9382,
+      "max_contradiction": 0.9995,
+      "evidence": "No night shifts."
+    },
+    {
+      "fact": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0015,
+      "evidence": "Ex smoker."
+    },
+    {
+      "fact": "Patient does not currently smoke.",
+      "status": "omitted",
+      "max_entailment": 0.0251,
+      "max_contradiction": 0.9993,
+      "evidence": "Ex smoker."
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "omitted",
+      "max_entailment": 0.0023,
+      "max_contradiction": 0.9995,
+      "evidence": "Ex smoker."
+    },
+    {
+      "fact": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "status": "accurate",
+      "max_entailment": 0.9866,
+      "max_contradiction": 0.8927,
+      "evidence": "Does a lot of anti-social driving at the weekend."
+    },
+    {
+      "fact": "Patient is worried that if his condition worsens he may be unable to work properly.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0009,
+      "evidence": "General Health: feeling a bit rundown."
+    }
+  ]
+}

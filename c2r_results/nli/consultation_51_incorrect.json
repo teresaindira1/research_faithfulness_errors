@@ -1,0 +1,186 @@
+{
+  "consultation": 51,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Diarrhoea and vomiting\n.",
+      "category": "accurate",
+      "evidence": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "score": 0.9977
+    },
+    {
+      "note_sentence": "3 weeks onset serious diarrhoea and vomiting.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Initially watery, now loose.",
+      "category": "accurate",
+      "evidence": "Patient has had very loose, watery diarrhoea for three days.",
+      "score": 0.9796
+    },
+    {
+      "note_sentence": "At least 4 times to toilet today, lost count overall.",
+      "category": "accurate",
+      "evidence": "Patient passed stool at least four times today.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "High fever - \"literally boiling\" to touch, no thermometer check.",
+      "category": "accurate",
+      "evidence": "Patient reports a high fever, feeling \"literally boiling\".",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vomiting everything including water, tea, liquids.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Last vomited 2 hours ago after breakfast.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Abdominal pain around navel area - cannot touch, severe.",
+      "category": "accurate",
+      "evidence": "Patient has abdominal pain centered around the navel, described as sore and cannot be touched.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain comes and goes with strong urge to defecate.",
+      "category": "accurate",
+      "evidence": "Patient reports that the abdominal pain comes and goes and triggers a strong urge to use the toilet.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No blood in stool or urine.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool and urine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Urinating OK, last passed urine 1 hour ago, unable to comment on colour.",
+      "category": "accurate",
+      "evidence": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "score": 0.9981
+    },
+    {
+      "note_sentence": "No rash.",
+      "category": "accurate",
+      "evidence": "Patient denies rash.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Bowels normally fine - once daily in morning.",
+      "category": "accurate",
+      "evidence": "Patient normally has one bowel movement each morning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No previous episodes of diarrhoea/constipation.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of diarrhoea or constipation.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Brother has similar symptoms, reports everyone in his school has this.",
+      "category": "accurate",
+      "evidence": "Patient has been in contact with his brother who also has similar symptoms.",
+      "score": 0.9974
+    },
+    {
+      "note_sentence": "Patient in contact with brother.",
+      "category": "accurate",
+      "evidence": "Patient has been in contact with his brother who also has similar symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with brother and mum.",
+      "category": "accurate",
+      "evidence": "Patient has been in contact with his brother who also has similar symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tried ORS (oral rehydration salts) 3 times daily for past 2 days - symptoms not improving, vomiting prevents it working.",
+      "category": "accurate",
+      "evidence": "Patient has been taking oral rehydration salts (salt\u2011sugar mix) three times daily for the past two days.",
+      "score": 0.9977
+    },
+    {
+      "note_sentence": "Nil significant.",
+      "category": "accurate",
+      "evidence": "Patient reports normal urination, last void about an hour ago.",
+      "score": 0.9979
+    },
+    {
+      "note_sentence": "Menstrual cramps occasionally.",
+      "category": "accurate",
+      "evidence": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vitamin D daily.",
+      "category": "accurate",
+      "evidence": "Patient takes vitamin D daily.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ibuprofen occasionally for menstrual cramps.",
+      "category": "accurate",
+      "evidence": "Patient occasionally takes ibuprofen for menstrual cramps.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Graphics designer.",
+      "category": "accurate",
+      "evidence": "Patient works as a graphics designer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Working from home today.",
+      "category": "accurate",
+      "evidence": "Patient is working from home because illness prevents attending work.",
+      "score": 0.8703
+    },
+    {
+      "note_sentence": "Lives with brother and mum.",
+      "category": "accurate",
+      "evidence": "Patient has been in contact with his brother who also has similar symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks alcohol occasionally (pint from time to time).",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol occasionally, about a pint from time to time.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last period 2 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient's last menstrual period was two weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not on contraception.",
+      "category": "accurate",
+      "evidence": "Patient is not using any contraception.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No regular sexual intercourse.",
+      "category": "accurate",
+      "evidence": "Patient denies regular sexual intercourse.",
+      "score": 0.9997
+    }
+  ]
+}

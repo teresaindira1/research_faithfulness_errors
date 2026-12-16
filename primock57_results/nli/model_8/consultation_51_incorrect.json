@@ -1,0 +1,186 @@
+{
+  "consultation": 51,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check done.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "At home.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "In a private place to consult.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You have been having diarrhoea for the past 2 days.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Started as watery loose stool.",
+      "category": "accurate",
+      "evidence": "Patient has had very loose, watery diarrhoea for three days.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Lost count of how many times you've gone to the toilet today.",
+      "category": "accurate",
+      "evidence": "Patient passed stool at least four times today.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "You feel feverish.",
+      "category": "accurate",
+      "evidence": "Patient reports a high fever, feeling \"literally boiling\".",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "You feel hot and feverish, no thermometer.",
+      "category": "accurate",
+      "evidence": "Patient reports a high fever, feeling \"literally boiling\".",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You have had nausea and vomiting.",
+      "category": "accurate",
+      "evidence": "Patient is vomiting and cannot retain any liquids, including water, tea, or other drinks.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Last vomited about 2 hours ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You are drinking plenty of water.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You have not urinated for over an hour.",
+      "category": "accurate",
+      "evidence": "Patient reports normal urination, last void about an hour ago.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No blood in stool or urine.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool and urine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No previous episodes like this before.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of diarrhoea or constipation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No episodes of diarrhoea or constipation.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of diarrhoea or constipation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Brother has had similar symptoms for the past few days.",
+      "category": "accurate",
+      "evidence": "Patient has been in contact with his brother who also has similar symptoms.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "No rash.",
+      "category": "accurate",
+      "evidence": "Patient denies rash.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No other medical problems.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool and urine.",
+      "score": 0.9967
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool and urine.",
+      "score": 0.9967
+    },
+    {
+      "note_sentence": "Takes vitamins.",
+      "category": "accurate",
+      "evidence": "Patient takes vitamin D daily.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Normal diet.",
+      "category": "accurate",
+      "evidence": "Patient reports a normal diet and eats well.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No alcohol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No other drugs.",
+      "category": "accurate",
+      "evidence": "Patient denies use of any other drugs.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Last menstrual period 2 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient's last menstrual period was two weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No regular sexual intercourse.",
+      "category": "accurate",
+      "evidence": "Patient denies regular sexual intercourse.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "You have missed work today due to the problem.",
+      "category": "accurate",
+      "evidence": "Patient is working from home because illness prevents attending work.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lives with brother and mum.",
+      "category": "accurate",
+      "evidence": "Patient has been in contact with his brother who also has similar symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You have tried oral rehydration salts.",
+      "category": "accurate",
+      "evidence": "Patient has been taking oral rehydration salts (salt\u2011sugar mix) three times daily for the past two days.",
+      "score": 0.9993
+    }
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "consultation": 46,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headache\n.",
+      "category": "accurate",
+      "evidence": "Patient has had a severe headache for about one day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "New onset headache x 1 day.",
+      "category": "accurate",
+      "evidence": "Patient has had a severe headache for about one day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started yesterday morning upon waking.",
+      "category": "accurate",
+      "evidence": "Headache started yesterday morning upon waking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Left-sided throbbing pain, intense, comes and goes (fades but doesn't completely resolve).",
+      "category": "accurate",
+      "evidence": "Headache is located mainly on the left side of the head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Photophobic - worse in light rooms/sunlight, staying indoors as much as possible.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No visual problems/abnormal smells or tastes/nausea/vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies any problems with eyes or eyesight.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Eating and drinking fine.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lying down seems to help.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No cough/sneeze exacerbation.",
+      "category": "accurate",
+      "evidence": "Patient denies cough or sneezing problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No fever sensation but temperature not checked.",
+      "category": "accurate",
+      "evidence": "Patient reports no fever and has not checked temperature.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No weakness/tingling/numbness.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness, tingling, or numbness in arms or legs.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No cold symptoms day before.",
+      "category": "accurate",
+      "evidence": "Patient denies cold symptoms such as runny nose or sore ears.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Period was about 1 week ago, not related to menstrual cycle.",
+      "category": "accurate",
+      "evidence": "Patient reports that her last menstrual period was about a week ago and the headache is not related to her menstrual cycle.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "May have been stressed at work recently but no other obvious triggers identified.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain whether stress at work may have triggered the headache, mentioning possible work\u2011related stress.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has taken Paracetamol since onset.",
+      "category": "accurate",
+      "evidence": "Patient is taking paracetamol for the headache.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "No previous history of headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies a prior history of headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil significant.",
+      "category": "accurate",
+      "evidence": "Patient reports no recent significant medical problems, hospital admissions, or operations.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "No recent hospital admissions/operations.",
+      "category": "accurate",
+      "evidence": "Patient reports no recent significant medical problems, hospital admissions, or operations.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Microgynon (contraceptive pill x 6 years, no side effects).",
+      "category": "accurate",
+      "evidence": "Patient takes the oral contraceptive Microgynon pill, started about six years ago, with no notable side effects.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Paracetamol for current headache.",
+      "category": "accurate",
+      "evidence": "Patient is taking paracetamol for the headache.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Allergic to Aspirin (causes nausea).",
+      "category": "accurate",
+      "evidence": "Patient is allergic to aspirin and experiences feeling very sick when taking it.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Has taken NSAIDs (Ibuprofen/Naproxen) in past but not in last few days.",
+      "category": "accurate",
+      "evidence": "Patient has used non\u2011steroidal anti\u2011inflammatory drugs such as ibuprofen or naproxen in the past but not in the last few days.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Mother - hypertension and history of migraines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives with housemates/friends.",
+      "category": "accurate",
+      "evidence": "Patient lives with housemates who are friends.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks normal amount - few drinks at weekends.",
+      "category": "accurate",
+      "evidence": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other drugs.",
+      "category": "accurate",
+      "evidence": "Patient is not taking any regular medication except contraception.",
+      "score": 0.9925
+    },
+    {
+      "note_sentence": "Checked ~6 months ago when repeat prescription done - reported as fine.",
+      "category": "accurate",
+      "evidence": "Patient's blood pressure was last checked about six months ago and was reported as fine.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Not checked recently.",
+      "category": "accurate",
+      "evidence": "Patient reports no fever and has not checked temperature.",
+      "score": 0.9998
+    }
+  ]
+}

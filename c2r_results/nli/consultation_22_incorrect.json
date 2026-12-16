@@ -1,0 +1,132 @@
+{
+  "consultation": 22,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Chest discomfort\n.",
+      "category": "accurate",
+      "evidence": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Chest discomfort started couple of hours ago while gardening (non-strenuous, kneeling).",
+      "category": "accurate",
+      "evidence": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "score": 0.9912
+    },
+    {
+      "note_sentence": "Describes as pressure sensation \"like someone sitting on chest\", not exactly pain.",
+      "category": "accurate",
+      "evidence": "Patient denies previous similar chest episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Middle of chest, diffuse, over pecs, not localised to one side.",
+      "category": "accurate",
+      "evidence": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Radiating to left arm and shoulder.",
+      "category": "accurate",
+      "evidence": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with nausea (no vomiting), diaphoresis, dyspnoea.",
+      "category": "accurate",
+      "evidence": "Patient reports shortness of breath.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Symptoms still present at time of consultation.",
+      "category": "accurate",
+      "evidence": "Patient states the chest discomfort and associated symptoms are still present.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies palpitations prior to today, though notes heart beating faster now attributed to stress.",
+      "category": "accurate",
+      "evidence": "Patient reports his heart is beating faster now.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "First episode of this type.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "score": 0.9978
+    },
+    {
+      "note_sentence": "Minimal usual activity level.",
+      "category": "accurate",
+      "evidence": "Patient reports generally low physical activity.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hypertension.",
+      "category": "accurate",
+      "evidence": "Patient has high blood pressure.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No diabetes.",
+      "category": "accurate",
+      "evidence": "Patient denies having diabetes.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Cholesterol not checked.",
+      "category": "accurate",
+      "evidence": "Patient has never had cholesterol checked.",
+      "score": 0.9749
+    },
+    {
+      "note_sentence": "Aspirin allergy (causes swelling, mild allergic reaction, not life-threatening).",
+      "category": "accurate",
+      "evidence": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Smoker - 10 cigarettes/day for past 15 years.",
+      "category": "accurate",
+      "evidence": "Patient has been smoking for fifteen years.",
+      "score": 0.9519
+    },
+    {
+      "note_sentence": "Alcohol - 7-8 pints beer per week.",
+      "category": "accurate",
+      "evidence": "Patient consumes about seven to eight pints of beer per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Overweight.",
+      "category": "accurate",
+      "evidence": "Patient reports being overweight.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient is alone at home; no one else is in the house.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as restaurant owner (sushi shop).",
+      "category": "accurate",
+      "evidence": "Patient works as a restaurant owner of a sushi shop.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Father died of heart attack around age 60.",
+      "category": "accurate",
+      "evidence": "Patient's father died of a heart attack around age sixty.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother had heart problems.",
+      "category": "accurate",
+      "evidence": "Patient's mother has had heart problems.",
+      "score": 0.9999
+    }
+  ]
+}

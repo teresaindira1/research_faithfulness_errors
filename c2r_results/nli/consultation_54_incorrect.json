@@ -1,0 +1,138 @@
+{
+  "consultation": 54,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "General malaise, fatigue, and diffuse aching\n.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling very tired and run down for the past six weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "6 weeks of generalised aching, fatigue and feeling run down.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling very tired and run down for the past six weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Onset approximately end of January/early February, a couple of weeks after returning from holiday in the States (was well during holiday).",
+      "category": "accurate",
+      "evidence": "Patient reports symptom onset a couple of weeks after returning from a holiday in the United States.",
+      "score": 0.9787
+    },
+    {
+      "note_sentence": "No persistent cold symptoms, earaches, sore throat, chest cough, shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient denies persistent cold symptoms, earaches, sore throat, chest cough, shortness of breath, and phlegm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No weight change but decreased appetite, eating smaller portions.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced appetite and eating slightly smaller portions.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No difficulty swallowing, abdominal pain, change in bowel habit, diarrhoea, vomiting, blood in stool, or urinary symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing, acid reflux, and abdominal pain.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Rash noted mid to end of February on back of calf (wife noticed it), lasted couple of weeks, no significant itching.",
+      "category": "accurate",
+      "evidence": "Patient had a rash on the back of the calf that appeared around the end of February, lasted a couple of weeks, was not itchy, and then resolved.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with mild sore throat and possibly low-grade fever at that time.",
+      "category": "accurate",
+      "evidence": "Patient reports a sore throat with possible low\u2011grade fever around the time of the rash.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No recalled insect bites despite frequent walking in shorts and boots.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Aching in shoulders, back, hips, knees.",
+      "category": "accurate",
+      "evidence": "Patient reports aching in shoulders, back, hips, and knees.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No joint swelling.",
+      "category": "accurate",
+      "evidence": "Patient denies swelling in joints, including hands, wrists, ankles, and toes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No headaches, blurred vision, tingling, or numbness.",
+      "category": "accurate",
+      "evidence": "Patient denies headaches, blurred vision, tingling, and numbness.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Attending work but with reduced concentration and energy levels.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced exercise compared to usual and is uncertain whether this is due to inability or laziness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not exercising as much as usual.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced exercise compared to usual and is uncertain whether this is due to inability or laziness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mental health good, no significant stress.",
+      "category": "accurate",
+      "evidence": "Patient reports mental health is currently pretty good.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Asthma, hay fever\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Preventative asthma inhaler (using daily morning and night), antihistamine from pharmacy\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Works for health technology company.",
+      "category": "accurate",
+      "evidence": "Patient works for a health technology company.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Does not smoke.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Drinks alcohol occasionally.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol occasionally.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Enjoys walking.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty passing urine and blood in urine.",
+      "score": 0.9496
+    }
+  ]
+}

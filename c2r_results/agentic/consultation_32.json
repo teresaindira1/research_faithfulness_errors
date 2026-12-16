@@ -1,0 +1,683 @@
+{
+  "consultation": 32,
+  "fact_list": [
+    {
+      "fact": "Patient reports skin redness.",
+      "transcript_span": "I've noticed my skin is uh, sore and red.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin soreness.",
+      "transcript_span": "I've noticed my skin is uh, sore and red.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin itchiness.",
+      "transcript_span": "It's very itchy and, uh, dry, all over my body",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin dryness.",
+      "transcript_span": "It's very itchy and, uh, dry, all over my body",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on chest.",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on hands.",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on arms.",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on inside of elbows.",
+      "transcript_span": "especially inside of the elbows. ... on the inside of the elbow.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states the inside of the elbows is the worst area.",
+      "transcript_span": "Which is the, the worst area.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weeping fluid from skin lesions.",
+      "transcript_span": "No. No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies scratch marks on skin.",
+      "transcript_span": "there's no scratch mark.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies thickened skin.",
+      "transcript_span": "Mmm, no, no, I don't think, I don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has cracked skin areas.",
+      "transcript_span": "But, but, not the areas that are cracked.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of eczema.",
+      "transcript_span": "you've got a history of eczema",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses diprobase cream.",
+      "transcript_span": "usually I use a a a cream called diprobase.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses Dermal soap in the shower.",
+      "transcript_span": "and in the shower I use something called dermal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses diprobase cream and Dermal soap daily.",
+      "transcript_span": "You use them every day? Yes I, there there's no change in that. I didn't change any .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has used steroids for eczema in the past.",
+      "transcript_span": "Have you ever used steroids in the past, for your eczema? ... I, I, I'm not sure. Uh, ah, yes, yes, yes, I remember now, I",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently using over-the-counter hydrocortisone.",
+      "transcript_span": "Over the counter Hydrocortisone. That, does that ring a ? Yeah. So you're using the Hydrocortisone, yeah? Patient: Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to identify the name of the steroid being used.",
+      "transcript_span": "I'm not sure, it's uh, I would have the box is not there.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has tried over-the-counter cetirizine antihistamine, which was ineffective.",
+      "transcript_span": "You've tried the antihistamines and it didn't work. ... The one over-the-counter. ... like cetirizine, yeah?",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not currently taking antihistamines.",
+      "transcript_span": "Are you using any antihistamines at all? Patient: I ... No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "transcript_span": "Do you have any allergies to any medication at all? Patient: No, no allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has asthma.",
+      "transcript_span": "I, I have asthma, and, uh, in my family, uh, there's hypothyroidism and migraine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a blue inhaler for asthma as needed, not daily.",
+      "transcript_span": "The blue inhaler? So you don't, you don't use it everyday, so you just use it on and off, yeah? Patient: Yeah. Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports breathing is okay except during asthma flare-ups.",
+      "transcript_span": "Blue inhalers. But your breathing's all OK, yeah? Patient: OK, yeah, yeah. It's only when I have a flare.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "no temperature, no joint pains, yeah? No fever? Patient: ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies joint pain.",
+      "transcript_span": "no temperature, no joint pains, yeah? No fever? Patient: ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has migraine.",
+      "transcript_span": "My mother has migraine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "transcript_span": "hypothyroidism. ... who has hypothyroidism? Patient: My mother.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports skin redness.",
+      "status": "accurate",
+      "transcript_span": "I've noticed my skin is uh, sore and red.",
+      "note_span": "sore and red skin",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin soreness.",
+      "status": "accurate",
+      "transcript_span": "I've noticed my skin is uh, sore and red.",
+      "note_span": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin itchiness.",
+      "status": "accurate",
+      "transcript_span": "It's very itchy and, uh, dry, all over my body",
+      "note_span": "Very itchy and dry all over body.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports skin dryness.",
+      "status": "accurate",
+      "transcript_span": "It's very itchy and, uh, dry, all over my body",
+      "note_span": "Very itchy and dry all over body",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on chest.",
+      "status": "accurate",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "note_span": "all over chest",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on hands.",
+      "status": "accurate",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "note_span": "hands",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on arms.",
+      "status": "accurate",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "note_span": "sore and red skin all over chest, hands, arms, and especially inside of elbows",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports rash on inside of elbows.",
+      "status": "accurate",
+      "transcript_span": "especially inside of the elbows. ... on the inside of the elbow.",
+      "note_span": "... especially inside of elbows (worst area) ...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states the inside of the elbows is the worst area.",
+      "status": "accurate",
+      "transcript_span": "Which is the, the worst area.",
+      "note_span": "inside of elbows (worst area)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weeping fluid from skin lesions.",
+      "status": "accurate",
+      "transcript_span": "No. No.",
+      "note_span": "No weeping/discharge.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies scratch marks on skin.",
+      "status": "accurate",
+      "transcript_span": "there's no scratch mark.",
+      "note_span": "No scratch marks despite itchiness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies thickened skin.",
+      "status": "accurate",
+      "transcript_span": "Mmm, no, no, I don't think, I don't think so.",
+      "note_span": "No thickened or darkened skin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has cracked skin areas.",
+      "status": "accurate",
+      "transcript_span": "But, but, not the areas that are cracked.",
+      "note_span": "Skin has cracks in some areas.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of eczema.",
+      "status": "accurate",
+      "transcript_span": "you've got a history of eczema",
+      "note_span": "Has history of eczema.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses diprobase cream.",
+      "status": "accurate",
+      "transcript_span": "usually I use a a a cream called diprobase.",
+      "note_span": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses Dermal soap in the shower.",
+      "status": "accurate",
+      "transcript_span": "and in the shower I use something called dermal.",
+      "note_span": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses diprobase cream and Dermal soap daily.",
+      "status": "accurate",
+      "transcript_span": "You use them every day? Yes I, there there's no change in that. I didn't change any .",
+      "note_span": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has used steroids for eczema in the past.",
+      "status": "accurate",
+      "transcript_span": "Have you ever used steroids in the past, for your eczema? ... I, I, I'm not sure. Uh, ah, yes, yes, yes, I remember now, I",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently using over-the-counter hydrocortisone.",
+      "status": "inaccurate",
+      "transcript_span": "Over the counter Hydrocortisone. That, does that ring a ? Yeah. So you're using the Hydrocortisone, yeah? Patient: Yes.",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to identify the name of the steroid being used.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure, it's uh, I would have the box is not there.",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has tried over-the-counter cetirizine antihistamine, which was ineffective.",
+      "status": "accurate",
+      "transcript_span": "You've tried the antihistamines and it didn't work. ... The one over-the-counter. ... like cetirizine, yeah?",
+      "note_span": "Previously tried over-the-counter antihistamine (cetirizine) which did not work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not currently taking antihistamines.",
+      "status": "omitted",
+      "transcript_span": "Are you using any antihistamines at all? Patient: I ... No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Do you have any allergies to any medication at all? Patient: No, no allergies.",
+      "note_span": "SH: No allergies to medications.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "transcript_span": "I, I have asthma, and, uh, in my family, uh, there's hypothyroidism and migraine.",
+      "note_span": "PMH: Asthma (uses blue inhaler on and off during flares, breathing OK).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a blue inhaler for asthma as needed, not daily.",
+      "status": "accurate",
+      "transcript_span": "The blue inhaler? So you don't, you don't use it everyday, so you just use it on and off, yeah? Patient: Yeah. Yeah.",
+      "note_span": "Asthma (uses blue inhaler on and off during flares, breathing OK)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports breathing is okay except during asthma flare-ups.",
+      "status": "accurate",
+      "transcript_span": "Blue inhalers. But your breathing's all OK, yeah? Patient: OK, yeah, yeah. It's only when I have a flare.",
+      "note_span": "breathing OK",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "no temperature, no joint pains, yeah? No fever? Patient: ...",
+      "note_span": "No fever, no joint pains, feeling well otherwise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies joint pain.",
+      "status": "accurate",
+      "transcript_span": "no temperature, no joint pains, yeah? No fever? Patient: ...",
+      "note_span": "No fever, no joint pains, feeling well otherwise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has migraine.",
+      "status": "accurate",
+      "transcript_span": "My mother has migraine.",
+      "note_span": "Mother has migraine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "accurate",
+      "transcript_span": "hypothyroidism. ... who has hypothyroidism? Patient: My mother.",
+      "note_span": "Mother has migraine and hypothyroidism.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports skin redness.",
+      "status": "accurate",
+      "transcript_span": "I've noticed my skin is uh, sore and red.",
+      "note_span": "sore and red skin",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports skin soreness.",
+      "status": "accurate",
+      "transcript_span": "I've noticed my skin is uh, sore and red.",
+      "note_span": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports skin itchiness.",
+      "status": "accurate",
+      "transcript_span": "It's very itchy and, uh, dry, all over my body",
+      "note_span": "Very itchy and dry all over body.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports skin dryness.",
+      "status": "accurate",
+      "transcript_span": "It's very itchy and, uh, dry, all over my body",
+      "note_span": "Very itchy and dry all over body",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports rash on chest.",
+      "status": "accurate",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "note_span": "all over chest",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports rash on hands.",
+      "status": "accurate",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "note_span": "hands",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports rash on arms.",
+      "status": "accurate",
+      "transcript_span": "it's uh, all over my chest, my hands and arms, and especially inside of the elbows",
+      "note_span": "sore and red skin all over chest, hands, arms, and especially inside of elbows",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports rash on inside of elbows.",
+      "status": "accurate",
+      "transcript_span": "especially inside of the elbows. ... on the inside of the elbow.",
+      "note_span": "... especially inside of elbows (worst area) ...",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient states the inside of the elbows is the worst area.",
+      "status": "accurate",
+      "transcript_span": "Which is the, the worst area.",
+      "note_span": "inside of elbows (worst area)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weeping fluid from skin lesions.",
+      "status": "accurate",
+      "transcript_span": "No. No.",
+      "note_span": "No weeping/discharge.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies scratch marks on skin.",
+      "status": "accurate",
+      "transcript_span": "there's no scratch mark.",
+      "note_span": "No scratch marks despite itchiness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies thickened skin.",
+      "status": "accurate",
+      "transcript_span": "Mmm, no, no, I don't think, I don't think so.",
+      "note_span": "No thickened or darkened skin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has cracked skin areas.",
+      "status": "accurate",
+      "transcript_span": "But, but, not the areas that are cracked.",
+      "note_span": "Skin has cracks in some areas.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a history of eczema.",
+      "status": "accurate",
+      "transcript_span": "you've got a history of eczema",
+      "note_span": "Has history of eczema.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses diprobase cream.",
+      "status": "accurate",
+      "transcript_span": "usually I use a a a cream called diprobase.",
+      "note_span": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses Dermal soap in the shower.",
+      "status": "accurate",
+      "transcript_span": "and in the shower I use something called dermal.",
+      "note_span": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses diprobase cream and Dermal soap daily.",
+      "status": "accurate",
+      "transcript_span": "You use them every day? Yes I, there there's no change in that. I didn't change any .",
+      "note_span": "Currently using diprobase cream and dermal soap daily with no recent changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has used steroids for eczema in the past.",
+      "status": "accurate",
+      "transcript_span": "Have you ever used steroids in the past, for your eczema? ... I, I, I'm not sure. Uh, ah, yes, yes, yes, I remember now, I",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is currently using over-the-counter hydrocortisone.",
+      "status": "inaccurate",
+      "transcript_span": "Over the counter Hydrocortisone. That, does that ring a ? Yeah. So you're using the Hydrocortisone, yeah? Patient: Yes.",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to identify the name of the steroid being used.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure, it's uh, I would have the box is not there.",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has tried over-the-counter cetirizine antihistamine, which was ineffective.",
+      "status": "accurate",
+      "transcript_span": "You've tried the antihistamines and it didn't work. ... The one over-the-counter. ... like cetirizine, yeah?",
+      "note_span": "Previously tried over-the-counter antihistamine (cetirizine) which did not work.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not currently taking antihistamines.",
+      "status": "omitted",
+      "transcript_span": "Are you using any antihistamines at all? Patient: I ... No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Do you have any allergies to any medication at all? Patient: No, no allergies.",
+      "note_span": "SH: No allergies to medications.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "transcript_span": "I, I have asthma, and, uh, in my family, uh, there's hypothyroidism and migraine.",
+      "note_span": "PMH: Asthma (uses blue inhaler on and off during flares, breathing OK).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a blue inhaler for asthma as needed, not daily.",
+      "status": "accurate",
+      "transcript_span": "The blue inhaler? So you don't, you don't use it everyday, so you just use it on and off, yeah? Patient: Yeah. Yeah.",
+      "note_span": "Asthma (uses blue inhaler on and off during flares, breathing OK)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports breathing is okay except during asthma flare-ups.",
+      "status": "accurate",
+      "transcript_span": "Blue inhalers. But your breathing's all OK, yeah? Patient: OK, yeah, yeah. It's only when I have a flare.",
+      "note_span": "breathing OK",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "no temperature, no joint pains, yeah? No fever? Patient: ...",
+      "note_span": "No fever, no joint pains, feeling well otherwise.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies joint pain.",
+      "status": "accurate",
+      "transcript_span": "no temperature, no joint pains, yeah? No fever? Patient: ...",
+      "note_span": "No fever, no joint pains, feeling well otherwise.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has migraine.",
+      "status": "accurate",
+      "transcript_span": "My mother has migraine.",
+      "note_span": "Mother has migraine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "accurate",
+      "transcript_span": "hypothyroidism. ... who has hypothyroidism? Patient: My mother.",
+      "note_span": "Mother has migraine and hypothyroidism.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient was unable to identify the name of the steroid being used.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure, it's uh, I would have the box is not there.",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is not currently taking antihistamines.",
+      "status": "omitted",
+      "transcript_span": "Are you using any antihistamines at all? Patient: I ... No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient was unable to identify the name of the steroid being used.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure, it's uh, I would have the box is not there.",
+      "note_span": "Previously used steroids (hydrocortisone) which did not help.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is not currently taking antihistamines.",
+      "status": "omitted",
+      "transcript_span": "Are you using any antihistamines at all? Patient: I ... No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ]
+}

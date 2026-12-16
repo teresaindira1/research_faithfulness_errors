@@ -1,0 +1,82 @@
+[
+  {
+    "fact": "Patient's name is Jonathan Irving.",
+    "transcript_span": "My name is Jonathan Irving.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's date of birth is 6/12/80.",
+    "transcript_span": "Uh, six, twelve, uh, eighty.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's address is 62 Lewin Road, Streatham, SW16 6JT.",
+    "transcript_span": "Uh, sixty two Lewin Road Streatham SW sixteen six JT.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was stung by a wasp approximately 15 minutes ago.",
+    "transcript_span": "about fifteen minutes ago, I was gardening and, um, I was stung by wasp.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is experiencing shallow breathing.",
+    "transcript_span": "I'm having quite shallow breath.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels a tingling sensation in the lips.",
+    "transcript_span": "I can definitely feel something in the lips.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies previous similar episodes.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels chest tightness.",
+    "transcript_span": "a bit of tightness.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has eczema.",
+    "transcript_span": "a bit of eczema",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is allergic to penicillin.",
+    "transcript_span": "I'm allergic to penicillin.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a rash (blotching) on the body.",
+    "transcript_span": "Yes there's a bit of blotching .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has used antihistamines for flying.",
+    "transcript_span": "yes, I've used them for flying.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a history of aerosinusitis.",
+    "transcript_span": "I have aerosinusitis",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has antihistamines at home.",
+    "transcript_span": "yes, I do",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's wife can take him to the emergency room.",
+    "transcript_span": "Yes, my wife can take me to the emergency room, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's wife will call an ambulance.",
+    "transcript_span": "I'll get her to call now, yeah",
+    "is_uncertainty_fact": false
+  }
+]

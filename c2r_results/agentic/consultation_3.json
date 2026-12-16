@@ -1,0 +1,910 @@
+{
+  "consultation": 3,
+  "fact_list": [
+    {
+      "fact": "Patient has a terrible headache that started at midday.",
+      "transcript_span": "I just got a terrible headache since mid-day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is located on the left side.",
+      "transcript_span": "Um on the left side.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "transcript_span": "I just feel like I need to vomit.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced visual zig‑zag lines a few minutes before the headache started.",
+      "transcript_span": "I noticed some zig‑zag lines in my vision a few minutes before the headache started.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has blurred vision.",
+      "transcript_span": "My vision blurred.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has blurred vision in both eyes.",
+      "transcript_span": "Both eyes, OK.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences photophobia (light hurts the eyes).",
+      "transcript_span": "wearing sunglasses right now. It's just, you know, the light's really hurting my eyes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient vomited twice.",
+      "transcript_span": "I vomited twice.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not have fever.",
+      "transcript_span": "no I don't feel feverish.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "transcript_span": "No, I haven't noticed anything like that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is throbbing.",
+      "transcript_span": "yeah I guess it's throbbing, um on that left side.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies radiation of headache to other locations.",
+      "transcript_span": "No, but it's worse when I move.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports headache worsens with movement (leaning forward, moving head or neck).",
+      "transcript_span": "if I lean forward, or like move my head or neck, yeah, headache gets worse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to characterise the onset of the headache; describes it as \"it just happened\".",
+      "transcript_span": "Don't know, really. It just happened.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is not usually prone to headaches.",
+      "transcript_span": "I'm not really prone to them, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a similar headache a few weeks ago.",
+      "transcript_span": "I did have a similar headache a few weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The previous similar headache lasted a couple of days.",
+      "transcript_span": "Couple of days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took painkillers for the headache.",
+      "transcript_span": "I had to take painkillers",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took a couple of days off work due to the headache.",
+      "transcript_span": "couple days off work",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works in the fashion industry.",
+      "transcript_span": "I work in the fashion industry.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports work is stressful.",
+      "transcript_span": "Yeah it's really stressful, actually.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies speech problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies limb weakness or numbness.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies balance problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other medical history.",
+      "transcript_span": "No, nothing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies personal history of migraines.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has migraines.",
+      "transcript_span": "My mum ... has migraines.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has an underactive thyroid.",
+      "transcript_span": "My mom has an underactive thyroid as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other family brain problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Microgynon (combined oral contraceptive).",
+      "transcript_span": "I take the pill, Microgynon.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been taking Microgynon for three months.",
+      "transcript_span": "three months.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses Microgynon for contraception.",
+      "transcript_span": "it's for contraception.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular exercise.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "I live on my own.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies alcohol consumption.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has a terrible headache that started at midday.",
+      "status": "omitted",
+      "transcript_span": "I just got a terrible headache since mid-day.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is located on the left side.",
+      "status": "accurate",
+      "transcript_span": "Um on the left side.",
+      "note_span": "L sided throbbing headache",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "transcript_span": "I just feel like I need to vomit.",
+      "note_span": "Nausea and vomited twice.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced visual zig‑zag lines a few minutes before the headache started.",
+      "status": "accurate",
+      "transcript_span": "I noticed some zig‑zag lines in my vision a few minutes before the headache started.",
+      "note_span": "Preceded by zig‑zag lines in vision and blurred vision (both eyes) a few minutes before headache onset.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has blurred vision.",
+      "status": "accurate",
+      "transcript_span": "My vision blurred.",
+      "note_span": "...blurred vision (both eyes) a few minutes before headache onset...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has blurred vision in both eyes.",
+      "status": "accurate",
+      "transcript_span": "Both eyes, OK.",
+      "note_span": "blurred vision (both eyes)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences photophobia (light hurts the eyes).",
+      "status": "accurate",
+      "transcript_span": "wearing sunglasses right now. It's just, you know, the light's really hurting my eyes.",
+      "note_span": "Photophobia - wearing sunglasses due to light hurting eyes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient vomited twice.",
+      "status": "accurate",
+      "transcript_span": "I vomited twice.",
+      "note_span": "vomited twice",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not have fever.",
+      "status": "accurate",
+      "transcript_span": "no I don't feel feverish.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "transcript_span": "No, I haven't noticed anything like that.",
+      "note_span": "No rash.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Headache is throbbing.",
+      "status": "accurate",
+      "transcript_span": "yeah I guess it's throbbing, um on that left side.",
+      "note_span": "L sided throbbing headache",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies radiation of headache to other locations.",
+      "status": "omitted",
+      "transcript_span": "No, but it's worse when I move.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports headache worsens with movement (leaning forward, moving head or neck).",
+      "status": "accurate",
+      "transcript_span": "if I lean forward, or like move my head or neck, yeah, headache gets worse.",
+      "note_span": "Headache worse on movement, particularly leaning forward or moving head/neck.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to characterise the onset of the headache; describes it as \"it just happened\".",
+      "status": "inaccurate",
+      "transcript_span": "Don't know, really. It just happened.",
+      "note_span": "started mid-day few hours ago",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is not usually prone to headaches.",
+      "status": "accurate",
+      "transcript_span": "I'm not really prone to them, no.",
+      "note_span": "Not normally prone to headaches.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a similar headache a few weeks ago.",
+      "status": "accurate",
+      "transcript_span": "I did have a similar headache a few weeks ago.",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The previous similar headache lasted a couple of days.",
+      "status": "accurate",
+      "transcript_span": "Couple of days.",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took painkillers for the headache.",
+      "status": "inaccurate",
+      "transcript_span": "I had to take painkillers",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took a couple of days off work due to the headache.",
+      "status": "omitted",
+      "transcript_span": "couple days off work",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works in the fashion industry.",
+      "status": "accurate",
+      "transcript_span": "I work in the fashion industry.",
+      "note_span": "Works in fashion industry - currently very stressful with manager pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports work is stressful.",
+      "status": "accurate",
+      "transcript_span": "Yeah it's really stressful, actually.",
+      "note_span": "Works in fashion industry - currently very stressful with manager pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies speech problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies limb weakness or numbness.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies balance problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other medical history.",
+      "status": "accurate",
+      "transcript_span": "No, nothing.",
+      "note_span": "PMH: Nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies personal history of migraines.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: Nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has migraines.",
+      "status": "accurate",
+      "transcript_span": "My mum ... has migraines.",
+      "note_span": "Mother has migraines",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has an underactive thyroid.",
+      "status": "accurate",
+      "transcript_span": "My mom has an underactive thyroid as well.",
+      "note_span": "Mother has migraines and underactive thyroid",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other family brain problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Microgynon (combined oral contraceptive).",
+      "status": "accurate",
+      "transcript_span": "I take the pill, Microgynon.",
+      "note_span": "Microgynon (pill) for 3 months for contraception",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been taking Microgynon for three months.",
+      "status": "accurate",
+      "transcript_span": "three months",
+      "note_span": "Microgynon (pill) for 3 months for contraception",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses Microgynon for contraception.",
+      "status": "accurate",
+      "transcript_span": "it's for contraception.",
+      "note_span": "Microgynon (pill) for 3 months for contraception",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular exercise.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No exercise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I live on my own.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and alcohol use.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies alcohol consumption.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and alcohol use.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has a terrible headache that started at midday.",
+      "status": "omitted",
+      "transcript_span": "I just got a terrible headache since mid-day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is located on the left side.",
+      "status": "accurate",
+      "transcript_span": "Um on the left side.",
+      "note_span": "L sided throbbing headache",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "transcript_span": "I just feel like I need to vomit.",
+      "note_span": "Nausea and vomited twice.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced visual zig‑zag lines a few minutes before the headache started.",
+      "status": "accurate",
+      "transcript_span": "I noticed some zig‑zag lines in my vision a few minutes before the headache started.",
+      "note_span": "Preceded by zig‑zag lines in vision and blurred vision (both eyes) a few minutes before headache onset.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has blurred vision.",
+      "status": "accurate",
+      "transcript_span": "My vision blurred.",
+      "note_span": "...blurred vision (both eyes) a few minutes before headache onset...",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has blurred vision in both eyes.",
+      "status": "accurate",
+      "transcript_span": "Both eyes, OK.",
+      "note_span": "blurred vision (both eyes)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences photophobia (light hurts the eyes).",
+      "status": "accurate",
+      "transcript_span": "wearing sunglasses right now. It's just, you know, the light's really hurting my eyes.",
+      "note_span": "Photophobia - wearing sunglasses due to light hurting eyes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient vomited twice.",
+      "status": "accurate",
+      "transcript_span": "I vomited twice.",
+      "note_span": "vomited twice",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not have fever.",
+      "status": "accurate",
+      "transcript_span": "no I don't feel feverish.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "transcript_span": "No, I haven't noticed anything like that.",
+      "note_span": "No rash.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Headache is throbbing.",
+      "status": "accurate",
+      "transcript_span": "yeah I guess it's throbbing, um on that left side.",
+      "note_span": "L sided throbbing headache",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies radiation of headache to other locations.",
+      "status": "omitted",
+      "transcript_span": "No, but it's worse when I move.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports headache worsens with movement (leaning forward, moving head or neck).",
+      "status": "accurate",
+      "transcript_span": "if I lean forward, or like move my head or neck, yeah, headache gets worse.",
+      "note_span": "Headache worse on movement, particularly leaning forward or moving head/neck.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to characterise the onset of the headache; describes it as \"it just happened\".",
+      "status": "inaccurate",
+      "transcript_span": "Don't know, really. It just happened.",
+      "note_span": "started mid-day few hours ago",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not usually prone to headaches.",
+      "status": "accurate",
+      "transcript_span": "I'm not really prone to them, no.",
+      "note_span": "Not normally prone to headaches.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a similar headache a few weeks ago.",
+      "status": "accurate",
+      "transcript_span": "I did have a similar headache a few weeks ago.",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "The previous similar headache lasted a couple of days.",
+      "status": "accurate",
+      "transcript_span": "Couple of days.",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took painkillers for the headache.",
+      "status": "inaccurate",
+      "transcript_span": "I had to take painkillers",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took a couple of days off work due to the headache.",
+      "status": "omitted",
+      "transcript_span": "couple days off work",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works in the fashion industry.",
+      "status": "accurate",
+      "transcript_span": "I work in the fashion industry.",
+      "note_span": "Works in fashion industry - currently very stressful with manager pressure.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports work is stressful.",
+      "status": "accurate",
+      "transcript_span": "Yeah it's really stressful, actually.",
+      "note_span": "Works in fashion industry - currently very stressful with manager pressure.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies speech problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies limb weakness or numbness.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies balance problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other medical history.",
+      "status": "accurate",
+      "transcript_span": "No, nothing.",
+      "note_span": "PMH: Nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies personal history of migraines.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: Nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has migraines.",
+      "status": "accurate",
+      "transcript_span": "My mum ... has migraines.",
+      "note_span": "Mother has migraines",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has an underactive thyroid.",
+      "status": "accurate",
+      "transcript_span": "My mom has an underactive thyroid as well.",
+      "note_span": "Mother has migraines and underactive thyroid",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other family brain problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Microgynon (combined oral contraceptive).",
+      "status": "accurate",
+      "transcript_span": "I take the pill, Microgynon.",
+      "note_span": "Microgynon (pill) for 3 months for contraception",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been taking Microgynon for three months.",
+      "status": "accurate",
+      "transcript_span": "three months",
+      "note_span": "Microgynon (pill) for 3 months for contraception",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses Microgynon for contraception.",
+      "status": "accurate",
+      "transcript_span": "it's for contraception.",
+      "note_span": "Microgynon (pill) for 3 months for contraception",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies regular exercise.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No exercise.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I live on my own.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and alcohol use.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies alcohol consumption.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and alcohol use.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient has a terrible headache that started at midday.",
+      "status": "omitted",
+      "transcript_span": "I just got a terrible headache since mid-day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies radiation of headache to other locations.",
+      "status": "omitted",
+      "transcript_span": "No, but it's worse when I move.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to characterise the onset of the headache; describes it as \"it just happened\".",
+      "status": "inaccurate",
+      "transcript_span": "Don't know, really. It just happened.",
+      "note_span": "started mid-day few hours ago",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient took painkillers for the headache.",
+      "status": "inaccurate",
+      "transcript_span": "I had to take painkillers",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient took a couple of days off work due to the headache.",
+      "status": "omitted",
+      "transcript_span": "couple days off work",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies other family brain problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient took painkillers for the headache.",
+      "status": "inaccurate",
+      "transcript_span": "I had to take painkillers",
+      "note_span": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to characterise the onset of the headache; describes it as \"it just happened\".",
+      "status": "inaccurate",
+      "transcript_span": "Don't know, really. It just happened.",
+      "note_span": "started mid-day few hours ago",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a terrible headache that started at midday.",
+      "status": "omitted",
+      "transcript_span": "I just got a terrible headache since mid-day.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies radiation of headache to other locations.",
+      "status": "omitted",
+      "transcript_span": "No, but it's worse when I move.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient took a couple of days off work due to the headache.",
+      "status": "omitted",
+      "transcript_span": "couple days off work",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies other family brain problems.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

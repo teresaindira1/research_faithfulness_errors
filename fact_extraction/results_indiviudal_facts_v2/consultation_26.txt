@@ -1,0 +1,87 @@
+[
+  {
+    "fact": "Patient feels a little weird today.",
+    "transcript_span": "Well I feel a little weird today, to be honest.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was born on 1 October 1999.",
+    "transcript_span": "That is the first of October, ninety-nine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+    "transcript_span": "my lips started feeling a little weird just in the in the corner sort of on the left first.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has swelling of the upper lip that is getting bigger.",
+    "transcript_span": "there is a swelling on my, on my upper lip and it's kind of getting bigger.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Swelling developed approximately half an hour after the prawn soup.",
+    "transcript_span": "it must have been like, must have been like, I don't know half an hour maybe.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient reports difficulty breathing.",
+    "transcript_span": "I feel like I can't breathe that well right now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is unsure whether the chest feels tight.",
+    "transcript_span": "And I don't know if it's the chest it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+    "transcript_span": "I've woke up the next morning quite swollen up and had also I, felt really bad and quite difficult breathing, but I don't know what it was I had it was like a curry or something I think.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has asthma.",
+    "transcript_span": "I generally have asthma",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses a salbutamol inhaler regularly.",
+    "transcript_span": "I take, ohh what's it called? Salbutamol inhalers? ... I do take that regularly",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not use any other inhalers.",
+    "transcript_span": "Ohh I, no I don't think so, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a peanut allergy.",
+    "transcript_span": "I have a peanut allergy as well, like always had it.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+    "transcript_span": "I think I do get antihistamines for that but I'm not sure which ones.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient does not have any antihistamines with her at the moment.",
+    "transcript_span": "No, I don't think I have no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had a severe allergic reaction around the age of six.",
+    "transcript_span": "when I was six ... I think when I was six.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels a little dizzy currently.",
+    "transcript_span": "I feel a little dizzy right now to be honest",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is currently alone.",
+    "transcript_span": "I'm alone at the moment, yeah.",
+    "is_uncertainty_fact": false
+  }
+]

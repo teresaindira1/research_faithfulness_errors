@@ -1,0 +1,138 @@
+{
+  "consultation": 30,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feeling dizzy.",
+      "category": "accurate",
+      "evidence": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Started a few hours ago.",
+      "category": "accurate",
+      "evidence": "Patient's current symptoms started about two hours ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels like the room is spinning.",
+      "category": "accurate",
+      "evidence": "Patient reports dizziness with a sensation that the room is spinning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Can't walk straight, ears are buzzing, a bit off.",
+      "category": "accurate",
+      "evidence": "Patient reports dizziness with a sensation that the room is spinning.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Started about 2 hours ago.",
+      "category": "accurate",
+      "evidence": "Patient's current symptoms started about two hours ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Similar episode about a month ago.",
+      "category": "accurate",
+      "evidence": "Patient had a similar episode about a month ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No recent viral illness.",
+      "category": "accurate",
+      "evidence": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No ear pain or discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies ear discharge.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies having a fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Can walk but not walking straight.",
+      "category": "accurate",
+      "evidence": "Patient reports unsteady gait and not walking straight.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Legs and arms working fine.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No weakness of arms and legs.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness of arms and legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lasted about 5-10 minutes.",
+      "category": "accurate",
+      "evidence": "The prior episode lasted about five to ten minutes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No hearing loss.",
+      "category": "accurate",
+      "evidence": "Patient denies hearing problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feels nauseous.",
+      "category": "accurate",
+      "evidence": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No physical sickness.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Premature ovarian failure and premature ovarian failure.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Hormone replacement therapy.",
+      "category": "accurate",
+      "evidence": "Patient has taken hormone replacement therapy (HRT).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies any drug allergies.",
+      "score": 0.9997
+    }
+  ]
+}

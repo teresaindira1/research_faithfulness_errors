@@ -1,0 +1,146 @@
+{
+  "consultation": 35,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has had diarrhea for about three days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "Has had diarrhoea 4-5 times a day, no blood/mucus."
+    },
+    {
+      "fact": "Patient reports occasional diarrhea after certain foods or travel in the past.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Diarrhoea."
+    },
+    {
+      "fact": "Patient reports no recent travel.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "No recent travel."
+    },
+    {
+      "fact": "Patient reports no recent changes to diet.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9994,
+      "evidence": "Still able to eat and drink."
+    },
+    {
+      "fact": "Patient reports mild abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9972,
+      "evidence": "Has had some abdominal pain."
+    },
+    {
+      "fact": "Patient vomited once.",
+      "status": "accurate",
+      "max_entailment": 0.987,
+      "max_contradiction": 0.9012,
+      "evidence": "Threw up once."
+    },
+    {
+      "fact": "Patient passes stool 4-5 times per day.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.9987,
+      "evidence": "Has had diarrhoea 4-5 times a day, no blood/mucus."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Has had diarrhoea 4-5 times a day, no blood/mucus."
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Has had diarrhoea 4-5 times a day, no blood/mucus."
+    },
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "status": "accurate",
+      "max_entailment": 0.9937,
+      "max_contradiction": 0.0062,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Still able to eat and drink."
+    },
+    {
+      "fact": "Patient reports drinking plenty of fluids.",
+      "status": "omitted",
+      "max_entailment": 0.3181,
+      "max_contradiction": 0.9995,
+      "evidence": "Still able to eat and drink."
+    },
+    {
+      "fact": "Patient has not taken any medication for diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.949,
+      "max_contradiction": 0.9995,
+      "evidence": "Diarrhoea."
+    },
+    {
+      "fact": "Patient has not taken any medication for abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9969,
+      "max_contradiction": 0.9996,
+      "evidence": "Has had some abdominal pain."
+    },
+    {
+      "fact": "Patient has a history of asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0021,
+      "evidence": "Asthma."
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0011,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient's father died of bowel cancer at age 62.",
+      "status": "omitted",
+      "max_entailment": 0.0031,
+      "max_contradiction": 0.0732,
+      "evidence": "Father - bowel cancer."
+    },
+    {
+      "fact": "Patient is taking Lexapro.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0016,
+      "evidence": "Lexapro."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9993,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7115,
+      "evidence": "Has had diarrhoea 4-5 times a day, no blood/mucus."
+    }
+  ]
+}

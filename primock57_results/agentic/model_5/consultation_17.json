@@ -1,0 +1,510 @@
+{
+  "consultation": 17,
+  "fact_list": [
+    {
+      "fact": "Patient reports swelling of the left elbow that began about one week ago.",
+      "transcript_span": "I just noticed this like about a week ago, or something? Um, have like a weird swelling on, on, on my elbow.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the elbow swelling is not painful.",
+      "transcript_span": "It's not painful at all, or like, I I feel fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the swelling feels slightly warm.",
+      "transcript_span": "Um, it's, it's slightly warm.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a sensation of a little fluid inside the elbow.",
+      "transcript_span": "I, I, cannot feel like this, little bit fluid in inside, or, uh, um?",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any injury to the left elbow.",
+      "transcript_span": "No, not really. Um, not that I know of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having had similar elbow swelling before.",
+      "transcript_span": "No, no I haven't noticed that before.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "transcript_span": "But uh, in my family, I'm not sure.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "transcript_span": "Um, yes. Yes, a few years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to peanuts.",
+      "transcript_span": "I'm allergic to, to peanuts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "transcript_span": "Uh, no. Not that I know of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "transcript_span": "Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "transcript_span": "Well not, not really, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "transcript_span": "I have skin really dry now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies dry skin elsewhere on the body.",
+      "transcript_span": "Uh, no not really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being physically active, running two to three times per week.",
+      "transcript_span": "I do, I do, I do some sports. I run regularly, like two, three times a week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "transcript_span": "Not really. No, I just, you know sit at a desk.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports swelling of the left elbow that began about one week ago.",
+      "status": "accurate",
+      "transcript_span": "I just noticed this like about a week ago, or something? Um, have like a weird swelling on, on, on my elbow.",
+      "note_span": "noticed a week ago, weird feeling on the elbow, ... feels warm and like fluid inside",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the elbow swelling is not painful.",
+      "status": "accurate",
+      "transcript_span": "It's not painful at all, or like, I I feel fine.",
+      "note_span": "when in the shower it is not painful",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the swelling feels slightly warm.",
+      "status": "accurate",
+      "transcript_span": "Um, it's, it's slightly warm.",
+      "note_span": "palpation: warm compared to surrounding skin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a sensation of a little fluid inside the elbow.",
+      "status": "accurate",
+      "transcript_span": "I, I, cannot feel like this, little bit fluid in inside, or, uh, um?",
+      "note_span": "feels warm and like fluid inside",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any injury to the left elbow.",
+      "status": "accurate",
+      "transcript_span": "No, not really. Um, not that I know of.",
+      "note_span": "no injury or trauma",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having had similar elbow swelling before.",
+      "status": "accurate",
+      "transcript_span": "No, no I haven't noticed that before.",
+      "note_span": "not happened before.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "uncertain",
+      "transcript_span": "But uh, in my family, I'm not sure.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "inaccurate",
+      "transcript_span": "Um, yes. Yes, a few years ago.",
+      "note_span": "thinks has osteoarthritis.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to peanuts.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to, to peanuts.",
+      "note_span": "Allergies: peanuts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "transcript_span": "Uh, no. Not that I know of.",
+      "note_span": "DH: nil NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "omitted",
+      "transcript_span": "Uh, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "omitted",
+      "transcript_span": "Well not, not really, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "omitted",
+      "transcript_span": "I have skin really dry now.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies dry skin elsewhere on the body.",
+      "status": "accurate",
+      "transcript_span": "Uh, no not really.",
+      "note_span": "no dry skin anywhere else",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being physically active, running two to three times per week.",
+      "status": "accurate",
+      "transcript_span": "I do, I do, I do some sports. I run regularly, like two, three times a week.",
+      "note_span": "running 2-3 times a week",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "inaccurate",
+      "transcript_span": "Not really. No, I just, you know sit at a desk.",
+      "note_span": "SH: desk based, running 2-3 times a week.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports swelling of the left elbow that began about one week ago.",
+      "status": "accurate",
+      "transcript_span": "I just noticed this like about a week ago, or something? Um, have like a weird swelling on, on, on my elbow.",
+      "note_span": "noticed a week ago, weird feeling on the elbow, ... feels warm and like fluid inside",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the elbow swelling is not painful.",
+      "status": "accurate",
+      "transcript_span": "It's not painful at all, or like, I I feel fine.",
+      "note_span": "when in the shower it is not painful",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the swelling feels slightly warm.",
+      "status": "accurate",
+      "transcript_span": "Um, it's, it's slightly warm.",
+      "note_span": "palpation: warm compared to surrounding skin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a sensation of a little fluid inside the elbow.",
+      "status": "accurate",
+      "transcript_span": "I, I, cannot feel like this, little bit fluid in inside, or, uh, um?",
+      "note_span": "feels warm and like fluid inside",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any injury to the left elbow.",
+      "status": "accurate",
+      "transcript_span": "No, not really. Um, not that I know of.",
+      "note_span": "no injury or trauma",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having had similar elbow swelling before.",
+      "status": "accurate",
+      "transcript_span": "No, no I haven't noticed that before.",
+      "note_span": "not happened before.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "uncertain",
+      "transcript_span": "But uh, in my family, I'm not sure.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "inaccurate",
+      "transcript_span": "Um, yes. Yes, a few years ago.",
+      "note_span": "thinks has osteoarthritis.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to peanuts.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to, to peanuts.",
+      "note_span": "Allergies: peanuts.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "transcript_span": "Uh, no. Not that I know of.",
+      "note_span": "DH: nil NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "omitted",
+      "transcript_span": "Uh, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "omitted",
+      "transcript_span": "Well not, not really, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "omitted",
+      "transcript_span": "I have skin really dry now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies dry skin elsewhere on the body.",
+      "status": "accurate",
+      "transcript_span": "Uh, no not really.",
+      "note_span": "no dry skin anywhere else",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports being physically active, running two to three times per week.",
+      "status": "accurate",
+      "transcript_span": "I do, I do, I do some sports. I run regularly, like two, three times a week.",
+      "note_span": "running 2-3 times a week",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "inaccurate",
+      "transcript_span": "Not really. No, I just, you know sit at a desk.",
+      "note_span": "SH: desk based, running 2-3 times a week.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "uncertain",
+      "transcript_span": "But uh, in my family, I'm not sure.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "inaccurate",
+      "transcript_span": "Um, yes. Yes, a few years ago.",
+      "note_span": "thinks has osteoarthritis.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "omitted",
+      "transcript_span": "Uh, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "omitted",
+      "transcript_span": "Well not, not really, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "omitted",
+      "transcript_span": "I have skin really dry now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "inaccurate",
+      "transcript_span": "Not really. No, I just, you know sit at a desk.",
+      "note_span": "SH: desk based, running 2-3 times a week.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "inaccurate",
+      "transcript_span": "Um, yes. Yes, a few years ago.",
+      "note_span": "thinks has osteoarthritis.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "inaccurate",
+      "transcript_span": "Not really. No, I just, you know sit at a desk.",
+      "note_span": "SH: desk based, running 2-3 times a week.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "omitted",
+      "transcript_span": "Uh, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "omitted",
+      "transcript_span": "Well not, not really, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "omitted",
+      "transcript_span": "I have skin really dry now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "uncertain",
+      "transcript_span": "But uh, in my family, I'm not sure.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

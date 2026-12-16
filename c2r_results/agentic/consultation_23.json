@@ -1,0 +1,1017 @@
+{
+  "consultation": 23,
+  "fact_list": [
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had fever for the past week (approximately seven days).",
+      "transcript_span": "I've been struggling with fever for the past week. Yeah, I would say it's about seven days ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels hot and sweaty continuously.",
+      "transcript_span": "I'm really hot and sweaty all the time",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports generalized muscle aches.",
+      "transcript_span": "my muscles are really aching.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "transcript_span": "I'm feeling quite nauseous",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has reduced oral intake, eating very little.",
+      "transcript_span": "I've not been able to eat very much",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks only a small amount of fluids.",
+      "transcript_span": "I have been drinking but it's been quite a small amount.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels generally tired and unwell.",
+      "transcript_span": "just generally quite tired and unwell.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences night sweats.",
+      "transcript_span": "I'm sweating during the the the night",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels cold intermittently.",
+      "transcript_span": "I'm quite cold.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking ibuprofen at the recommended daily dose.",
+      "transcript_span": "take ibuprofen and paracetamol ... just been taking the recommended dose every day of those.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking paracetamol at the recommended daily dose.",
+      "transcript_span": "take ibuprofen and paracetamol ... just been taking the recommended dose every day of those.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cough.",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cold symptoms.",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies sore throat.",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain or ear problems.",
+      "transcript_span": "Mmm, no, my ears are fine, actually. I haven't had any problems with my ears.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "transcript_span": "And not, not really no, not that I can find.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "transcript_span": "Um, no. My neck's, my neck's been fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has usual general headaches and does not report an increase in frequency.",
+      "transcript_span": "Not more than usual, no. Just like the, general headaches but not, just from staring at the screen.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies migraines.",
+      "transcript_span": "No migraines, or anything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional migraines associated with high pressure days.",
+      "transcript_span": "high pressure days, sometimes I struggle with migraines, and headaches.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's headache location is centralized over the head.",
+      "transcript_span": "it's quite centralized over, over the head.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has chronic headaches for years, often related to screen use and weather changes.",
+      "transcript_span": "It's something that I've struggled with through, years really, just related to a screen use, or, uum, like changes in weather patterns.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any skin rash.",
+      "transcript_span": "I haven't noticed any rashes, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies joint swelling or tenderness aside from back pain.",
+      "transcript_span": "Mmm, not really. I mean, I, I often have problems with back pain but not really any other joints.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has chronic back pain.",
+      "transcript_span": "Mmm, not really. I mean, I, I often have problems with back pain but not really any other joints.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently receiving physiotherapy for back pain.",
+      "transcript_span": "Yes, yeah, I'm under a physiotherapist at the moment for that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "transcript_span": "Uh, no, there's been no problems there.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies painful urination.",
+      "transcript_span": "Uh, not at all, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "transcript_span": "Uh, I don't think so, no it's been fairly regular.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient traveled to Vietnam and returned four weeks ago.",
+      "transcript_span": "I went to Vietnam. Uh, I came back four weeks ago now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "transcript_span": "I did, yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure of the specific malaria prophylaxis medication; believes it was a daily tablet and possibly an additional tablet.",
+      "transcript_span": "I can't remember now, off the top of my head. I think it was daily. I think it was, uh another one that I took on top of the first one.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies major past illnesses other than chronic back pain.",
+      "transcript_span": "I haven't really had any, uh, major illnesses in the past, I can think of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father suffered a heart attack in his sixties.",
+      "transcript_span": "the main one would be, um, heart attack. My, my father passed away of that. in his sixties. Sixty eight, I think.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Seroxat.",
+      "transcript_span": "just Seroxat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a pollen allergy (hay fever).",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a nurse.",
+      "transcript_span": "I work as a nurse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is up to date with vaccinations, including Hepatitis B.",
+      "transcript_span": "Yes, indeed. Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No, I'm not.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol in moderation.",
+      "transcript_span": "Mmm, moderate alcohol intake. Yeah, I don't drink too much.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient engages in moderate physical exercise a few times per week.",
+      "transcript_span": "I try and do, uh, some moderate physical exercise a few times a week.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had fever for the past week (approximately seven days).",
+      "status": "accurate",
+      "transcript_span": "I've been struggling with fever for the past week. Yeah, I would say it's about seven days ago.",
+      "note_span": "7 day history of fever",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels hot and sweaty continuously.",
+      "status": "accurate",
+      "transcript_span": "I'm really hot and sweaty all the time",
+      "note_span": "7 day history of fever with sweating day and night",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports generalized muscle aches.",
+      "status": "accurate",
+      "transcript_span": "my muscles are really aching.",
+      "note_span": "Generalised myalgia",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "transcript_span": "I'm feeling quite nauseous",
+      "note_span": "nausea with poor oral intake",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has reduced oral intake, eating very little.",
+      "status": "accurate",
+      "transcript_span": "I've not been able to eat very much",
+      "note_span": "nausea with poor oral intake",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks only a small amount of fluids.",
+      "status": "accurate",
+      "transcript_span": "I have been drinking but it's been quite a small amount.",
+      "note_span": "nausea with poor oral intake",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels generally tired and unwell.",
+      "status": "accurate",
+      "transcript_span": "just generally quite tired and unwell",
+      "note_span": "fatigue and feeling unwell",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences night sweats.",
+      "status": "accurate",
+      "transcript_span": "I'm sweating during the the night",
+      "note_span": "7 day history of fever with sweating day and night.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels cold intermittently.",
+      "status": "accurate",
+      "transcript_span": "I'm quite cold.",
+      "note_span": "Alternating hot and cold periods with no clear pattern.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking ibuprofen at the recommended daily dose.",
+      "status": "accurate",
+      "transcript_span": "take ibuprofen and paracetamol ... just been taking the recommended dose every day of those.",
+      "note_span": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking paracetamol at the recommended daily dose.",
+      "status": "accurate",
+      "transcript_span": "take ibuprofen and paracetamol ... just been taking the recommended dose every day of those.",
+      "note_span": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "note_span": "Denies cough",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies cold symptoms.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies sore throat.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain or ear problems.",
+      "status": "accurate",
+      "transcript_span": "Mmm, no, my ears are fine, actually. I haven't had any problems with my ears.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "transcript_span": "And not, not really no, not that I can find.",
+      "note_span": "Denies ... diarrhoea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "accurate",
+      "transcript_span": "Um, no. My neck's, my neck's been fine.",
+      "note_span": "Denies ... neck stiffness",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has usual general headaches and does not report an increase in frequency.",
+      "status": "accurate",
+      "transcript_span": "Not more than usual, no. Just like the, general headaches but not, just from staring at the screen.",
+      "note_span": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes. ... No new headache pattern.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies migraines.",
+      "status": "inaccurate",
+      "transcript_span": "No migraines, or anything.",
+      "note_span": "Occasional migraines.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional migraines associated with high pressure days.",
+      "status": "accurate",
+      "transcript_span": "high pressure days, sometimes I struggle with migraines, and headaches.",
+      "note_span": "Occasional migraines. ... sometimes triggered by weather changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's headache location is centralized over the head.",
+      "status": "accurate",
+      "transcript_span": "it's quite centralized over, over the head.",
+      "note_span": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has chronic headaches for years, often related to screen use and weather changes.",
+      "status": "accurate",
+      "transcript_span": "It's something that I've struggled with through, years really, just related to a screen use, or, uum, like changes in weather patterns.",
+      "note_span": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any skin rash.",
+      "status": "accurate",
+      "transcript_span": "I haven't noticed any rashes, no.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies joint swelling or tenderness aside from back pain.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not really. I mean, I, I often have problems with back pain but not really any other joints.",
+      "note_span": "Denies ... joint swelling/tenderness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has chronic back pain.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not really. I mean, I, I often have problems with back pain but not really any other joints.",
+      "note_span": "Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently receiving physiotherapy for back pain.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah, I'm under a physiotherapist at the moment for that.",
+      "note_span": "PMH: Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, there's been no problems there.",
+      "note_span": "No dysuria or urinary frequency.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies painful urination.",
+      "status": "accurate",
+      "transcript_span": "Uh, not at all, no.",
+      "note_span": "No dysuria or urinary frequency.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "transcript_span": "Uh, I don't think so, no it's been fairly regular.",
+      "note_span": "No dysuria or urinary frequency.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient traveled to Vietnam and returned four weeks ago.",
+      "status": "accurate",
+      "transcript_span": "I went to Vietnam. Uh, I came back four weeks ago now.",
+      "note_span": "Recent travel to Vietnam 4 weeks ago - adventurous trip including trekking, cycling through farmland, rural exposure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "status": "accurate",
+      "transcript_span": "I did, yes.",
+      "note_span": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure of the specific malaria prophylaxis medication; believes it was daily tablet and possibly an additional tablet.",
+      "status": "accurate",
+      "transcript_span": "I can't remember now, off the top of my head. I think it was daily. I think it was, uh another one that I took on top of the first one.",
+      "note_span": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name).",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies major past illnesses other than chronic back pain.",
+      "status": "accurate",
+      "transcript_span": "I haven't really had any, uh, major illnesses in the past, I can think of.",
+      "note_span": "PMH: Chronic back pain ... No other major illnesses.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father suffered a heart attack in his sixties.",
+      "status": "accurate",
+      "transcript_span": "the main one would be, um, heart attack. My, my father passed away of that. in his sixties. Sixty eight, I think.",
+      "note_span": "Father died of myocardial infarction in his sixties (age 68).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Seroxat.",
+      "status": "accurate",
+      "transcript_span": "just Seroxat.",
+      "note_span": "Seroxat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a pollen allergy (hay fever).",
+      "status": "accurate",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "note_span": "Pollen allergy (hay fever)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a nurse.",
+      "status": "accurate",
+      "transcript_span": "I work as a nurse.",
+      "note_span": "Works as nurse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is up to date with vaccinations, including Hepatitis B.",
+      "status": "accurate",
+      "transcript_span": "Yes, indeed. Yeah.",
+      "note_span": "Vaccinations: Up to date including Hepatitis B.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No, I'm not.",
+      "note_span": "Non-smoker",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol in moderation.",
+      "status": "accurate",
+      "transcript_span": "Mmm, moderate alcohol intake. Yeah, I don't drink too much.",
+      "note_span": "Moderate alcohol intake.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient engages in moderate physical exercise a few times per week.",
+      "status": "accurate",
+      "transcript_span": "I try and do, uh, some moderate physical exercise a few times a week.",
+      "note_span": "Moderate physical exercise few times per week.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had fever for the past week (approximately seven days).",
+      "status": "accurate",
+      "transcript_span": "I've been struggling with fever for the past week. Yeah, I would say it's about seven days ago.",
+      "note_span": "7 day history of fever",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels hot and sweaty continuously.",
+      "status": "accurate",
+      "transcript_span": "I'm really hot and sweaty all the time",
+      "note_span": "7 day history of fever with sweating day and night",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports generalized muscle aches.",
+      "status": "accurate",
+      "transcript_span": "my muscles are really aching.",
+      "note_span": "Generalised myalgia",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "transcript_span": "I'm feeling quite nauseous",
+      "note_span": "nausea with poor oral intake",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has reduced oral intake, eating very little.",
+      "status": "accurate",
+      "transcript_span": "I've not been able to eat very much",
+      "note_span": "nausea with poor oral intake",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks only a small amount of fluids.",
+      "status": "accurate",
+      "transcript_span": "I have been drinking but it's been quite a small amount.",
+      "note_span": "nausea with poor oral intake",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels generally tired and unwell.",
+      "status": "accurate",
+      "transcript_span": "just generally quite tired and unwell",
+      "note_span": "fatigue and feeling unwell",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences night sweats.",
+      "status": "accurate",
+      "transcript_span": "I'm sweating during the the night",
+      "note_span": "7 day history of fever with sweating day and night.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels cold intermittently.",
+      "status": "accurate",
+      "transcript_span": "I'm quite cold.",
+      "note_span": "Alternating hot and cold periods with no clear pattern.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking ibuprofen at the recommended daily dose.",
+      "status": "accurate",
+      "transcript_span": "take ibuprofen and paracetamol ... just been taking the recommended dose every day of those.",
+      "note_span": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking paracetamol at the recommended daily dose.",
+      "status": "accurate",
+      "transcript_span": "take ibuprofen and paracetamol ... just been taking the recommended dose every day of those.",
+      "note_span": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "note_span": "Denies cough",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies cold symptoms.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies sore throat.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not those sort of symptoms, really.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain or ear problems.",
+      "status": "accurate",
+      "transcript_span": "Mmm, no, my ears are fine, actually. I haven't had any problems with my ears.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "transcript_span": "And not, not really no, not that I can find.",
+      "note_span": "Denies ... diarrhoea",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "accurate",
+      "transcript_span": "Um, no. My neck's, my neck's been fine.",
+      "note_span": "Denies ... neck stiffness",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has usual general headaches and does not report an increase in frequency.",
+      "status": "accurate",
+      "transcript_span": "Not more than usual, no. Just like the, general headaches but not, just from staring at the screen.",
+      "note_span": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes. ... No new headache pattern.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies migraines.",
+      "status": "inaccurate",
+      "transcript_span": "No migraines, or anything.",
+      "note_span": "Occasional migraines.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional migraines associated with high pressure days.",
+      "status": "accurate",
+      "transcript_span": "high pressure days, sometimes I struggle with migraines, and headaches.",
+      "note_span": "Occasional migraines. ... sometimes triggered by weather changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's headache location is centralized over the head.",
+      "status": "accurate",
+      "transcript_span": "it's quite centralized over, over the head.",
+      "note_span": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has chronic headaches for years, often related to screen use and weather changes.",
+      "status": "accurate",
+      "transcript_span": "It's something that I've struggled with through, years really, just related to a screen use, or, uum, like changes in weather patterns.",
+      "note_span": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any skin rash.",
+      "status": "accurate",
+      "transcript_span": "I haven't noticed any rashes, no.",
+      "note_span": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies joint swelling or tenderness aside from back pain.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not really. I mean, I, I often have problems with back pain but not really any other joints.",
+      "note_span": "Denies ... joint swelling/tenderness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has chronic back pain.",
+      "status": "accurate",
+      "transcript_span": "Mmm, not really. I mean, I, I often have problems with back pain but not really any other joints.",
+      "note_span": "Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is currently receiving physiotherapy for back pain.",
+      "status": "accurate",
+      "transcript_span": "Yes, yeah, I'm under a physiotherapist at the moment for that.",
+      "note_span": "PMH: Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, there's been no problems there.",
+      "note_span": "No dysuria or urinary frequency.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies painful urination.",
+      "status": "accurate",
+      "transcript_span": "Uh, not at all, no.",
+      "note_span": "No dysuria or urinary frequency.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "transcript_span": "Uh, I don't think so, no it's been fairly regular.",
+      "note_span": "No dysuria or urinary frequency.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient traveled to Vietnam and returned four weeks ago.",
+      "status": "accurate",
+      "transcript_span": "I went to Vietnam. Uh, I came back four weeks ago now.",
+      "note_span": "Recent travel to Vietnam 4 weeks ago - adventurous trip including trekking, cycling through farmland, rural exposure.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "status": "accurate",
+      "transcript_span": "I did, yes.",
+      "note_span": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure of the specific malaria prophylaxis medication; believes it was daily tablet and possibly an additional tablet.",
+      "status": "accurate",
+      "transcript_span": "I can't remember now, off the top of my head. I think it was daily. I think it was, uh another one that I took on top of the first one.",
+      "note_span": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name).",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies major past illnesses other than chronic back pain.",
+      "status": "accurate",
+      "transcript_span": "I haven't really had any, uh, major illnesses in the past, I can think of.",
+      "note_span": "PMH: Chronic back pain ... No other major illnesses.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father suffered a heart attack in his sixties.",
+      "status": "accurate",
+      "transcript_span": "the main one would be, um, heart attack. My, my father passed away of that. in his sixties. Sixty eight, I think.",
+      "note_span": "Father died of myocardial infarction in his sixties (age 68).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Seroxat.",
+      "status": "accurate",
+      "transcript_span": "just Seroxat.",
+      "note_span": "Seroxat.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a pollen allergy (hay fever).",
+      "status": "accurate",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "note_span": "Pollen allergy (hay fever)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a nurse.",
+      "status": "accurate",
+      "transcript_span": "I work as a nurse.",
+      "note_span": "Works as nurse.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is up to date with vaccinations, including Hepatitis B.",
+      "status": "accurate",
+      "transcript_span": "Yes, indeed. Yeah.",
+      "note_span": "Vaccinations: Up to date including Hepatitis B.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No, I'm not.",
+      "note_span": "Non-smoker",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes alcohol in moderation.",
+      "status": "accurate",
+      "transcript_span": "Mmm, moderate alcohol intake. Yeah, I don't drink too much.",
+      "note_span": "Moderate alcohol intake.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient engages in moderate physical exercise a few times per week.",
+      "status": "accurate",
+      "transcript_span": "I try and do, uh, some moderate physical exercise a few times a week.",
+      "note_span": "Moderate physical exercise few times per week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies migraines.",
+      "status": "inaccurate",
+      "transcript_span": "No migraines, or anything.",
+      "note_span": "Occasional migraines.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient denies migraines.",
+      "status": "inaccurate",
+      "transcript_span": "No migraines, or anything.",
+      "note_span": "Occasional migraines.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "status": "omitted",
+      "transcript_span": "Yes, it's Sarah Smith, and it's the second of November, um, nineteen ninety two.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "transcript_span": "No, I've just really pollen allergy. That's all I have.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ]
+}

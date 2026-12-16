@@ -1,0 +1,160 @@
+{
+  "consultation": 43,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Brian.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.0653,
+      "evidence": "Denies suicidal ideation."
+    },
+    {
+      "fact": "Patient's date of birth is 8 August 1982.",
+      "status": "omitted",
+      "max_entailment": 0.0089,
+      "max_contradiction": 0.9989,
+      "evidence": "2 months of difficulty getting up in the morning, low energy throughout the day, poor appetite, and difficulty sleeping."
+    },
+    {
+      "fact": "Patient reports low energy and fatigue for approximately two months.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7913,
+      "evidence": "2 months of difficulty getting up in the morning, low energy throughout the day, poor appetite, and difficulty sleeping."
+    },
+    {
+      "fact": "Patient has difficulty getting out of bed in the mornings.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0039,
+      "evidence": "2 months of difficulty getting up in the morning, low energy throughout the day, poor appetite, and difficulty sleeping."
+    },
+    {
+      "fact": "Patient reports decreased appetite.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9996,
+      "evidence": "Decreased sex drive over past few months with loss of interest in sexual activity."
+    },
+    {
+      "fact": "Patient reports difficulty performing usual activities that were previously easy.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0078,
+      "evidence": "Decreased sex drive over past few months with loss of interest in sexual activity."
+    },
+    {
+      "fact": "Patient reports difficulty concentrating and being easily distracted.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9678,
+      "evidence": "Difficulty concentrating, easily distracted."
+    },
+    {
+      "fact": "Patient reports a lower mood recently.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Fatigue and low mood\n."
+    },
+    {
+      "fact": "Patient reports decreased libido over the past few months.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9968,
+      "evidence": "Decreased sex drive over past few months with loss of interest in sexual activity."
+    },
+    {
+      "fact": "Patient reports absence of morning erections.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9983,
+      "evidence": "Decreased sex drive over past few months with loss of interest in sexual activity."
+    },
+    {
+      "fact": "Patient is married.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0204,
+      "evidence": "Mother well."
+    },
+    {
+      "fact": "Patient has a history of hypothyroidism.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0047,
+      "evidence": "Hypothyroidism."
+    },
+    {
+      "fact": "Patient's father died by suicide approximately fifteen years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Father died by suicide 15 years ago."
+    },
+    {
+      "fact": "Patient's mother is alive and well.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Mother well."
+    },
+    {
+      "fact": "Patient is an only child.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Only child."
+    },
+    {
+      "fact": "Patient is currently taking Thyroxine (Thyrocsin).",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.3728,
+      "evidence": "Thyroxine."
+    },
+    {
+      "fact": "Patient has no known medication allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9718,
+      "evidence": "No drug allergies."
+    },
+    {
+      "fact": "Patient denies visual changes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No change in vision."
+    },
+    {
+      "fact": "Patient denies suicidal thoughts.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies suicidal ideation."
+    },
+    {
+      "fact": "Patient experiences shortness of breath on exertion (during sports) compared to a few months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.8682,
+      "evidence": "Some enjoyment from daily activities but finds it difficult to breathe during sports compared to couple months ago - more shortness of breath and fatigue with exertion."
+    },
+    {
+      "fact": "Patient reports no other specific medical diagnoses besides hypothyroidism.",
+      "status": "accurate",
+      "max_entailment": 0.8759,
+      "max_contradiction": 0.9993,
+      "evidence": "No depression or psychiatric conditions in family."
+    },
+    {
+      "fact": "Patient denies family history of medical or psychiatric conditions.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No depression or psychiatric conditions in family."
+    }
+  ]
+}

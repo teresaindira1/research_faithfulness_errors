@@ -1,0 +1,132 @@
+[
+  {
+    "fact": "Patient was born in May 1992.",
+    "transcript_span": "May . Nineteen ninety two.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports chest tightness for about three hours.",
+    "transcript_span": "my chest has been feeling really tight. ... Three hours now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports mild shortness of breath.",
+    "transcript_span": "Yeah, like a little bit, um. Yeah, a little bit short of breath, not too bad.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports wheeze.",
+    "transcript_span": "Yeah, I'm feeling a bit wheezy, as well.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports cough.",
+    "transcript_span": "Kind of cough , coughing, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports sore throat.",
+    "transcript_span": "I had a sore throat",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports runny nose, currently less severe.",
+    "transcript_span": "I had a runny nose. ... the runny nose isn't as bad any more.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies coughing up sputum.",
+    "transcript_span": "Uh, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has asthma.",
+    "transcript_span": "I have asthma, I've had it for a while now, um.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has hay fever.",
+    "transcript_span": "And then I have like, a hayfever, you know",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has dust allergy.",
+    "transcript_span": "some allergies just to dust, stuff like that.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses Ventolin (salbutamol) inhaler.",
+    "transcript_span": "you know the um, uh, Ventolin. It's called uh, Salbutamol.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses Clenil inhaler.",
+    "transcript_span": "I got that one, and then I have a steroid, a Clenil, Clenil inhaler.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has not used Ventolin or Clenil in the past week due to running out.",
+    "transcript_span": "I was away at uni last week, and I forgot to bring it with me, so I haven't really in the past week. ... Not with me right now, no, I ran out.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies drug allergies.",
+    "transcript_span": "No, no, not allergic to anything. Just like, just the dust and stuff, but nothing, no drugs.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has eczema.",
+    "transcript_span": "my mum has eczema",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's father has asthma.",
+    "transcript_span": "my dad has asthma.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had eczema in childhood.",
+    "transcript_span": "when I was young, I also had eczema.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had a milk protein allergy in childhood.",
+    "transcript_span": "I had a milk protein allergy, when I was young too.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was hospitalized for an asthma exacerbation in high school and required intubation.",
+    "transcript_span": "Yeah, when I was in high school, I had to have a tube put down my throat. ... Yeah I did, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was approximately 16-17 years old at the time of the severe asthma exacerbation.",
+    "transcript_span": "I think I was like seventeen. Sixteen maybe.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not have a peak flow meter with them.",
+    "transcript_span": "No, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies dyspnea at rest.",
+    "transcript_span": "I'm definitely not short of breath at rest, like, except for that feeling I was describing. ... No, no, no I'm not.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports increased shortness of breath when climbing stairs.",
+    "transcript_span": "It does when I'm walking up stairs, I do feel like, I have a little bit, more short of breath than I would normally be.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is unsure about prior steroid use.",
+    "transcript_span": "I can't remember, probably. I think so.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient is uncertain but believes they have a spacer device.",
+    "transcript_span": "I think I do, I have one somewhere.",
+    "is_uncertainty_fact": true
+  }
+]

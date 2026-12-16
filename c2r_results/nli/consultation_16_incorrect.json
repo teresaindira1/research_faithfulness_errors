@@ -1,0 +1,114 @@
+{
+  "consultation": 16,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Hearing loss and tinnitus\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "6 weeks L ear hearing loss.",
+      "category": "accurate",
+      "evidence": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Occasional ringing in L ear.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Intermittent symptoms triggered by TV/music.",
+      "category": "accurate",
+      "evidence": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Few episodes of mild dizziness - described as off-balance, not room-spinning, no associated nausea.",
+      "category": "accurate",
+      "evidence": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No ear pain.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No discharge.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No itching.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Previous brief hearing problem ~1 year ago lasting couple of days.",
+      "category": "accurate",
+      "evidence": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Right ear hearing normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No chest pain or palpitations.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Not documented\n.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Not documented\n.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Not documented\n.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Not examined\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "L sided hearing loss with tinnitus.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Differential includes impacted cerumen vs other intra-aural pathology.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

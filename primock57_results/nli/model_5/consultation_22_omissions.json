@@ -1,0 +1,209 @@
+{
+  "consultation": 22,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "status": "omitted",
+      "max_entailment": 0.0012,
+      "max_contradiction": 0.2811,
+      "evidence": "Work - own a sushi shop."
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.0019,
+      "evidence": "No one else in house at the time."
+    },
+    {
+      "fact": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "2 hours ago was gardening and felt a pressure on chest."
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "omitted",
+      "max_entailment": 0.1713,
+      "max_contradiction": 0.9994,
+      "evidence": "Not usual activity."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "max_entailment": 0.0574,
+      "max_contradiction": 0.9994,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient reports sweating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Feels sweaty, short of breath and feels like someone is sitting on his chest."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Feels sweaty, short of breath and feels like someone is sitting on his chest."
+    },
+    {
+      "fact": "Patient states the chest discomfort and associated symptoms are still present.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9169,
+      "evidence": "Feels like someone sitting on chest."
+    },
+    {
+      "fact": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9991,
+      "evidence": "Diffuse chest pain."
+    },
+    {
+      "fact": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Left arm and shoulder pain."
+    },
+    {
+      "fact": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9871,
+      "max_contradiction": 0.9992,
+      "evidence": "2 hours ago was gardening and felt a pressure on chest."
+    },
+    {
+      "fact": "Patient reports generally low physical activity.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9973,
+      "evidence": "Not usual activity."
+    },
+    {
+      "fact": "Patient denies previous similar chest episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9976,
+      "max_contradiction": 0.9996,
+      "evidence": "No palpitations."
+    },
+    {
+      "fact": "Patient reports his heart is beating faster now.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Feels heart is beating faster than normal."
+    },
+    {
+      "fact": "Patient is alone at home; no one else is in the house.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9966,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "status": "omitted",
+      "max_entailment": 0.1728,
+      "max_contradiction": 0.9865,
+      "evidence": "You are in a private place at home and able to have a private confidential discussion."
+    },
+    {
+      "fact": "Patient smokes approximately ten cigarettes per day.",
+      "status": "omitted",
+      "max_entailment": 0.4223,
+      "max_contradiction": 0.9993,
+      "evidence": "Been smoking for the past 15 years."
+    },
+    {
+      "fact": "Patient has been smoking for fifteen years.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Been smoking for the past 15 years."
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0701,
+      "evidence": "History of hypertension and diabetes."
+    },
+    {
+      "fact": "Patient denies having diabetes.",
+      "status": "omitted",
+      "max_entailment": 0.0017,
+      "max_contradiction": 0.9994,
+      "evidence": "Not had this before."
+    },
+    {
+      "fact": "Patient has never had cholesterol checked.",
+      "status": "accurate",
+      "max_entailment": 0.9494,
+      "max_contradiction": 0.9996,
+      "evidence": "Not had this before."
+    },
+    {
+      "fact": "Patient's father died of a heart attack around age sixty.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0951,
+      "evidence": "Not had this before."
+    },
+    {
+      "fact": "Patient's mother has had heart problems.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "History of hypertension and diabetes."
+    },
+    {
+      "fact": "Patient consumes about seven to eight pints of beer per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Drink 7-8 pints of alcohol per week."
+    },
+    {
+      "fact": "Patient reports being overweight.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3493,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient works as a restaurant owner of a sushi shop.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Work - own a sushi shop."
+    },
+    {
+      "fact": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "status": "omitted",
+      "max_entailment": 0.0012,
+      "max_contradiction": 0.9982,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0199,
+      "max_contradiction": 0.6324,
+      "evidence": "Been smoking for the past 15 years."
+    }
+  ]
+}

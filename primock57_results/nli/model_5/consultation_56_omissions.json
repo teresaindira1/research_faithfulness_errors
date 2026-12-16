@@ -1,0 +1,209 @@
+{
+  "consultation": 56,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports pain in the right knee.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9995,
+      "evidence": "Pain is located to right side of knee."
+    },
+    {
+      "fact": "Patient denies pain in the left knee.",
+      "status": "accurate",
+      "max_entailment": 0.9672,
+      "max_contradiction": 0.9997,
+      "evidence": "Pain is located to right side of knee."
+    },
+    {
+      "fact": "Patient reports clicking in both knees.",
+      "status": "accurate",
+      "max_entailment": 0.9981,
+      "max_contradiction": 0.9994,
+      "evidence": "\"Knee pain and clicking\"."
+    },
+    {
+      "fact": "Patient reports tingling in the right toes.",
+      "status": "accurate",
+      "max_entailment": 0.9539,
+      "max_contradiction": 0.9996,
+      "evidence": "Some tingling and numbness in the toes after the run."
+    },
+    {
+      "fact": "Knee symptoms started about two weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9994,
+      "evidence": "2 weeks history of knee pain and clicking."
+    },
+    {
+      "fact": "Patient had a knee injury a few months ago with a large bruise after falling on ice.",
+      "status": "omitted",
+      "max_entailment": 0.0095,
+      "max_contradiction": 0.9997,
+      "evidence": "Ice hockey injury few months ago - bruise."
+    },
+    {
+      "fact": "Knee pain begins after approximately twenty minutes of running, around 2.5\u20113 miles.",
+      "status": "accurate",
+      "max_entailment": 0.8322,
+      "max_contradiction": 0.9993,
+      "evidence": "Some tingling and numbness in the toes after the run."
+    },
+    {
+      "fact": "Patient sometimes stops running because the knee pain worsens.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9939,
+      "evidence": "Cannot run very far without feeling pain in knees and clicking."
+    },
+    {
+      "fact": "Clicking occurs when the patient performs abdominal exercises that flex and extend the knee.",
+      "status": "omitted",
+      "max_entailment": 0.1138,
+      "max_contradiction": 0.8235,
+      "evidence": "No giving way."
+    },
+    {
+      "fact": "Patient reports occasional knee effusion (fluid).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9992,
+      "evidence": "Some fluid on the knee."
+    },
+    {
+      "fact": "Knee was mildly swollen after the first run but is not swollen currently.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9694,
+      "evidence": "No swelling in the knee."
+    },
+    {
+      "fact": "Patient does not experience a sensation of the knee giving way.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No pain on flexion."
+    },
+    {
+      "fact": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9993,
+      "evidence": "No problems walking around."
+    },
+    {
+      "fact": "Patient can fully straighten the knee.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Able to fully straighten the knee."
+    },
+    {
+      "fact": "Patient can fully flex the knee.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9997,
+      "evidence": "No pain on flexion."
+    },
+    {
+      "fact": "Patient takes ibuprofen up to 400\u202fmg as needed for joint issues.",
+      "status": "accurate",
+      "max_entailment": 0.985,
+      "max_contradiction": 0.9983,
+      "evidence": "Taking ibuprofen 400mg."
+    },
+    {
+      "fact": "Patient occasionally smokes a joint (cannabis).",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.9983,
+      "evidence": "Calling from Babylon."
+    },
+    {
+      "fact": "Patient takes vitamin D supplement.",
+      "status": "omitted",
+      "max_entailment": 0.016,
+      "max_contradiction": 0.8995,
+      "evidence": "Vitamin D. melatonin."
+    },
+    {
+      "fact": "Patient takes melatonin supplement.",
+      "status": "omitted",
+      "max_entailment": 0.0219,
+      "max_contradiction": 0.9988,
+      "evidence": "Vitamin D. melatonin."
+    },
+    {
+      "fact": "Patient occasionally takes Aleve (naproxen).",
+      "status": "accurate",
+      "max_entailment": 0.9965,
+      "max_contradiction": 0.2947,
+      "evidence": "Meds - Ibuprofen."
+    },
+    {
+      "fact": "Patient is uncertain about the drug class of a medication they think may be acetaminophen.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0025,
+      "evidence": "Meds - Ibuprofen."
+    },
+    {
+      "fact": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "status": "accurate",
+      "max_entailment": 0.9986,
+      "max_contradiction": 0.5621,
+      "evidence": "Vitamin D. melatonin."
+    },
+    {
+      "fact": "Patient reports frequent colds (garden\u2011variety illnesses).",
+      "status": "omitted",
+      "max_entailment": 0.0022,
+      "max_contradiction": 0.999,
+      "evidence": "Not sure kilometers and miles."
+    },
+    {
+      "fact": "Patient is far\u2011sighted and has undergone LASIK surgery.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0053,
+      "evidence": "No problems going up and down stairs."
+    },
+    {
+      "fact": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency\u2011room visit.",
+      "status": "accurate",
+      "max_entailment": 0.611,
+      "max_contradiction": 0.9995,
+      "evidence": "Meds - Ibuprofen."
+    },
+    {
+      "fact": "Patient denies stomach, asthma, indigestion, or acid\u2011reflux problems.",
+      "status": "omitted",
+      "max_entailment": 0.0502,
+      "max_contradiction": 0.9996,
+      "evidence": "No giving way."
+    },
+    {
+      "fact": "Patient was unable to characterise what the doctor meant by the knee \"giving way\" and expressed uncertainty about the term.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9734,
+      "evidence": "Cannot run very far without feeling pain in knees and clicking."
+    },
+    {
+      "fact": "Patient was uncertain whether they had ever performed a pitting\u2011edema test on the knee.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.0349,
+      "evidence": "\"Knee pain and clicking\"."
+    },
+    {
+      "fact": "Patient is uncertain whether the knee problem involves the ACL or another ligament, based on information read online.",
+      "status": "accurate",
+      "max_entailment": 0.9481,
+      "max_contradiction": 0.7394,
+      "evidence": "\"Knee pain and clicking\"."
+    }
+  ]
+}

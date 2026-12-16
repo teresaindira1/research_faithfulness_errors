@@ -1,0 +1,314 @@
+{
+  "consultation": 23,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0039,
+      "max_contradiction": 0.6494,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0065,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient has had fever for the past week (approximately seven days).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9947,
+      "evidence": "Fever for the past week."
+    },
+    {
+      "fact": "Patient feels hot and sweaty continuously.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Hot and sweaty all the time."
+    },
+    {
+      "fact": "Patient reports generalized muscle aches.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Aching muscles all over."
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Feeling nauseous."
+    },
+    {
+      "fact": "Patient has reduced oral intake, eating very little.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Not been able to eat very much."
+    },
+    {
+      "fact": "Patient drinks only a small amount of fluids.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9965,
+      "evidence": "Drinking small amounts."
+    },
+    {
+      "fact": "Patient feels generally tired and unwell.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Feeling tired and unwell."
+    },
+    {
+      "fact": "Patient experiences night sweats.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Hot and sweaty all the time."
+    },
+    {
+      "fact": "Patient feels cold intermittently.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9991,
+      "evidence": "Feeling tired and unwell."
+    },
+    {
+      "fact": "Patient is taking ibuprofen at the recommended daily dose.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0014,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient is taking paracetamol at the recommended daily dose.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0006,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient denies cold symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient denies sore throat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient denies ear pain or ear problems.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No diarrhoea."
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "omitted",
+      "max_entailment": 0.0023,
+      "max_contradiction": 0.9996,
+      "evidence": "Central headache over the head."
+    },
+    {
+      "fact": "Patient has usual general headaches and does not report an increase in frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9847,
+      "max_contradiction": 0.9997,
+      "evidence": "No headache."
+    },
+    {
+      "fact": "Patient denies migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No migraines."
+    },
+    {
+      "fact": "Patient reports occasional migraines associated with high pressure days.",
+      "status": "omitted",
+      "max_entailment": 0.0022,
+      "max_contradiction": 0.9994,
+      "evidence": "No diarrhoea."
+    },
+    {
+      "fact": "Patient's headache location is centralized over the head.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Central headache over the head."
+    },
+    {
+      "fact": "Patient has chronic headaches for years, often related to screen use and weather changes.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.9996,
+      "evidence": "No migraines."
+    },
+    {
+      "fact": "Patient denies any skin rash.",
+      "status": "accurate",
+      "max_entailment": 0.9988,
+      "max_contradiction": 0.9997,
+      "evidence": "No rashes."
+    },
+    {
+      "fact": "Patient denies joint swelling or tenderness aside from back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9889,
+      "max_contradiction": 0.9997,
+      "evidence": "No joints swollen or tender."
+    },
+    {
+      "fact": "Patient has chronic back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9972,
+      "evidence": "Back pain for a while."
+    },
+    {
+      "fact": "Patient is currently receiving physiotherapy for back pain.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0179,
+      "evidence": "No other illnesses in the past."
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No urinary symptoms."
+    },
+    {
+      "fact": "Patient denies painful urination.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No painful urination."
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9964,
+      "max_contradiction": 0.9995,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient traveled to Vietnam and returned four weeks ago.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0012,
+      "evidence": "Went to Vietnam a few weeks ago and took malaria preventive medication."
+    },
+    {
+      "fact": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "Went to Vietnam a few weeks ago and took malaria preventive medication."
+    },
+    {
+      "fact": "Patient is unsure of the specific malaria prophylaxis medication; believes it was a daily tablet and possibly an additional tablet.",
+      "status": "omitted",
+      "max_entailment": 0.0229,
+      "max_contradiction": 0.129,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient denies major past illnesses other than chronic back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No other illnesses in the past."
+    },
+    {
+      "fact": "Patient's father suffered a heart attack in his sixties.",
+      "status": "omitted",
+      "max_entailment": 0.0124,
+      "max_contradiction": 0.9996,
+      "evidence": "Father had heart attack."
+    },
+    {
+      "fact": "Patient is taking Seroxat.",
+      "status": "omitted",
+      "max_entailment": 0.0638,
+      "max_contradiction": 0.9748,
+      "evidence": "Went to Vietnam a few weeks ago and took malaria preventive medication."
+    },
+    {
+      "fact": "Patient has a pollen allergy (hay fever).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5708,
+      "evidence": "Hayfever, pollen allergy."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0061,
+      "max_contradiction": 0.9997,
+      "evidence": "Hot and sweaty all the time."
+    },
+    {
+      "fact": "Patient works as a nurse.",
+      "status": "omitted",
+      "max_entailment": 0.1253,
+      "max_contradiction": 0.278,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient is up to date with vaccinations, including Hepatitis B.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.0157,
+      "evidence": "No cough, cold, sore throat, runny nose."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient consumes alcohol in moderation.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9979,
+      "evidence": "Drinking small amounts."
+    },
+    {
+      "fact": "Patient engages in moderate physical exercise a few times per week.",
+      "status": "omitted",
+      "max_entailment": 0.0034,
+      "max_contradiction": 0.0066,
+      "evidence": "Non smoker."
+    }
+  ]
+}

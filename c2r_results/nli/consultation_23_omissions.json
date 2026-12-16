@@ -1,0 +1,314 @@
+{
+  "consultation": 23,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Sarah Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9994,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient's date of birth is 2 November 1992.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0826,
+      "evidence": "Father died of myocardial infarction in his sixties (age 68)."
+    },
+    {
+      "fact": "Patient has had fever for the past week (approximately seven days).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "7 day history of fever with sweating day and night."
+    },
+    {
+      "fact": "Patient feels hot and sweaty continuously.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "7 day history of fever with sweating day and night."
+    },
+    {
+      "fact": "Patient reports generalized muscle aches.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9996,
+      "evidence": "Generalised myalgia, nausea with poor oral intake, fatigue and feeling unwell."
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Generalised myalgia, nausea with poor oral intake, fatigue and feeling unwell."
+    },
+    {
+      "fact": "Patient has reduced oral intake, eating very little.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Generalised myalgia, nausea with poor oral intake, fatigue and feeling unwell."
+    },
+    {
+      "fact": "Patient drinks only a small amount of fluids.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9982,
+      "evidence": "Moderate alcohol intake."
+    },
+    {
+      "fact": "Patient feels generally tired and unwell.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9905,
+      "evidence": "Generalised myalgia, nausea with poor oral intake, fatigue and feeling unwell."
+    },
+    {
+      "fact": "Patient experiences night sweats.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "7 day history of fever with sweating day and night."
+    },
+    {
+      "fact": "Patient feels cold intermittently.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Alternating hot and cold periods with no clear pattern."
+    },
+    {
+      "fact": "Patient is taking ibuprofen at the recommended daily dose.",
+      "status": "accurate",
+      "max_entailment": 0.9914,
+      "max_contradiction": 0.874,
+      "evidence": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief."
+    },
+    {
+      "fact": "Patient is taking paracetamol at the recommended daily dose.",
+      "status": "accurate",
+      "max_entailment": 0.9678,
+      "max_contradiction": 0.1808,
+      "evidence": "Ibuprofen and paracetamol at recommended doses providing only partial symptom relief."
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient denies cold symptoms.",
+      "status": "omitted",
+      "max_entailment": 0.1142,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient denies sore throat.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient denies ear pain or ear problems.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "omitted",
+      "max_entailment": 0.0514,
+      "max_contradiction": 0.9997,
+      "evidence": "Seroxat."
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient has usual general headaches and does not report an increase in frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No new headache pattern."
+    },
+    {
+      "fact": "Patient denies migraines.",
+      "status": "omitted",
+      "max_entailment": 0.0224,
+      "max_contradiction": 0.9997,
+      "evidence": "Not examined."
+    },
+    {
+      "fact": "Patient reports occasional migraines associated with high pressure days.",
+      "status": "omitted",
+      "max_entailment": 0.0174,
+      "max_contradiction": 0.9996,
+      "evidence": "Not examined."
+    },
+    {
+      "fact": "Patient's headache location is centralized over the head.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes."
+    },
+    {
+      "fact": "Patient has chronic headaches for years, often related to screen use and weather changes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Mild centralized headache related to screen use - chronic issue for years, sometimes triggered by weather changes."
+    },
+    {
+      "fact": "Patient denies any skin rash.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9997,
+      "evidence": "Seroxat."
+    },
+    {
+      "fact": "Patient denies joint swelling or tenderness aside from back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient has chronic back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy."
+    },
+    {
+      "fact": "Patient is currently receiving physiotherapy for back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.8134,
+      "evidence": "Chronic back pain related to prolonged desk sitting and poor posture, currently under physiotherapy."
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "No dysuria or urinary frequency."
+    },
+    {
+      "fact": "Patient denies painful urination.",
+      "status": "omitted",
+      "max_entailment": 0.0048,
+      "max_contradiction": 0.9996,
+      "evidence": "Seroxat."
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No dysuria or urinary frequency."
+    },
+    {
+      "fact": "Patient traveled to Vietnam and returned four weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0031,
+      "evidence": "Recent travel to Vietnam 4 weeks ago - adventurous trip including trekking, cycling through farmland, rural exposure."
+    },
+    {
+      "fact": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "status": "omitted",
+      "max_entailment": 0.034,
+      "max_contradiction": 0.0019,
+      "evidence": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name)."
+    },
+    {
+      "fact": "Patient is unsure of the specific malaria prophylaxis medication; believes it was a daily tablet and possibly an additional tablet.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.8322,
+      "evidence": "Took malaria prophylaxis (daily tablet plus additional tablet, cannot recall specific name)."
+    },
+    {
+      "fact": "Patient denies major past illnesses other than chronic back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies cough, sore throat, ear pain, diarrhoea, neck stiffness, rash, joint swelling/tenderness."
+    },
+    {
+      "fact": "Patient's father suffered a heart attack in his sixties.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Father died of myocardial infarction in his sixties (age 68)."
+    },
+    {
+      "fact": "Patient is taking Seroxat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Seroxat."
+    },
+    {
+      "fact": "Patient has a pollen allergy (hay fever).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3067,
+      "evidence": "Pollen allergy (hay fever)."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0012,
+      "max_contradiction": 0.9991,
+      "evidence": "Seroxat."
+    },
+    {
+      "fact": "Patient works as a nurse.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9828,
+      "evidence": "Works as nurse."
+    },
+    {
+      "fact": "Patient is up to date with vaccinations, including Hepatitis B.",
+      "status": "accurate",
+      "max_entailment": 0.8699,
+      "max_contradiction": 0.9644,
+      "evidence": "Seroxat."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9964,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient consumes alcohol in moderation.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Moderate alcohol intake."
+    },
+    {
+      "fact": "Patient engages in moderate physical exercise a few times per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1226,
+      "evidence": "Moderate physical exercise few times per week."
+    }
+  ]
+}

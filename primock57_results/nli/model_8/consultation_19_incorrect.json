@@ -1,0 +1,72 @@
+{
+  "consultation": 19,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "accurate",
+      "evidence": "Patient's address first line is 15 Babylon Street, postcode W65.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Shortness of breath and pain on taking deep breath on right side of back.",
+      "category": "accurate",
+      "evidence": "Patient experiences right-sided back pain on deep breathing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Slight fever, coughing up blood on 2 occasions, yesterday before this could feel heart beating a bit faster.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "SLE.",
+      "category": "accurate",
+      "evidence": "Patient has systemic lupus erythematosus (SLE).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Methotrexate.",
+      "category": "accurate",
+      "evidence": "Patient took methotrexate this morning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies drug allergies.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Desk job, lives alone, black cat.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On video, alert and orientated, talking in full sentences, good colour, no resp distress, heart rate 66-74.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

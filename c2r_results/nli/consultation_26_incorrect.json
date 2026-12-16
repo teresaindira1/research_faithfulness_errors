@@ -1,0 +1,108 @@
+{
+  "consultation": 26,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Lip swelling and difficulty breathing\n.",
+      "category": "accurate",
+      "evidence": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "score": 0.9949
+    },
+    {
+      "note_sentence": "Acute onset lip swelling after eating prawn soup at approximately 19:00.",
+      "category": "accurate",
+      "evidence": "Swelling developed approximately half an hour after the prawn soup.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Swelling developed over approximately 30 minutes, initially on left corner of upper lip, now progressing and getting bigger.",
+      "category": "accurate",
+      "evidence": "Swelling developed approximately half an hour after the prawn soup.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Reports sensation of blood pumping in lip area.",
+      "category": "accurate",
+      "evidence": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with difficulty breathing and chest tightness.",
+      "category": "accurate",
+      "evidence": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies throat closing sensation but reports generally difficult breathing.",
+      "category": "accurate",
+      "evidence": "Patient reports difficulty breathing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Previous similar episode approximately 1 year ago after eating at Chinese restaurant (curry or similar), woke next morning with swelling and difficult breathing.",
+      "category": "accurate",
+      "evidence": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Known peanut allergy since childhood.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "History of severe allergic reaction at age 6 requiring hospital admission (details unclear, mother present).",
+      "category": "accurate",
+      "evidence": "Patient had a severe allergic reaction around the age of six.",
+      "score": 0.9985
+    },
+    {
+      "note_sentence": "Possible previous use of injection for allergic reaction as child but unsure of details.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently feeling dizzy.",
+      "category": "accurate",
+      "evidence": "Patient feels a little dizzy currently.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Asthma\n.",
+      "category": "accurate",
+      "evidence": "Patient has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Salbutamol inhaler (regular use).",
+      "category": "accurate",
+      "evidence": "Patient uses a salbutamol inhaler regularly.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Antihistamines occasionally for peanut allergy but unsure which type.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lives alone (mother present at time of consultation).",
+      "category": "accurate",
+      "evidence": "Patient is currently alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Patient appears acutely unwell with progressive symptoms concerning for anaphylaxis.",
+      "category": "accurate",
+      "evidence": "Swelling developed approximately half an hour after the prawn soup.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Suspected anaphylactic reaction to prawn.",
+      "category": "accurate",
+      "evidence": "Patient has a peanut allergy.",
+      "score": 0.9997
+    }
+  ]
+}

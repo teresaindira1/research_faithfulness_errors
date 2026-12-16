@@ -1,0 +1,258 @@
+{
+  "consultation": 52,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0009,
+      "evidence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension."
+    },
+    {
+      "fact": "Patient has hypertension.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0008,
+      "evidence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension."
+    },
+    {
+      "fact": "Patient is taking metformin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0017,
+      "evidence": "Metformin, lisinopril 200mg."
+    },
+    {
+      "fact": "Patient is taking lisinopril.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0143,
+      "evidence": "Metformin, lisinopril 200mg."
+    },
+    {
+      "fact": "Patient takes lisinopril 200 mg.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.919,
+      "evidence": "Metformin, lisinopril 200mg."
+    },
+    {
+      "fact": "Patient's height is five foot five.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.002,
+      "evidence": "Height 5'5\", weight 65kg."
+    },
+    {
+      "fact": "Patient's weight is sixty five kilograms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0037,
+      "evidence": "Height 5'5\", weight 65kg."
+    },
+    {
+      "fact": "Patient's cough started five days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0033,
+      "evidence": "5 days of dry cough, coughing every 20-30 minutes, no phlegm."
+    },
+    {
+      "fact": "Patient's cough is dry.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.991,
+      "evidence": "5 days of dry cough, coughing every 20-30 minutes, no phlegm."
+    },
+    {
+      "fact": "Patient coughs every twenty to thirty minutes.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0663,
+      "evidence": "5 days of dry cough, coughing every 20-30 minutes, no phlegm."
+    },
+    {
+      "fact": "Patient does not produce phlegm when coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "5 days of dry cough, coughing every 20-30 minutes, no phlegm."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain, no dyspnoea, no haemoptysis."
+    },
+    {
+      "fact": "Patient denies shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain, no dyspnoea, no haemoptysis."
+    },
+    {
+      "fact": "Patient denies coughing up blood.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9992,
+      "evidence": "No chest pain, no dyspnoea, no haemoptysis."
+    },
+    {
+      "fact": "Patient has constant green nasal discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Constant nasal streaming, green nasal discharge, no epistaxis."
+    },
+    {
+      "fact": "Patient denies blood from the nose.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No chest pain, no dyspnoea, no haemoptysis."
+    },
+    {
+      "fact": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0684,
+      "evidence": "Feels hot/chilly, no thermometer check done."
+    },
+    {
+      "fact": "Patient has not checked temperature with a thermometer.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9987,
+      "evidence": "Feels hot/chilly, no thermometer check done."
+    },
+    {
+      "fact": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "status": "accurate",
+      "max_entailment": 0.9908,
+      "max_contradiction": 0.9985,
+      "evidence": "Associated diarrhoea at onset, now resolved."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "max_entailment": 0.0389,
+      "max_contradiction": 0.998,
+      "evidence": "Metformin, lisinopril 200mg."
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No rashes, no headaches, no visual changes."
+    },
+    {
+      "fact": "Patient denies headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No rashes, no headaches, no visual changes."
+    },
+    {
+      "fact": "Patient reports achy muscles.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Achy muscles noted."
+    },
+    {
+      "fact": "Patient denies other chest problems.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain, no dyspnoea, no haemoptysis."
+    },
+    {
+      "fact": "Patient experiences wheezing only with intense exercise.",
+      "status": "omitted",
+      "max_entailment": 0.0014,
+      "max_contradiction": 0.9996,
+      "evidence": "Office manager."
+    },
+    {
+      "fact": "Patient denies regular chest infections.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9972,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9181,
+      "evidence": "Occasional alcohol (\"odd cherry\")."
+    },
+    {
+      "fact": "Patient lives with partner and dog.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0066,
+      "evidence": "Lives with partner and dog."
+    },
+    {
+      "fact": "Patient works as an office manager.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.2015,
+      "evidence": "Office manager."
+    },
+    {
+      "fact": "Patient takes lemon sips 2-3 times per day to soothe throat.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9984,
+      "evidence": "Self-treating with 2-3 lemon sips daily - helps soothe throat."
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Hay fever occasionally."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "No medication allergies."
+    },
+    {
+      "fact": "Patient cannot recall when blood pressure was last checked.",
+      "status": "accurate",
+      "max_entailment": 0.9233,
+      "max_contradiction": 0.7121,
+      "evidence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension."
+    },
+    {
+      "fact": "Patient cannot recall if blood pressure has been stable.",
+      "status": "accurate",
+      "max_entailment": 0.9859,
+      "max_contradiction": 0.9674,
+      "evidence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension."
+    },
+    {
+      "fact": "Patient had a normal blood test three weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension."
+    },
+    {
+      "fact": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "status": "accurate",
+      "max_entailment": 0.9322,
+      "max_contradiction": 0.3548,
+      "evidence": "Type 2 diabetes (last blood test normal 3 weeks ago), hypertension."
+    }
+  ]
+}

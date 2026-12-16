@@ -1,0 +1,108 @@
+{
+  "consultation": 33,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Cough and cold\n.",
+      "category": "accurate",
+      "evidence": "Patient has had a cough and cold for about five days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "5 day history of cough and cold starting at weekend.",
+      "category": "accurate",
+      "evidence": "Patient has had a cough and cold for about five days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dry hacking cough, no phlegm.",
+      "category": "accurate",
+      "evidence": "Patient reports a dry cough.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Runny nose, muscle aches, occasional headache, chills.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No shortness of breath, no wheeze or rattly chest noises.",
+      "category": "accurate",
+      "evidence": "Patient denies wheeze or rattly noises in chest.",
+      "score": 0.8538
+    },
+    {
+      "note_sentence": "No blood in sputum.",
+      "category": "accurate",
+      "evidence": "Patient reports no phlegm production.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Has taken paracetamol for symptom relief.",
+      "category": "accurate",
+      "evidence": "Patient has taken paracetamol.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Type 2 diabetes for 5-6 years.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Hypertension.",
+      "category": "accurate",
+      "evidence": "Patient takes lisinopril for blood pressure.",
+      "score": 0.9979
+    },
+    {
+      "note_sentence": "Metformin (diabetes), lisinopril (blood pressure).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Paracetamol taken for current symptoms.",
+      "category": "accurate",
+      "evidence": "Patient has taken paracetamol.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Monitors blood sugars at home - no issues.",
+      "category": "accurate",
+      "evidence": "Patient monitors blood sugars at home.",
+      "score": 0.9841
+    },
+    {
+      "note_sentence": "Blood pressure checked this morning - within normal range.",
+      "category": "accurate",
+      "evidence": "Patient measured blood pressure this morning; reading was within normal range.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mild redness at back of throat.",
+      "category": "accurate",
+      "evidence": "Patient has mild redness at the back of the throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No enlarged tonsils.",
+      "category": "accurate",
+      "evidence": "Patient has no enlarged tonsils.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No palpable neck glands.",
+      "category": "accurate",
+      "evidence": "Patient denies neck gland swelling.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Viral upper respiratory tract infection (cold and cough).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

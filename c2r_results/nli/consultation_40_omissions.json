@@ -1,0 +1,139 @@
+{
+  "consultation": 40,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0028,
+      "max_contradiction": 0.994,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient has diarrhea lasting three days.",
+      "status": "omitted",
+      "max_entailment": 0.0783,
+      "max_contradiction": 0.9993,
+      "evidence": "Denies worsening or improvement of diarrhoea."
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9918,
+      "evidence": "Abdominal pain central, below umbilicus, alleviates slightly after toilet."
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "status": "accurate",
+      "max_entailment": 0.9335,
+      "max_contradiction": 0.5985,
+      "evidence": "Mild abdominal tenderness on palpation."
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0026,
+      "evidence": "Vomiting this morning after eating fruit (strawberries) for breakfast."
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "Vomiting this morning after eating fruit (strawberries) for breakfast."
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0012,
+      "evidence": "Asthma."
+    },
+    {
+      "fact": "Patient uses an inhaler for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9884,
+      "evidence": "Inhaler for asthma."
+    },
+    {
+      "fact": "Patient reports no known drug allergies (NKDA).",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.001,
+      "evidence": "Father died of bowel cancer 10 years ago."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood in vomit (attributed to strawberries)."
+    },
+    {
+      "fact": "Patient denies blood in vomit.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood in vomit (attributed to strawberries)."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9995,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0009,
+      "evidence": "Frequent bowel movements, unable to work, needs to be near toilet constantly."
+    },
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0075,
+      "evidence": "Diarrhoea, abdominal pain, vomiting\n."
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0018,
+      "evidence": "Mild sweating over last 4 days, denies fever but uncertain."
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.61,
+      "evidence": "Denies worsening or improvement of diarrhoea."
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9934,
+      "evidence": "Walking and talking OK but limited by need for frequent toileting."
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "status": "omitted",
+      "max_entailment": 0.0363,
+      "max_contradiction": 0.9888,
+      "evidence": "No blood in vomit (attributed to strawberries)."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "consultation": 33,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is John Jones.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0036,
+      "evidence": "Metformin (diabetes), lisinopril (blood pressure)."
+    },
+    {
+      "fact": "Patient's date of birth is 29 September 1980.",
+      "status": "omitted",
+      "max_entailment": 0.0084,
+      "max_contradiction": 0.7004,
+      "evidence": "Type 2 diabetes for 5-6 years."
+    },
+    {
+      "fact": "Patient has had a cough and cold for about five days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9952,
+      "evidence": "5 day history of cough and cold starting at weekend."
+    },
+    {
+      "fact": "Patient reports a dry cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Dry hacking cough, no phlegm."
+    },
+    {
+      "fact": "Patient reports no phlegm production.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Dry hacking cough, no phlegm."
+    },
+    {
+      "fact": "Patient denies shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No shortness of breath, no wheeze or rattly chest noises."
+    },
+    {
+      "fact": "Patient denies wheeze or rattly noises in chest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No shortness of breath, no wheeze or rattly chest noises."
+    },
+    {
+      "fact": "Patient has taken paracetamol.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "Has taken paracetamol for symptom relief."
+    },
+    {
+      "fact": "Patient does not take ibuprofen.",
+      "status": "omitted",
+      "max_entailment": 0.1494,
+      "max_contradiction": 0.8402,
+      "evidence": "Metformin (diabetes), lisinopril (blood pressure)."
+    },
+    {
+      "fact": "Patient takes metformin for diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.001,
+      "evidence": "Metformin (diabetes), lisinopril (blood pressure)."
+    },
+    {
+      "fact": "Patient takes lisinopril for blood pressure.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0103,
+      "evidence": "Metformin (diabetes), lisinopril (blood pressure)."
+    },
+    {
+      "fact": "Patient has had diabetes for about five to six years.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0018,
+      "evidence": "Type 2 diabetes for 5-6 years."
+    },
+    {
+      "fact": "Patient monitors blood sugars at home.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0028,
+      "evidence": "Monitors blood sugars at home - no issues."
+    },
+    {
+      "fact": "Patient reports no issues with blood sugar levels.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9997,
+      "evidence": "Monitors blood sugars at home - no issues."
+    },
+    {
+      "fact": "Patient measured blood pressure this morning; reading was within normal range.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9677,
+      "evidence": "Blood pressure checked this morning - within normal range."
+    },
+    {
+      "fact": "Patient has mild redness at the back of the throat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Mild redness at back of throat."
+    },
+    {
+      "fact": "Patient has no enlarged tonsils.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No enlarged tonsils."
+    },
+    {
+      "fact": "Patient denies neck gland swelling.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No enlarged tonsils."
+    }
+  ]
+}

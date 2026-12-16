@@ -1,0 +1,300 @@
+{
+  "consultation": 53,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports wheezing for 2-3 days.",
+      "status": "omitted",
+      "max_entailment": 0.3472,
+      "max_contradiction": 0.9996,
+      "evidence": "Has been feeling short of breath for a few days."
+    },
+    {
+      "fact": "Patient reports shortness of breath for 2-3 days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Has been feeling short of breath for a few days."
+    },
+    {
+      "fact": "Patient is uncertain about previous similar asthma episodes and cannot recall timing.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9797,
+      "evidence": "Had asthma as a child, and hayfever."
+    },
+    {
+      "fact": "Patient had asthma in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0017,
+      "evidence": "Had asthma as a child, and hayfever."
+    },
+    {
+      "fact": "Patient had hay fever in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.6295,
+      "evidence": "Had asthma as a child, and hayfever."
+    },
+    {
+      "fact": "Patient had eczema in childhood.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.0021,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient described childhood asthma as quite severe.",
+      "status": "accurate",
+      "max_entailment": 0.9955,
+      "max_contradiction": 0.9945,
+      "evidence": "Last 3 to 4 years - took salbutamol."
+    },
+    {
+      "fact": "Patient uses an asthma inhaler.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8839,
+      "evidence": "Takes asthma inhaler."
+    },
+    {
+      "fact": "Patient cannot recall which inhaler medication he takes.",
+      "status": "accurate",
+      "max_entailment": 0.9863,
+      "max_contradiction": 0.8887,
+      "evidence": "Meds stopped at age of *."
+    },
+    {
+      "fact": "Patient has been hospitalized for asthma occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.0745,
+      "evidence": "Had asthma as a child, and hayfever."
+    },
+    {
+      "fact": "Patient denies ever being admitted to intensive care unit for asthma.",
+      "status": "omitted",
+      "max_entailment": 0.0636,
+      "max_contradiction": 0.9995,
+      "evidence": "Was quite bad as a child."
+    },
+    {
+      "fact": "Patient occasionally missed school due to asthma.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.0012,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient stopped asthma medication 3-4 years ago (uncertain).",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.8046,
+      "evidence": "Meds stopped at age of *."
+    },
+    {
+      "fact": "Patient has a cough.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0006,
+      "evidence": "No blood in cough."
+    },
+    {
+      "fact": "Patient coughs a lot.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9994,
+      "evidence": "Has had colds and coughs, and a fever."
+    },
+    {
+      "fact": "Patient has fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Has had colds and coughs, and a fever."
+    },
+    {
+      "fact": "Patient cannot walk to work due to shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0034,
+      "evidence": "Used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences."
+    },
+    {
+      "fact": "Patient sometimes cannot finish sentences because of breathlessness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.888,
+      "evidence": "Used to walk to work, but recently unable to do so, feels very short of breath, and difficult completing sentences."
+    },
+    {
+      "fact": "Patient denies producing phlegm when coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No sputum."
+    },
+    {
+      "fact": "Patient denies blood in sputum.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No blood in cough."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient denies being woken at night by symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Feels short of breath when sitting or walking."
+    },
+    {
+      "fact": "Patient denies ability to exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "Does not have a peak flow meter at home."
+    },
+    {
+      "fact": "Patient denies having a peak flow meter at home.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Does not have a peak flow meter at home."
+    },
+    {
+      "fact": "Patient has been using an asthma inhaler over the last three to four years.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9407,
+      "evidence": "Last 3 to 4 years - took salbutamol."
+    },
+    {
+      "fact": "Patient uses salbutamol inhaler.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9952,
+      "evidence": "Last 3 to 4 years - took salbutamol."
+    },
+    {
+      "fact": "Patient is unsure how often he uses salbutamol, possibly every few weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.5854,
+      "evidence": "Usually takes this once every few weeks."
+    },
+    {
+      "fact": "Patient occasionally uses inhaler during exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0253,
+      "evidence": "Does not have a peak flow meter at home."
+    },
+    {
+      "fact": "Patient denies taking any other medications.",
+      "status": "accurate",
+      "max_entailment": 0.9095,
+      "max_contradiction": 0.9979,
+      "evidence": "Has been going on for 2-3 days."
+    },
+    {
+      "fact": "Patient has ongoing hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9973,
+      "max_contradiction": 0.9996,
+      "evidence": "Had asthma as a child, and hayfever."
+    },
+    {
+      "fact": "Patient denies taking medication for hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9994,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient drinks one glass of wine every 2-3 days.",
+      "status": "accurate",
+      "max_entailment": 0.8123,
+      "max_contradiction": 0.9979,
+      "evidence": "One glass of wine."
+    },
+    {
+      "fact": "Patient lives with partner.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Lives with partner."
+    },
+    {
+      "fact": "Patient is an engineer.",
+      "status": "omitted",
+      "max_entailment": 0.0054,
+      "max_contradiction": 0.9994,
+      "evidence": "No energy."
+    },
+    {
+      "fact": "Patient currently works from home or takes sick leave due to symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9279,
+      "evidence": "Feels short of breath when sitting or walking."
+    },
+    {
+      "fact": "Patient denies shortness of breath at rest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Not woken at night."
+    },
+    {
+      "fact": "Patient can go up and down stairs without difficulty.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "Can get up and down stairs ok."
+    },
+    {
+      "fact": "Patient measured temperature of 37\u00b0C.",
+      "status": "accurate",
+      "max_entailment": 0.8436,
+      "max_contradiction": 0.9984,
+      "evidence": "Has high fever."
+    },
+    {
+      "fact": "Patient has an asthma inhaler at home.",
+      "status": "accurate",
+      "max_entailment": 0.8727,
+      "max_contradiction": 0.9971,
+      "evidence": "Takes asthma inhaler."
+    },
+    {
+      "fact": "Patient denies having a spacer at home.",
+      "status": "omitted",
+      "max_entailment": 0.0273,
+      "max_contradiction": 0.9995,
+      "evidence": "Was quite bad as a child."
+    }
+  ]
+}

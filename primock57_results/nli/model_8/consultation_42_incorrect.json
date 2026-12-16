@@ -1,0 +1,90 @@
+{
+  "consultation": 42,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Cough and sore throat for about a week.",
+      "category": "accurate",
+      "evidence": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dry cough.",
+      "category": "accurate",
+      "evidence": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sore throat came first, then dry cough.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Wheezing and chest pain started 3-4 days ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Cough worse at night time, same throughout the day.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Able to walk up a flight of stairs and exercise.",
+      "category": "accurate",
+      "evidence": "Shortness of breath does not significantly limit walking or exercise.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "No recent travel to the UK, born in the US, 12 years ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non smoker, no exposure to asbestos.",
+      "category": "accurate",
+      "evidence": "Patient denies regular smoking.",
+      "score": 0.9422
+    },
+    {
+      "note_sentence": "No history of asthma, no history of venous thromboembolism, mother had lung cancer.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No regular medications, allergic to peanuts.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to peanuts and has no medication allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No significant weight loss.",
+      "category": "accurate",
+      "evidence": "Patient reports loss of appetite recently but no weight loss.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No rashes.",
+      "category": "accurate",
+      "evidence": "Patient denies rashes.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No neck lumps.",
+      "category": "accurate",
+      "evidence": "Patient denies neck lumps or bumps.",
+      "score": 0.9997
+    }
+  ]
+}

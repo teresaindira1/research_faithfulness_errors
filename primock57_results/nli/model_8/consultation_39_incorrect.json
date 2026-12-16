@@ -1,0 +1,54 @@
+{
+  "consultation": 39,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "score": 0.9909
+    },
+    {
+      "note_sentence": "Wheezing.",
+      "category": "accurate",
+      "evidence": "Patient reports wheezing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 days of wheezing, worse over the past 2 days, worse at night, feels short of breath, unable to complete sentences, no pain, no dizziness, eating and drinking as normal, no pain or dizziness, no pain on taking a deep breath.",
+      "category": "accurate",
+      "evidence": "Wheezing started about two days ago.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "History of asthma as a child, gets hayfever in the summer, asthma resolved as a child.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Asthma inhalers.",
+      "category": "accurate",
+      "evidence": "Patient has an asthma inhaler and uses it.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

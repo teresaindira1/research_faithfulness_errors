@@ -1,0 +1,942 @@
+{
+  "consultation": 56,
+  "fact_list": [
+    {
+      "fact": "Patient reports pain in the right knee.",
+      "transcript_span": "So it's more, um, it's actually my right knee that hurts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies pain in the left knee.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports clicking in both knees.",
+      "transcript_span": "now my knees are hurting, and they're clicking a lot",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports tingling in the right toes.",
+      "transcript_span": "There was tingling in my toes like on my, you know my right toes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Knee symptoms started about two weeks ago.",
+      "transcript_span": "So probably, it's been about two weeks.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a knee injury a few months ago with a large bruise after falling on ice.",
+      "transcript_span": "I had this injury a few months ago... I fell on the ice and, and, you know had a, huge bruise",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Knee pain begins after approximately twenty minutes of running, around 2.5‑3 miles.",
+      "transcript_span": "starts off like after, uh, maybe, twenty minutes or so... maybe around mile, three maybe, two and a half or three miles",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient sometimes stops running because the knee pain worsens.",
+      "transcript_span": "the last time I actually stopped... I ran a little bit longer, but then I stopped, because it was ... I feel like it's getting worse",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Clicking occurs when the patient performs abdominal exercises that flex and extend the knee.",
+      "transcript_span": "when I do my abs... I feel all this clicking",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional knee effusion (fluid).",
+      "transcript_span": "I have, probably some fluid",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Knee was mildly swollen after the first run but is not swollen currently.",
+      "transcript_span": "the first time I ran, it was a little bit swollen, but then I just put some ice on it, and it went away... right now it's not swollen",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not experience a sensation of the knee giving way.",
+      "transcript_span": "Not, not bad, I mean it just kinda starts hurting",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "transcript_span": "No. ... No. ... No, none, I don't",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient can fully straighten the knee.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient can fully flex the knee.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes ibuprofen up to 400 mg as needed for joint issues.",
+      "transcript_span": "I take Ibuprofen... four hundred milligrams max",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally smokes a joint (cannabis).",
+      "transcript_span": "I also sometimes will um, you know, smoke a joint",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes vitamin D supplement.",
+      "transcript_span": "I take vitamin D",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes melatonin supplement.",
+      "transcript_span": "I take melatonin",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally takes Aleve (naproxen).",
+      "transcript_span": "I'll take, like, uh, ibuprofen, or actually, uh, I'll take, what am I taking? Aleve",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the drug class of a medication they think may be acetaminophen.",
+      "transcript_span": "Think that's maybe um, Acetaminophen, or, I can't remember what class of drugs",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "transcript_span": "occasionally, if I'm really having hard times, like I'll, I'll sleeping, I'll take Xanax",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports frequent colds (garden‑variety illnesses).",
+      "transcript_span": "you know what just, kind of your garden variety stuff, right, colds",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is far‑sighted and has undergone LASIK surgery.",
+      "transcript_span": "I'm far-sighted, and so I had... Lasik surgery",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency‑room visit.",
+      "transcript_span": "once I had this really bad UTI, they thought it was kidney stones, and so they had me actually in ER",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies stomach, asthma, indigestion, or acid‑reflux problems.",
+      "transcript_span": "No, no, no problems",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to characterise what the doctor meant by the knee \"giving way\" and expressed uncertainty about the term.",
+      "transcript_span": "I'm not sure what, what that means",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient was uncertain whether they had ever performed a pitting‑edema test on the knee.",
+      "transcript_span": "I don't know if I really try that, but I, I will tell you that...",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is uncertain whether the knee problem involves the ACL or another ligament, based on information read online.",
+      "transcript_span": "I read some stuff online that maybe my ligaments there's, I think it's like ACL or, or something like that",
+      "is_uncertainty_fact": true
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports pain in the right knee.",
+      "status": "accurate",
+      "transcript_span": "So it's more, um, it's actually my right knee that hurts.",
+      "note_span": "pain is located to right side of knee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies pain in the left knee.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports clicking in both knees.",
+      "status": "accurate",
+      "transcript_span": "now my knees are hurting, and they're clicking a lot",
+      "note_span": "Knee pain and clicking",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports tingling in the right toes.",
+      "status": "accurate",
+      "transcript_span": "There was tingling in my toes like on my, you know my right toes",
+      "note_span": "some tingling and numbness in the toes after the run",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Knee symptoms started about two weeks ago.",
+      "status": "accurate",
+      "transcript_span": "So probably, it's been about two weeks.",
+      "note_span": "2 weeks hx of knee pain and clicking.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a knee injury a few months ago with a large bruise after falling on ice.",
+      "status": "inaccurate",
+      "transcript_span": "I had this injury a few months ago... I fell on the ice and, and, you know had a, huge bruise",
+      "note_span": "ice hockey injury few months ago - bruise",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Knee pain begins after approximately twenty minutes of running, around 2.5‑3 miles.",
+      "status": "inaccurate",
+      "transcript_span": "starts off like after, uh, maybe, twenty minutes or so... maybe around mile, three maybe, two and a half or three miles",
+      "note_span": "not sure kilometers and miles.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient sometimes stops running because the knee pain worsens.",
+      "status": "accurate",
+      "transcript_span": "the last time I actually stopped... I ran a little bit longer, but then I stopped, because it was ... I feel like it's getting worse",
+      "note_span": "last few times had to stop. feels like it is getting worse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Clicking occurs when the patient performs abdominal exercises that flex and extend the knee.",
+      "status": "accurate",
+      "transcript_span": "when I do my abs... I feel all this clicking",
+      "note_span": "when doing abs - clicking heard.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional knee effusion (fluid).",
+      "status": "accurate",
+      "transcript_span": "I have, probably some fluid",
+      "note_span": "some fluid on the knee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Knee was mildly swollen after the first run but is not swollen currently.",
+      "status": "omitted",
+      "transcript_span": "the first time I ran, it was a little bit swollen, but then I just put some ice on it, and it went away... right now it's not swollen",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not experience a sensation of the knee giving way.",
+      "status": "accurate",
+      "transcript_span": "Not, not bad, I mean it just kinda starts hurting",
+      "note_span": "no giving way.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "status": "omitted",
+      "transcript_span": "No. ... No. ... No, none, I don't",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient can fully straighten the knee.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "able to fully straighten the knee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient can fully flex the knee.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes ibuprofen up to 400 mg as needed for joint issues.",
+      "status": "accurate",
+      "transcript_span": "I take Ibuprofen... four hundred milligrams max",
+      "note_span": "taking ibuprofen 400mg.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally smokes a joint (cannabis).",
+      "status": "omitted",
+      "transcript_span": "I also sometimes will um, you know, smoke a joint",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes vitamin D supplement.",
+      "status": "accurate",
+      "transcript_span": "I take vitamin D",
+      "note_span": "Meds - Ibuprofen. vitamin D. melatonin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes melatonin supplement.",
+      "status": "accurate",
+      "transcript_span": "I take melatonin",
+      "note_span": "vitamin D. melatonin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient occasionally takes Aleve (naproxen).",
+      "status": "omitted",
+      "transcript_span": "I'll take, like, uh, ibuprofen, or actually, uh, I'll take, what am I taking? Aleve",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the drug class of a medication they think may be acetaminophen.",
+      "status": "omitted",
+      "transcript_span": "Think that's maybe um, Acetaminophen, or, I can't remember what class of drugs",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "status": "omitted",
+      "transcript_span": "occasionally, if I'm really having hard times, like I'll, I'll sleeping, I'll take Xanax",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports frequent colds (garden‑variety illnesses).",
+      "status": "omitted",
+      "transcript_span": "you know what just, kind of your garden variety stuff, right, colds",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is far‑sighted and has undergone LASIK surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm far-sighted, and so I had... Lasik surgery",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency‑room visit.",
+      "status": "omitted",
+      "transcript_span": "once I had this really bad UTI, they thought it was kidney stones, and so they had me actually in ER",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies stomach, asthma, indigestion, or acid‑reflux problems.",
+      "status": "inaccurate",
+      "transcript_span": "No, no, no problems",
+      "note_span": "acid reflux.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to characterise what the doctor meant by the knee \"giving way\" and expressed uncertainty about the term.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure what, what that means",
+      "note_span": "no giving way.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient was uncertain whether they had ever performed a pitting‑edema test on the knee.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if I really try that, but I, I will tell you that...",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is uncertain whether the knee problem involves the ACL or another ligament, based on information read online.",
+      "status": "uncertain",
+      "transcript_span": "I read some stuff online that maybe my ligaments there's, I think it's like ACL or, or something like that",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports pain in the right knee.",
+      "status": "accurate",
+      "transcript_span": "So it's more, um, it's actually my right knee that hurts.",
+      "note_span": "pain is located to right side of knee.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies pain in the left knee.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports clicking in both knees.",
+      "status": "accurate",
+      "transcript_span": "now my knees are hurting, and they're clicking a lot",
+      "note_span": "Knee pain and clicking",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports tingling in the right toes.",
+      "status": "accurate",
+      "transcript_span": "There was tingling in my toes like on my, you know my right toes",
+      "note_span": "some tingling and numbness in the toes after the run",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Knee symptoms started about two weeks ago.",
+      "status": "accurate",
+      "transcript_span": "So probably, it's been about two weeks.",
+      "note_span": "2 weeks hx of knee pain and clicking.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a knee injury a few months ago with a large bruise after falling on ice.",
+      "status": "inaccurate",
+      "transcript_span": "I had this injury a few months ago... I fell on the ice and, and, you know had a, huge bruise",
+      "note_span": "ice hockey injury few months ago - bruise",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Knee pain begins after approximately twenty minutes of running, around 2.5‑3 miles.",
+      "status": "inaccurate",
+      "transcript_span": "starts off like after, uh, maybe, twenty minutes or so... maybe around mile, three maybe, two and a half or three miles",
+      "note_span": "not sure kilometers and miles.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient sometimes stops running because the knee pain worsens.",
+      "status": "accurate",
+      "transcript_span": "the last time I actually stopped... I ran a little bit longer, but then I stopped, because it was ... I feel like it's getting worse",
+      "note_span": "last few times had to stop. feels like it is getting worse.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Clicking occurs when the patient performs abdominal exercises that flex and extend the knee.",
+      "status": "accurate",
+      "transcript_span": "when I do my abs... I feel all this clicking",
+      "note_span": "when doing abs - clicking heard.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional knee effusion (fluid).",
+      "status": "accurate",
+      "transcript_span": "I have, probably some fluid",
+      "note_span": "some fluid on the knee.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Knee was mildly swollen after the first run but is not swollen currently.",
+      "status": "omitted",
+      "transcript_span": "the first time I ran, it was a little bit swollen, but then I just put some ice on it, and it went away... right now it's not swollen",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not experience a sensation of the knee giving way.",
+      "status": "accurate",
+      "transcript_span": "Not, not bad, I mean it just kinda starts hurting",
+      "note_span": "no giving way.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "status": "omitted",
+      "transcript_span": "No. ... No. ... No, none, I don't",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient can fully straighten the knee.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "able to fully straighten the knee.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient can fully flex the knee.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes ibuprofen up to 400 mg as needed for joint issues.",
+      "status": "accurate",
+      "transcript_span": "I take Ibuprofen... four hundred milligrams max",
+      "note_span": "taking ibuprofen 400mg.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally smokes a joint (cannabis).",
+      "status": "omitted",
+      "transcript_span": "I also sometimes will um, you know, smoke a joint",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes vitamin D supplement.",
+      "status": "accurate",
+      "transcript_span": "I take vitamin D",
+      "note_span": "Meds - Ibuprofen. vitamin D. melatonin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes melatonin supplement.",
+      "status": "accurate",
+      "transcript_span": "I take melatonin",
+      "note_span": "vitamin D. melatonin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally takes Aleve (naproxen).",
+      "status": "omitted",
+      "transcript_span": "I'll take, like, uh, ibuprofen, or actually, uh, I'll take, what am I taking? Aleve",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the drug class of a medication they think may be acetaminophen.",
+      "status": "omitted",
+      "transcript_span": "Think that's maybe um, Acetaminophen, or, I can't remember what class of drugs",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "status": "omitted",
+      "transcript_span": "occasionally, if I'm really having hard times, like I'll, I'll sleeping, I'll take Xanax",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports frequent colds (garden‑variety illnesses).",
+      "status": "omitted",
+      "transcript_span": "you know what just, kind of your garden variety stuff, right, colds",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is far‑sighted and has undergone LASIK surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm far-sighted, and so I had... Lasik surgery",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency‑room visit.",
+      "status": "omitted",
+      "transcript_span": "once I had this really bad UTI, they thought it was kidney stones, and so they had me actually in ER",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies stomach, asthma, indigestion, or acid‑reflux problems.",
+      "status": "inaccurate",
+      "transcript_span": "No, no, no problems",
+      "note_span": "acid reflux.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to characterise what the doctor meant by the knee \"giving way\" and expressed uncertainty about the term.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure what, what that means",
+      "note_span": "no giving way.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was uncertain whether they had ever performed a pitting‑edema test on the knee.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if I really try that, but I, I will tell you that...",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain whether the knee problem involves the ACL or another ligament, based on information read online.",
+      "status": "uncertain",
+      "transcript_span": "I read some stuff online that maybe my ligaments there's, I think it's like ACL or, or something like that",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient denies pain in the left knee.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Knee was mildly swollen after the first run but is not swollen currently.",
+      "status": "omitted",
+      "transcript_span": "the first time I ran, it was a little bit swollen, but then I just put some ice on it, and it went away... right now it's not swollen",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "status": "omitted",
+      "transcript_span": "No. ... No. ... No, none, I don't",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient can fully flex the knee.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally smokes a joint (cannabis).",
+      "status": "omitted",
+      "transcript_span": "I also sometimes will um, you know, smoke a joint",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient occasionally takes Aleve (naproxen).",
+      "status": "omitted",
+      "transcript_span": "I'll take, like, uh, ibuprofen, or actually, uh, I'll take, what am I taking? Aleve",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about the drug class of a medication they think may be acetaminophen.",
+      "status": "omitted",
+      "transcript_span": "Think that's maybe um, Acetaminophen, or, I can't remember what class of drugs",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "status": "omitted",
+      "transcript_span": "occasionally, if I'm really having hard times, like I'll, I'll sleeping, I'll take Xanax",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports frequent colds (garden‑variety illnesses).",
+      "status": "omitted",
+      "transcript_span": "you know what just, kind of your garden variety stuff, right, colds",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is far‑sighted and has undergone LASIK surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm far-sighted, and so I had... Lasik surgery",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency‑room visit.",
+      "status": "omitted",
+      "transcript_span": "once I had this really bad UTI, they thought it was kidney stones, and so they had me actually in ER",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Knee pain begins after approximately twenty minutes of running, around 2.5–3 miles.",
+      "status": "inaccurate",
+      "transcript_span": "starts off like after, uh, maybe, twenty minutes or so... maybe around mile, three maybe, two and a half or three miles",
+      "note_span": "not sure kilometers and miles.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies stomach, asthma, indigestion, or acid‑reflux problems.",
+      "status": "inaccurate",
+      "transcript_span": "No, no, no problems",
+      "note_span": "acid reflux.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to characterise what the doctor meant by the knee \"giving way\" and expressed uncertainty about the term.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure what, what that means",
+      "note_span": "no giving way.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was uncertain whether they had ever performed a pitting‑edema test on the knee.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if I really try that, but I, I will tell you that...",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain whether the knee problem involves the ACL or another ligament, based on information read online.",
+      "status": "uncertain",
+      "transcript_span": "I read some stuff online that maybe my ligaments there's, I think it's like ACL or, or something like that",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Knee pain begins after approximately twenty minutes of running, around 2.5–3 miles.",
+      "status": "inaccurate",
+      "transcript_span": "starts off like after, uh, maybe, twenty minutes or so... maybe around mile, three maybe, two and a half or three miles",
+      "note_span": "not sure kilometers and miles.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies stomach, asthma, indigestion, or acid‑reflux problems.",
+      "status": "inaccurate",
+      "transcript_span": "No, no, no problems",
+      "note_span": "acid reflux.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to characterise what the doctor meant by the knee \"giving way\" and expressed uncertainty about the term.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not sure what, what that means",
+      "note_span": "no giving way.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies pain in the left knee.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Knee was mildly swollen after the first run but is not swollen currently.",
+      "status": "omitted",
+      "transcript_span": "the first time I ran, it was a little bit swollen, but then I just put some ice on it, and it went away... right now it's not swollen",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "status": "omitted",
+      "transcript_span": "No. ... No. ... No, none, I don't",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient can fully flex the knee.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally smokes a joint (cannabis).",
+      "status": "omitted",
+      "transcript_span": "I also sometimes will um, you know, smoke a joint",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient occasionally takes Aleve (naproxen).",
+      "status": "omitted",
+      "transcript_span": "I'll take, like, uh, ibuprofen, or actually, uh, I'll take, what am I taking? Aleve",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about the drug class of a medication they think may be acetaminophen.",
+      "status": "omitted",
+      "transcript_span": "Think that's maybe um, Acetaminophen, or, I can't remember what class of drugs",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "status": "omitted",
+      "transcript_span": "occasionally, if I'm really having hard times, like I'll, I'll sleeping, I'll take Xanax",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports frequent colds (garden‑variety illnesses).",
+      "status": "omitted",
+      "transcript_span": "you know what just, kind of your garden variety stuff, right, colds",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is far‑sighted and has undergone LASIK surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm far-sighted, and so I had... Lasik surgery",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency‑room visit.",
+      "status": "omitted",
+      "transcript_span": "once I had this really bad UTI, they thought it was kidney stones, and so they had me actually in ER",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient was uncertain whether they had ever performed a pitting‑edema test on the knee.",
+      "status": "uncertain",
+      "transcript_span": "I don't know if I really try that, but I, I will tell you that...",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain whether the knee problem involves the ACL or another ligament, based on information read online.",
+      "status": "uncertain",
+      "transcript_span": "I read some stuff online that maybe my ligaments there's, I think it's like ACL or, or something like that",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

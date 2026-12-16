@@ -1,0 +1,168 @@
+{
+  "consultation": 50,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Lower abdominal pain\n.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain for the last two days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 weeks lower abdominal pain in middle of abdomen.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain for the last two days.",
+      "score": 0.9509
+    },
+    {
+      "note_sentence": "Associated with feeling hot and sweaty.",
+      "category": "accurate",
+      "evidence": "Patient feels hot and sweaty.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nausea but no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient reports mild nausea and denies vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No pain on passing urine.",
+      "category": "accurate",
+      "evidence": "Patient denies pain when passing urine (no dysuria).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Frequency of urination increased slightly but attributes this to not drinking much recently.",
+      "category": "accurate",
+      "evidence": "Patient reports increased thirst.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "More thirsty than normal.",
+      "category": "accurate",
+      "evidence": "Patient reports increased urinary frequency.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Slight pink discolouration in urine, no previous history of this.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of blood in urine.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Temperature measured 1 hour ago was 37\u00b0C.",
+      "category": "accurate",
+      "evidence": "Patient measured temperature around 37\u202f\u00b0C.",
+      "score": 0.9974
+    },
+    {
+      "note_sentence": "Last bowel movement 2 hours ago, normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Had constipation last week but now resolved.",
+      "category": "accurate",
+      "evidence": "Patient was constipated last week but bowel movements are now normal.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No abdominal pain higher up, no acid reflux.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No vaginal discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies intermenstrual or post\u2011coital bleeding.",
+      "score": 0.9309
+    },
+    {
+      "note_sentence": "No back pain.",
+      "category": "accurate",
+      "evidence": "Patient denies back pain.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No strong smelling urine.",
+      "category": "accurate",
+      "evidence": "Patient denies previous episodes of blood in urine.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No similar problems before.",
+      "category": "accurate",
+      "evidence": "Patient denies significant past medical problems.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Normal colds/flu.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Contraceptive implant for 1 year (now removed).",
+      "category": "accurate",
+      "evidence": "Patient had an internal contraceptive implant for one year, now discontinued.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Regular periods, no intermenstrual or post-coital bleeding.",
+      "category": "accurate",
+      "evidence": "Patient has regular menstrual periods.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Nil regular medications.",
+      "category": "accurate",
+      "evidence": "Patient takes no regular medications.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil over-the-counter medications.",
+      "category": "accurate",
+      "evidence": "Patient takes no over\u2011the\u2011counter medications.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Amoxycillin\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mother - breast cancer (treated)\n.",
+      "category": "accurate",
+      "evidence": "Patient's mother had breast cancer.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Lives with parents.",
+      "category": "accurate",
+      "evidence": "Patient lives with his/her parents.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks alcohol 4 times per week, approximately 1 beer per occasion.",
+      "category": "accurate",
+      "evidence": "Patient drinks about one beer per occasion, four times per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does not smoke.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Has not travelled abroad recently.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

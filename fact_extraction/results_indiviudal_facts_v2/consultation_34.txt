@@ -1,0 +1,132 @@
+[
+  {
+    "fact": "Patient reports left arm numbness and tingling in fingertips and difficulty moving the left arm due to numbness.",
+    "transcript_span": "I can't quite move my left arm. I mean, I can move it but it's it's numb, and then I also feel some, like tingling in my fingertips.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that the numbness and tingling have been present for at least two weeks and are getting worse.",
+    "transcript_span": "It's probably been, I'd say, for at least two weeks, and it's kind of gotten worse... and then it's gotten, it's gotten worse since then. Then the numbing kind of started...",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports numbness involving the left elbow, arm, and hand.",
+    "transcript_span": "I can feel it both in my... a little bit in my elbow, and then in my arm, as well as in my hand",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports occasional shoulder pain with movement, especially during boxing.",
+    "transcript_span": "sometimes I will feel it in my shoulder... if I try to like you know move like in boxing and stuff, I will even like... maybe feel a little bit of, a little bit of pain",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports current numbness and tingling in the second, third, and fourth fingers on the palmar side of the hand.",
+    "transcript_span": "it's my second, third, and fourth finger... No. It's... the front side",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports dropping objects due to hand weakness.",
+    "transcript_span": "have you been dropping things at all?... Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports difficulty playing piano because of hand weakness.",
+    "transcript_span": "I play a little bit of a piano and so I just noticed it's been kind of harder to get the notes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient confirms weakness in the left arm that is not due to pain.",
+    "transcript_span": "So you would say it's definitely weakness rather than because of the pain... Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports neck pain.",
+    "transcript_span": "any neck pain at all? Yes, absolutely.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had a severe cold/flu-like illness about a month ago that lasted approximately two weeks.",
+    "transcript_span": "I also had a really bad cold, like a month ago... I was sick for probably good like two weeks... I think I must have had some kind of like a flu or something.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experienced a transient loss of peripheral vision in the left eye lasting about twenty minutes.",
+    "transcript_span": "I all of a sudden just couldn't see from the... left eye... I lost some, like a little bit of a field of vision... that just lasted maybe for, I don't know, twenty, twenty minutes?",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient reports occasional tired headaches.",
+    "transcript_span": "sometimes I get headaches but I think they're just tired headaches.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports fatigue, especially after workouts.",
+    "transcript_span": "I get kind of... fatigued... sometimes like this morning for example, I just felt really, fatigued and I couldn't even get myself to the gym.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not wear glasses or contact lenses.",
+    "transcript_span": "Do you wear glasses at all, glasses, contact lenses? No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having seizures or fits.",
+    "transcript_span": "you've not experienced anything like a seizure or a fit... Ohh, no, no, no, no, nothing like that",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that his legs are normal with no weakness.",
+    "transcript_span": "your weakness is only in your left arm. Legs are walking and all this, normal, yeah? Right, exactly.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes ibuprofen occasionally for muscle soreness and right hand knuckle pain.",
+    "transcript_span": "I do take Ibuprofen because my muscles were sore... I kind of hurt like my knuckles on my right hand... I've just kind of taken ibuprofen for that.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes vitamin D regularly.",
+    "transcript_span": "I take vitamin D.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is prescribed iron supplements but often forgets to take them.",
+    "transcript_span": "my GP really wants me to take iron supplements... most of the time I just forget.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient occasionally takes melatonin to help with sleep.",
+    "transcript_span": "sometimes I take Melatonin to help me sleep.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is unsure whether his father has hypothyroidism.",
+    "transcript_span": "my dad has I don't know if it it's hypo, I think it's hypothyroidism.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient is unsure whether his father has an autoimmune condition.",
+    "transcript_span": "he's got some autoimmune stuff going on, like that much I know.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient's mother has type 2 diabetes.",
+    "transcript_span": "my mom, she's actually not in a great shape. She's got diabetes type two.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has hypertension.",
+    "transcript_span": "She's got hypertension...",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has high cholesterol.",
+    "transcript_span": "she's got high cholesterol...",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having any other medical problems.",
+    "transcript_span": "in general, I'm pretty healthy... I don't really have any medical problems.",
+    "is_uncertainty_fact": false
+  }
+]

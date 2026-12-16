@@ -1,0 +1,132 @@
+{
+  "consultation": 10,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Dysuria and urinary frequency\n.",
+      "category": "accurate",
+      "evidence": "Patient reports painful, burning urination for just under a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Just under a week of burning/stinging pain on passing urine and increased urinary frequency affecting ability to attend university.",
+      "category": "accurate",
+      "evidence": "Patient reports painful, burning urination for just under a week.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Aching pain at bottom of tummy, worse when passing urine.",
+      "category": "accurate",
+      "evidence": "Patient reports painful, burning urination for just under a week.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No radiation to back or sides.",
+      "category": "accurate",
+      "evidence": "Patient denies radiation of pain to the back or sides.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Urine noted as pink today, possibly with frank blood today.",
+      "category": "accurate",
+      "evidence": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No nausea/vomiting/fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9937
+    },
+    {
+      "note_sentence": "No new bowel symptoms (has underlying IBS with variable consistency, frequent bowel movements).",
+      "category": "accurate",
+      "evidence": "Patient believes they have irritable bowel syndrome (IBS).",
+      "score": 0.9935
+    },
+    {
+      "note_sentence": "No abnormal vaginal discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies any genital discharge.",
+      "score": 0.9979
+    },
+    {
+      "note_sentence": "Sexually active with long-term boyfriend, unprotected sex approximately 1-2 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient is sexually active and has a long\u2011term boyfriend.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Last period 2 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient's last menstrual period was two weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On combined oral contraceptive pill.",
+      "category": "accurate",
+      "evidence": "Patient is taking a combined oral contraceptive pill.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking OK.",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol occasionally in social settings with friends.",
+      "score": 0.9973
+    },
+    {
+      "note_sentence": "IBS (managed with mebeverine)\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Combined oral contraceptive pill, mebeverine for IBS\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Clindamycin (adverse reaction)\n.",
+      "category": "accurate",
+      "evidence": "Patient reports an allergy to the antibiotic clindamycin, which caused an adverse reaction.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No history of bladder or kidney problems\n.",
+      "category": "accurate",
+      "evidence": "Patient denies any family history of bladder or kidney problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lives in university halls with flatmate.",
+      "category": "accurate",
+      "evidence": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Studying English, course going well.",
+      "category": "accurate",
+      "evidence": "Patient is studying English at university.",
+      "score": 0.9723
+    },
+    {
+      "note_sentence": "Family live outside London.",
+      "category": "accurate",
+      "evidence": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "score": 0.9972
+    },
+    {
+      "note_sentence": "Tried cannabis once at party 1.5 weeks ago after alcohol, does not smoke cigarettes, drinks alcohol occasionally socially.",
+      "category": "accurate",
+      "evidence": "Patient smoked weed for the first time about a week and a half ago.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Denies regular substance use.",
+      "category": "accurate",
+      "evidence": "Patient denies tobacco smoking.",
+      "score": 0.9997
+    }
+  ]
+}

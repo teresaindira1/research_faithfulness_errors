@@ -1,0 +1,223 @@
+{
+  "consultation": 29,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "max_entailment": 0.0016,
+      "max_contradiction": 0.0009,
+      "evidence": "No hospital admissions for asthma."
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "max_entailment": 0.0016,
+      "max_contradiction": 0.0606,
+      "evidence": "No hospital admissions for asthma."
+    },
+    {
+      "fact": "Patient experienced shortness of breath while running two to three days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0006,
+      "evidence": "2-3 days of shortness of breath onset after running with friend."
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Also short of breath with brisk walking."
+    },
+    {
+      "fact": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.8974,
+      "evidence": "Blue inhaler (Salbutamol) used as and when with symptoms, currently using morning and evening."
+    },
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Shortness of breath and wheezing\n."
+    },
+    {
+      "fact": "Patient reports coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Wheezing and coughing."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Shortness of breath and wheezing\n."
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.972,
+      "evidence": "Blue inhaler (Salbutamol) used as and when with symptoms, currently using morning and evening."
+    },
+    {
+      "fact": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9913,
+      "evidence": "Also taking brown inhaler (Clenil) twice daily and Cetraben and Hydrocortisone."
+    },
+    {
+      "fact": "Patient is taking Salbutamol.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Blue inhaler (Salbutamol) used as and when with symptoms, currently using morning and evening."
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "max_entailment": 0.0098,
+      "max_contradiction": 0.9995,
+      "evidence": "Blue inhaler (Salbutamol) used as and when with symptoms, currently using morning and evening."
+    },
+    {
+      "fact": "Patient is taking Hydrocortisone.",
+      "status": "accurate",
+      "max_entailment": 0.9987,
+      "max_contradiction": 0.9997,
+      "evidence": "Salbutamol inhaler (blue), Clenil inhaler (brown) twice daily, Cetraben, Hydrocortisone."
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9994,
+      "evidence": "Salbutamol inhaler (blue), Clenil inhaler (brown) twice daily, Cetraben, Hydrocortisone."
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4072,
+      "evidence": "Brother asthmatic."
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0054,
+      "evidence": "Sister has eczema."
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9487,
+      "evidence": "Possible eczema."
+    },
+    {
+      "fact": "Patient denies producing sputum or phlegm.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9992,
+      "evidence": "No sputum production."
+    },
+    {
+      "fact": "Patient uses a preventer inhaler every day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9937,
+      "evidence": "Also taking brown inhaler (Clenil) twice daily and Cetraben and Hydrocortisone."
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9707,
+      "evidence": "Also taking brown inhaler (Clenil) twice daily and Cetraben and Hydrocortisone."
+    },
+    {
+      "fact": "Patient's last asthma attack occurred three to four years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.6644,
+      "evidence": "Last asthma attack 3-4 years ago, managed with preventative inhalers."
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "accurate",
+      "max_entailment": 0.9896,
+      "max_contradiction": 0.9902,
+      "evidence": "Salbutamol inhaler (blue), Clenil inhaler (brown) twice daily, Cetraben, Hydrocortisone."
+    },
+    {
+      "fact": "Patient denies ever having taken oral steroids.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "No previous oral steroids or antibiotics for asthma."
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "accurate",
+      "max_entailment": 0.6008,
+      "max_contradiction": 0.3025,
+      "evidence": "Asthma."
+    },
+    {
+      "fact": "Patient's asthma was well controlled until the past two to three days.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9992,
+      "evidence": "Asthma well controlled until last 2-3 days."
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9944,
+      "max_contradiction": 0.9981,
+      "evidence": "Peak flow normally around 380."
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "Peak flow normally around 380."
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Hay fever."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies\n."
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "accurate",
+      "max_entailment": 0.9892,
+      "max_contradiction": 0.3306,
+      "evidence": "Wheezing and coughing."
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "omitted",
+      "max_entailment": 0.002,
+      "max_contradiction": 0.9996,
+      "evidence": "Runs with friend."
+    }
+  ]
+}

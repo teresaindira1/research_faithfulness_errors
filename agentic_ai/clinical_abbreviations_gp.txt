@@ -1,0 +1,540 @@
+CLINICAL ABBREVIATIONS REFERENCE -- GP / PRIMARY CARE SOAP NOTES
+=================================================================
+For use in NLI preprocessing and agentic validation pipeline (Care2Report / PriMock57)
+Scope: Family doctor / GP setting, Subjective SOAP section, English language
+This document was generated using Claude. 
+=================================================================
+
+
+-----------------------------------------------------------------
+SECTION 1: ALLERGIES AND MEDICATION REACTIONS
+-----------------------------------------------------------------
+NKDA    No Known Drug Allergies
+NKA     No Known Allergies
+NKFA    No Known Food Allergies
+NKEA    No Known Environmental Allergies
+ADR     Adverse Drug Reaction
+NSAID   Non-Steroidal Anti-Inflammatory Drug (often context of allergy/intolerance)
+
+
+-----------------------------------------------------------------
+SECTION 2: SYMPTOMS AND PRESENTING COMPLAINT
+-----------------------------------------------------------------
+PC      Presenting Complaint
+HPC     History of Presenting Complaint
+CC      Chief Complaint
+SOB     Shortness of Breath
+SOBOE   Shortness of Breath on Exertion
+DOE     Dyspnoea on Exertion
+CP      Chest Pain
+HA      Headache
+N/V     Nausea and Vomiting
+N+V     Nausea and Vomiting
+NVD     Nausea, Vomiting and Diarrhoea
+D+V     Diarrhoea and Vomiting
+Abd     Abdominal
+LBP     Lower Back Pain
+URT     Upper Respiratory Tract
+URTI    Upper Respiratory Tract Infection
+LRTI    Lower Respiratory Tract Infection
+UTI     Urinary Tract Infection
+TATT    Tired All The Time
+LOA     Loss of Appetite
+LOW     Loss of Weight
+PR      Per Rectum (rectal bleeding or symptoms)
+PU      Passing Urine
+BO      Bowel Opening
+OE      On Examination (sometimes used in Subjective when patient self-reports)
+Sx      Symptoms
+Hx      History
+Dx      Diagnosis
+Tx      Treatment
+Rx      Prescription / Treatment
+Fx      Fracture
+PMH     Past Medical History
+PSH     Past Surgical History
+FH      Family History
+SH      Social History
+DH      Drug History
+ROS     Review of Systems
+SR      Systems Review
+
+
+-----------------------------------------------------------------
+SECTION 3: DURATION AND TEMPORAL DESCRIPTORS
+-----------------------------------------------------------------
+h/o     History of
+c/o     Complaining of
+k/o     Known case of
+d/o     Duration of
+h/a     Headache (alternate shorthand)
+x/7     Number of days (e.g. 3/7 = 3 days)
+x/52    Number of weeks (e.g. 2/52 = 2 weeks)
+x/12    Number of months (e.g. 6/12 = 6 months)
+x/24    Number of hours (e.g. 4/24 = 4 hours)
+wk      Week
+wks     Weeks
+mth     Month
+mths    Months
+yr      Year
+yrs     Years
+OD      Once Daily
+BD      Twice Daily
+TDS     Three Times Daily
+QDS     Four Times Daily
+PRN     As Required (pro re nata)
+nocte   At Night
+mane    In the Morning
+stat    Immediately (single dose)
+ac      Before Meals (ante cibum)
+pc      After Meals (post cibum)
+
+
+-----------------------------------------------------------------
+SECTION 4: PAIN DESCRIPTORS
+-----------------------------------------------------------------
+VAS     Visual Analogue Scale (pain score)
+NRS     Numerical Rating Scale
+SOCRATES  Site, Onset, Character, Radiation, Associated symptoms, Timing, Exacerbating/relieving factors, Severity
+R/t     Related to
+rad     Radiating
+bilat   Bilateral
+unilat  Unilateral
+intermit  Intermittent
+persist   Persistent
+const   Constant
+sharp   Sharp (character)
+dull    Dull (character)
+burning Burning (character)
+crampy  Crampy (character)
+colicky Colicky (character)
+aching  Aching (character)
+stabbing  Stabbing (character)
+throbbing Throbbing (character)
+
+
+-----------------------------------------------------------------
+SECTION 5: NEGATIONS AND QUALIFIERS (CRITICAL FOR NLI)
+-----------------------------------------------------------------
+NAD     No Abnormality Detected / Nothing Abnormal Detected
+NAD     No Acute Distress (US usage -- context dependent)
+nil     None / Nothing
+no c/o  No complaints of
+denies  Patient denies (negative finding)
+no h/o  No history of
+not k/o Not known case of
+no PR   No rectal bleeding
+afebrile  No fever
+apyrexial No fever
+no SOB  No shortness of breath
+no CP   No chest pain
+no N/V  No nausea or vomiting
+no LOA  No loss of appetite
+no LOW  No loss of weight
+no radiation  Pain does not radiate
+non-rad Non-radiating
+
+
+-----------------------------------------------------------------
+SECTION 6: PAST MEDICAL AND SURGICAL HISTORY
+-----------------------------------------------------------------
+IHD     Ischaemic Heart Disease
+MI      Myocardial Infarction
+STEMI   ST-Elevation Myocardial Infarction
+NSTEMI  Non-ST-Elevation Myocardial Infarction
+AF      Atrial Fibrillation
+CCF     Congestive Cardiac Failure
+CHF     Congestive Heart Failure
+HTN     Hypertension
+HT      Hypertension
+T1DM    Type 1 Diabetes Mellitus
+T2DM    Type 2 Diabetes Mellitus
+DM      Diabetes Mellitus
+COPD    Chronic Obstructive Pulmonary Disease
+CKD     Chronic Kidney Disease
+AKI     Acute Kidney Injury
+IBD     Inflammatory Bowel Disease
+IBS     Irritable Bowel Syndrome
+GORD    Gastro-Oesophageal Reflux Disease (UK spelling)
+GERD    Gastroesophageal Reflux Disease (US spelling)
+PUD     Peptic Ulcer Disease
+OA      Osteoarthritis
+RA      Rheumatoid Arthritis
+TIA     Transient Ischaemic Attack
+CVA     Cerebrovascular Accident (stroke)
+DVT     Deep Vein Thrombosis
+PE      Pulmonary Embolism
+Ca      Cancer / Carcinoma
+CRC     Colorectal Cancer
+BCC     Basal Cell Carcinoma
+SCC     Squamous Cell Carcinoma
+NHL     Non-Hodgkin Lymphoma
+CLL     Chronic Lymphocytic Leukaemia
+Hx      History (see above, repeated here for completeness)
+PMHx    Past Medical History (alternate form)
+prev    Previous
+prev op Previous operation
+prev Sx Previous surgery
+
+
+-----------------------------------------------------------------
+SECTION 7: MEDICATIONS
+-----------------------------------------------------------------
+ACE-i   ACE Inhibitor
+ARB     Angiotensin Receptor Blocker
+BB      Beta Blocker
+CCB     Calcium Channel Blocker
+PPI     Proton Pump Inhibitor
+H2RA    H2 Receptor Antagonist
+SSRI    Selective Serotonin Reuptake Inhibitor
+SNRI    Serotonin-Norepinephrine Reuptake Inhibitor
+TCA     Tricyclic Antidepressant
+OCP     Oral Contraceptive Pill
+HRT     Hormone Replacement Therapy
+MTX     Methotrexate
+DMARDs  Disease-Modifying Antirheumatic Drugs
+Abx     Antibiotics
+PO      Per Os / Oral (by mouth)
+IV      Intravenous
+IM      Intramuscular
+SC      Subcutaneous
+SL      Sublingual
+INH     Inhaled
+top     Topical
+GTN     Glyceryl Trinitrate
+warfarin  Warfarin (often written out; sometimes W in shorthand)
+DOACs   Direct Oral Anticoagulants
+LMWH    Low Molecular Weight Heparin
+OTC     Over The Counter
+CIs     Contraindications (sometimes seen in DH section)
+no meds No current medications
+nil meds  No medications
+
+
+-----------------------------------------------------------------
+SECTION 8: SOCIAL AND LIFESTYLE HISTORY
+-----------------------------------------------------------------
+SH      Social History
+Ex-smoker  Former smoker
+non-smoker Non-smoker
+current smoker  Active smoker
+pack yr Pack year (smoking history unit)
+pack/yr Pack year
+EtOH    Alcohol
+ETOH    Alcohol
+AUDIT   Alcohol Use Disorders Identification Test
+units/wk  Units of alcohol per week
+IVDU    Intravenous Drug Use
+rec drug  Recreational drug use
+occ     Occupational (as in occupational history)
+WRULD   Work-Related Upper Limb Disorder
+SES     Socioeconomic Status
+lives alone  Lives alone
+married  Married
+divorced  Divorced
+single  Single
+widow/widower  Widowed
+children  Has children
+no children  No children
+employed  Currently employed
+unemployed  Not currently employed
+retired  Retired
+mobility  Mobility status
+independent  Independent in ADLs
+ADLs    Activities of Daily Living
+carer   Has a carer
+NOK     Next of Kin
+
+
+-----------------------------------------------------------------
+SECTION 9: FAMILY HISTORY
+-----------------------------------------------------------------
+FH      Family History (see above)
+FHx     Family History (alternate form)
+1st degree  First degree relative
+father  Father (paternal)
+mother  Mother (maternal)
+sibling  Brother or sister
++ve FH  Positive family history (condition runs in family)
+-ve FH  Negative family history (no family history of condition)
+no FH   No family history
+FH of Ca  Family history of cancer
+FH of IHD  Family history of ischaemic heart disease
+FH of DM  Family history of diabetes
+FH of HTN  Family history of hypertension
+FH of CVA  Family history of stroke
+
+
+-----------------------------------------------------------------
+SECTION 10: RESPIRATORY
+-----------------------------------------------------------------
+SOB     Shortness of Breath
+SOBOE   Shortness of Breath on Exertion
+DOE     Dyspnoea on Exertion
+PND     Paroxysmal Nocturnal Dyspnoea
+Ortho   Orthopnoea (breathlessness lying flat)
+wheeze  Wheeze
+stridor  Stridor
+cough   Cough
+prod cough  Productive cough
+dry cough  Dry cough
+sputum  Sputum
+haemoptysis  Coughing up blood
+pleuritic  Pleuritic (sharp, worse on breathing)
+
+
+-----------------------------------------------------------------
+SECTION 11: CARDIOVASCULAR
+-----------------------------------------------------------------
+CP      Chest Pain
+SOB     Shortness of Breath
+palp    Palpitations
+syncope  Syncope (fainting)
+pre-syncope  Near fainting
+LL oedema  Lower limb swelling/oedema
+ankle swelling  Ankle swelling
+claudication  Leg pain on walking (vascular)
+JVP     Jugular Venous Pressure (sometimes reported by patient)
+
+
+-----------------------------------------------------------------
+SECTION 12: GASTROINTESTINAL
+-----------------------------------------------------------------
+N+V     Nausea and Vomiting
+D+V     Diarrhoea and Vomiting
+NVD     Nausea, Vomiting, Diarrhoea
+D/O     Diarrhoea (alternate)
+C/O     Constipation (alternate -- context dependent, also means complaining of)
+PR bleed  Rectal bleeding
+melaena  Dark tarry stools (upper GI bleed)
+haematemesis  Vomiting blood
+dysphagia  Difficulty swallowing
+odynophagia  Painful swallowing
+heartburn  Heartburn
+regurg  Regurgitation
+early satiety  Feeling full quickly
+bloating  Bloating
+flatus  Flatulence
+BO      Bowel opening
+altered BO  Change in bowel habit
+LOA     Loss of appetite
+LOW     Loss of weight
+jaundice  Jaundice
+RUQ     Right Upper Quadrant (abdominal region)
+LUQ     Left Upper Quadrant
+RLQ     Right Lower Quadrant
+LLQ     Left Lower Quadrant
+epigastric  Epigastric (central upper abdomen)
+periumbilical  Around the navel
+LIF     Left Iliac Fossa
+RIF     Right Iliac Fossa
+
+
+-----------------------------------------------------------------
+SECTION 13: GENITOURINARY
+-----------------------------------------------------------------
+PU      Passing Urine
+dysuria  Pain on urination
+frequency  Urinary frequency
+urgency  Urinary urgency
+nocturia  Waking at night to urinate
+haematuria  Blood in urine
+incontinence  Urinary incontinence
+retention  Urinary retention
+discharge  Urethral or vaginal discharge
+STI     Sexually Transmitted Infection
+LMP     Last Menstrual Period
+IMB     Intermenstrual Bleeding
+PCB     Post-Coital Bleeding
+PMB     Post-Menopausal Bleeding
+PV      Per Vaginum (vaginal)
+PV bleed  Vaginal bleeding
+amenorrhoea  Absent periods
+oligomenorrhoea  Infrequent periods
+menorrhagia  Heavy periods
+dysmenorrhoea  Painful periods
+G       Gravida (number of pregnancies)
+P       Para (number of births)
+TOP     Termination of Pregnancy
+IUCD    Intrauterine Contraceptive Device
+coil    IUD/coil (informal)
+
+
+-----------------------------------------------------------------
+SECTION 14: NEUROLOGICAL
+-----------------------------------------------------------------
+HA      Headache
+migraine  Migraine
+LOC     Loss of Consciousness
+LOA     Loss of Awareness (also loss of appetite -- context dependent)
+fit     Seizure (informal)
+seizure  Seizure
+aura    Aura (pre-seizure or migraine)
+dizziness  Dizziness
+vertigo  Vertigo (room spinning)
+tinnitus  Ringing in ears
+visual Sx  Visual symptoms
+blurred vision  Blurred vision
+diplopia  Double vision
+weakness  Weakness
+numbness  Numbness
+paraesthesia  Pins and needles
+tingling  Tingling
+tremor  Tremor
+memory problems  Memory problems
+confusion  Confusion
+word finding  Word finding difficulty
+dysarthria  Slurred speech
+dysphasia  Difficulty with language
+TIA Sx  TIA symptoms (sudden onset, resolved)
+
+
+-----------------------------------------------------------------
+SECTION 15: MUSCULOSKELETAL
+-----------------------------------------------------------------
+LBP     Lower Back Pain
+neck pain  Neck pain
+shoulder pain  Shoulder pain
+knee pain  Knee pain
+hip pain  Hip pain
+joint pain  Joint pain
+arthralgia  Joint pain (medical term)
+myalgia  Muscle pain
+swollen joint  Swollen joint
+stiff   Stiffness (e.g. morning stiffness)
+morning stiffness  Morning stiffness (hallmark of inflammatory arthritis)
+ROM     Range of Movement
+reduced ROM  Reduced range of movement
+falls   Falls history
+fracture  Fracture
+
+
+-----------------------------------------------------------------
+SECTION 16: MENTAL HEALTH
+-----------------------------------------------------------------
+MH      Mental Health
+depression  Depression
+anxiety  Anxiety
+low mood  Low mood
+anhedonia  Loss of pleasure
+insomnia  Difficulty sleeping
+hypersomnia  Excessive sleeping
+suicidal ideation  Suicidal thoughts
+SI      Suicidal Ideation
+SH      Self Harm (also social history -- context dependent)
+self harm  Self harm
+panic attacks  Panic attacks
+OCD     Obsessive Compulsive Disorder
+PTSD    Post-Traumatic Stress Disorder
+hallucinations  Hallucinations
+delusions  Delusions
+mania   Mania
+bipolar  Bipolar disorder
+eating disorder  Eating disorder
+PHQ-9   Patient Health Questionnaire (depression screening)
+GAD-7   Generalised Anxiety Disorder 7-item scale
+
+
+-----------------------------------------------------------------
+SECTION 17: PAEDIATRIC (if relevant to patient's family context)
+-----------------------------------------------------------------
+DOB     Date of Birth
+dob     Date of birth
+wt      Weight
+ht      Height
+HC      Head Circumference
+milestones  Developmental milestones
+immunisations  Vaccination history
+imms up to date  Immunisations up to date
+imms not up to date  Immunisations not up to date
+red book  Child health record (UK)
+HV      Health Visitor
+CAMHS   Child and Adolescent Mental Health Services
+
+
+-----------------------------------------------------------------
+SECTION 18: EXAMINATION FINDINGS (self-reported by patient, Subjective-relevant)
+-----------------------------------------------------------------
+self-exam  Self-examination finding
+lump    Lump or mass
+swelling  Swelling
+rash    Rash
+lesion  Skin lesion
+ulcer   Ulcer
+wound   Wound
+discharge  Discharge (general)
+temp    Temperature (self-measured)
+febrile  Has a fever
+afebrile  No fever
+pyrexia  Fever (elevated temperature)
+apyrexial  No fever
+low grade temp  Mildly elevated temperature
+high temp  High temperature (patient-reported)
+
+
+-----------------------------------------------------------------
+SECTION 19: MISCELLANEOUS SHORTHAND
+-----------------------------------------------------------------
++ve     Positive
+-ve     Negative
+~       Approximately
+<       Less than
+>       Greater than
+=/=     Not equal to / inconsistent with
+c/w     Consistent with
+NAD     No abnormality detected / no acute distress
+WNL     Within Normal Limits
+NBI     No Bony Injury
+N       Normal
+Abn     Abnormal
+bilat   Bilateral
+unilat  Unilateral
+L       Left
+R       Right
+ant     Anterior
+post    Posterior
+sup     Superior
+inf     Inferior
+lat     Lateral
+med     Medial
+prox    Proximal
+dist    Distal
+1/7     One day
+2/7     Two days
+3/7     Three days (and so on)
+1/52    One week
+2/52    Two weeks
+1/12    One month
+2/12    Two months
+pt      Patient
+pts     Patients
+dr      Doctor
+GP      General Practitioner
+ref     Referred / referral
+f/u     Follow up
+FU      Follow up
+review  Review appointment
+bloods  Blood tests
+USS     Ultrasound Scan
+CXR     Chest X-Ray
+ECG     Electrocardiogram
+MRI     Magnetic Resonance Imaging
+CT      Computed Tomography
+OPD     Outpatient Department
+A+E     Accident and Emergency
+ED      Emergency Department
+ICU     Intensive Care Unit
+ward    Hospital ward
+adm     Admitted
+d/c     Discharged
+referred  Referred to specialist
+REFERRAL  Referral
+
+
+=================================================================
+END OF FILE
+Total categories: 19
+Intended use: preprocessing normalisation for NLI-based entailment checking
+and agentic prompt context in the Care2Report validation pipeline.
+Source: clinical conventions, PriMock57 dataset context, GP SOAP shorthand standards.
+=================================================================

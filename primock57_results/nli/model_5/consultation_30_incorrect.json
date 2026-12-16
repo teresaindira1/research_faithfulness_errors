@@ -1,0 +1,102 @@
+{
+  "consultation": 30,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You confirmed your full name, DOB and address.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You confirmed that you are in a private location and able to have a confidential conversation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Current problem: feeling dizzy.",
+      "category": "accurate",
+      "evidence": "Patient reports dizziness with a sensation that the room is spinning.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Spiralling, unable to walk properly, ears buzzing, feeling off.",
+      "category": "accurate",
+      "evidence": "Patient reports unsteady gait and not walking straight.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started 2 hours ago.",
+      "category": "accurate",
+      "evidence": "Patient's current symptoms started about two hours ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "This has been going on for a bit more now.",
+      "category": "accurate",
+      "evidence": "Patient has taken hormone replacement therapy (HRT).",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "You were at home, suddenly felt fuzzy and dizzy.",
+      "category": "accurate",
+      "evidence": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No recent viral illness.",
+      "category": "accurate",
+      "evidence": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No ear pain.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies having a fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Can walk but not walking straight.",
+      "category": "accurate",
+      "evidence": "Patient reports unsteady gait and not walking straight.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Feels like the room is moving.",
+      "category": "accurate",
+      "evidence": "Patient reports dizziness with a sensation that the room is spinning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No weakness of arms and legs.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness of arms and legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Similar episode a month ago, lasted about 5-10 mins.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Past medical history: premature ovarian failure, hormone replacement therapy.",
+      "category": "accurate",
+      "evidence": "Patient has taken hormone replacement therapy (HRT).",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies any drug allergies.",
+      "score": 0.9997
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "consultation": 9,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Pain on passing urine, crampy pain on passing urine.",
+      "category": "accurate",
+      "evidence": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Symptoms started a few days ago.",
+      "category": "accurate",
+      "evidence": "The urinary pain started a few days ago.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Intermittent dysuria, no frequency of micturition, some blood in urine, no other darkening of urine, no odour, no blood in urine.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Pain lower down in tummy when passing urine.",
+      "category": "accurate",
+      "evidence": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No radiation of pain.",
+      "category": "accurate",
+      "evidence": "Patient denies pain radiation to back or flank.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No nausea/vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea and vomiting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No fevers.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9973
+    },
+    {
+      "note_sentence": "No diarrhoea/loose stool.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Currently sexually active, using condoms.",
+      "category": "accurate",
+      "evidence": "Patient is sexually active.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No LUTS.",
+      "category": "accurate",
+      "evidence": "Patient denies increased urinary frequency.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No previous STI screen.",
+      "category": "accurate",
+      "evidence": "Patient has never had an STD screen.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chance of pregnancy.",
+      "category": "accurate",
+      "evidence": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Otherwise faecal immunochemical test and well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "IBS.",
+      "category": "accurate",
+      "evidence": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "score": 0.9966
+    },
+    {
+      "note_sentence": "Allergic to clindamycin.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to clindamycin.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil relevant.",
+      "category": "accurate",
+      "evidence": "Patient denies other serious medical problems.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Non-smoker, drinks alcohol on the weekends.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

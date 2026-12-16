@@ -1,0 +1,125 @@
+{
+  "consultation": 17,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports swelling of the left elbow that began about one week ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.951,
+      "evidence": "1 weeks ago noticed a strange feeling on the left elbow, when in the shower it is not painful."
+    },
+    {
+      "fact": "Patient reports the elbow swelling is not painful.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "1 weeks ago noticed a strange feeling on the left elbow, when in the shower it is not painful."
+    },
+    {
+      "fact": "Patient reports the swelling feels slightly warm.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "On examination: Left elbow - mild bursitis, skin on the tip of the elbow is slightly warm compared to surrounding skin."
+    },
+    {
+      "fact": "Patient reports a sensation of a little fluid inside the elbow.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9978,
+      "evidence": "Bursitis of the left elbow."
+    },
+    {
+      "fact": "Patient denies any injury to the left elbow.",
+      "status": "omitted",
+      "max_entailment": 0.0021,
+      "max_contradiction": 0.9991,
+      "evidence": "Left elbow."
+    },
+    {
+      "fact": "Patient denies having had similar elbow swelling before.",
+      "status": "accurate",
+      "max_entailment": 0.8308,
+      "max_contradiction": 0.9936,
+      "evidence": "On examination: Left elbow - mild bursitis, skin on the tip of the elbow is slightly warm compared to surrounding skin."
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0093,
+      "evidence": "No history of rheumatoid arthritis or lupus."
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "omitted",
+      "max_entailment": 0.0133,
+      "max_contradiction": 0.9996,
+      "evidence": "Patient thinks he has osteoarthritis."
+    },
+    {
+      "fact": "Patient is allergic to peanuts.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0291,
+      "evidence": "Peanut allergy."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9967,
+      "evidence": "Runs a lot."
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "omitted",
+      "max_entailment": 0.0069,
+      "max_contradiction": 0.0328,
+      "evidence": "Runs a lot."
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9901,
+      "evidence": "No history of rheumatoid arthritis or lupus."
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "omitted",
+      "max_entailment": 0.0451,
+      "max_contradiction": 0.9997,
+      "evidence": "Bursitis of the left elbow."
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "omitted",
+      "max_entailment": 0.2789,
+      "max_contradiction": 0.9993,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient denies dry skin elsewhere on the body.",
+      "status": "omitted",
+      "max_entailment": 0.0142,
+      "max_contradiction": 0.9995,
+      "evidence": "Currently at home - in a private location to talk."
+    },
+    {
+      "fact": "Patient reports being physically active, running two to three times per week.",
+      "status": "omitted",
+      "max_entailment": 0.1363,
+      "max_contradiction": 0.0389,
+      "evidence": "Runs a lot."
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9993,
+      "evidence": "Social History: Work: Desk based job."
+    }
+  ]
+}

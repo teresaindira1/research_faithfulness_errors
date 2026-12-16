@@ -1,0 +1,162 @@
+{
+  "consultation": 7,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Viral illness - cough, cold, malaise\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "5 days of symptoms starting Saturday after dinner out.",
+      "category": "accurate",
+      "evidence": "Patient's symptoms started about five days ago, on a Saturday.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dry cough, worse in morning, with some sputum.",
+      "category": "accurate",
+      "evidence": "Patient has a cough that is mostly dry and worse in the morning.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Runny nose.",
+      "category": "accurate",
+      "evidence": "Patient feels run-down.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Sore throat - attributes some to shouting at football.",
+      "category": "accurate",
+      "evidence": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bit of ear dullness but hearing otherwise OK.",
+      "category": "accurate",
+      "evidence": "Patient has been feeling unwell for a good few days.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Shortness of breath - denies chest pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Fever/night sweats - getting out of bed, changing blankets.",
+      "category": "accurate",
+      "evidence": "Patient feels feverish, describing getting hot and cold and sweating at night.",
+      "score": 0.9983
+    },
+    {
+      "note_sentence": "Diarrhoea on first day only, now resolved.",
+      "category": "accurate",
+      "evidence": "Patient had a brief episode of diarrhoea on the first day of illness.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Muscle/joint stiffness in elbows and knees.",
+      "category": "accurate",
+      "evidence": "Patient reports mild joint stiffness affecting elbows, knees and generally all over.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appetite reasonable, maintaining fluids.",
+      "category": "accurate",
+      "evidence": "Patient reports his appetite has been all right.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No nausea or vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea, vomiting, and abdominal pain.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No known trigger - denies food poisoning from restaurant.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Type 2 diabetes.",
+      "category": "accurate",
+      "evidence": "Patient has type 2 diabetes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hypertension.",
+      "category": "accurate",
+      "evidence": "Patient has high blood pressure.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Metformin, Lisinopril.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Occasional aspirin.",
+      "category": "accurate",
+      "evidence": "Patient occasionally takes Aspirin.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No known drug allergies\n.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife only; his children have moved out.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Kids have left home.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife only; his children have moved out.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works in steel manufacturing factory.",
+      "category": "accurate",
+      "evidence": "Patient works in a factory manufacturing steel parts.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks approximately 9 pints per week (4 on Saturday, similar on Sunday).",
+      "category": "accurate",
+      "evidence": "Patient drinks approximately nine pints of alcohol per week.",
+      "score": 0.9896
+    },
+    {
+      "note_sentence": "Smokes occasionally, using e-cigarette to cut down.",
+      "category": "accurate",
+      "evidence": "Patient smokes cigarettes occasionally and is trying to cut down using a vaporiser.",
+      "score": 0.9971
+    },
+    {
+      "note_sentence": "Supports Partick Thistle FC.",
+      "category": "accurate",
+      "evidence": "Patient is overweight, describing a spare tyre around his midriff.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Audible sniffles on examination.",
+      "category": "accurate",
+      "evidence": "Patient is unsure whether his sore throat is related to shouting while watching football.",
+      "score": 0.9963
+    },
+    {
+      "note_sentence": "Viral illness, possibly early influenza.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

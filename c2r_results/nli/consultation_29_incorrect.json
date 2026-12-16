@@ -1,0 +1,138 @@
+{
+  "consultation": 29,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Shortness of breath and wheezing\n.",
+      "category": "accurate",
+      "evidence": "Patient reports wheezing.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "2-3 days of shortness of breath onset after running with friend.",
+      "category": "accurate",
+      "evidence": "Patient experienced shortness of breath while running two to three days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Usually able to talk whilst running but now short of breath.",
+      "category": "accurate",
+      "evidence": "Patient experienced shortness of breath while running two to three days ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Also short of breath with brisk walking.",
+      "category": "accurate",
+      "evidence": "Patient experiences shortness of breath when walking briskly now.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wheezing and coughing.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No sputum production.",
+      "category": "accurate",
+      "evidence": "Patient denies producing sputum or phlegm.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Blue inhaler (Salbutamol) used as and when with symptoms, currently using morning and evening.",
+      "category": "accurate",
+      "evidence": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Also taking brown inhaler (Clenil) twice daily and Cetraben and Hydrocortisone.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No hospital admissions for asthma.",
+      "category": "accurate",
+      "evidence": "Patient was born on 14 November 1996.",
+      "score": 0.9756
+    },
+    {
+      "note_sentence": "Last asthma attack 3-4 years ago, managed with preventative inhalers.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Asthma well controlled until last 2-3 days.",
+      "category": "accurate",
+      "evidence": "Patient's asthma was well controlled until the past two to three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Peak flow normally around 380.",
+      "category": "accurate",
+      "evidence": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does peak flow readings every now and then, not done since symptoms started.",
+      "category": "accurate",
+      "evidence": "Patient uses the preventer inhaler twice daily.",
+      "score": 0.9963
+    },
+    {
+      "note_sentence": "No previous oral steroids or antibiotics for asthma.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Asthma.",
+      "category": "accurate",
+      "evidence": "Patient's brother has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Possible eczema.",
+      "category": "accurate",
+      "evidence": "Patient's sister has eczema.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Hay fever.",
+      "category": "accurate",
+      "evidence": "Patient has hay fever.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Brother asthmatic.",
+      "category": "accurate",
+      "evidence": "Patient's brother has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sister has eczema.",
+      "category": "accurate",
+      "evidence": "Patient's sister has eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Salbutamol inhaler (blue), Clenil inhaler (brown) twice daily, Cetraben, Hydrocortisone.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies\n.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.9964
+    },
+    {
+      "note_sentence": "Runs with friend.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

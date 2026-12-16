@@ -1,0 +1,114 @@
+{
+  "consultation": 24,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Woke up this morning and couldn't move left arm.",
+      "category": "accurate",
+      "evidence": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pain but unable to move the left arm.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Woke up with pain in the left arm and arm stopped moving an hour ago.",
+      "category": "accurate",
+      "evidence": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No trauma.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No discolouration of the hand.",
+      "category": "accurate",
+      "evidence": "No discoloration in the hand.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Arm feels fine apart from being unable to move it.",
+      "category": "accurate",
+      "evidence": "Patient did not sleep in an awkward position or a different bed last night.",
+      "score": 0.9283
+    },
+    {
+      "note_sentence": "No symptoms in the left leg.",
+      "category": "accurate",
+      "evidence": "No symptoms in the left leg.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels tingling on the left side of face.",
+      "category": "accurate",
+      "evidence": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No asymmetry in face.",
+      "category": "accurate",
+      "evidence": "Patient feels no pain in the left arm.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Has some difficulty swallowing.",
+      "category": "accurate",
+      "evidence": "Patient woke up about an hour ago and could not move his left arm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No problems with speech.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father has heart disease.",
+      "category": "accurate",
+      "evidence": "Patient's father has heart disease.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ex smoker.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Drinks a few pints of alcohol per week.",
+      "category": "accurate",
+      "evidence": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Type 2 diabetes mellitus and hypertension.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Metformin losartan, low dose diprobase, penicillin allergy.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father has heart disease but not clear details.",
+      "category": "accurate",
+      "evidence": "Patient's father has heart disease.",
+      "score": 0.9996
+    }
+  ]
+}

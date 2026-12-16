@@ -1,0 +1,144 @@
+{
+  "consultation": 15,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Hand dermatitis\n.",
+      "category": "accurate",
+      "evidence": "Patient experiences intermittent itching in the palms.",
+      "score": 0.9981
+    },
+    {
+      "note_sentence": "3-4 months of soreness in fingers and cracked skin on hands.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Palms mainly affected.",
+      "category": "accurate",
+      "evidence": "Patient experiences intermittent itching in the palms.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Itchy, not all the time.",
+      "category": "accurate",
+      "evidence": "Patient experiences intermittent itching in the palms.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Bleeds when scratched.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional bleeding when scratching the skin on the hands.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms worsened recently to point of significant pain affecting ability to work.",
+      "category": "accurate",
+      "evidence": "Patient changed jobs four months ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Has taken 3 days off work in past week.",
+      "category": "accurate",
+      "evidence": "Patient has been unable to work for the past three days because of the hand symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "General dryness also noted on legs but not severe.",
+      "category": "accurate",
+      "evidence": "Patient reports mild dryness of the skin on the legs.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Works as housekeeper at hotel (bedrooms, bathrooms, corridors).",
+      "category": "accurate",
+      "evidence": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Switched jobs 4 months ago.",
+      "category": "accurate",
+      "evidence": "Patient changed jobs four months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not always wearing gloves when cleaning.",
+      "category": "accurate",
+      "evidence": "Patient does not consistently wear gloves while cleaning.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Uses cleaning products.",
+      "category": "accurate",
+      "evidence": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tried E45 cream - no improvement.",
+      "category": "accurate",
+      "evidence": "Patient tried an over\u2011the\u2011counter cream (E\u202f45) without improvement.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Tried antihistamine - no improvement.",
+      "category": "accurate",
+      "evidence": "Patient tried an antihistamine without improvement.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Type 2 diabetes\n.",
+      "category": "accurate",
+      "evidence": "Patient has type 2 diabetes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Metformin\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Diabetes\n.",
+      "category": "accurate",
+      "evidence": "Patient has type 2 diabetes.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Works as housekeeper at hotel.",
+      "category": "accurate",
+      "evidence": "Patient is employed at a hotel, cleaning bedrooms and bathrooms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Recently changed jobs 4 months ago.",
+      "category": "accurate",
+      "evidence": "Patient changed jobs four months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does not always wear gloves when cleaning.",
+      "category": "accurate",
+      "evidence": "Patient does not consistently wear gloves while cleaning.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks couple of pints alcohol per week.",
+      "category": "accurate",
+      "evidence": "Patient consumes approximately two pints of alcohol per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    }
+  ]
+}

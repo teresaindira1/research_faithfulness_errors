@@ -1,0 +1,125 @@
+{
+  "consultation": 26,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Had sandwich at 7pm last night."
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "status": "omitted",
+      "max_entailment": 0.002,
+      "max_contradiction": 0.001,
+      "evidence": "1 year ago was out with friends and went to a late night Chinese place and woke up the next morning with a sore throat and difficult breathing."
+    },
+    {
+      "fact": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.999,
+      "evidence": "Left upper lip swelling after eating sandwich at Italian restaurant."
+    },
+    {
+      "fact": "Patient has swelling of the upper lip that is getting bigger.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Left upper lip swelling after eating sandwich at Italian restaurant."
+    },
+    {
+      "fact": "Swelling developed approximately half an hour after the prawn soup.",
+      "status": "accurate",
+      "max_entailment": 0.9963,
+      "max_contradiction": 0.9978,
+      "evidence": "Swelling developed in half an hour."
+    },
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "1 year ago was out with friends and went to a late night Chinese place and woke up the next morning with a sore throat and difficult breathing."
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.3088,
+      "evidence": "1 year ago was out with friends and went to a late night Chinese place and woke up the next morning with a sore throat and difficult breathing."
+    },
+    {
+      "fact": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9971,
+      "evidence": "1 year ago was out with friends and went to a late night Chinese place and woke up the next morning with a sore throat and difficult breathing."
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.001,
+      "evidence": "Asthma."
+    },
+    {
+      "fact": "Patient uses a salbutamol inhaler regularly.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Salbutamol inhalers."
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.4635,
+      "evidence": "Did not use any antihistamine at the time."
+    },
+    {
+      "fact": "Patient has a peanut allergy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0011,
+      "evidence": "Peanut allergy."
+    },
+    {
+      "fact": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+      "status": "omitted",
+      "max_entailment": 0.2586,
+      "max_contradiction": 0.0118,
+      "evidence": "Did not use any antihistamine at the time."
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9977,
+      "evidence": "Did not use any antihistamine at the time."
+    },
+    {
+      "fact": "Patient had a severe allergic reaction around the age of six.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9987,
+      "evidence": "Asthma."
+    },
+    {
+      "fact": "Patient feels a little dizzy currently.",
+      "status": "omitted",
+      "max_entailment": 0.0271,
+      "max_contradiction": 0.9995,
+      "evidence": "Did not use any antihistamine at the time."
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "status": "accurate",
+      "max_entailment": 0.998,
+      "max_contradiction": 0.9996,
+      "evidence": "Currently at home - in a private location to talk."
+    }
+  ]
+}

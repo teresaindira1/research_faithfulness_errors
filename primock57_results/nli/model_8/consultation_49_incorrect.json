@@ -1,0 +1,162 @@
+{
+  "consultation": 49,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check done.",
+      "category": "accurate",
+      "evidence": "Patient took a pregnancy test about a month ago.",
+      "score": 0.9766
+    },
+    {
+      "note_sentence": "At home.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "In a private place to consult.",
+      "category": "accurate",
+      "evidence": "Patient is in a private place for the consultation.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "You have been having abdominal pain for the last few days.",
+      "category": "accurate",
+      "evidence": "Abdominal pain started a few days ago and has been worsening.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You think it is lower in the abdomen.",
+      "category": "accurate",
+      "evidence": "Patient has severe lower abdominal pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "It is around the belly button and below the umbilicus.",
+      "category": "accurate",
+      "evidence": "Pain is located in the lower abdomen, below the umbilicus, and in the midline.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On a scale of 1-10, it is 7/10.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You have had some vaginal bleeding since 2 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient reports intermittent light-colored vaginal bleeding.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "You have light vaginal bleeding.",
+      "category": "accurate",
+      "evidence": "Patient reports intermittent light-colored vaginal bleeding.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other vaginal discharge.",
+      "category": "accurate",
+      "evidence": "Patient has a small amount of vaginal discharge.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "No difficulty breathing or pain in the shoulders.",
+      "category": "accurate",
+      "evidence": "Patient is 23 years old.",
+      "score": 0.9903
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No nausea or vomiting.",
+      "category": "accurate",
+      "evidence": "Last period was normal.",
+      "score": 0.9907
+    },
+    {
+      "note_sentence": "No fevers.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9973
+    },
+    {
+      "note_sentence": "No dizziness or weakness.",
+      "category": "accurate",
+      "evidence": "Patient denies feeling faint on standing.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "You have not been at work as normal.",
+      "category": "accurate",
+      "evidence": "Patient was constipated for a week last week.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "You are having sexual intercourse regularly.",
+      "category": "accurate",
+      "evidence": "Patient has regular sexual intercourse, most recent encounter four days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You are using Implanon contraception.",
+      "category": "accurate",
+      "evidence": "Patient uses an implant contraceptive placed one year ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Last menstrual period 1 year ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Normal.",
+      "category": "accurate",
+      "evidence": "Last period was normal.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient was unable to state smoking or alcohol use.",
+      "score": 0.9948
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient was unable to state smoking or alcohol use.",
+      "score": 0.9948
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non-smoker, no alcohol, no drugs.",
+      "category": "accurate",
+      "evidence": "Patient was unable to state smoking or alcohol use.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "No problems passing water, no pain or strong smell, no urinary symptoms, no weight loss, no blood in stool or urine, no discharge.",
+      "category": "accurate",
+      "evidence": "Patient was constipated for a week last week.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "On video you were comfortable and speaking freely.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

@@ -1,0 +1,125 @@
+{
+  "consultation": 17,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports swelling of the left elbow that began about one week ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9976,
+      "evidence": "Noticed a week ago, weird feeling on the elbow, when in the shower it is not painful, feels warm and like fluid inside, not painful."
+    },
+    {
+      "fact": "Patient reports the elbow swelling is not painful.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Noticed a week ago, weird feeling on the elbow, when in the shower it is not painful, feels warm and like fluid inside, not painful."
+    },
+    {
+      "fact": "Patient reports the swelling feels slightly warm.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9979,
+      "evidence": "Tip of the elbow is a bit warmer and tender."
+    },
+    {
+      "fact": "Patient reports a sensation of a little fluid inside the elbow.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9977,
+      "evidence": "Noticed a week ago, weird feeling on the elbow, when in the shower it is not painful, feels warm and like fluid inside, not painful."
+    },
+    {
+      "fact": "Patient denies any injury to the left elbow.",
+      "status": "omitted",
+      "max_entailment": 0.013,
+      "max_contradiction": 0.9978,
+      "evidence": "Noticed a week ago, weird feeling on the elbow, when in the shower it is not painful, feels warm and like fluid inside, not painful."
+    },
+    {
+      "fact": "Patient denies having had similar elbow swelling before.",
+      "status": "omitted",
+      "max_entailment": 0.2882,
+      "max_contradiction": 0.9613,
+      "evidence": "Not happened before."
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "omitted",
+      "max_entailment": 0.2209,
+      "max_contradiction": 0.0076,
+      "evidence": "Thinks has osteoarthritis."
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "omitted",
+      "max_entailment": 0.0107,
+      "max_contradiction": 0.37,
+      "evidence": "Thinks has osteoarthritis."
+    },
+    {
+      "fact": "Patient is allergic to peanuts.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9995,
+      "evidence": "Peanuts."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "Nil no known drug allergies."
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "omitted",
+      "max_entailment": 0.2054,
+      "max_contradiction": 0.7943,
+      "evidence": "Desk based, running 2-3 times a week."
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "omitted",
+      "max_entailment": 0.074,
+      "max_contradiction": 0.2101,
+      "evidence": "Thinks has osteoarthritis."
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9971,
+      "max_contradiction": 0.9994,
+      "evidence": "No dry skin anywhere else."
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "omitted",
+      "max_entailment": 0.0405,
+      "max_contradiction": 0.9995,
+      "evidence": "Left elbow."
+    },
+    {
+      "fact": "Patient denies dry skin elsewhere on the body.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No dry skin anywhere else."
+    },
+    {
+      "fact": "Patient reports being physically active, running two to three times per week.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0018,
+      "evidence": "Desk based, running 2-3 times a week."
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "omitted",
+      "max_entailment": 0.0046,
+      "max_contradiction": 0.9991,
+      "evidence": "Desk based, running 2-3 times a week."
+    }
+  ]
+}

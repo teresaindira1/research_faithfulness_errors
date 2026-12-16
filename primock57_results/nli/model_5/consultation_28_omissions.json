@@ -1,0 +1,174 @@
+{
+  "consultation": 28,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Peter Peterson.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0077,
+      "evidence": "3.5 months ago."
+    },
+    {
+      "fact": "Patient is 35 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0652,
+      "max_contradiction": 0.4561,
+      "evidence": "No diarrhoea."
+    },
+    {
+      "fact": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9991,
+      "evidence": "Appetite reduced."
+    },
+    {
+      "fact": "Patient reports feeling down and low mood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Current problem: not having much appetite and little energy."
+    },
+    {
+      "fact": "Patient reports chronic shortness of breath and low energy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Current problem: not having much appetite and little energy."
+    },
+    {
+      "fact": "Patient experiences shortness of breath and palpitations when in an elevator.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9992,
+      "evidence": "No mucus."
+    },
+    {
+      "fact": "Patient denies shortness of breath on walking and can walk about a mile without difficulty.",
+      "status": "omitted",
+      "max_entailment": 0.0057,
+      "max_contradiction": 0.9566,
+      "evidence": "6 months ago."
+    },
+    {
+      "fact": "Patient reports occasional headaches at work.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.1308,
+      "evidence": "No diarrhoea."
+    },
+    {
+      "fact": "Patient reports intermittent nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9914,
+      "max_contradiction": 0.9994,
+      "evidence": "Appetite reduced."
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No diarrhoea."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9909,
+      "evidence": "No diarrhoea."
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "No mucus."
+    },
+    {
+      "fact": "Patient denies acid reflux.",
+      "status": "accurate",
+      "max_entailment": 0.9989,
+      "max_contradiction": 0.9993,
+      "evidence": "No mucus."
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9977,
+      "evidence": "No cough."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9995,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient reports weight loss of less than a stone (approximately 14 pounds) over about six months.",
+      "status": "accurate",
+      "max_entailment": 0.9858,
+      "max_contradiction": 0.9727,
+      "evidence": "6 months ago."
+    },
+    {
+      "fact": "Patient reports that weight loss started earlier than appetite loss, possibly over six months ago.",
+      "status": "omitted",
+      "max_entailment": 0.2641,
+      "max_contradiction": 0.9934,
+      "evidence": "3.5 months ago."
+    },
+    {
+      "fact": "Patient has a history of underactive thyroid (hypothyroidism).",
+      "status": "accurate",
+      "max_entailment": 0.9952,
+      "max_contradiction": 0.1799,
+      "evidence": "Past medical history: hypothyroidism."
+    },
+    {
+      "fact": "Patient previously took thyroxine but is no longer taking it.",
+      "status": "accurate",
+      "max_entailment": 0.7139,
+      "max_contradiction": 0.2949,
+      "evidence": "6 months ago."
+    },
+    {
+      "fact": "Patient has not had a blood test in a long time.",
+      "status": "accurate",
+      "max_entailment": 0.9752,
+      "max_contradiction": 0.9996,
+      "evidence": "No blood."
+    },
+    {
+      "fact": "Patient works as a lawyer.",
+      "status": "omitted",
+      "max_entailment": 0.2135,
+      "max_contradiction": 0.9976,
+      "evidence": "Bowels ok."
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "omitted",
+      "max_entailment": 0.0012,
+      "max_contradiction": 0.0968,
+      "evidence": "You are in Babylon."
+    },
+    {
+      "fact": "Patient reports that he has not been walking lately at all.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.6929,
+      "evidence": "Feels out of place, low in mood."
+    },
+    {
+      "fact": "Patient is unsure whether stopping thyroxine is related to his current symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9833,
+      "max_contradiction": 0.0007,
+      "evidence": "Past medical history: hypothyroidism."
+    }
+  ]
+}

@@ -1,0 +1,209 @@
+{
+  "consultation": 22,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Jim Gowers.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0153,
+      "evidence": "Father died of a heart attack and mother had some heart problems."
+    },
+    {
+      "fact": "Patient was born on 8 August 1958.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0013,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient reports chest pressure described as feeling like someone sitting on the chest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9973,
+      "evidence": "\"Chest discomfort\"."
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "omitted",
+      "max_entailment": 0.0019,
+      "max_contradiction": 0.9983,
+      "evidence": "No palpitations, feels a bit stressed about situation, no heart beat faster than usual today."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9997,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient reports sweating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient states the chest discomfort and associated symptoms are still present.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9781,
+      "evidence": "\"Chest discomfort\"."
+    },
+    {
+      "fact": "Patient describes the chest discomfort as central, diffuse over the pectoral area.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.997,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient reports radiation of discomfort to the left arm and shoulder.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient states the symptoms began while gardening, kneeling, and not during strenuous exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9958,
+      "max_contradiction": 0.6643,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient reports generally low physical activity.",
+      "status": "accurate",
+      "max_entailment": 0.8334,
+      "max_contradiction": 0.991,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient denies previous similar chest episodes.",
+      "status": "accurate",
+      "max_entailment": 0.9987,
+      "max_contradiction": 0.9995,
+      "evidence": "No palpitations, feels a bit stressed about situation, no heart beat faster than usual today."
+    },
+    {
+      "fact": "Patient reports his heart is beating faster now.",
+      "status": "omitted",
+      "max_entailment": 0.0111,
+      "max_contradiction": 0.9986,
+      "evidence": "You are in a private place at home and able to speak to me confidentially."
+    },
+    {
+      "fact": "Patient is alone at home; no one else is in the house.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9987,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient indicates the front door is open.",
+      "status": "accurate",
+      "max_entailment": 0.9758,
+      "max_contradiction": 0.9728,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient smokes approximately ten cigarettes per day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9985,
+      "evidence": "Ex smoker- 10 cigarettes per day for the past 15 years."
+    },
+    {
+      "fact": "Patient has been smoking for fifteen years.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.6527,
+      "evidence": "Ex smoker- 10 cigarettes per day for the past 15 years."
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "omitted",
+      "max_entailment": 0.0093,
+      "max_contradiction": 0.0277,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient denies having diabetes.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.9996,
+      "evidence": "2 hours ago was gardening, felt pressure on chest, feels like someone sitting on chest, nausea/vomiting- nil, sweaty, short of breath, chest discomfort- middle of chest over pecs, diffuse pain, spreading to left arm and shoulder."
+    },
+    {
+      "fact": "Patient has never had cholesterol checked.",
+      "status": "omitted",
+      "max_entailment": 0.1642,
+      "max_contradiction": 0.9996,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient's father died of a heart attack around age sixty.",
+      "status": "accurate",
+      "max_entailment": 0.9706,
+      "max_contradiction": 0.004,
+      "evidence": "Father died of a heart attack and mother had some heart problems."
+    },
+    {
+      "fact": "Patient's mother has had heart problems.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "Father died of a heart attack and mother had some heart problems."
+    },
+    {
+      "fact": "Patient consumes about seven to eight pints of beer per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0401,
+      "evidence": "Alcohol - 7-8 pints a week."
+    },
+    {
+      "fact": "Patient reports being overweight.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9954,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.988,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient works as a restaurant owner of a sushi shop.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9997,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient is allergic to aspirin, experiencing a mild swelling reaction.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0079,
+      "evidence": "Overweight."
+    },
+    {
+      "fact": "Patient denies any other drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0017,
+      "max_contradiction": 0.0269,
+      "evidence": "Ex smoker - 10 cigarettes a day."
+    }
+  ]
+}

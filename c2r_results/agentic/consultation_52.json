@@ -1,0 +1,929 @@
+{
+  "consultation": 52,
+  "fact_list": [
+    {
+      "fact": "Patient has diabetes.",
+      "transcript_span": "Yeah, normally I'm diabetic, but other than that, like, generally pretty good.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hypertension.",
+      "transcript_span": "I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking metformin.",
+      "transcript_span": "I think something called metformin, and lisinopril I think is the other one.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking lisinopril.",
+      "transcript_span": "I think something called metformin, and lisinopril I think is the other one.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes lisinopril 200 mg.",
+      "transcript_span": "two hundred.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's height is five foot five.",
+      "transcript_span": "my height is five foot five, and my weight is sixty five kilograms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's weight is sixty five kilograms.",
+      "transcript_span": "my height is five foot five, and my weight is sixty five kilograms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough started five days ago.",
+      "transcript_span": "Um, well, like five days ago I started having problems like a cough, and my nose is just constantly streaming.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough is dry.",
+      "transcript_span": "it's quite bad. It's kind of quite dry, um.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient coughs every twenty to thirty minutes.",
+      "transcript_span": "I'm coughing maybe every twenty, thirty minutes or so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not produce phlegm when coughing.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath.",
+      "transcript_span": "No, that's all fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies coughing up blood.",
+      "transcript_span": "Nope.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has constant green nasal discharge.",
+      "transcript_span": "just constant streaming, like, using a million tissues. No, it's pretty green.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood from the nose.",
+      "transcript_span": "No, it's pretty green.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "transcript_span": "I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has not checked temperature with a thermometer.",
+      "transcript_span": "Uhh, no, I haven't.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "transcript_span": "kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine. No.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies rash.",
+      "transcript_span": "Uhh, no, nothing like that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies headache.",
+      "transcript_span": "No, um, I've had quite achy muscles, but that's pretty much it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports achy muscles.",
+      "transcript_span": "No, um, I've had quite achy muscles, but that's pretty much it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other chest problems.",
+      "transcript_span": "Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences wheezing only with intense exercise.",
+      "transcript_span": "Uh, I mean, like, if I do intense exercise, then yes. But not .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular chest infections.",
+      "transcript_span": "No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally.",
+      "transcript_span": "Yes, the odd cherry.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with partner and dog.",
+      "transcript_span": "my partner and my dog.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as an office manager.",
+      "transcript_span": "I'm an office manager.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes lemon sips 2-3 times per day to soothe throat.",
+      "transcript_span": "a quite a few lemon sips. Um, they seems to be helping. maybe two or three. Maybe, like, at the start of the day and at the end of the day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "transcript_span": "I sometimes suffer from some, like, hay fever. But, um, but it's not bad",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "transcript_span": "Not that I'm aware of, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot recall when blood pressure was last checked.",
+      "transcript_span": "a while ago. Um, .",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient cannot recall if blood pressure has been stable.",
+      "transcript_span": "I can't remember.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient had a normal blood test three weeks ago.",
+      "transcript_span": "It was normal. It was around three weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "transcript_span": "Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for? Patient: Yep.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has diabetes.",
+      "status": "accurate",
+      "transcript_span": "Yeah, normally I'm diabetic, but other than that, like, generally pretty good.",
+      "note_span": "Type 2 diabetes (last blood test normal 3 weeks ago)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hypertension.",
+      "status": "accurate",
+      "transcript_span": "I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "note_span": "PMH: Type 2 diabetes (last blood test normal 3 weeks ago), hypertension.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking metformin.",
+      "status": "accurate",
+      "transcript_span": "I think something called metformin, and lisinopril I think is the other one.",
+      "note_span": "Metformin, lisinopril 200mg.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking lisinopril.",
+      "status": "accurate",
+      "transcript_span": "I think something called metformin, and lisinopril I think is the other one.",
+      "note_span": "lisinopril 200mg",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes lisinopril 200 mg.",
+      "status": "accurate",
+      "transcript_span": "two hundred.",
+      "note_span": "lisinopril 200mg",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's height is five foot five.",
+      "status": "accurate",
+      "transcript_span": "my height is five foot five, and my weight is sixty five kilograms.",
+      "note_span": "Height 5'5\", weight 65kg.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's weight is sixty five kilograms.",
+      "status": "accurate",
+      "transcript_span": "my height is five foot five, and my weight is sixty five kilograms.",
+      "note_span": "weight 65kg",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough started five days ago.",
+      "status": "accurate",
+      "transcript_span": "Um, well, like five days ago I started having problems like a cough, and my nose is just constantly streaming.",
+      "note_span": "5 days of dry cough",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough is dry.",
+      "status": "accurate",
+      "transcript_span": "it's quite bad. It's kind of quite dry, um.",
+      "note_span": "5 days of dry cough",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient coughs every twenty to thirty minutes.",
+      "status": "accurate",
+      "transcript_span": "I'm coughing maybe every twenty, thirty minutes or so.",
+      "note_span": "coughing every 20-30 minutes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not produce phlegm when coughing.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no phlegm",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No chest pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "No, that's all fine.",
+      "note_span": "No dyspnoea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies coughing up blood.",
+      "status": "accurate",
+      "transcript_span": "Nope.",
+      "note_span": "no haemoptysis",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has constant green nasal discharge.",
+      "status": "accurate",
+      "transcript_span": "just constant streaming, like, using a million tissues. No, it's pretty green.",
+      "note_span": "Constant nasal streaming, green nasal discharge",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood from the nose.",
+      "status": "accurate",
+      "transcript_span": "No, it's pretty green.",
+      "note_span": "no epistaxis",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "status": "uncertain",
+      "transcript_span": "I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has not checked temperature with a thermometer.",
+      "status": "accurate",
+      "transcript_span": "Uhh, no, I haven't.",
+      "note_span": "no thermometer check done",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "status": "inaccurate",
+      "transcript_span": "kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine. No.",
+      "note_span": "Associated diarrhoea at onset, now resolved.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "transcript_span": "Uhh, no, nothing like that.",
+      "note_span": "No rashes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies headache.",
+      "status": "accurate",
+      "transcript_span": "No, um, I've had quite achy muscles, but that's pretty much it.",
+      "note_span": "No rashes, no headaches, no visual changes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports achy muscles.",
+      "status": "accurate",
+      "transcript_span": "No, um, I've had quite achy muscles, but that's pretty much it.",
+      "note_span": "Achy muscles noted.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other chest problems.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "No chest pain, no dyspnoea, no haemoptysis.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences wheezing only with intense exercise.",
+      "status": "omitted",
+      "transcript_span": "Uh, I mean, like, if I do intense exercise, then yes. But not .",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular chest infections.",
+      "status": "omitted",
+      "transcript_span": "No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally.",
+      "status": "accurate",
+      "transcript_span": "Yes, the odd cherry.",
+      "note_span": "Occasional alcohol (\"odd cherry\").",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with partner and dog.",
+      "status": "accurate",
+      "transcript_span": "my partner and my dog.",
+      "note_span": "Lives with partner and dog.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as an office manager.",
+      "status": "accurate",
+      "transcript_span": "I'm an office manager.",
+      "note_span": "Office manager.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes lemon sips 2-3 times per day to soothe throat.",
+      "status": "accurate",
+      "transcript_span": "a quite a few lemon sips. Um, they seems to be helping. maybe two or three. Maybe, like, at the start of the day and at the end of the day.",
+      "note_span": "Self-treating with 2-3 lemon sips daily - helps soothe throat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "transcript_span": "I sometimes suffer from some, like, hay fever. But, um, but it's not bad",
+      "note_span": "Hay fever occasionally.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "transcript_span": "Not that I'm aware of, no.",
+      "note_span": "No medication allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot recall when blood pressure was last checked.",
+      "status": "omitted",
+      "transcript_span": "a while ago. Um, .",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient cannot recall if blood pressure has been stable.",
+      "status": "uncertain",
+      "transcript_span": "I can't remember.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient had a normal blood test three weeks ago.",
+      "status": "accurate",
+      "transcript_span": "It was normal. It was around three weeks ago.",
+      "note_span": "last blood test normal 3 weeks ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "status": "omitted",
+      "transcript_span": "Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for? Patient: Yep.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has diabetes.",
+      "status": "accurate",
+      "transcript_span": "Yeah, normally I'm diabetic, but other than that, like, generally pretty good.",
+      "note_span": "Type 2 diabetes (last blood test normal 3 weeks ago)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has hypertension.",
+      "status": "accurate",
+      "transcript_span": "I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "note_span": "PMH: Type 2 diabetes (last blood test normal 3 weeks ago), hypertension.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking metformin.",
+      "status": "accurate",
+      "transcript_span": "I think something called metformin, and lisinopril I think is the other one.",
+      "note_span": "Metformin, lisinopril 200mg.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking lisinopril.",
+      "status": "accurate",
+      "transcript_span": "I think something called metformin, and lisinopril I think is the other one.",
+      "note_span": "lisinopril 200mg",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes lisinopril 200 mg.",
+      "status": "accurate",
+      "transcript_span": "two hundred.",
+      "note_span": "lisinopril 200mg",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's height is five foot five.",
+      "status": "accurate",
+      "transcript_span": "my height is five foot five, and my weight is sixty five kilograms.",
+      "note_span": "Height 5'5\", weight 65kg.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's weight is sixty five kilograms.",
+      "status": "accurate",
+      "transcript_span": "my height is five foot five, and my weight is sixty five kilograms.",
+      "note_span": "weight 65kg",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's cough started five days ago.",
+      "status": "accurate",
+      "transcript_span": "Um, well, like five days ago I started having problems like a cough, and my nose is just constantly streaming.",
+      "note_span": "5 days of dry cough",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's cough is dry.",
+      "status": "accurate",
+      "transcript_span": "it's quite bad. It's kind of quite dry, um.",
+      "note_span": "5 days of dry cough",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient coughs every twenty to thirty minutes.",
+      "status": "accurate",
+      "transcript_span": "I'm coughing maybe every twenty, thirty minutes or so.",
+      "note_span": "coughing every 20-30 minutes",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not produce phlegm when coughing.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "no phlegm",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No chest pain",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "No, that's all fine.",
+      "note_span": "No dyspnoea",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies coughing up blood.",
+      "status": "accurate",
+      "transcript_span": "Nope.",
+      "note_span": "no haemoptysis",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has constant green nasal discharge.",
+      "status": "accurate",
+      "transcript_span": "just constant streaming, like, using a million tissues. No, it's pretty green.",
+      "note_span": "Constant nasal streaming, green nasal discharge",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood from the nose.",
+      "status": "accurate",
+      "transcript_span": "No, it's pretty green.",
+      "note_span": "no epistaxis",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "status": "uncertain",
+      "transcript_span": "I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not checked temperature with a thermometer.",
+      "status": "accurate",
+      "transcript_span": "Uhh, no, I haven't.",
+      "note_span": "no thermometer check done",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "status": "inaccurate",
+      "transcript_span": "kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine. No.",
+      "note_span": "Associated diarrhoea at onset, now resolved.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies rash.",
+      "status": "accurate",
+      "transcript_span": "Uhh, no, nothing like that.",
+      "note_span": "No rashes",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies headache.",
+      "status": "accurate",
+      "transcript_span": "No, um, I've had quite achy muscles, but that's pretty much it.",
+      "note_span": "No rashes, no headaches, no visual changes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports achy muscles.",
+      "status": "accurate",
+      "transcript_span": "No, um, I've had quite achy muscles, but that's pretty much it.",
+      "note_span": "Achy muscles noted.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other chest problems.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "No chest pain, no dyspnoea, no haemoptysis.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences wheezing only with intense exercise.",
+      "status": "omitted",
+      "transcript_span": "Uh, I mean, like, if I do intense exercise, then yes. But not .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies regular chest infections.",
+      "status": "omitted",
+      "transcript_span": "No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally.",
+      "status": "accurate",
+      "transcript_span": "Yes, the odd cherry.",
+      "note_span": "Occasional alcohol (\"odd cherry\").",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with partner and dog.",
+      "status": "accurate",
+      "transcript_span": "my partner and my dog.",
+      "note_span": "Lives with partner and dog.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as an office manager.",
+      "status": "accurate",
+      "transcript_span": "I'm an office manager.",
+      "note_span": "Office manager.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes lemon sips 2-3 times per day to soothe throat.",
+      "status": "accurate",
+      "transcript_span": "a quite a few lemon sips. Um, they seems to be helping. maybe two or three. Maybe, like, at the start of the day and at the end of the day.",
+      "note_span": "Self-treating with 2-3 lemon sips daily - helps soothe throat.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "transcript_span": "I sometimes suffer from some, like, hay fever. But, um, but it's not bad",
+      "note_span": "Hay fever occasionally.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "transcript_span": "Not that I'm aware of, no.",
+      "note_span": "No medication allergies.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient cannot recall when blood pressure was last checked.",
+      "status": "omitted",
+      "transcript_span": "a while ago. Um, .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient cannot recall if blood pressure has been stable.",
+      "status": "uncertain",
+      "transcript_span": "I can't remember.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a normal blood test three weeks ago.",
+      "status": "accurate",
+      "transcript_span": "It was normal. It was around three weeks ago.",
+      "note_span": "last blood test normal 3 weeks ago",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "status": "omitted",
+      "transcript_span": "Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for? Patient: Yep.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "status": "uncertain",
+      "transcript_span": "I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "status": "inaccurate",
+      "transcript_span": "kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine. No.",
+      "note_span": "Associated diarrhoea at onset, now resolved.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient experiences wheezing only with intense exercise.",
+      "status": "omitted",
+      "transcript_span": "Uh, I mean, like, if I do intense exercise, then yes. But not .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies regular chest infections.",
+      "status": "omitted",
+      "transcript_span": "No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient cannot recall when blood pressure was last checked.",
+      "status": "omitted",
+      "transcript_span": "a while ago. Um, .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient cannot recall if blood pressure has been stable.",
+      "status": "uncertain",
+      "transcript_span": "I can't remember.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "status": "omitted",
+      "transcript_span": "Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for? Patient: Yep.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "status": "inaccurate",
+      "transcript_span": "kind of around when it started, I had some diarrhoea, but I don't know if that was associated. But since then it's all been pretty fine. No.",
+      "note_span": "Associated diarrhoea at onset, now resolved.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient experiences wheezing only with intense exercise.",
+      "status": "omitted",
+      "transcript_span": "Uh, I mean, like, if I do intense exercise, then yes. But not .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies regular chest infections.",
+      "status": "omitted",
+      "transcript_span": "No, uh, I've got hypertension, um, so I'm on some drugs for that, um, but that's it, really.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient cannot recall when blood pressure was last checked.",
+      "status": "omitted",
+      "transcript_span": "a while ago. Um, .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "status": "omitted",
+      "transcript_span": "Well, if you make sure that you have the regular diabetes and blood pressure checkups that your GP has asked you for? Patient: Yep.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "status": "uncertain",
+      "transcript_span": "I I've been feeling really hot, um, I don't know if it's fever as such, but, like, to touch I'm quite hot but sometimes I'm feeling really chilly, needing to be under a blanket, that sort of thing.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient cannot recall if blood pressure has been stable.",
+      "status": "uncertain",
+      "transcript_span": "I can't remember.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

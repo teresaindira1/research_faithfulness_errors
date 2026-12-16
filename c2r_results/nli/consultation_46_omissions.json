@@ -1,0 +1,216 @@
+{
+  "consultation": 46,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 20 April 1990.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.0016,
+      "evidence": "No other drugs."
+    },
+    {
+      "fact": "Patient has had a severe headache for about one day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "New onset headache x 1 day."
+    },
+    {
+      "fact": "Headache started yesterday morning upon waking.",
+      "status": "accurate",
+      "max_entailment": 0.9778,
+      "max_contradiction": 0.9995,
+      "evidence": "New onset headache x 1 day."
+    },
+    {
+      "fact": "Headache is located mainly on the left side of the head.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9988,
+      "evidence": "Left-sided throbbing pain, intense, comes and goes (fades but doesn't completely resolve)."
+    },
+    {
+      "fact": "Headache is throbbing, intense, and comes and goes, never fully resolving.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9939,
+      "evidence": "Left-sided throbbing pain, intense, comes and goes (fades but doesn't completely resolve)."
+    },
+    {
+      "fact": "Headache is photophobic (sensitive to light).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Photophobic - worse in light rooms/sunlight, staying indoors as much as possible."
+    },
+    {
+      "fact": "Patient denies any problems with eyes or eyesight.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No visual problems/abnormal smells or tastes/nausea/vomiting."
+    },
+    {
+      "fact": "Patient denies abnormal smells or tastes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No visual problems/abnormal smells or tastes/nausea/vomiting."
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No visual problems/abnormal smells or tastes/nausea/vomiting."
+    },
+    {
+      "fact": "Patient reports no fever and has not checked temperature.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No fever sensation but temperature not checked."
+    },
+    {
+      "fact": "Patient denies cold symptoms such as runny nose or sore ears.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No cold symptoms day before."
+    },
+    {
+      "fact": "Patient denies any changes in skin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No weakness/tingling/numbness."
+    },
+    {
+      "fact": "Patient denies weakness, tingling, or numbness in arms or legs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No weakness/tingling/numbness."
+    },
+    {
+      "fact": "Patient denies cough or sneezing problems.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No cough/sneeze exacerbation."
+    },
+    {
+      "fact": "Patient denies a prior history of headaches.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No previous history of headaches."
+    },
+    {
+      "fact": "Patient reports that her last menstrual period was about a week ago and the headache is not related to her menstrual cycle.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Period was about 1 week ago, not related to menstrual cycle."
+    },
+    {
+      "fact": "Patient reports no recent significant medical problems, hospital admissions, or operations.",
+      "status": "omitted",
+      "max_entailment": 0.3712,
+      "max_contradiction": 0.9997,
+      "evidence": "No recent hospital admissions/operations."
+    },
+    {
+      "fact": "Patient is not taking any regular medication except contraception.",
+      "status": "accurate",
+      "max_entailment": 0.9918,
+      "max_contradiction": 0.9995,
+      "evidence": "Microgynon (contraceptive pill x 6 years, no side effects)."
+    },
+    {
+      "fact": "Patient takes the oral contraceptive Microgynon pill, started about six years ago, with no notable side effects.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Microgynon (contraceptive pill x 6 years, no side effects)."
+    },
+    {
+      "fact": "Patient is taking paracetamol for the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Paracetamol for current headache."
+    },
+    {
+      "fact": "Patient is allergic to aspirin and experiences feeling very sick when taking it.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.4993,
+      "evidence": "Allergic to Aspirin (causes nausea)."
+    },
+    {
+      "fact": "Patient has used non\u2011steroidal anti\u2011inflammatory drugs such as ibuprofen or naproxen in the past but not in the last few days.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.7014,
+      "evidence": "Has taken NSAIDs (Ibuprofen/Naproxen) in past but not in last few days."
+    },
+    {
+      "fact": "Patient's mother has high blood pressure.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.978,
+      "evidence": "Mother - hypertension and history of migraines."
+    },
+    {
+      "fact": "Patient's mother has a history of migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "Mother - hypertension and history of migraines."
+    },
+    {
+      "fact": "Patient's blood pressure was last checked about six months ago and was reported as fine.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Checked ~6 months ago when repeat prescription done - reported as fine."
+    },
+    {
+      "fact": "Patient lives with housemates who are friends.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0013,
+      "evidence": "Lives with housemates/friends."
+    },
+    {
+      "fact": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3598,
+      "evidence": "Drinks normal amount - few drinks at weekends."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient does not use recreational drugs.",
+      "status": "accurate",
+      "max_entailment": 0.947,
+      "max_contradiction": 0.9996,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient is uncertain whether stress at work may have triggered the headache, mentioning possible work\u2011related stress.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.733,
+      "evidence": "May have been stressed at work recently but no other obvious triggers identified."
+    }
+  ]
+}

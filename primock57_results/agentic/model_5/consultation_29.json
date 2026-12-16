@@ -1,0 +1,952 @@
+{
+  "consultation": 29,
+  "fact_list": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "transcript_span": "Fourteenth November nineteen ninety six.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "transcript_span": "And twenty eight Great Road SW nineteen one EZ.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced shortness of breath while running two to three days ago.",
+      "transcript_span": "Yeah about two to three days ago, I was running with a friend. ... I found myself actually short of breath.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "transcript_span": "but definitely um, if I'm walking briskly now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "transcript_span": "and I've used my blue inhaler but to no avail. It hasn't really helped me.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports wheezing.",
+      "transcript_span": "I'm just wheezing a bit",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports coughing.",
+      "transcript_span": "and coughing",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "transcript_span": "just generally a bit short of breath",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "transcript_span": "I think I'm just using that as and when I have symptoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "transcript_span": "yeah, and morning or evening to kinda prevent it as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Salbutamol.",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Hydrocortisone.",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "transcript_span": "Er, Cetraben and Hydrocortisone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "transcript_span": "my brother is asthmatic",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "transcript_span": "my sister has eczema",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "transcript_span": "and I've got a few issues, um, that I think could be eczema as well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies producing sputum or phlegm.",
+      "transcript_span": "Um, no I don't, um, I'm not covering up much .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a preventer inhaler every day.",
+      "transcript_span": "I think I'm using that every day and the Salbutamol just like as and when",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "transcript_span": "Is it twice a day? ... Um, yes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last asthma attack occurred three to four years ago.",
+      "transcript_span": "about three to four years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "transcript_span": "Not that I can remember.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies ever having taken oral steroids.",
+      "transcript_span": "Um, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "transcript_span": "about two years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's asthma was well controlled until the past two to three days.",
+      "transcript_span": "yes, just in the last two to three days .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "transcript_span": "just every now and then. I haven't done overlap since I've has symptoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "transcript_span": "three eighty",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "transcript_span": "I have hay fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "transcript_span": "Ohh no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "transcript_span": "I'm not really sure of that when I'm walking.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "transcript_span": "No, that's thanks.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "transcript_span": "Fourteenth November nineteen ninety six.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "transcript_span": "And twenty eight Great Road SW nineteen one EZ.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced shortness of breath while running two to three days ago.",
+      "status": "accurate",
+      "transcript_span": "Yeah about two to three days ago, I was running with a friend. ... I found myself actually short of breath.",
+      "note_span": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "omitted",
+      "transcript_span": "but definitely um, if I'm walking briskly now.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "status": "accurate",
+      "transcript_span": "and I've used my blue inhaler but to no avail. It hasn't really helped me.",
+      "note_span": "Used blue inhaler but not helped.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "transcript_span": "I'm just wheezing a bit",
+      "note_span": "wheezing a bit, coughing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports coughing.",
+      "status": "accurate",
+      "transcript_span": "and coughing",
+      "note_span": "wheezing a bit, coughing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "just generally a bit short of breath",
+      "note_span": "found herself short of breath.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "inaccurate",
+      "transcript_span": "I think I'm just using that as and when I have symptoms.",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "status": "accurate",
+      "transcript_span": "yeah, and morning or evening to kinda prevent it as well.",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Salbutamol.",
+      "status": "accurate",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": "using salbutamol twice a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Hydrocortisone.",
+      "status": "accurate",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": "Salbutamol, SEPTA, hydrocortisone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "omitted",
+      "transcript_span": "Er, Cetraben and Hydrocortisone.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "omitted",
+      "transcript_span": "my brother is asthmatic",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "omitted",
+      "transcript_span": "my sister has eczema",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "inaccurate",
+      "transcript_span": "and I've got a few issues, um, that I think could be eczema as well.",
+      "note_span": "History of eczema, asthma.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies producing sputum or phlegm.",
+      "status": "accurate",
+      "transcript_span": "Um, no I don't, um, I'm not covering up much .",
+      "note_span": "Coughing and wheeze, no sputum.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a preventer inhaler every day.",
+      "status": "accurate",
+      "transcript_span": "I think I'm using that every day and the Salbutamol just like as and when",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "omitted",
+      "transcript_span": "Is it twice a day? ... Um, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last asthma attack occurred three to four years ago.",
+      "status": "accurate",
+      "transcript_span": "about three to four years ago.",
+      "note_span": "last asthma attack 3 to 4 years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "inaccurate",
+      "transcript_span": "Not that I can remember.",
+      "note_span": "no oral steroids in past.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies ever having taken oral steroids.",
+      "status": "accurate",
+      "transcript_span": "Um, no.",
+      "note_span": "no oral steroids in past",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "inaccurate",
+      "transcript_span": "about two years ago.",
+      "note_span": "last asthma review with honours 2 years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's asthma was well controlled until the past two to three days.",
+      "status": "accurate",
+      "transcript_span": "yes, just in the last two to three days .",
+      "note_span": "asthma was pretty under control until now, just in last 2 to 3 days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "omitted",
+      "transcript_span": "just every now and then. I haven't done overlap since I've has symptoms.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "omitted",
+      "transcript_span": "three eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "transcript_span": "I have hay fever.",
+      "note_span": "hayfever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "transcript_span": "Ohh no",
+      "note_span": "allergies- nil.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not really sure of that when I'm walking.",
+      "note_span": "When walking briskly.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "omitted",
+      "transcript_span": "No, that's thanks.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "transcript_span": "Fourteenth November nineteen ninety six.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "transcript_span": "And twenty eight Great Road SW nineteen one EZ.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced shortness of breath while running two to three days ago.",
+      "status": "accurate",
+      "transcript_span": "Yeah about two to three days ago, I was running with a friend. ... I found myself actually short of breath.",
+      "note_span": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "omitted",
+      "transcript_span": "but definitely um, if I'm walking briskly now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "status": "accurate",
+      "transcript_span": "and I've used my blue inhaler but to no avail. It hasn't really helped me.",
+      "note_span": "Used blue inhaler but not helped.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "transcript_span": "I'm just wheezing a bit",
+      "note_span": "wheezing a bit, coughing.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports coughing.",
+      "status": "accurate",
+      "transcript_span": "and coughing",
+      "note_span": "wheezing a bit, coughing.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "just generally a bit short of breath",
+      "note_span": "found herself short of breath.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "inaccurate",
+      "transcript_span": "I think I'm just using that as and when I have symptoms.",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "status": "accurate",
+      "transcript_span": "yeah, and morning or evening to kinda prevent it as well.",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Salbutamol.",
+      "status": "accurate",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": "using salbutamol twice a day.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Hydrocortisone.",
+      "status": "accurate",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": "Salbutamol, SEPTA, hydrocortisone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "omitted",
+      "transcript_span": "Er, Cetraben and Hydrocortisone.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "omitted",
+      "transcript_span": "my brother is asthmatic",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "omitted",
+      "transcript_span": "my sister has eczema",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "inaccurate",
+      "transcript_span": "and I've got a few issues, um, that I think could be eczema as well.",
+      "note_span": "History of eczema, asthma.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies producing sputum or phlegm.",
+      "status": "accurate",
+      "transcript_span": "Um, no I don't, um, I'm not covering up much .",
+      "note_span": "Coughing and wheeze, no sputum.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a preventer inhaler every day.",
+      "status": "accurate",
+      "transcript_span": "I think I'm using that every day and the Salbutamol just like as and when",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "omitted",
+      "transcript_span": "Is it twice a day? ... Um, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last asthma attack occurred three to four years ago.",
+      "status": "accurate",
+      "transcript_span": "about three to four years ago.",
+      "note_span": "last asthma attack 3 to 4 years ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "inaccurate",
+      "transcript_span": "Not that I can remember.",
+      "note_span": "no oral steroids in past.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ever having taken oral steroids.",
+      "status": "accurate",
+      "transcript_span": "Um, no.",
+      "note_span": "no oral steroids in past",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "inaccurate",
+      "transcript_span": "about two years ago.",
+      "note_span": "last asthma review with honours 2 years ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's asthma was well controlled until the past two to three days.",
+      "status": "accurate",
+      "transcript_span": "yes, just in the last two to three days .",
+      "note_span": "asthma was pretty under control until now, just in last 2 to 3 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "omitted",
+      "transcript_span": "just every now and then. I haven't done overlap since I've has symptoms.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "omitted",
+      "transcript_span": "three eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "transcript_span": "I have hay fever.",
+      "note_span": "hayfever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "transcript_span": "Ohh no",
+      "note_span": "allergies- nil.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not really sure of that when I'm walking.",
+      "note_span": "When walking briskly.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "omitted",
+      "transcript_span": "No, that's thanks.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "transcript_span": "Fourteenth November nineteen ninety six.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "transcript_span": "And twenty eight Great Road SW nineteen one EZ.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "omitted",
+      "transcript_span": "but definitely um, if I'm walking briskly now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "inaccurate",
+      "transcript_span": "I think I'm just using that as and when I have symptoms.",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "omitted",
+      "transcript_span": "Er, Cetraben and Hydrocortisone.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "omitted",
+      "transcript_span": "my brother is asthmatic",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "omitted",
+      "transcript_span": "my sister has eczema",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "inaccurate",
+      "transcript_span": "and I've got a few issues, um, that I think could be eczema as well.",
+      "note_span": "History of eczema, asthma.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "omitted",
+      "transcript_span": "Is it twice a day? ... Um, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "inaccurate",
+      "transcript_span": "Not that I can remember.",
+      "note_span": "no oral steroids in past.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "inaccurate",
+      "transcript_span": "about two years ago.",
+      "note_span": "last asthma review with honours 2 years ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "omitted",
+      "transcript_span": "just every now and then. I haven't done overlap since I've has symptoms.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "omitted",
+      "transcript_span": "three eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not really sure of that when I'm walking.",
+      "note_span": "When walking briskly.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "omitted",
+      "transcript_span": "No, that's thanks.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "transcript_span": "Fourteenth November nineteen ninety six.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "transcript_span": "And twenty eight Great Road SW nineteen one EZ.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "omitted",
+      "transcript_span": "but definitely um, if I'm walking briskly now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "inaccurate",
+      "transcript_span": "I think I'm just using that as and when I have symptoms.",
+      "note_span": "using it everyday.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "transcript_span": "I'm Salbutamol, Flanel Bactroban and Hydrocortisone that I'm taking as well.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "omitted",
+      "transcript_span": "Er, Cetraben and Hydrocortisone.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "omitted",
+      "transcript_span": "my brother is asthmatic",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "omitted",
+      "transcript_span": "my sister has eczema",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "inaccurate",
+      "transcript_span": "and I've got a few issues, um, that I think could be eczema as well.",
+      "note_span": "History of eczema, asthma.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "omitted",
+      "transcript_span": "Is it twice a day? ... Um, yes",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "inaccurate",
+      "transcript_span": "Not that I can remember.",
+      "note_span": "no oral steroids in past.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "inaccurate",
+      "transcript_span": "about two years ago.",
+      "note_span": "last asthma review with honours 2 years ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "omitted",
+      "transcript_span": "just every now and then. I haven't done overlap since I've has symptoms.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "omitted",
+      "transcript_span": "three eighty",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "inaccurate",
+      "transcript_span": "I'm not really sure of that when I'm walking.",
+      "note_span": "When walking briskly.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "omitted",
+      "transcript_span": "No, that's thanks.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ]
+}

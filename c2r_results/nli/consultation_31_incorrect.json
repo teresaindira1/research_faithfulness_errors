@@ -1,0 +1,60 @@
+{
+  "consultation": 31,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Wasp sting with acute allergic reaction\n.",
+      "category": "accurate",
+      "evidence": "Patient has a history of aerosinusitis.",
+      "score": 0.9982
+    },
+    {
+      "note_sentence": "Stung by wasp 15 minutes ago whilst gardening.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Since then developed shallow breathing, tingling in lips, chest tightness, and blotching rash on body.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Denies throat closing up or lip swelling.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No previous similar reactions to insect stings.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Eczema.",
+      "category": "accurate",
+      "evidence": "Patient has eczema.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Penicillin allergy.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to penicillin.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Antihistamines available at home (used for flying/aerosinusitis).",
+      "category": "accurate",
+      "evidence": "Patient has used antihistamines for flying.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient's wife will call an ambulance.",
+      "score": 0.9998
+    }
+  ]
+}

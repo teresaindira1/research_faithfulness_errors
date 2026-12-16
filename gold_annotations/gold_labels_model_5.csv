@@ -1,0 +1,1511 @@
+consultation,evaluator,type,critical,text
+day1_consultation012,evaluator_1,Incorrect,False,No headache.
+day1_consultation012,evaluator_1,Incorrect,True,Had some take away food.
+day1_consultation012,evaluator_1,Incorrect,False,"father has high BP, bowel cancer."
+day1_consultation012,evaluator_1,Incorrect,True,Brother has type 2 diabetes.
+day1_consultation012,evaluator_1,Incorrect,False,Not drinking socially.
+day1_consultation012,evaluator_1,Omission,True,Had no take away food.
+day1_consultation012,evaluator_1,Omission,True,"father had high BP,died due to bowel cancer."
+day1_consultation012,evaluator_1,Omission,True,mother has type 2 diabetes.
+day1_consultation012,evaluator_1,Omission,False,drinking infrequently/socially.
+day1_consultation012,evaluator_2,Incorrect,True,Had some take away food.
+day1_consultation012,evaluator_2,Incorrect,True,Brother has diabetes
+day1_consultation012,evaluator_2,Incorrect,True,Not drinking socially.
+day1_consultation012,evaluator_2,Omission,False,able to E+D ok but reduced appetite.
+day1_consultation012,evaluator_2,Omission,False,No take away food.
+day1_consultation012,evaluator_2,Omission,False,Not been in contact with anyone unwell
+day1_consultation012,evaluator_2,Omission,True,father died of bowel cancer 10 years ago.
+day1_consultation012,evaluator_2,Omission,True,Mother has diabetes type 2.
+day1_consultation012,evaluator_2,Omission,False,Taking time off work recently due to illness
+day1_consultation012,evaluator_3,Incorrect,True,E+D ok
+day1_consultation012,evaluator_3,Incorrect,True,Had some take away food.
+day1_consultation012,evaluator_3,Incorrect,True,has
+day1_consultation012,evaluator_3,Incorrect,True,Brother
+day1_consultation012,evaluator_3,Incorrect,True,Not
+day1_consultation012,evaluator_3,Omission,True,Feeling weak
+day1_consultation012,evaluator_4,Incorrect,True,E+D ok.
+day1_consultation012,evaluator_4,Incorrect,True,Brother has diabetes.
+day1_consultation012,evaluator_4,Incorrect,False,Not drinking socially.
+day1_consultation012,evaluator_4,Omission,False,Loss of appetite.
+day1_consultation012,evaluator_4,Omission,False,Mother has T2DM
+day1_consultation012,evaluator_4,Omission,False,Possibly had a temperature at the start.
+day1_consultation012,evaluator_5,Incorrect,True,E+D ok
+day1_consultation012,evaluator_5,Incorrect,False,No fever
+day1_consultation012,evaluator_5,Incorrect,False,Had some take away food
+day1_consultation012,evaluator_5,Incorrect,False,Brother has diabetes.
+day1_consultation012,evaluator_5,Incorrect,False,Not drinking socially.
+day1_consultation012,evaluator_5,Omission,False,not eaten much solids.
+day1_consultation012,evaluator_5,Omission,True,No fever now but had fever at the start of the illness.
+day1_consultation012,evaluator_5,Omission,False,drinks infrequently
+day1_consultation014,evaluator_1,Incorrect,True,Coughing up phlegm and
+day1_consultation014,evaluator_1,Incorrect,True,Started 1 week ago.
+day1_consultation014,evaluator_1,Incorrect,True,No skin rashes or problems with muscles
+day1_consultation014,evaluator_1,Incorrect,True,Had chills and cold a few days ago.
+day1_consultation014,evaluator_1,Incorrect,True,Feeling hot and cold at the moment.
+day1_consultation014,evaluator_1,Incorrect,True,DH: inoperable for HTN.
+day1_consultation014,evaluator_1,Incorrect,True,Alcohol - 3 units/week wine
+day1_consultation014,evaluator_1,Omission,True,No sore throat just irritation from coughing.
+day1_consultation014,evaluator_1,Omission,True,"No skin rashes, some muscle aches"
+day1_consultation014,evaluator_1,Omission,True,Had chills and felt cold at night
+day1_consultation014,evaluator_1,Omission,True,"lisinopril, metformin"
+day1_consultation014,evaluator_1,Omission,True,No unusual stress.
+day1_consultation014,evaluator_1,Omission,True,"ex-smoker 6/12,"
+day1_consultation014,evaluator_1,Omission,True,Alcohol -
+day1_consultation014,evaluator_1,Omission,,2-3 glasses of wine 3x a week.
+day1_consultation014,evaluator_2,Incorrect,True,Coughing up phlegm
+day1_consultation014,evaluator_2,Incorrect,True,Started 1 week ago
+day1_consultation014,evaluator_2,Incorrect,False,Feeling hot and cold at the moment.
+day1_consultation014,evaluator_2,Incorrect,True,inoperable for HTN
+day1_consultation014,evaluator_2,Incorrect,True,3 units/week
+day1_consultation014,evaluator_2,Omission,False,throat irritated due to cough..
+day1_consultation014,evaluator_2,Omission,False,ears don't feel blocked.
+day1_consultation014,evaluator_2,Omission,True,No chest tightness
+day1_consultation014,evaluator_2,Omission,True,Aches and pains in muscles
+day1_consultation014,evaluator_2,Omission,True,Has had 1 day off work so far.
+day1_consultation014,evaluator_2,Omission,True,"metformin, lisinopril"
+day1_consultation014,evaluator_2,Omission,True,Partner is asymptomatic
+day1_consultation014,evaluator_2,Omission,True,Denies stress
+day1_consultation014,evaluator_2,Omission,True,14 units/week. Drinks 2-3 glasses of wine 3X a week.
+day1_consultation014,evaluator_2,Omission,True,o/e: dry cough on phone once; speaking in full sentences over the phone
+day1_consultation014,evaluator_3,Incorrect,True,Coughing up phlegm
+day1_consultation014,evaluator_3,Incorrect,True,Started 1 week ago.
+day1_consultation014,evaluator_3,Incorrect,True,a few days ago.
+day1_consultation014,evaluator_3,Incorrect,True,inoperable for
+day1_consultation014,evaluator_3,Incorrect,True,3 units/week.
+day1_consultation014,evaluator_3,Omission,True,Lisniopril. Metformin
+day1_consultation014,evaluator_3,Omission,True,No unwell associates
+day1_consultation014,evaluator_4,Incorrect,True,Coughing up phlegm and nose running.
+day1_consultation014,evaluator_4,Incorrect,True,Cough and nose running for a couple of days.
+day1_consultation014,evaluator_4,Incorrect,True,Started 1 week ago.
+day1_consultation014,evaluator_4,Incorrect,True,(No) problems with muscles.
+day1_consultation014,evaluator_4,Incorrect,True,DH: inoperable for HTN.
+day1_consultation014,evaluator_4,Incorrect,True,Alcohol - 3 units/week.
+day1_consultation014,evaluator_4,Incorrect,,wine.
+day1_consultation014,evaluator_4,Omission,True,No mucus/phlegm
+day1_consultation014,evaluator_4,Omission,False,Throat irritated by cough
+day1_consultation014,evaluator_4,Omission,True,Has had muscle aches.
+day1_consultation014,evaluator_4,Omission,True,shivers
+day1_consultation014,evaluator_4,Omission,True,No recorded fever but feels that she probably did have fever
+day1_consultation014,evaluator_4,Omission,False,Drinks alcohol 2-3 glasses X3 times a week
+day1_consultation014,evaluator_4,Omission,False,No more stress than normal.
+day1_consultation014,evaluator_5,Incorrect,True,Coughing up phlegm
+day1_consultation014,evaluator_5,Incorrect,False,Started 1 week ago.
+day1_consultation014,evaluator_5,Incorrect,False,Feeling hot and cold at the moment.
+day1_consultation014,evaluator_5,Incorrect,False,inoperable for HTN.
+day1_consultation014,evaluator_5,Incorrect,False,Alcohol - 3 units/week.
+day1_consultation014,evaluator_5,Omission,True,feels shivery at night
+day1_consultation014,evaluator_5,Omission,True,DH: metformin and lisinopril
+day1_consultation014,evaluator_5,Omission,True,"Alcohol - 2-3 glasses of wine,  3 nights per week"
+day1_consultation04,evaluator_1,Incorrect,True,"throat is slightly red and  no pus on tonsils, no exudates, not short of breath, no"
+day1_consultation04,evaluator_1,Incorrect,True,no night sweats.
+day1_consultation04,evaluator_1,Incorrect,True,no general muscle pain or joint pain.
+day1_consultation04,evaluator_1,Incorrect,True,grandad - diabetes
+day1_consultation04,evaluator_1,Omission,True,Pt not checked his throat in a mirror.
+day1_consultation04,evaluator_1,Omission,True,shortness of breath with exersion so not using the gym for now.
+day1_consultation04,evaluator_1,Omission,True,some night sweats.
+day1_consultation04,evaluator_1,Omission,True,winded on exertion.
+day1_consultation04,evaluator_1,Omission,True,generalised intermittent headaches.
+day1_consultation04,evaluator_1,Omission,True,some muscle pains
+day1_consultation04,evaluator_1,Omission,False,stress at work is managable.
+day1_consultation04,evaluator_1,Omission,False,alcohol - not regular/when.
+day1_consultation04,evaluator_1,Omission,,socialising
+day1_consultation04,evaluator_2,Incorrect,True,no night sweats.
+day1_consultation04,evaluator_2,Incorrect,False,no general muscle pain or joint pain.
+day1_consultation04,evaluator_2,Incorrect,False,grandad - diabetes.
+day1_consultation04,evaluator_2,Incorrect,False,appetite is ok
+day1_consultation04,evaluator_2,Omission,True,some night sweats
+day1_consultation04,evaluator_2,Omission,False,fever settled after taking paracetamol and ibuprofen.
+day1_consultation04,evaluator_2,Omission,True,SOB on exertion.
+day1_consultation04,evaluator_2,Omission,False,appetite is reduced.
+day1_consultation04,evaluator_2,Omission,False,PU - ok
+day1_consultation04,evaluator_2,Omission,False,some general muscle pain or joint pain.
+day1_consultation04,evaluator_2,Omission,False,grandma - diabetes. great grandad eczema
+day1_consultation04,evaluator_3,Incorrect,True,throat is slightly red
+day1_consultation04,evaluator_3,Incorrect,True,"not short of breath, no shortness of breath."
+day1_consultation04,evaluator_3,Incorrect,True,no night sweats.
+day1_consultation04,evaluator_3,Incorrect,True,feels bit windy on exertion.
+day1_consultation04,evaluator_3,Incorrect,True,grandad
+day1_consultation04,evaluator_3,Incorrect,True,stress at work.
+day1_consultation04,evaluator_3,Incorrect,False,socialising well.
+day1_consultation04,evaluator_3,Incorrect,True,appetite is ok
+day1_consultation04,evaluator_3,Omission,True,No rash
+day1_consultation04,evaluator_3,Omission,True,No otalgia/ear discharge
+day1_consultation04,evaluator_3,Omission,True,chest pain
+day1_consultation04,evaluator_3,Omission,True,PU normally
+day1_consultation04,evaluator_3,Omission,True,Reduced appetite
+day1_consultation04,evaluator_3,Omission,True,Mood stable
+day1_consultation04,evaluator_3,Omission,True,Great-grandad - Eczema
+day1_consultation04,evaluator_4,Incorrect,True,is slightly red and
+day1_consultation04,evaluator_4,Incorrect,True,no pus on tonsils
+day1_consultation04,evaluator_4,Incorrect,True,"no exudates,"
+day1_consultation04,evaluator_4,Incorrect,True,"not short of breath, no shortness of breath."
+day1_consultation04,evaluator_4,Incorrect,True,no night sweats.
+day1_consultation04,evaluator_4,Incorrect,False,feels bit windy on exertion.
+day1_consultation04,evaluator_4,Incorrect,False,appetite is ok.
+day1_consultation04,evaluator_4,Incorrect,True,no general muscle pain or joint pain.
+day1_consultation04,evaluator_4,Incorrect,False,grandad - diabetes.
+day1_consultation04,evaluator_4,Incorrect,False,socialising well.
+day1_consultation04,evaluator_4,Omission,False,nose discharge clear.
+day1_consultation04,evaluator_4,Omission,False,didn't have a look at the back of the throat
+day1_consultation04,evaluator_4,Omission,True,"(cough) not painful, but there all the time."
+day1_consultation04,evaluator_4,Omission,True,Not worse at any time of the day
+day1_consultation04,evaluator_4,Omission,True,Feels tired.
+day1_consultation04,evaluator_4,Omission,True,Has night sweats.
+day1_consultation04,evaluator_4,Omission,False,taking paracetamol and ibuprofen
+day1_consultation04,evaluator_4,Omission,True,SOB on exertion
+day1_consultation04,evaluator_4,Omission,True,No pain in ears.
+day1_consultation04,evaluator_4,Omission,True,No ear discharge
+day1_consultation04,evaluator_4,Omission,True,"(headaches) not always there, every now and again they come and go"
+day1_consultation04,evaluator_4,Omission,True,no photophobia.
+day1_consultation04,evaluator_4,Omission,True,PU normal.
+day1_consultation04,evaluator_4,Omission,True,Drinking more fluids.
+day1_consultation04,evaluator_4,Omission,False,Eating a bit less
+day1_consultation04,evaluator_4,Omission,True,General muscle aches/pains
+day1_consultation04,evaluator_4,Omission,False,Colleague was unwell - sneezing
+day1_consultation04,evaluator_4,Omission,False,"Grandmother had T2DM, Great grandfather had eczema"
+day1_consultation04,evaluator_4,Omission,False,bit stressful at work - states it is 'good stress.
+day1_consultation04,evaluator_4,Omission,,' Mood not affected
+day1_consultation04,evaluator_5,Incorrect,True,"throat is slightly red, no pus on tonsils, no exudates, not short of breath, no shortness of breath."
+day1_consultation04,evaluator_5,Incorrect,True,no night sweats.
+day1_consultation04,evaluator_5,Incorrect,False,grandad - diabetes.
+day1_consultation04,evaluator_5,Omission,False,colleague at work was sneezing and had a sore throat
+day1_consultation04,evaluator_5,Omission,True,no photophobia
+day1_consultation04,evaluator_5,Omission,False,no ear symptoms
+day1_consultation04,evaluator_5,Omission,False,"drinking ok, eating a bit less"
+day1_consultation04,evaluator_5,Omission,False,great grandad - eczema. grandmother diabetes.
+day1_consultation04,evaluator_5,Omission,False,mood is good
+day1_consultation05,evaluator_1,Incorrect,False,is attached
+day1_consultation05,evaluator_1,Incorrect,True,"came on suddenly, more"
+day1_consultation05,evaluator_1,Incorrect,True,", comes and goes."
+day1_consultation05,evaluator_1,Incorrect,False,family history is normal.
+day1_consultation05,evaluator_1,Incorrect,False,LMP - 3 weeks ago.
+day1_consultation05,evaluator_1,Incorrect,True,feels there is no chance of pregnancy.
+day1_consultation05,evaluator_1,Incorrect,False,no other partners since then.
+day1_consultation05,evaluator_1,Incorrect,True,"when pausing bowels,"
+day1_consultation05,evaluator_1,Incorrect,False,lives with 3 others.
+day1_consultation05,evaluator_1,Incorrect,True,alcohol - moderate
+day1_consultation05,evaluator_1,Omission,True,last week but  now better.
+day1_consultation05,evaluator_1,Omission,False,no relevant family history
+day1_consultation05,evaluator_1,Omission,False,no frank blood in urine.
+day1_consultation05,evaluator_1,Omission,True,last STI screen 6/12 ago was normal.
+day1_consultation05,evaluator_1,Omission,True,LMP - 2weeks ago.
+day1_consultation05,evaluator_1,Omission,False,no casual partners since then.
+day1_consultation05,evaluator_1,Omission,True,No similar sx previously
+day1_consultation05,evaluator_1,Omission,False,lives with 2 others.
+day1_consultation05,evaluator_1,Omission,True,alcohol - social.
+day1_consultation05,evaluator_2,Incorrect,True,"came on suddenly,"
+day1_consultation05,evaluator_2,Incorrect,True,comes and goes
+day1_consultation05,evaluator_2,Incorrect,True,no blood in urine.
+day1_consultation05,evaluator_2,Incorrect,False,alcohol - moderate
+day1_consultation05,evaluator_2,Incorrect,True,no contraception
+day1_consultation05,evaluator_2,Incorrect,False,lives with 3 others.
+day1_consultation05,evaluator_2,Omission,False,still able to function.
+day1_consultation05,evaluator_2,Omission,False,last STI screen was normal 6 months ago.
+day1_consultation05,evaluator_2,Omission,False,LMP - 2-3 weeks ago.
+day1_consultation05,evaluator_2,Omission,False,"no barrier contraception,"
+day1_consultation05,evaluator_2,Omission,False,no chest pain/SOB/headache/visual disturbance/palpitations.
+day1_consultation05,evaluator_3,Incorrect,True,"localised to area where umbilicus is attached,"
+day1_consultation05,evaluator_3,Incorrect,True,"came on suddenly,"
+day1_consultation05,evaluator_3,Incorrect,True,comes and goes.
+day1_consultation05,evaluator_3,Incorrect,True,no blood in urine.
+day1_consultation05,evaluator_3,Incorrect,True,ok
+day1_consultation05,evaluator_3,Incorrect,True,3 weeks
+day1_consultation05,evaluator_3,Incorrect,True,"no contraception,"
+day1_consultation05,evaluator_3,Incorrect,True,when pausing bowels
+day1_consultation05,evaluator_3,Incorrect,True,3 others
+day1_consultation05,evaluator_3,Incorrect,False,moderate
+day1_consultation05,evaluator_3,Omission,True,No simiar previous episodes
+day1_consultation05,evaluator_3,Omission,True,6/12 ago
+day1_consultation05,evaluator_3,Omission,True,drinking lots of fluids
+day1_consultation05,evaluator_4,Incorrect,True,"localised to area where umbilicus is attached,"
+day1_consultation05,evaluator_4,Incorrect,True,not tender to touch.
+day1_consultation05,evaluator_4,Incorrect,False,(pain) comes and goes.
+day1_consultation05,evaluator_4,Incorrect,False,family is normal.
+day1_consultation05,evaluator_4,Incorrect,True,no blood in urine.
+day1_consultation05,evaluator_4,Incorrect,False,sexual act
+day1_consultation05,evaluator_4,Incorrect,True,no chance of pregnancy.
+day1_consultation05,evaluator_4,Incorrect,True,"no contraception,"
+day1_consultation05,evaluator_4,Incorrect,True,"no burning or stinging pain when pausing bowels,"
+day1_consultation05,evaluator_4,Incorrect,True,allergies: nil.
+day1_consultation05,evaluator_4,Incorrect,False,3 others.
+day1_consultation05,evaluator_4,Incorrect,False,alcohol - moderate.
+day1_consultation05,evaluator_4,Omission,False,Able to function. Can move/walk around
+day1_consultation05,evaluator_4,Omission,True,not recorded/measured temperature
+day1_consultation05,evaluator_4,Omission,False,is drinking more fluids
+day1_consultation05,evaluator_4,Omission,False,(STI screen) 6 moths ago - no new partners since then
+day1_consultation05,evaluator_4,Omission,True,No SOB/cough. No palpitations/irregular heart beat
+day1_consultation05,evaluator_4,Omission,True,No headaches/visual problems
+day1_consultation05,evaluator_4,Omission,False,No similar symptoms in the past
+day1_consultation05,evaluator_4,Omission,False,drinks alcohol socially
+day1_consultation05,evaluator_4,Omission,False,Works as an accountant
+day1_consultation05,evaluator_4,Omission,False,FHx: Nil significant
+day1_consultation05,evaluator_5,Incorrect,False,comes and goes.
+day1_consultation05,evaluator_5,Incorrect,False,LMP - 3 weeks ago.
+day1_consultation05,evaluator_5,Incorrect,True,no contraception
+day1_consultation05,evaluator_5,Incorrect,False,no burning or stinging pain when pausing bowels
+day1_consultation05,evaluator_5,Incorrect,False,allergies: nil.
+day1_consultation05,evaluator_5,Incorrect,False,lives with 3 others.
+day1_consultation05,evaluator_5,Omission,True,no cough/palpitations/ headaches/ visual problems
+day1_consultation06,evaluator_1,Incorrect,True,for the past few months.
+day1_consultation06,evaluator_1,Incorrect,True,small chest attack 5 years ago.
+day1_consultation06,evaluator_1,Incorrect,True,Does a lot of anti-social driving at the weekend.
+day1_consultation06,evaluator_1,Incorrect,True,1 pack a day.
+day1_consultation06,evaluator_1,Incorrect,True,Alcohol - once a day.
+day1_consultation06,evaluator_1,Incorrect,True,Used to do a lot of exercise.
+day1_consultation06,evaluator_1,Omission,True,"""small heart attack"" 5 years ago."
+day1_consultation06,evaluator_1,Omission,True,.furosemide ?dose.
+day1_consultation06,evaluator_1,Omission,,?bisoprolol (poor connection)/simvastatin.
+day1_consultation06,evaluator_1,Omission,True,25 pack years no Alcohol
+day1_consultation06,evaluator_1,Omission,False,.use to go running when younger
+day1_consultation06,evaluator_2,Incorrect,False,past few months
+day1_consultation06,evaluator_2,Incorrect,True,chest attack 5 years ago.
+day1_consultation06,evaluator_2,Incorrect,False,Alcohol - once a day.
+day1_consultation06,evaluator_2,Omission,True,heart attack 5 years ago.
+day1_consultation06,evaluator_2,Omission,True,"furosemide, simvastatin, bisoprolol"
+day1_consultation06,evaluator_2,Omission,True,1 pack a day for 25 years.
+day1_consultation06,evaluator_2,Omission,False,Alcohol - nil
+day1_consultation06,evaluator_3,Incorrect,True,months
+day1_consultation06,evaluator_3,Incorrect,True,weeks
+day1_consultation06,evaluator_3,Incorrect,False,her
+day1_consultation06,evaluator_3,Incorrect,True,chest
+day1_consultation06,evaluator_3,Incorrect,False,Does a lot of anti-social driving at the weekend.
+day1_consultation06,evaluator_3,Incorrect,True,Alcohol - once a day.
+day1_consultation06,evaluator_3,Omission,True,and now at rest
+day1_consultation06,evaluator_3,Omission,True,Bisoprolol. Simvastatin. Furosemide.
+day1_consultation06,evaluator_3,Omission,True,died in early 60s of a
+day1_consultation06,evaluator_3,Omission,True,for 25 years
+day1_consultation06,evaluator_4,Incorrect,True,past few months
+day1_consultation06,evaluator_4,Incorrect,True,last couple of weeks
+day1_consultation06,evaluator_4,Incorrect,False,chest attack
+day1_consultation06,evaluator_4,Incorrect,False,Does a lot of anti-social driving at the weekend.
+day1_consultation06,evaluator_4,Incorrect,True,1 pack a day.
+day1_consultation06,evaluator_4,Incorrect,False,Alcohol - once a day.
+day1_consultation06,evaluator_4,Omission,True,Now breathless on minimal exertion
+day1_consultation06,evaluator_4,Omission,False,Usually PU a lot due to medication
+day1_consultation06,evaluator_4,Omission,True,"furosemide,"
+day1_consultation06,evaluator_4,Omission,True,"simvastatin,"
+day1_consultation06,evaluator_4,Omission,True,bisprolol
+day1_consultation06,evaluator_4,Omission,True,in this early 60s.
+day1_consultation06,evaluator_4,Omission,False,Concerned re: working if symptoms worsen
+day1_consultation06,evaluator_4,Omission,True,Used to smoke 1 pack a day for about 25 years
+day1_consultation06,evaluator_4,Omission,False,"Walks to shops once a day, but not more exercise"
+day1_consultation06,evaluator_5,Incorrect,False,small chest attack 5 years ago
+day1_consultation06,evaluator_5,Incorrect,False,Does a lot of anti-social driving at the weekend.
+day1_consultation06,evaluator_5,Incorrect,True,Alcohol once a day.
+day1_consultation06,evaluator_5,Omission,False,no skipped beats
+day1_consultation06,evaluator_5,Omission,False,perhaps passes a lot of urine due to medications
+day1_consultation06,evaluator_5,Omission,True,"furosemide, simvastatin and bisoprolol"
+day1_consultation06,evaluator_5,Omission,False,works shifts during the day only
+day1_consultation06,evaluator_5,Omission,True,alcohol nil
+day1_consultation06,evaluator_5,Omission,False,1 pack a day. for 25 years
+day1_consultation08,evaluator_1,Incorrect,True,", no signs of cellulitis or bacterial skin infection."
+day1_consultation08,evaluator_1,Incorrect,False,coconut cream.
+day1_consultation08,evaluator_1,Incorrect,False,has been before.
+day1_consultation08,evaluator_1,Incorrect,False,pmh: nil.
+day1_consultation08,evaluator_1,Incorrect,True,meds: quetiapine.
+day1_consultation08,evaluator_1,Incorrect,True,no symptoms of eczema or dermatitis.
+day1_consultation08,evaluator_1,Omission,True,phone quality not perfect and cannot make out everything pt says
+day1_consultation08,evaluator_1,Omission,True,dry and red skin
+day1_consultation08,evaluator_1,Omission,True,Not spreading elsewhere
+day1_consultation08,evaluator_1,Omission,False,using coconut cream.
+day1_consultation08,evaluator_1,Omission,,butter but it isn't helping
+day1_consultation08,evaluator_1,Omission,True,Has had a few days with stress at work
+day1_consultation08,evaluator_1,Omission,True,No similar sx prior though
+day1_consultation08,evaluator_1,Omission,True,pmh: nil skin related. lactose intolerant
+day1_consultation08,evaluator_1,Omission,True,"FH: dad has asthma, mum has hayfever."
+day1_consultation08,evaluator_1,Omission,,nil skin related
+day1_consultation08,evaluator_1,Omission,True,alcohol - nil.no recreational drugs
+day1_consultation08,evaluator_2,Incorrect,False,pmh: nil
+day1_consultation08,evaluator_2,Incorrect,False,meds: quetiapine
+day1_consultation08,evaluator_2,Incorrect,True,no symptoms of eczema or dermatitis.
+day1_consultation08,evaluator_2,Omission,False,lactose intolerant.
+day1_consultation08,evaluator_2,Omission,False,microgynon.
+day1_consultation08,evaluator_2,Omission,False,family hx: dad has asthma mum has hay fever
+day1_consultation08,evaluator_2,Omission,False,no drugs
+day1_consultation08,evaluator_2,Omission,False,red skin
+day1_consultation08,evaluator_3,Incorrect,True,meds: quetiapine.
+day1_consultation08,evaluator_3,Omission,True,which has not helped
+day1_consultation08,evaluator_3,Omission,True,No previous history of similar sx
+day1_consultation08,evaluator_3,Omission,True,Lactose intolerance.
+day1_consultation08,evaluator_3,Omission,True,family Hx : Dad - Asthma. Mum - Hayfever.
+day1_consultation08,evaluator_3,Omission,True,No recreational drug use
+day1_consultation08,evaluator_4,Incorrect,True,"dry itchy skin on face, no signs of cellulitis or bacterial skin infection."
+day1_consultation08,evaluator_4,Incorrect,True,no signs of bacterial skin infection or dry skin.
+day1_consultation08,evaluator_4,Incorrect,False,has been before.
+day1_consultation08,evaluator_4,Incorrect,False,cream.
+day1_consultation08,evaluator_4,Incorrect,True,meds: quetiapine.
+day1_consultation08,evaluator_4,Incorrect,True,no symptoms of eczema or dermatitis.
+day1_consultation08,evaluator_4,Omission,False,not had this before
+day1_consultation08,evaluator_4,Omission,False,butter - not really helped
+day1_consultation08,evaluator_4,Omission,False,working long hours
+day1_consultation08,evaluator_4,Omission,False,has been quite tired
+day1_consultation08,evaluator_4,Omission,True,Meds: Microgynon.
+day1_consultation08,evaluator_4,Omission,True,Thanks may be lactose intolerant
+day1_consultation08,evaluator_4,Omission,True,"FHx: Father has asthma, mother has hayfever"
+day1_consultation08,evaluator_4,Omission,False,No recreational drug use
+day1_consultation08,evaluator_5,Incorrect,False,no signs of cellulitis
+day1_consultation08,evaluator_5,Incorrect,True,no dry skin
+day1_consultation08,evaluator_5,Incorrect,False,using coconut cream.
+day1_consultation08,evaluator_5,Incorrect,True,meds: quetiapine
+day1_consultation08,evaluator_5,Omission,True,the skin is quite red
+day1_consultation08,evaluator_5,Omission,True,allergies: lactose intolerance
+day1_consultation08,evaluator_5,Omission,True,meds: . microgynon
+day1_consultation08,evaluator_5,Omission,True,"fh: mum has hayfever, dad has asthma (important for atopic Hx but not medicolegal)"
+day2_consultation02,evaluator_1,Incorrect,True,thinks has
+day2_consultation02,evaluator_1,Omission,True,Some redeness too
+day2_consultation02,evaluator_1,Omission,True,PMH: osteoarthritis  dx by GP a few years ago.
+day2_consultation02,evaluator_1,Omission,,does get joint pains at times.
+day2_consultation02,evaluator_1,Omission,True,no eczema/dry skin issues.
+day2_consultation02,evaluator_1,Omission,,nil else.
+day2_consultation02,evaluator_1,Omission,True,FROM
+day2_consultation02,evaluator_1,Omission,False,: desk based job
+day2_consultation02,evaluator_3,Incorrect,True,thinks has osteoarthritis.
+day2_consultation02,evaluator_3,Omission,True,PMHx: Osteoarthritis
+day2_consultation02,evaluator_3,Omission,True,No hx of eczema
+day2_consultation02,evaluator_3,Omission,True,Feels well.
+day2_consultation02,evaluator_3,Omission,True,No regular medication.
+day2_consultation02,evaluator_4,Incorrect,True,thinks has
+day2_consultation02,evaluator_4,Incorrect,True,PC: left elbow.
+day2_consultation02,evaluator_4,Incorrect,True,and tender.
+day2_consultation02,evaluator_4,Omission,True,noticed (when in the shower)
+day2_consultation02,evaluator_4,Omission,True,FHx: Nil rheumatological disease noted in family
+day2_consultation02,evaluator_5,Incorrect,True,tender.
+day2_consultation02,evaluator_5,Omission,True,swelling of the elbow
+day2_consultation02,evaluator_5,Omission,False,tip of elbow looks a bit dry
+day2_consultation02,evaluator_5,Omission,False,FH Nil
+day2_consultation03,evaluator_1,Incorrect,False,n face has been feeling numb.
+day2_consultation03,evaluator_1,Incorrect,True,for a couple of days.
+day2_consultation03,evaluator_1,Incorrect,True,feels like there is something missing.
+day2_consultation03,evaluator_1,Incorrect,True,muffled hearing feeling in the air.
+day2_consultation03,evaluator_1,Incorrect,False,lives alone.
+day2_consultation03,evaluator_1,Incorrect,True,when galloping.
+day2_consultation03,evaluator_1,Incorrect,,"sometimes when gallops, hearing goes muffled."
+day2_consultation03,evaluator_1,Omission,True,feels numb around left ear and jaw line
+day2_consultation03,evaluator_1,Omission,True,Occasional ringing/dizziness too.
+day2_consultation03,evaluator_1,Omission,True,No cotton buds
+day2_consultation03,evaluator_1,Omission,True,heartburn.
+day2_consultation03,evaluator_1,Omission,True,previous labyrinthitis
+day2_consultation03,evaluator_1,Omission,True,nasal spray prn. rennies prn. nil else.
+day2_consultation03,evaluator_1,Omission,,latex allergy.
+day2_consultation03,evaluator_1,Omission,False,with partner
+day2_consultation03,evaluator_1,Omission,True,sx impacts training
+day2_consultation03,evaluator_1,Omission,True,Pt concern: is there something serious causing this
+day2_consultation03,evaluator_2,Incorrect,False,for a couple of days.
+day2_consultation03,evaluator_2,Incorrect,False,no pain in the air
+day2_consultation03,evaluator_2,Incorrect,False,sometimes gets ringing in the ear when galloping.
+day2_consultation03,evaluator_2,Incorrect,,"sometimes when gallops, hearing goes muffled."
+day2_consultation03,evaluator_2,Omission,True,face feeling numb on the left
+day2_consultation03,evaluator_2,Omission,True,some tinnitus as well as dizziness.
+day2_consultation03,evaluator_2,Omission,False,no bleeding.
+day2_consultation03,evaluator_2,Omission,False,heart burn; labyrinthitis.
+day2_consultation03,evaluator_2,Omission,False,steroid nasal spray & rennies PRN .
+day2_consultation03,evaluator_2,Omission,False,allergic to latex
+day2_consultation03,evaluator_2,Omission,False,lives with partner.
+day2_consultation03,evaluator_3,Incorrect,True,no facial asymmetry.
+day2_consultation03,evaluator_3,Incorrect,True,feels like there is something missing.
+day2_consultation03,evaluator_3,Incorrect,True,muffled hearing feeling in the air.
+day2_consultation03,evaluator_3,Incorrect,False,air or from the
+day2_consultation03,evaluator_3,Incorrect,True,lives alone
+day2_consultation03,evaluator_3,Incorrect,True,sometimes gets ringing in the ear when galloping.
+day2_consultation03,evaluator_3,Incorrect,,"sometimes when gallops, hearing goes muffled."
+day2_consultation03,evaluator_3,Omission,False,left side of
+day2_consultation03,evaluator_3,Omission,True,Reduced hearing left ear
+day2_consultation03,evaluator_3,Omission,True,Asx facial numbness from around the left ear to along the jawline
+day2_consultation03,evaluator_3,Omission,True,Occasonal tinnitus with associated dizziness
+day2_consultation03,evaluator_3,Omission,True,Heartburn.
+day2_consultation03,evaluator_3,Omission,True,Previous labyrinthitis
+day2_consultation03,evaluator_3,Omission,True,OTC Rennies
+day2_consultation03,evaluator_3,Omission,True,Latex allergy
+day2_consultation03,evaluator_3,Omission,True,Sx are affecting work
+day2_consultation03,evaluator_4,Incorrect,True,for a couple of days.
+day2_consultation03,evaluator_4,Incorrect,True,hearing has gone out of left ear.
+day2_consultation03,evaluator_4,Incorrect,True,feels like there is something missing.
+day2_consultation03,evaluator_4,Incorrect,True,muffled hearing feeling in the air.
+day2_consultation03,evaluator_4,Incorrect,True,no pain in the air
+day2_consultation03,evaluator_4,Incorrect,True,NKDA.
+day2_consultation03,evaluator_4,Incorrect,False,lives alone.
+day2_consultation03,evaluator_4,Incorrect,True,sometimes gets ringing in the ear when galloping.
+day2_consultation03,evaluator_4,Incorrect,True,"sometimes when gallops, hearing goes muffled."
+day2_consultation03,evaluator_4,Omission,True,on left side  for a few weeks
+day2_consultation03,evaluator_4,Omission,True,Feeling numb around left ear and jawline
+day2_consultation03,evaluator_4,Omission,True,Sometimes can get tinnitus in ear.
+day2_consultation03,evaluator_4,Omission,True,Can feel dizzy.
+day2_consultation03,evaluator_4,Omission,False,Has not been using cotton buds
+day2_consultation03,evaluator_4,Omission,True,heartburn. labarynthitis in the past
+day2_consultation03,evaluator_4,Omission,False,Rennie PRN.
+day2_consultation03,evaluator_4,Omission,False,(nasal spray) PRN.
+day2_consultation03,evaluator_4,Omission,True,Allergic to latex
+day2_consultation03,evaluator_4,Omission,True,symptoms (tinnitus/dizziness) have impacted work
+day2_consultation03,evaluator_5,Incorrect,True,no facial asymmetry.
+day2_consultation03,evaluator_5,Incorrect,False,feels like there is something missing.
+day2_consultation03,evaluator_5,Incorrect,False,lives alone.
+day2_consultation03,evaluator_5,Incorrect,False,sometimes gets ringing in the ear when galloping.
+day2_consultation03,evaluator_5,Incorrect,,"sometimes when gallops, hearing goes muffled."
+day2_consultation03,evaluator_5,Omission,True,numb around the left ear and jawline
+day2_consultation03,evaluator_5,Omission,False,no cotton bud use
+day2_consultation03,evaluator_5,Omission,False,occasional heartburn
+day2_consultation03,evaluator_5,Omission,False,rennies
+day2_consultation03,evaluator_5,Omission,False,latex allergy
+day2_consultation03,evaluator_5,Omission,False,ives with partner
+day2_consultation05,evaluator_1,Incorrect,True,Started with
+day2_consultation05,evaluator_1,Incorrect,True,Then started
+day2_consultation05,evaluator_1,Incorrect,True,getting weaker.
+day2_consultation05,evaluator_1,Incorrect,True,No involvement of leg.
+day2_consultation05,evaluator_1,Incorrect,True,every 3-4 days.
+day2_consultation05,evaluator_1,Incorrect,True,No abnormal gait.
+day2_consultation05,evaluator_1,Incorrect,True,"PMH: diabetes, BP, cholesterol."
+day2_consultation05,evaluator_1,Omission,True,Episodes last for
+day2_consultation05,evaluator_1,Omission,True,the right arm is
+day2_consultation05,evaluator_1,Omission,False,Fit and well usually.
+day2_consultation05,evaluator_1,Omission,True,Episodes becoming More regular now.
+day2_consultation05,evaluator_1,Omission,True,with episodes lasting 2-4/7 which then improve again inbetween
+day2_consultation05,evaluator_1,Omission,False,Can't hold cup of coffee properly.
+day2_consultation05,evaluator_1,Omission,True,PMhistory
+day2_consultation05,evaluator_1,Omission,True,started by pt to help reduce his risk (own GP is not aware of this)..
+day2_consultation05,evaluator_1,Omission,True,no strokes.
+day2_consultation05,evaluator_1,Omission,True,"Alert and coherent over video call, no slurring"
+day2_consultation05,evaluator_2,Incorrect,False,every 3-4 days.
+day2_consultation05,evaluator_2,Incorrect,False,No abnormal gait
+day2_consultation05,evaluator_2,Incorrect,True,"diabetes, BP, cholesterol."
+day2_consultation05,evaluator_2,Omission,True,No visual problems. No dysphasia.
+day2_consultation05,evaluator_2,Omission,True,No difficulty swallowing unless during the episode.
+day2_consultation05,evaluator_2,Omission,True,Father has raised cholesterol.
+day2_consultation05,evaluator_2,Omission,True,PMH: nil
+day2_consultation05,evaluator_3,Incorrect,True,No involvement of leg.
+day2_consultation05,evaluator_3,Incorrect,True,every
+day2_consultation05,evaluator_3,Incorrect,True,No abnormal gait.
+day2_consultation05,evaluator_3,Incorrect,True,More regular now.
+day2_consultation05,evaluator_3,Incorrect,True,twice
+day2_consultation05,evaluator_3,Incorrect,True,No difficulty swallowing.
+day2_consultation05,evaluator_3,Incorrect,True,Wears glasses.
+day2_consultation05,evaluator_3,Incorrect,True,"PMH: diabetes, BP, cholesterol."
+day2_consultation05,evaluator_3,Omission,True,"Intermittent, increasingly frequent, episodes of"
+day2_consultation05,evaluator_3,Omission,True,with right hand pins and needles and right arm weakness
+day2_consultation05,evaluator_3,Omission,True,More recently with these episodes
+day2_consultation05,evaluator_3,Omission,True,"After which patient had cholesterole, diabetes and blood pressure check - all OK"
+day2_consultation05,evaluator_3,Omission,True,Self directed.
+day2_consultation05,evaluator_4,Incorrect,True,No involvement of leg.
+day2_consultation05,evaluator_4,Incorrect,True,No abnormal gait.
+day2_consultation05,evaluator_4,Incorrect,True,No difficulty swallowing.
+day2_consultation05,evaluator_4,Incorrect,False,"PMHx: diabetes, BP, cholesterol."
+day2_consultation05,evaluator_4,Omission,True,Sometimes nausea
+day2_consultation05,evaluator_4,Omission,True,"finds it difficult to drink, feels like something is in his throat"
+day2_consultation05,evaluator_4,Omission,True,States had check for cholesteriol/DM/PM after father had operation and was fine
+day2_consultation05,evaluator_5,Incorrect,True,No involvement of leg.
+day2_consultation05,evaluator_5,Incorrect,True,No abnormal gait
+day2_consultation05,evaluator_5,Incorrect,False,Once a month initially but now twice a day.
+day2_consultation05,evaluator_5,Incorrect,True,No difficulty swallowing.
+day2_consultation05,evaluator_5,Incorrect,False,"PMH: diabetes, BP, cholesterol."
+day2_consultation05,evaluator_5,Omission,True,finds it hard to swallow during the episode
+day2_consultation05,evaluator_5,Omission,True,no visual disturbances
+day2_consultation05,evaluator_5,Omission,False,Normal blood pressure
+day2_consultation06,evaluator_1,Incorrect,True,Past medical history: nil
+day2_consultation06,evaluator_1,Omission,True,sensation/soreness.
+day2_consultation06,evaluator_1,Omission,True,Over video call pt is not clearly SOB.
+day2_consultation06,evaluator_1,Omission,True,Alert and completing sentences
+day2_consultation06,evaluator_1,Omission,,Slight blotchy redness around the bite to pt
+day2_consultation06,evaluator_1,Omission,,Does not look swollen to him
+day2_consultation06,evaluator_1,Omission,,Looks ok over video call
+day2_consultation06,evaluator_1,Omission,,Oropharynx examined too
+day2_consultation06,evaluator_1,Omission,True,nil anaphylaxis.
+day2_consultation06,evaluator_1,Omission,True,eczema
+day2_consultation06,evaluator_1,Omission,True,no pet/dog/food allergies.
+day2_consultation06,evaluator_1,Omission,,occasionally feels anxious
+day2_consultation06,evaluator_1,Omission,True,DH: nil regular.
+day2_consultation06,evaluator_1,Omission,,no antihistamines tried.
+day2_consultation06,evaluator_1,Omission,,no meds for anxieties.
+day2_consultation06,evaluator_2,Incorrect,False,Past medical history: nil
+day2_consultation06,evaluator_2,Omission,False,eczema.
+day2_consultation06,evaluator_2,Omission,False,no swelling of lips on examination.
+day2_consultation06,evaluator_3,Incorrect,False,recently
+day2_consultation06,evaluator_3,Incorrect,True,no swelling of lips.
+day2_consultation06,evaluator_3,Incorrect,True,nil
+day2_consultation06,evaluator_3,Incorrect,True,acute illness.
+day2_consultation06,evaluator_3,Omission,True,Localised redness around site of bite
+day2_consultation06,evaluator_3,Omission,True,Tongue feels swollen
+day2_consultation06,evaluator_3,Omission,True,Lips feel sore to the right hand side
+day2_consultation06,evaluator_3,Omission,True,Does not feel acutely unwell with shortness of breath but anxious that it may get worse
+day2_consultation06,evaluator_3,Omission,True,Has not taken any antihistamines
+day2_consultation06,evaluator_3,Omission,True,No know pet or food allergies
+day2_consultation06,evaluator_3,Omission,True,Eczema. Occasional anxiety/panic attacks; never medicated.
+day2_consultation06,evaluator_3,Omission,True,Examination: lips do not appear swollen. No evidence of breathing difficulty.
+day2_consultation06,evaluator_4,Incorrect,True,no swelling of lips.
+day2_consultation06,evaluator_4,Incorrect,True,Past medical history: nil
+day2_consultation06,evaluator_4,Incorrect,False,No FHx of acute illness.
+day2_consultation06,evaluator_4,Omission,True,not taken anything for it yet
+day2_consultation06,evaluator_4,Omission,True,DIB doesn't feel acute
+day2_consultation06,evaluator_4,Omission,False,Has had eczema
+day2_consultation06,evaluator_4,Omission,False,does suffer with panic attacks/anxiety occasionally .
+day2_consultation06,evaluator_5,Incorrect,True,Past medical history: nil.
+day2_consultation06,evaluator_5,Omission,False,no swelling (of arm)
+day2_consultation06,evaluator_5,Omission,False,has not taken an antihistamine yet
+day2_consultation06,evaluator_5,Omission,True,Past medical history: eczema
+day2_consultation06,evaluator_5,Omission,False,no allergies to animals or food that he knows of
+day2_consultation07,evaluator_1,Incorrect,True,the this time.
+day2_consultation07,evaluator_1,Incorrect,True,non smoker.
+day2_consultation07,evaluator_1,Incorrect,True,and  diabetes.
+day2_consultation07,evaluator_1,Omission,False,diffuse feeling central chest pain.
+day2_consultation07,evaluator_1,Omission,False,left arm and shoulder pain too.
+day2_consultation07,evaluator_1,Omission,True,feels heart is beating faster with stress but no more than normal.
+day2_consultation07,evaluator_1,Omission,True,the this time.
+day2_consultation07,evaluator_1,Omission,True,smoking for the past 15 years. 10/day
+day2_consultation07,evaluator_1,Omission,True,no diabetes.
+day2_consultation07,evaluator_1,Omission,True,father died of heart problems ~60.
+day2_consultation07,evaluator_1,Omission,True,Mum with cardiac issues
+day2_consultation07,evaluator_1,Omission,True,Alert and coherent/completing sentences/not SOB over video
+day2_consultation07,evaluator_1,Omission,True,"aspirin allergy (""swells up a bit/not life threatening/mild reaction"")"
+day2_consultation07,evaluator_1,Omission,True,Has sx at present
+day2_consultation07,evaluator_2,Incorrect,False,not usual activity.
+day2_consultation07,evaluator_2,Incorrect,False,no some palpitations
+day2_consultation07,evaluator_2,Incorrect,False,non smoker.
+day2_consultation07,evaluator_2,Incorrect,True,diabetes
+day2_consultation07,evaluator_2,Omission,False,father died of MI at age 60; mother had heart disease
+day2_consultation07,evaluator_2,Omission,True,allergic to aspirin.
+day2_consultation07,evaluator_2,Omission,True,"nausea, sob."
+day2_consultation07,evaluator_3,Incorrect,True,not usual activity.
+day2_consultation07,evaluator_3,Incorrect,True,no palpitations.
+day2_consultation07,evaluator_3,Incorrect,True,non smoker.
+day2_consultation07,evaluator_3,Incorrect,True,and diabetes.
+day2_consultation07,evaluator_3,Incorrect,True,father had heart problems
+day2_consultation07,evaluator_3,Omission,True,Does not do much exercise
+day2_consultation07,evaluator_3,Omission,True,Never had cholesterol checked
+day2_consultation07,evaluator_3,Omission,True,Not known diabetic
+day2_consultation07,evaluator_3,Omission,True,Father died of an MI in his 60s
+day2_consultation07,evaluator_3,Omission,True,Allergy to Aspirin (mild swelling)
+day2_consultation07,evaluator_4,Incorrect,True,non smoker.
+day2_consultation07,evaluator_4,Incorrect,True,h/o diabetes
+day2_consultation07,evaluator_4,Incorrect,True,alcohol
+day2_consultation07,evaluator_4,Omission,True,Nausea. No vomiting
+day2_consultation07,evaluator_4,Omission,True,"central,"
+day2_consultation07,evaluator_4,Omission,False,10 cigs a day
+day2_consultation07,evaluator_4,Omission,False,States is not diabetic and has not had cholesterol checked
+day2_consultation07,evaluator_4,Omission,True,"Allergic to aspirin - swelling, states not life threatening"
+day2_consultation07,evaluator_4,Omission,True,Father died of MI at around 60 years old and mother had heart problems .
+day2_consultation07,evaluator_5,Incorrect,True,non smoker.
+day2_consultation07,evaluator_5,Incorrect,False,and diabetes.
+day2_consultation07,evaluator_5,Omission,False,"nauseous, no vomiting"
+day2_consultation07,evaluator_5,Omission,False,not had his cholesterol checked
+day2_consultation07,evaluator_5,Omission,True,"Allergic to aspirin - swells up a bit, mild reaction"
+day2_consultation07,evaluator_5,Omission,True,father had heart problems. - MI and mother had heart problems
+day2_consultation08,evaluator_1,Incorrect,True,no other symptoms.
+day2_consultation08,evaluator_1,Incorrect,True,Meds amlodipine daily.
+day2_consultation08,evaluator_1,Omission,True,no new headaches.
+day2_consultation08,evaluator_1,Omission,True,usual (screen use/weather related)central headaches only.
+day2_consultation08,evaluator_1,Omission,True,returned from Vietnam 4/52 ago.
+day2_consultation08,evaluator_1,Omission,False,trekking/cycling
+day2_consultation08,evaluator_1,Omission,False,PMH: postural back pain
+day2_consultation08,evaluator_1,Omission,True,father passed away from MI in 60s.
+day2_consultation08,evaluator_1,Omission,True,DH: cerazette
+day2_consultation08,evaluator_1,Omission,True,works as a nurse and struggling at present.
+day2_consultation08,evaluator_2,Incorrect,False,Meds amlodipine
+day2_consultation08,evaluator_3,Incorrect,True,Meds amlodipine daily.
+day2_consultation08,evaluator_3,Omission,True,- ineffective.
+day2_consultation08,evaluator_3,Omission,True,which is not new
+day2_consultation08,evaluator_3,Omission,True,Returned 4 weeks ago
+day2_consultation08,evaluator_3,Omission,True,Whilst in Vietnam went on cycling trip
+day2_consultation08,evaluator_3,Omission,True,. from an MI
+day2_consultation08,evaluator_3,Omission,True,UTD with vaccinatons
+day2_consultation08,evaluator_3,Omission,True,DRUG Hx: Cerazette. NKDA
+day2_consultation08,evaluator_4,Incorrect,True,no other symptoms.
+day2_consultation08,evaluator_4,Incorrect,True,no migraines.
+day2_consultation08,evaluator_4,Incorrect,True,amlodipine daily.
+day2_consultation08,evaluator_4,Omission,False,"brings temperature down, but not resolving symptoms"
+day2_consultation08,evaluator_4,Omission,True,"gets 'normal headache'- central headache, related to screen use and weather patterns ."
+day2_consultation08,evaluator_4,Omission,True,came back 4 weeks ago.
+day2_consultation08,evaluator_4,Omission,True,Mixed country/city desitnations.
+day2_consultation08,evaluator_4,Omission,False,quite adventurous on holiday to Vietnam
+day2_consultation08,evaluator_4,Omission,False,thinks possible postural issue?
+day2_consultation08,evaluator_4,Omission,True,cerazette
+day2_consultation08,evaluator_4,Omission,False,struggling at work due to symptoms
+day2_consultation08,evaluator_4,Omission,False,vaccinations (inc hep B) up to date
+day2_consultation08,evaluator_4,Omission,True,from a MI.
+day2_consultation08,evaluator_5,Omission,True,no sore throat
+day2_consultation08,evaluator_5,Omission,True,central headache.which is her usual headache - has had this for years and no recent change
+day2_consultation08,evaluator_5,Omission,False,and came back 4 weeks ago
+day2_consultation08,evaluator_5,Omission,True,"recently been on a cycling trip, quite adventurous - cycling and trekking through farmland in Vietnam  (to specify that the trekking was in Vietnam)"
+day3_consultation03,evaluator_1,Incorrect,True,low in mood.
+day3_consultation03,evaluator_1,Incorrect,True,no weight loss.
+day3_consultation03,evaluator_1,Omission,True,(very poor phone line/should really have rebooked)
+day3_consultation03,evaluator_1,Omission,True,"palpitations with associated SOB eg when in a lift.,"
+day3_consultation03,evaluator_1,Omission,True,down
+day3_consultation03,evaluator_1,Omission,True,Denies depression on direct questioning/deflects question
+day3_consultation03,evaluator_1,Omission,,Wife complaining ?activities (poor phone line)
+day3_consultation03,evaluator_1,Omission,,Things ok at home
+day3_consultation03,evaluator_1,Omission,True,"changed law firms (works as a lawyer, likes working). Sx since then"
+day3_consultation03,evaluator_1,Omission,False,6 months
+day3_consultation03,evaluator_1,Omission,,lost approx < 1 stone.
+day3_consultation03,evaluator_1,Omission,True,(no recent blood tests)
+day3_consultation03,evaluator_1,Omission,True,.but not for 3.5/12 (when he changed doctors)
+day3_consultation03,evaluator_1,Omission,True,no palpitations.
+day3_consultation03,evaluator_2,Incorrect,False,you like your work.
+day3_consultation03,evaluator_2,Incorrect,False,no palpitations.
+day3_consultation03,evaluator_2,Omission,True,sx started 3.5 months ago following change of work place.
+day3_consultation03,evaluator_2,Omission,True,not been compliant with med and not up to date with bloods
+day3_consultation03,evaluator_3,Incorrect,True,started a while back.
+day3_consultation03,evaluator_3,Incorrect,True,low in mood.
+day3_consultation03,evaluator_3,Incorrect,True,no weight loss.
+day3_consultation03,evaluator_3,Incorrect,True,bowels ok.
+day3_consultation03,evaluator_3,Incorrect,True,no palpitations.
+day3_consultation03,evaluator_3,Omission,True,for the past three and a half months since moving to a new job in another law firm
+day3_consultation03,evaluator_3,Omission,True,"Feeling ""down"", ""low in energy"", ""out of place"""
+day3_consultation03,evaluator_3,Omission,True,"Partner has noticed changes  to ""night time activities"""
+day3_consultation03,evaluator_3,Omission,True,Able to walk a mile without feeling short of breath
+day3_consultation03,evaluator_3,Omission,True,Episodes of fast heat beat with associated shortness of breath when in a lift at work
+day3_consultation03,evaluator_3,Omission,True,Nausea; but no vomiting; worse at work
+day3_consultation03,evaluator_3,Omission,True,Approx. less than a stone weight loss over a six month period
+day3_consultation03,evaluator_3,Omission,True,Does not feel well enough to walk
+day3_consultation03,evaluator_3,Omission,True,Has not taken medication for approx. three and a half months
+day3_consultation03,evaluator_3,Omission,False,No history of acid reflux
+day3_consultation03,evaluator_3,Omission,True,Works as a lawyer
+day3_consultation03,evaluator_4,Incorrect,True,You are in Babylon.
+day3_consultation03,evaluator_4,Incorrect,True,low in mood.
+day3_consultation03,evaluator_4,Incorrect,True,no weight loss.
+day3_consultation03,evaluator_4,Incorrect,True,no palpitations.
+day3_consultation03,evaluator_4,Omission,False,works as a lawyer
+day3_consultation03,evaluator_4,Omission,True,Has nausea. No vomiting. No particular food trigger
+day3_consultation03,evaluator_4,Omission,False,Doesn't suffer with acid reflux
+day3_consultation03,evaluator_4,Omission,True,Symptoms started
+day3_consultation03,evaluator_4,Omission,True,over the last (6 months) has
+day3_consultation03,evaluator_4,Omission,True,no constipation
+day3_consultation03,evaluator_4,Omission,True,and palpitations when in lift
+day3_consultation03,evaluator_4,Omission,True,No SOB on walking (for eg: could walk a mile)
+day3_consultation03,evaluator_4,Omission,,"However, hasn't really been walking"
+day3_consultation03,evaluator_4,Omission,True,"However, hasn't been taking this regularly. ?Symptoms may be coinciding with not using thyroxine"
+day3_consultation03,evaluator_5,Incorrect,True,no weight loss.
+day3_consultation03,evaluator_5,Incorrect,True,no palpitations.
+day3_consultation03,evaluator_5,Omission,True,"feels nauseous and and again, no specific food triggers"
+day3_consultation03,evaluator_5,Omission,False,no acid reflux
+day3_consultation03,evaluator_5,Omission,True,(shortness of breath) and palpitations when he gets into a lift
+day3_consultation03,evaluator_5,Omission,False,Home life is ok
+day3_consultation03,evaluator_5,Omission,True,(thyroxine) but has not been taking it for 3 months
+day3_consultation03,evaluator_5,Omission,False,no recent blood tests
+day3_consultation04,evaluator_1,Incorrect,True,SEPTA
+day3_consultation04,evaluator_1,Incorrect,True,twice a day.
+day3_consultation04,evaluator_1,Incorrect,False,with honours
+day3_consultation04,evaluator_1,Incorrect,True,not done a lap since symptoms started.
+day3_consultation04,evaluator_1,Incorrect,,peak flow reading - normal until 30.
+day3_consultation04,evaluator_1,Incorrect,,peak flow reading - normal until 30. no fever.
+day3_consultation04,evaluator_1,Incorrect,,peak flow reading - normal until 30. peak flow reading - normal until 30. no fever.
+day3_consultation04,evaluator_1,Incorrect,True,nil.
+day3_consultation04,evaluator_1,Omission,False,Also found this
+day3_consultation04,evaluator_1,Omission,True,"clenil BD (compliant), cetraben."
+day3_consultation04,evaluator_1,Omission,True,NKDA
+day3_consultation04,evaluator_1,Omission,True,prior.
+day3_consultation04,evaluator_1,Omission,True,"FH: brother asthmatic, sister eczema"
+day3_consultation04,evaluator_2,Incorrect,False,last asthma review with nurse honours
+day3_consultation04,evaluator_2,Incorrect,False,peak flow reading - normal until 30.
+day3_consultation04,evaluator_2,Incorrect,False,meds- nil
+day3_consultation04,evaluator_2,Omission,True,normal peak flow about 380.
+day3_consultation04,evaluator_2,Omission,False,brother also has asthma.
+day3_consultation04,evaluator_2,Omission,False,cetraben
+day3_consultation04,evaluator_2,Omission,True,clenil
+day3_consultation04,evaluator_3,Incorrect,True,SEPTA
+day3_consultation04,evaluator_3,Incorrect,False,with honours
+day3_consultation04,evaluator_3,Incorrect,True,not done a lap since symptoms started.
+day3_consultation04,evaluator_3,Incorrect,,peak flow reading - normal until 30.
+day3_consultation04,evaluator_3,Incorrect,,peak flow reading - normal until 30. no fever.
+day3_consultation04,evaluator_3,Incorrect,,peak flow reading - normal until 30. peak flow reading - normal until 30. no fever.
+day3_consultation04,evaluator_3,Incorrect,True,meds- nil.
+day3_consultation04,evaluator_3,Omission,True,Now noticeable
+day3_consultation04,evaluator_3,Omission,True,Daily; twice a day and when symptommatic.
+day3_consultation04,evaluator_3,Omission,True,hayfever
+day3_consultation04,evaluator_3,Omission,True,and when required
+day3_consultation04,evaluator_3,Omission,True,or antibiotics
+day3_consultation04,evaluator_3,Omission,True,Normal peak flow 380
+day3_consultation04,evaluator_3,Omission,True,Drug Hx: Salbutamol. Clenil. Cetraben. Hydrocortisone.
+day3_consultation04,evaluator_3,Omission,True,Family Hx: Brother - Asthma. Sister - Eczema.
+day3_consultation04,evaluator_4,Incorrect,True,SEPTA
+day3_consultation04,evaluator_4,Incorrect,True,not admitted to hospital.
+day3_consultation04,evaluator_4,Incorrect,True,peak flow reading - normal until 30.
+day3_consultation04,evaluator_4,Incorrect,True,peak flow reading - normal until 30. no fever.
+day3_consultation04,evaluator_4,Incorrect,True,peak flow reading - normal until 30. peak flow reading - normal until 30. no fever.
+day3_consultation04,evaluator_4,Incorrect,True,meds- nil.
+day3_consultation04,evaluator_4,Incorrect,True,lap
+day3_consultation04,evaluator_4,Incorrect,True,with honours
+day3_consultation04,evaluator_4,Omission,True,normally
+day3_consultation04,evaluator_4,Omission,True,"Not SOB on walking, but is SOB when walking briskly."
+day3_consultation04,evaluator_4,Omission,True,"Meds: Salbutamol PRN, certraben, clenil (twice a day),"
+day3_consultation04,evaluator_4,Omission,True,Has not been previously admitted to hospital for asthma
+day3_consultation04,evaluator_4,Omission,True,or antibiotics needed (in the past)
+day3_consultation04,evaluator_4,Omission,True,Peakflow normally 380
+day3_consultation04,evaluator_4,Omission,True,FHx: Brother is asthmatic and Sister has eczema
+day3_consultation04,evaluator_5,Incorrect,True,DH: SEPTA
+day3_consultation04,evaluator_5,Omission,True,"DH:  cetraben, clenil inhaler"
+day3_consultation04,evaluator_5,Omission,False,(no oral steroids) or abx in past.
+day3_consultation04,evaluator_5,Omission,True,peak flow reading - 380
+day3_consultation04,evaluator_5,Omission,False,FH; brother has asthma and sister has eczema
+day3_consultation05,evaluator_1,Omission,True,when making breakfast.
+day3_consultation05,evaluator_1,Omission,True,/discharge/hearing loss.
+day3_consultation05,evaluator_1,Omission,True,no vomiting
+day3_consultation05,evaluator_2,Omission,False,started whilst making breakfast for husband.
+day3_consultation05,evaluator_2,Omission,True,No problems hearing
+day3_consultation05,evaluator_2,Omission,True,Nausea but no vomiting.
+day3_consultation05,evaluator_3,Incorrect,True,spiralling
+day3_consultation05,evaluator_3,Incorrect,True,This has been going on for a bit more now.
+day3_consultation05,evaluator_3,Omission,True,Sensation of the room spinning
+day3_consultation05,evaluator_3,Omission,True,Sx ongoing
+day3_consultation05,evaluator_3,Omission,True,Hearing normal
+day3_consultation05,evaluator_3,Omission,True,No recent URTI
+day3_consultation05,evaluator_3,Omission,True,Prior to this episode was feeling well
+day3_consultation05,evaluator_4,Incorrect,True,spiralling
+day3_consultation05,evaluator_4,Incorrect,True,This has been going on for a bit more now.
+day3_consultation05,evaluator_4,Omission,True,feels like room is spinning
+day3_consultation05,evaluator_4,Omission,True,Was making breakfast when it started
+day3_consultation05,evaluator_4,Omission,True,no cough/cold
+day3_consultation05,evaluator_4,Omission,True,no hearing loss
+day3_consultation05,evaluator_4,Omission,True,Is nauseous. No vomiting.
+day3_consultation05,evaluator_4,Omission,True,This episode has been going on for longer.
+day3_consultation05,evaluator_5,Omission,True,no ear discharge.
+day4_consultation01,evaluator_1,Incorrect,True,You were doing nothing strenuous at the time.
+day4_consultation01,evaluator_1,Incorrect,True,nil
+day4_consultation01,evaluator_1,Incorrect,True,breathing has remained the same.
+day4_consultation01,evaluator_1,Incorrect,True,pain radiating to back.
+day4_consultation01,evaluator_1,Omission,True,with no similar problems.
+day4_consultation01,evaluator_1,Omission,True,aspirin
+day4_consultation01,evaluator_1,Omission,True,Calf pain/leg swelling at times
+day4_consultation01,evaluator_1,Omission,True,SH: Lives with wife
+day4_consultation01,evaluator_2,Incorrect,True,allergy: nil
+day4_consultation01,evaluator_2,Incorrect,False,no some nausea.
+day4_consultation01,evaluator_2,Incorrect,False,left shoulder pain not radiating to back.
+day4_consultation01,evaluator_2,Omission,True,swollen ankles and calf pain of recent onset;
+day4_consultation01,evaluator_2,Omission,True,reduced ADL
+day4_consultation01,evaluator_2,Omission,False,social: lives with wife
+day4_consultation01,evaluator_3,Incorrect,True,You were doing nothing strenuous at the time.
+day4_consultation01,evaluator_3,Incorrect,True,nil
+day4_consultation01,evaluator_3,Incorrect,True,breathing has remained the same.
+day4_consultation01,evaluator_3,Incorrect,True,no pain.
+day4_consultation01,evaluator_3,Incorrect,,no nausea.
+day4_consultation01,evaluator_3,Incorrect,True,left shoulder pain radiating to back.
+day4_consultation01,evaluator_3,Omission,True,Background of SOBOE and
+day4_consultation01,evaluator_3,Omission,True,and walking up hills. Asx calf pain and leg swelling walking up stairs.
+day4_consultation01,evaluator_3,Omission,True,Central chest pain radiating to left shoulder
+day4_consultation01,evaluator_3,Omission,True,Social Hx: Lives at home with wife.
+day4_consultation01,evaluator_3,Omission,False,HTN
+day4_consultation01,evaluator_4,Incorrect,True,You were doing nothing strenuous at the time.
+day4_consultation01,evaluator_4,Incorrect,True,hobbies: gardening every other week.
+day4_consultation01,evaluator_4,Incorrect,True,allergy: nil.
+day4_consultation01,evaluator_4,Incorrect,True,no pain.
+day4_consultation01,evaluator_4,Incorrect,True,no nausea.
+day4_consultation01,evaluator_4,Incorrect,True,left shoulder pain radiating to back.
+day4_consultation01,evaluator_4,Omission,True,Radiates to left shoulder. When it started 7/10 - still the same
+day4_consultation01,evaluator_4,Omission,True,HTN
+day4_consultation01,evaluator_4,Omission,True,allergy: Aspirin
+day4_consultation01,evaluator_4,Omission,True,Recently hs noticed:
+day4_consultation01,evaluator_4,Omission,,difficulty (SOB) climbing stairs/going up a hill.
+day4_consultation01,evaluator_4,Omission,,Sometimes gets calf pain and swelling
+day4_consultation01,evaluator_5,Incorrect,False,You were doing nothing strenuous at the time.
+day4_consultation01,evaluator_5,Incorrect,True,allergy: nil
+day4_consultation01,evaluator_5,Incorrect,False,no nausea.
+day4_consultation01,evaluator_5,Omission,True,the pain is still present
+day4_consultation01,evaluator_5,Omission,True,allergy: aspirin allergy
+day4_consultation01,evaluator_5,Omission,True,has calf pain and leg swelling quite often
+day4_consultation01,evaluator_5,Omission,False,Lives with his wife
+day4_consultation02,evaluator_1,Incorrect,True,no nausea.
+day4_consultation02,evaluator_1,Incorrect,True,no unintentional weight loss.
+day4_consultation02,evaluator_1,Incorrect,True,short of breath once a day.
+day4_consultation02,evaluator_1,Omission,True,(?actually dyspnoea)
+day4_consultation02,evaluator_1,Omission,True,no radiation
+day4_consultation02,evaluator_1,Omission,True,compliant
+day4_consultation02,evaluator_2,Incorrect,True,no nausea.
+day4_consultation02,evaluator_2,Incorrect,True,no unintentional weight loss.
+day4_consultation02,evaluator_2,Incorrect,True,clothes feel looser.
+day4_consultation02,evaluator_2,Omission,True,some stress at work but normal for type of work (stress levels 7-8/10
+day4_consultation02,evaluator_2,Omission,False,unintentional about 5lbs
+day4_consultation02,evaluator_2,Omission,True,palpitations once a day.
+day4_consultation02,evaluator_3,Incorrect,True,feels heart is beating in the thoracic region.
+day4_consultation02,evaluator_3,Incorrect,True,not sure when headache will start.
+day4_consultation02,evaluator_3,Incorrect,True,stays there for a while.
+day4_consultation02,evaluator_3,Incorrect,True,no nausea.
+day4_consultation02,evaluator_3,Incorrect,True,50/50 sit at computer.
+day4_consultation02,evaluator_3,Incorrect,True,clothes feel looser.
+day4_consultation02,evaluator_3,Incorrect,True,no unintentional weight loss.
+day4_consultation02,evaluator_3,Incorrect,True,short of breath once a day.
+day4_consultation02,evaluator_3,Incorrect,True,drink once a week.
+day4_consultation02,evaluator_3,Omission,True,symptoms
+day4_consultation02,evaluator_3,Omission,True,headaches
+day4_consultation02,evaluator_3,Omission,True,Stress levels 7-8/10/always stressed
+day4_consultation02,evaluator_3,Omission,True,Works is a split between meeting and sat at laptop
+day4_consultation02,evaluator_3,Omission,True,5lbs unintentional weight loss; clothes fit normally; weight loss not commented on by others
+day4_consultation02,evaluator_3,Omission,True,"Feels like ""prickling"". No sx. to lower limbs."
+day4_consultation02,evaluator_3,Omission,True,Palpitations; once daily; possibly more; occurs when in the elevator at work.
+day4_consultation02,evaluator_3,Omission,True,Couple of glasses of wine per week.
+day4_consultation02,evaluator_4,Incorrect,True,especially when comes into elevator in the morning.
+day4_consultation02,evaluator_4,Incorrect,True,feels heart is beating in the thoracic region.
+day4_consultation02,evaluator_4,Incorrect,True,clothes feel looser.
+day4_consultation02,evaluator_4,Incorrect,True,no unintentional weight loss.
+day4_consultation02,evaluator_4,Omission,True,comes and goes
+day4_consultation02,evaluator_4,Omission,True,both sides
+day4_consultation02,evaluator_4,Omission,True,"When going into elevator in the morning - feels heart beating fast. Sometimes once a day, sometimes more."
+day4_consultation02,evaluator_4,Omission,True,"SOB at rest sometimes, not on exercise"
+day4_consultation02,evaluator_4,Omission,True,stress 7-8/10. Notmal for him
+day4_consultation02,evaluator_4,Omission,False,vs meeting people.
+day4_consultation02,evaluator_4,Omission,True,unintentional weight loss 5 pounds.
+day4_consultation02,evaluator_5,Incorrect,False,thoracic region.
+day4_consultation02,evaluator_5,Incorrect,False,no nausea.
+day4_consultation02,evaluator_5,Incorrect,False,clothes feel looser.
+day4_consultation02,evaluator_5,Incorrect,True,no unintentional weight loss.
+day4_consultation02,evaluator_5,Incorrect,False,short of breath once a day.
+day4_consultation02,evaluator_5,Omission,False,stress level is 7-8/10
+day4_consultation02,evaluator_5,Omission,True,no leg symptoms
+day4_consultation04,evaluator_1,Omission,True,current
+day4_consultation04,evaluator_1,Omission,True,Long runs can flare asthma sx
+day4_consultation04,evaluator_1,Omission,True,DH: blue inhaler last issued 2/12 ago.
+day4_consultation04,evaluator_1,Omission,,has needed oral steroids in the past.
+day4_consultation04,evaluator_1,Omission,,NKDA
+day4_consultation04,evaluator_2,Omission,True,since then wheezy and sob
+day4_consultation04,evaluator_2,Omission,True,has a prn blue inhaler;
+day4_consultation04,evaluator_2,Omission,True,when exercising can have return of asthma sx
+day4_consultation04,evaluator_2,Omission,True,last used inhaler a few months ago
+day4_consultation04,evaluator_2,Omission,True,has had steroids in the past for asthma
+day4_consultation04,evaluator_3,Omission,True,Wheeze started after and hour or so and gradually worsening
+day4_consultation04,evaluator_3,Omission,False,4-5 glasses of water per day
+day4_consultation04,evaluator_3,Omission,True,"Has needed steroids in the past. Uses a blue inhaler, last issue da couple of months ago, as required when running long distances."
+day4_consultation04,evaluator_3,Omission,True,NKDA
+day4_consultation04,evaluator_3,Omission,True,Has not tried any treatment
+day4_consultation04,evaluator_4,Incorrect,False,a bit
+day4_consultation04,evaluator_4,Omission,True,Sometimes if runs for long periods can start up a bit
+day4_consultation04,evaluator_4,Omission,,Has an inhaler from some months ago. Has previously taken steroids for asthma
+day4_consultation04,evaluator_4,Omission,True,NKDA
+day4_consultation04,evaluator_5,Omission,True,has an inhaler that she uses when required
+day4_consultation05,evaluator_1,Incorrect,True,no vomiting.
+day4_consultation05,evaluator_1,Incorrect,True,hayfever
+day4_consultation05,evaluator_1,Incorrect,True,salbutamol
+day4_consultation05,evaluator_1,Incorrect,True,plenty of
+day4_consultation05,evaluator_1,Incorrect,True,not eaten anything today.
+day4_consultation05,evaluator_1,Incorrect,False,but not sure if it was breakfast.
+day4_consultation05,evaluator_1,Incorrect,False,had some clothes on and then vomited.
+day4_consultation05,evaluator_1,Omission,True,?    ?trapped gas
+day4_consultation05,evaluator_1,Omission,True,uses inhaler (from abroad) when he is anxious. Ran out and tried a new inhaler from here.
+day4_consultation05,evaluator_1,Omission,True,Suprapubic
+day4_consultation05,evaluator_1,Omission,True,strawberries
+day4_consultation05,evaluator_1,Omission,True,No clear triggers identified
+day4_consultation05,evaluator_1,Omission,True,No more breathing difficulties than usual
+day4_consultation05,evaluator_1,Omission,True,FH: father died of colon ca 10 years ago
+day4_consultation05,evaluator_1,Omission,True,SH: unable to go to work since he has to stay near a toilet
+day4_consultation05,evaluator_2,Incorrect,True,pain on defecation
+day4_consultation05,evaluator_2,Incorrect,True,hayfever.
+day4_consultation05,evaluator_2,Omission,True,pain in centre below belly button.
+day4_consultation05,evaluator_3,Incorrect,True,no fever/sweats.
+day4_consultation05,evaluator_3,Incorrect,,not sure what could have caused it.
+day4_consultation05,evaluator_3,Incorrect,,pain on defecation and some vomiting for the past 3 days.
+day4_consultation05,evaluator_3,Incorrect,,no vomiting.
+day4_consultation05,evaluator_3,Incorrect,True,hayfever
+day4_consultation05,evaluator_3,Incorrect,True,"salbutamol, NKDA."
+day4_consultation05,evaluator_3,Incorrect,True,now
+day4_consultation05,evaluator_3,Incorrect,True,drinking plenty of water.
+day4_consultation05,evaluator_3,Incorrect,True,today
+day4_consultation05,evaluator_3,Incorrect,True,tried to eat something this morning but not sure if it was breakfast.
+day4_consultation05,evaluator_3,Incorrect,,had some clothes on and then vomited.
+day4_consultation05,evaluator_3,Incorrect,True,and walking
+day4_consultation05,evaluator_3,Incorrect,True,no fever.
+day4_consultation05,evaluator_3,Omission,True,After breakfast; has not vomited since.
+day4_consultation05,evaluator_3,Omission,True,E&D but has reduced oral intake and wonders if could be drinking more fluids.
+day4_consultation05,evaluator_3,Omission,True,Unsure if feverish; has been sweaty.
+day4_consultation05,evaluator_3,Omission,True,PMhx: Asthma on inhalers - recently changed to a new inhaler and wonders if they be a trigger for sx.
+day4_consultation05,evaluator_3,Omission,True,Asx. sensation of incomplete emptying of bowels.
+day4_consultation05,evaluator_3,Omission,True,Abdominal pain; below the umbilicus; can hear stomach cramps; no radiation; better after opening bowels; mild pain to palpation.
+day4_consultation05,evaluator_3,Omission,True,Family Hx: Father died of bowel cancer 10 years ago
+day4_consultation05,evaluator_4,Incorrect,True,no sweats
+day4_consultation05,evaluator_4,Incorrect,True,pain on defecation and
+day4_consultation05,evaluator_4,Incorrect,True,no vomiting.
+day4_consultation05,evaluator_4,Incorrect,True,hayfever.
+day4_consultation05,evaluator_4,Incorrect,True,"DH: salbutamol, NKDA."
+day4_consultation05,evaluator_4,Incorrect,True,drinking plenty of water.
+day4_consultation05,evaluator_4,Incorrect,True,today.
+day4_consultation05,evaluator_4,Incorrect,,tried to eat something this morning but not sure if it was breakfast.
+day4_consultation05,evaluator_4,Incorrect,,had some clothes on and then vomited.
+day4_consultation05,evaluator_4,Omission,True,"diarrhoea, abdominal pain and"
+day4_consultation05,evaluator_4,Omission,False,cannot go to work as needs to go frequently
+day4_consultation05,evaluator_4,Omission,True,Not sure if drinking enough water. Trying not to eat too much
+day4_consultation05,evaluator_4,Omission,True,in stool.
+day4_consultation05,evaluator_4,Omission,True,central under the belly button
+day4_consultation05,evaluator_4,Omission,,No radiation. Can hear stomach cramps.
+day4_consultation05,evaluator_4,Omission,True,Abdominal pain alleviated when opening bowels.
+day4_consultation05,evaluator_4,Omission,,?Possibly trapped gas
+day4_consultation05,evaluator_4,Omission,True,since had breakfast and vomited
+day4_consultation05,evaluator_4,Omission,True,no new breathing problems
+day4_consultation05,evaluator_4,Omission,False,Not walking far due to needing to go to the toilet
+day4_consultation05,evaluator_4,Omission,True,Does hurt a bit when pressing on stomach.
+day4_consultation05,evaluator_4,Omission,True,Has an allergy
+day4_consultation05,evaluator_4,Omission,True,Meds: Inhalers
+day4_consultation05,evaluator_4,Omission,,Uses inhaler from abroad. Inhaler ran out.
+day4_consultation05,evaluator_4,Omission,,Bought a new one - patient thought this could be the cause
+day4_consultation05,evaluator_4,Omission,True,FHx: Father died 10 years ago of bowel cancer
+day4_consultation05,evaluator_5,Incorrect,True,pain on defecation
+day4_consultation05,evaluator_5,Incorrect,False,hayfever
+day4_consultation05,evaluator_5,Incorrect,False,drinking plenty of water.
+day4_consultation05,evaluator_5,Incorrect,False,not eaten anything today.
+day4_consultation05,evaluator_5,Incorrect,False,had some clothes on and then vomited.
+day4_consultation05,evaluator_5,Omission,True,pain is central and cramping
+day4_consultation05,evaluator_5,Omission,True,no radiation
+day4_consultation05,evaluator_5,Omission,False,feels like needs to open bowels again soon after going
+day4_consultation05,evaluator_5,Omission,True,no fever
+day4_consultation05,evaluator_5,Omission,True,FH: father died from bowel cancer 10 years ago
+day4_consultation06,evaluator_1,Incorrect,True,painful
+day4_consultation06,evaluator_1,Incorrect,True,worst pain in life -
+day4_consultation06,evaluator_1,Incorrect,True,6 months ago.
+day4_consultation06,evaluator_1,Incorrect,True,across the head.
+day4_consultation06,evaluator_1,Incorrect,True,co-codamol
+day4_consultation06,evaluator_1,Omission,True,similar
+day4_consultation06,evaluator_1,Omission,True,Has vomited x2
+day4_consultation06,evaluator_1,Omission,False,tumour
+day4_consultation06,evaluator_1,Omission,True,Doubts she could be pregnant
+day4_consultation06,evaluator_2,Incorrect,True,worst pain in life
+day4_consultation06,evaluator_2,Incorrect,True,tried co-codamol
+day4_consultation06,evaluator_2,Incorrect,True,worried about brain injury
+day4_consultation06,evaluator_2,Omission,True,current headache severity 6/10
+day4_consultation06,evaluator_2,Omission,True,zigzag in vision.
+day4_consultation06,evaluator_2,Omission,True,paracetamol - didn't help.
+day4_consultation06,evaluator_2,Omission,True,vomited 2X already this morning
+day4_consultation06,evaluator_2,Omission,False,worried about tumour or stroke.
+day4_consultation06,evaluator_2,Omission,False,don't think you could be pregnant.
+day4_consultation06,evaluator_3,Incorrect,True,worst pain in life -
+day4_consultation06,evaluator_3,Incorrect,True,6 months ago.
+day4_consultation06,evaluator_3,Incorrect,True,across the head.
+day4_consultation06,evaluator_3,Incorrect,True,tried co-codamol - didn't help.
+day4_consultation06,evaluator_3,Omission,True,Sudden onset headache 4 hours ago
+day4_consultation06,evaluator_3,Omission,True,Pain 6/10
+day4_consultation06,evaluator_3,Omission,True,Tried paracetamol after an hour from onset of headache; ineffective
+day4_consultation06,evaluator_3,Omission,True,No chance of pregnancy
+day4_consultation06,evaluator_3,Omission,True,Vomited twice
+day4_consultation06,evaluator_3,Omission,True,and hypothyroidism
+day4_consultation06,evaluator_4,Incorrect,True,painful and
+day4_consultation06,evaluator_4,Incorrect,True,and painful.
+day4_consultation06,evaluator_4,Incorrect,True,worst pain in life - on a scale of 1-10.
+day4_consultation06,evaluator_4,Incorrect,True,6 months ago.
+day4_consultation06,evaluator_4,Incorrect,True,across the head.
+day4_consultation06,evaluator_4,Incorrect,True,co-codamol
+day4_consultation06,evaluator_4,Omission,True,Severe Headache
+day4_consultation06,evaluator_4,Omission,True,Zig zag lines
+day4_consultation06,evaluator_4,Omission,True,Feels dizzy
+day4_consultation06,evaluator_4,Omission,False,like this
+day4_consultation06,evaluator_4,Omission,True,Has vomited X2 already
+day4_consultation06,evaluator_4,Omission,False,"Tried paracetamol 3 hours ago, not worked"
+day4_consultation06,evaluator_4,Omission,True,States really doubts she could be pregnant
+day4_consultation06,evaluator_5,Incorrect,False,across the head.
+day4_consultation06,evaluator_5,Incorrect,False,tried co-codamol
+day4_consultation06,evaluator_5,Incorrect,False,never had a headache before.
+day4_consultation06,evaluator_5,Omission,True,severity of this headache is 6/10
+day4_consultation06,evaluator_5,Omission,True,has already vomited twice
+day4_consultation06,evaluator_5,Omission,True,No chance of pregnancy
+day4_consultation07,evaluator_1,Incorrect,True,has been using OTC cough medicine but not helping much.
+day4_consultation07,evaluator_1,Incorrect,True,no shortness of breath.
+day4_consultation07,evaluator_1,Incorrect,True,no
+day4_consultation07,evaluator_1,Incorrect,True,cough worse at night time.
+day4_consultation07,evaluator_1,Incorrect,True,ex smoker - Amsterdam.
+day4_consultation07,evaluator_1,Incorrect,True,"appetite ok,"
+day4_consultation07,evaluator_1,Omission,True,No diurnal variation
+day4_consultation07,evaluator_1,Omission,True,SOBOE but     with no problem.
+day4_consultation07,evaluator_1,Omission,True,2/7 been off work
+day4_consultation07,evaluator_1,Omission,True,Also some wheezing/intermittent headaches/some loss of appetite
+day4_consultation07,evaluator_1,Omission,True,Variable symptoms
+day4_consultation07,evaluator_1,Omission,True,clots
+day4_consultation07,evaluator_1,Omission,True,never smoked (1-2xs in Amsterdam only)
+day4_consultation07,evaluator_1,Omission,True,no asbestos exposure
+day4_consultation07,evaluator_1,Omission,True,Peanut allergy
+day4_consultation07,evaluator_1,Omission,True,No blood in sputum
+day4_consultation07,evaluator_1,Omission,False,Pt concerns: ?Ca/something serious
+day4_consultation07,evaluator_1,Omission,,Pt expectations: ?advice/script/sick note
+day4_consultation07,evaluator_2,Incorrect,True,nosome chest pain
+day4_consultation07,evaluator_2,Incorrect,True,ex non-smoke
+day4_consultation07,evaluator_2,Incorrect,False,appetite ok
+day4_consultation07,evaluator_2,Incorrect,True,cough worse at night time.
+day4_consultation07,evaluator_2,Omission,True,allergic to peanuts
+day4_consultation07,evaluator_2,Omission,False,some headaches.
+day4_consultation07,evaluator_2,Omission,True,no haemoptysis.
+day4_consultation07,evaluator_3,Incorrect,True,has been using OTC cough medicine but not helping much.
+day4_consultation07,evaluator_3,Incorrect,True,no shortness of breath.
+day4_consultation07,evaluator_3,Incorrect,True,no chest pain.
+day4_consultation07,evaluator_3,Incorrect,True,cough worse at night time.
+day4_consultation07,evaluator_3,Incorrect,True,up a flight of stairs.
+day4_consultation07,evaluator_3,Incorrect,True,ex smoker - Amsterdam.
+day4_consultation07,evaluator_3,Incorrect,True,no recent travel to Europe.
+day4_consultation07,evaluator_3,Omission,True,Cough dry; no worse at night
+day4_consultation07,evaluator_3,Omission,True,SOB started 3-4 days ago; has not affected walking or exercise
+day4_consultation07,evaluator_3,Omission,True,Wheeze
+day4_consultation07,evaluator_3,Omission,True,Reduced apeptite
+day4_consultation07,evaluator_3,Omission,True,Fever for the first 3-4 days of illness
+day4_consultation07,evaluator_3,Omission,True,Intermittent headache; asymtommatic at present
+day4_consultation07,evaluator_3,Omission,True,No haemoptysis
+day4_consultation07,evaluator_3,Omission,True,PMHx : Nil.
+day4_consultation07,evaluator_3,Omission,True,Allergy to Peanuts
+day4_consultation07,evaluator_3,Omission,True,Non-smoker
+day4_consultation07,evaluator_3,Omission,True,No asbestos exposure
+day4_consultation07,evaluator_3,Omission,False,Born in the USA; moved to the UK 12 years ago
+day4_consultation07,evaluator_3,Omission,True,Recent travel to Europe
+day4_consultation07,evaluator_4,Incorrect,True,has been using OTC cough medicine but not helping much.
+day4_consultation07,evaluator_4,Incorrect,True,no shortness of breath.
+day4_consultation07,evaluator_4,Incorrect,True,no chest pain.
+day4_consultation07,evaluator_4,Incorrect,True,cough worse at night time.
+day4_consultation07,evaluator_4,Incorrect,True,ex smoker - Amsterdam.
+day4_consultation07,evaluator_4,Incorrect,True,no recent travel to Europe.
+day4_consultation07,evaluator_4,Incorrect,False,hot and cold
+day4_consultation07,evaluator_4,Incorrect,False,appetite ok
+day4_consultation07,evaluator_4,Omission,True,No haemoptysis
+day4_consultation07,evaluator_4,Omission,True,Some wheeze and also chest pain
+day4_consultation07,evaluator_4,Omission,True,Has had SOB. Started about 3-4 days ago (after couhg). SOB on exercise/walking.
+day4_consultation07,evaluator_4,Omission,,Not stopped him from doing activitites
+day4_consultation07,evaluator_4,Omission,True,Headache on/off. No headache now
+day4_consultation07,evaluator_4,Omission,True,Symptoms are up and down
+day4_consultation07,evaluator_4,Omission,False,"Has googled symptoms - wants to make sure not TB, Cancer etc"
+day4_consultation07,evaluator_4,Omission,,Wants reassurance/sick note/advice
+day4_consultation07,evaluator_4,Omission,True,no exposure to asbestos
+day4_consultation07,evaluator_4,Omission,True,No personal or FHx of DVT/PEs
+day4_consultation07,evaluator_4,Omission,False,Non-smoker (once or twice in Amseterdam)
+day4_consultation07,evaluator_4,Omission,True,Allergic to peanuts
+day4_consultation07,evaluator_4,Omission,False,No significant travel history (has travelled to Europe)
+day4_consultation07,evaluator_5,Incorrect,True,no shortness of breath.
+day4_consultation07,evaluator_5,Incorrect,True,no chest pain.
+day4_consultation07,evaluator_5,Incorrect,True,cough is worse at night time.
+day4_consultation07,evaluator_5,Incorrect,True,ex smoker - Amsterdam.
+day4_consultation07,evaluator_5,Incorrect,False,no recent travel to Europe.
+day4_consultation07,evaluator_5,Incorrect,False,"appetite ok,"
+day4_consultation07,evaluator_5,Omission,False,cough is the same throughout the day
+day4_consultation07,evaluator_5,Omission,True,Allergic to peanuts
+day4_consultation07,evaluator_5,Omission,True,headaches on and off
+day4_consultation09,evaluator_1,Incorrect,False,calling from Buffalo.
+day4_consultation09,evaluator_1,Incorrect,True,"no shortness of breath, no cough, no fever, no vomiting, not unwell in self."
+day4_consultation09,evaluator_1,Incorrect,False,still has
+day4_consultation09,evaluator_1,Incorrect,True,not on ventolin currently.
+day4_consultation09,evaluator_1,Incorrect,True,without
+day4_consultation09,evaluator_1,Incorrect,True,"no breathlessness, no wheeze."
+day4_consultation09,evaluator_1,Omission,True,.improved but dry cough persisted
+day4_consultation09,evaluator_1,Omission,True,"Wheezing too, slightly worse at night"
+day4_consultation09,evaluator_1,Omission,True,Not felt like this for a long time
+day4_consultation09,evaluator_1,Omission,True,Was intubated at ~16/17yrs old due to asthma
+day4_consultation09,evaluator_1,Omission,True,childhood eczema/CMPA
+day4_consultation09,evaluator_1,Omission,True,clenil
+day4_consultation09,evaluator_1,Omission,False,has used oral steroids in the past.
+day4_consultation09,evaluator_1,Omission,True,has a spacer device but does not use it.
+day4_consultation09,evaluator_1,Omission,False,ran out/forgot to bring).
+day4_consultation09,evaluator_1,Omission,False,Pt concerns: ?asthma contributing.
+day4_consultation09,evaluator_1,Omission,,get some inhalers
+day4_consultation09,evaluator_2,Incorrect,True,no shortness of breath
+day4_consultation09,evaluator_2,Incorrect,True,no cough.
+day4_consultation09,evaluator_2,Incorrect,True,not unwell in self.
+day4_consultation09,evaluator_2,Incorrect,True,"no breathlessness, no wheeze."
+day4_consultation09,evaluator_2,Omission,False,previous milk protein allergy as a child as well as eczema
+day4_consultation09,evaluator_2,Omission,True,clenil
+day4_consultation09,evaluator_3,Incorrect,True,"no shortness of breath, no cough, no fever, no vomiting, not unwell in self."
+day4_consultation09,evaluator_3,Incorrect,True,"no pain, no cough."
+day4_consultation09,evaluator_3,Incorrect,True,still has symptoms of a cold.
+day4_consultation09,evaluator_3,Incorrect,True,not on ventolin currently.
+day4_consultation09,evaluator_3,Incorrect,True,able to walk up stairs without getting short of breath
+day4_consultation09,evaluator_3,Incorrect,True,"no breathlessness, no wheeze."
+day4_consultation09,evaluator_3,Omission,True,Last week - which are now better but breathing is worse.
+day4_consultation09,evaluator_3,Omission,True,SOB - not at rest; noticeable when walking up stairs
+day4_consultation09,evaluator_3,Omission,True,Wheeze
+day4_consultation09,evaluator_3,Omission,True,Intubation at 16-17 for asthma. No exacerbations since. Has probably had steroids int he past.
+day4_consultation09,evaluator_3,Omission,,CMPA and Eczema as a child.
+day4_consultation09,evaluator_3,Omission,True,Clenil inhaler.
+day4_consultation09,evaluator_4,Incorrect,True,calling from Buffalo.
+day4_consultation09,evaluator_4,Incorrect,True,since this morning.
+day4_consultation09,evaluator_4,Incorrect,True,"feeling since this morning,"
+day4_consultation09,evaluator_4,Incorrect,True,"no shortness of breath, no cough, no fever, no vomiting, not unwell in self."
+day4_consultation09,evaluator_4,Incorrect,True,no cough.
+day4_consultation09,evaluator_4,Incorrect,True,able to walk up stairs without getting short of breath.
+day4_consultation09,evaluator_4,Incorrect,True,"no breathlessness, no wheeze."
+day4_consultation09,evaluator_4,Omission,True,Feels wheezy.
+day4_consultation09,evaluator_4,Omission,True,Cough has persisted.
+day4_consultation09,evaluator_4,Omission,True,If walking up stairs is SOB.
+day4_consultation09,evaluator_4,Omission,True,Doesn't have peakflow with him.
+day4_consultation09,evaluator_4,Omission,True,Not had symptoms of tightness like this in a long time
+day4_consultation09,evaluator_4,Omission,True,Had milk protein allergy and eczema when younger
+day4_consultation09,evaluator_4,Omission,True,Not had asthma exacerabtion in a long time (not since high school). Was admitted/had tube down throat when in high school about 16-17 years old
+day4_consultation09,evaluator_4,Omission,,"Can't remember if had steroids in the past, states probably"
+day4_consultation09,evaluator_4,Omission,True,clenil inhaler
+day4_consultation09,evaluator_4,Omission,True,They have run out
+day4_consultation09,evaluator_4,Omission,False,Wants to know he is okay
+day4_consultation09,evaluator_5,Incorrect,True,no shortness of breath
+day4_consultation09,evaluator_5,Incorrect,False,cough worse at night time.
+day4_consultation09,evaluator_5,Incorrect,True,able to walk up stairs without getting short of breath.
+day4_consultation09,evaluator_5,Incorrect,True,no cough
+day4_consultation09,evaluator_5,Incorrect,False,no fever
+day4_consultation09,evaluator_5,Incorrect,False,no vomiting
+day4_consultation09,evaluator_5,Incorrect,False,not unwell in self.
+day4_consultation09,evaluator_5,Omission,True,was admitted to hospital for asthma when younger
+day4_consultation09,evaluator_5,Omission,True,thinks he used steroids in the past
+day4_consultation09,evaluator_5,Omission,False,cows milk allergy and eczema in childhood
+day4_consultation09,evaluator_5,Omission,True,and clenil inhaler
+day4_consultation09,evaluator_5,Omission,False,cough consistent throughout the day
+day5_consultation01,evaluator_1,Incorrect,True,"like its popping,"
+day5_consultation01,evaluator_1,Incorrect,False,"comes and goes,"
+day5_consultation01,evaluator_1,Incorrect,True,nil
+day5_consultation01,evaluator_1,Omission,True,not
+day5_consultation01,evaluator_1,Omission,True,(although is better lying down).
+day5_consultation01,evaluator_1,Omission,True,No recent BP checks (~6/12 ago was normal at her pill check)
+day5_consultation01,evaluator_1,Omission,True,LMP 1/52 ago
+day5_consultation01,evaluator_1,Omission,True,Some stress at work
+day5_consultation01,evaluator_1,Omission,True,Paracetamol used.
+day5_consultation01,evaluator_1,Omission,,No NSAIDs recently
+day5_consultation01,evaluator_1,Omission,True,microgynon started ?years ago.
+day5_consultation01,evaluator_1,Omission,,no s.e's.
+day5_consultation01,evaluator_1,Omission,,nil else.
+day5_consultation01,evaluator_1,Omission,True,no drugs
+day5_consultation01,evaluator_1,Omission,True,?  (feels sick with this)..
+day5_consultation01,evaluator_2,Incorrect,True,woke up this yesterday morning with a throbbing headache.
+day5_consultation01,evaluator_2,Incorrect,True,Meds - nil
+day5_consultation01,evaluator_2,Incorrect,True,been able to go to work.
+day5_consultation01,evaluator_2,Omission,True,no weakness/tingling in arms or legs.
+day5_consultation01,evaluator_2,Omission,True,not taken any nsaids so far for pain.
+day5_consultation01,evaluator_2,Omission,True,no recent BP.
+day5_consultation01,evaluator_2,Omission,True,on microgynon
+day5_consultation01,evaluator_2,Omission,True,no rec drug use.
+day5_consultation01,evaluator_3,Incorrect,True,this
+day5_consultation01,evaluator_3,Incorrect,True,popping
+day5_consultation01,evaluator_3,Incorrect,True,nil
+day5_consultation01,evaluator_3,Incorrect,False,normal amount of alcohol.
+day5_consultation01,evaluator_3,Omission,True,No focal upper or lower limb weakness or sensory deficit
+day5_consultation01,evaluator_3,Omission,True,No fever
+day5_consultation01,evaluator_3,Omission,True,No rash
+day5_consultation01,evaluator_3,Omission,True,LMP a week ago
+day5_consultation01,evaluator_3,Omission,True,preceding
+day5_consultation01,evaluator_3,Omission,True,makes it worse
+day5_consultation01,evaluator_3,Omission,True,PMHx : Nil
+day5_consultation01,evaluator_3,Omission,True,alcohol at the weekends. No receational drug use.
+day5_consultation01,evaluator_4,Incorrect,True,this morning
+day5_consultation01,evaluator_4,Incorrect,True,"like its popping,"
+day5_consultation01,evaluator_4,Incorrect,True,has been able to go to work.
+day5_consultation01,evaluator_4,Incorrect,True,Meds - nil
+day5_consultation01,evaluator_4,Incorrect,True,drink normal amount of alcohol.
+day5_consultation01,evaluator_4,Omission,True,LMP 1 week ago
+day5_consultation01,evaluator_4,Omission,True,"microgynon (started 6 years ago), no side effects reported"
+day5_consultation01,evaluator_4,Omission,True,"Had BP done 6 months ago with repeat prescriptions, no obvious issues"
+day5_consultation01,evaluator_4,Omission,True,"few drinks over the weekend, denies any drug use"
+day5_consultation01,evaluator_4,Omission,True,feels sick. Has had ibuprofen in the past .
+day5_consultation01,evaluator_5,Incorrect,False,feels like its popping
+day5_consultation01,evaluator_5,Incorrect,False,has been able to go to work.
+day5_consultation01,evaluator_5,Incorrect,False,Meds - nil
+day5_consultation01,evaluator_5,Omission,True,better when lying down
+day5_consultation01,evaluator_5,Omission,True,no fever
+day5_consultation01,evaluator_5,Omission,True,BPs have been fine in the past
+day5_consultation01,evaluator_5,Omission,False,been a bit stressed at work
+day5_consultation01,evaluator_5,Omission,True,Meds - microgynon
+day5_consultation01,evaluator_5,Omission,False,no ilicit drugs
+day5_consultation011,evaluator_1,Incorrect,True,no pain when running.
+day5_consultation011,evaluator_1,Incorrect,True,no swelling in
+day5_consultation011,evaluator_1,Incorrect,,the knee.
+day5_consultation011,evaluator_1,Incorrect,True,some swelling in the calf.
+day5_consultation011,evaluator_1,Incorrect,True,no swelling of the lower legs.
+day5_consultation011,evaluator_1,Incorrect,True,acid reflux.
+day5_consultation011,evaluator_1,Omission,True,1/12
+day5_consultation011,evaluator_1,Omission,True,No giving way/unstable knees
+day5_consultation011,evaluator_1,Omission,True,No other joint affected
+day5_consultation011,evaluator_1,Omission,,Any knee swelling settles with ice
+day5_consultation011,evaluator_1,Omission,True,Any knee swelling settles with ice
+day5_consultation011,evaluator_1,Omission,True,Some ankle swelling when stood for a while
+day5_consultation011,evaluator_1,Omission,,Unsure if pitting (slight indentation from socks)
+day5_consultation011,evaluator_1,Omission,True,PMH: nil joint related.
+day5_consultation011,evaluator_1,Omission,,far sighted/prior laser surgery.
+day5_consultation011,evaluator_1,Omission,,previous UTI.
+day5_consultation011,evaluator_1,Omission,,nil else
+day5_consultation011,evaluator_1,Omission,True,.Aleve prn.
+day5_consultation011,evaluator_1,Omission,,xanax prn for sleep. prn
+day5_consultation011,evaluator_1,Omission,True,SH: gym a few times a week.
+day5_consultation011,evaluator_1,Omission,,occasional cannabis
+day5_consultation011,evaluator_2,Incorrect,True,some swelling in the calf.
+day5_consultation011,evaluator_2,Incorrect,False,acid reflux.
+day5_consultation011,evaluator_2,Incorrect,True,no swelling in the knee
+day5_consultation011,evaluator_2,Omission,True,ankle swelling
+day5_consultation011,evaluator_2,Omission,True,no calf pain.
+day5_consultation011,evaluator_2,Omission,True,"pmhx: laser eye surgery for far sightedness, kidney problems"
+day5_consultation011,evaluator_2,Omission,True,right worse than left.
+day5_consultation011,evaluator_2,Omission,True,swelling in the knee initially; settles with ice.
+day5_consultation011,evaluator_3,Incorrect,True,very far
+day5_consultation011,evaluator_3,Incorrect,True,also gets tingling in toes.
+day5_consultation011,evaluator_3,Incorrect,True,can run through the pain.
+day5_consultation011,evaluator_3,Incorrect,True,.following a run; since settled with ice
+day5_consultation011,evaluator_3,Incorrect,True,some swelling in the calf.
+day5_consultation011,evaluator_3,Incorrect,True,no swelling of the lower legs.
+day5_consultation011,evaluator_3,Omission,True,more than 20mins
+day5_consultation011,evaluator_3,Omission,True,Isolated episode of self-limiting tingling sensation in right toe after a run
+day5_consultation011,evaluator_3,Omission,True,Had to stop because of the pain on most recent run
+day5_consultation011,evaluator_3,Omission,True,in the middle and moves
+day5_consultation011,evaluator_3,Omission,True,in knees.
+day5_consultation011,evaluator_3,Omission,True,.following a run; since settled with ice
+day5_consultation011,evaluator_3,Omission,True,Clicking of knees heard in the gym
+day5_consultation011,evaluator_3,Omission,True,as required
+day5_consultation011,evaluator_3,Omission,True,at present
+day5_consultation011,evaluator_3,Omission,True,Ankle swelling after prolonged periodsof standing
+day5_consultation011,evaluator_3,Omission,True,Xanax. Acetaminphen.
+day5_consultation011,evaluator_3,Omission,True,No hx of asthma or
+day5_consultation011,evaluator_3,Omission,True,Occasionally smokes cannabis.
+day5_consultation011,evaluator_3,Omission,True,PMHx: laser eye surgery. Possible kidney stones.
+day5_consultation011,evaluator_4,Incorrect,True,knees
+day5_consultation011,evaluator_4,Incorrect,True,also gets tingling in toes.
+day5_consultation011,evaluator_4,Incorrect,True,not sure kilometers and miles.
+day5_consultation011,evaluator_4,Incorrect,,can run through the pain.
+day5_consultation011,evaluator_4,Incorrect,True,no pain on flexion.
+day5_consultation011,evaluator_4,Incorrect,True,no pain when running.
+day5_consultation011,evaluator_4,Incorrect,True,no swelling in the knee.
+day5_consultation011,evaluator_4,Incorrect,True,some swelling in the calf.
+day5_consultation011,evaluator_4,Incorrect,True,no swelling of the lower legs.
+day5_consultation011,evaluator_4,Incorrect,True,no temperature of lower legs.
+day5_consultation011,evaluator_4,Incorrect,True,some tingling and numbness in the toes after the run.
+day5_consultation011,evaluator_4,Incorrect,True,acid reflux
+day5_consultation011,evaluator_4,Omission,True,Got tingling in the right toes on one epsiode
+day5_consultation011,evaluator_4,Omission,True,No issues with left knee - only right knee
+day5_consultation011,evaluator_4,Omission,True,symptoms in middle of the knee and can radiate to right of knee
+day5_consultation011,evaluator_4,Omission,True,possibly some fluid on the knee  was a bit swollen first time she ran
+day5_consultation011,evaluator_4,Omission,,but then she put ice on it and it went away.
+day5_consultation011,evaluator_4,Omission,True,no small swelling of hands/wrist/elbows
+day5_consultation011,evaluator_4,Omission,True,If is sitting and stands up no locking/symptoms
+day5_consultation011,evaluator_4,Omission,True,No pain in the back of the calf.
+day5_consultation011,evaluator_4,Omission,True,No tingling/numbness in foot now.
+day5_consultation011,evaluator_4,Omission,True,or joints of foot.
+day5_consultation011,evaluator_4,Omission,True,Sometimes if stands for a long time feet can become swollen
+day5_consultation011,evaluator_4,Omission,,When socks come off there is an indentation
+day5_consultation011,evaluator_4,Omission,True,No change in colour or temperature in lower legs
+day5_consultation011,evaluator_4,Omission,True,Plays a lot of sport. Currently training for marathon in June. Running 7-8 miles
+day5_consultation011,evaluator_4,Omission,,Started training about 1 month ago. Goes to the gym a few times a week
+day5_consultation011,evaluator_4,Omission,True,"?Aleve (unsure of name/spelling), Zanex PRN"
+day5_consultation011,evaluator_4,Omission,True,No acid reflux. No asthma.
+day5_consultation011,evaluator_4,Omission,True,"PMHx: Has had colds etc. Had LASIK surgery (far sighted), Had bad UTI previously"
+day5_consultation011,evaluator_4,Omission,,No significant joint problems before
+day5_consultation011,evaluator_4,Omission,True,Sometimes smokes a joint .
+day5_consultation011,evaluator_4,Omission,True,Currently not swollen/painful/not clicking
+day5_consultation011,evaluator_5,Incorrect,True,no pain when running.
+day5_consultation011,evaluator_5,Incorrect,False,acid reflux
+day5_consultation011,evaluator_5,Omission,True,some swelling in the lower leg/ankle after standing for long periods of time
+day5_consultation011,evaluator_5,Omission,True,no swelling of the lower legs.
+day5_consultation011,evaluator_5,Omission,True,no calf pain
+day5_consultation011,evaluator_5,Omission,True,.No stomach problems
+day5_consultation011,evaluator_5,Omission,False,prn xanex
+day5_consultation011,evaluator_5,Omission,False,sometimes smokes a joint
+day5_consultation012,evaluator_1,Incorrect,True,3
+day5_consultation012,evaluator_1,Incorrect,True,headache is getting worse.
+day5_consultation012,evaluator_1,Incorrect,True,frontal
+day5_consultation012,evaluator_1,Incorrect,True,feels like a pressure in the head.
+day5_consultation012,evaluator_1,Incorrect,True,feels dizzy and light headed.
+day5_consultation012,evaluator_1,Incorrect,True,not taken any painkillers.
+day5_consultation012,evaluator_1,Incorrect,True,worse at the end of the day.
+day5_consultation012,evaluator_1,Incorrect,False,partner
+day5_consultation012,evaluator_1,Omission,True,8/10.
+day5_consultation012,evaluator_1,Omission,True,No photophobia/ lights in vision
+day5_consultation012,evaluator_1,Omission,True,Neurofen did not help
+day5_consultation012,evaluator_1,Omission,True,No clear stressors/triggers
+day5_consultation012,evaluator_1,Omission,True,No recent BP check
+day5_consultation012,evaluator_1,Omission,True,PMH:  no stomach issues.
+day5_consultation012,evaluator_1,Omission,,no asthma.
+day5_consultation012,evaluator_1,Omission,,nil else
+day5_consultation012,evaluator_1,Omission,True,FH: mum hypertension/migraines
+day5_consultation012,evaluator_1,Omission,True,but sx do affect work..
+day5_consultation012,evaluator_2,Incorrect,True,headache for 3 days.
+day5_consultation012,evaluator_2,Incorrect,True,headache is frontal
+day5_consultation012,evaluator_2,Omission,True,severity is 8/10.
+day5_consultation012,evaluator_2,Omission,True,no positional changes affect headache.
+day5_consultation012,evaluator_2,Omission,True,mother has hx of migraines and htn
+day5_consultation012,evaluator_3,Incorrect,True,headache for 3 days.
+day5_consultation012,evaluator_3,Incorrect,,headache is getting worse.
+day5_consultation012,evaluator_3,Incorrect,,"headache is frontal and occipital, feels like a pressure in the head."
+day5_consultation012,evaluator_3,Incorrect,,"headache has been going on for 3 days, feels like its getting worse, feels dizzy and light headed."
+day5_consultation012,evaluator_3,Incorrect,True,not shivery or sweaty.
+day5_consultation012,evaluator_3,Incorrect,True,worse at the end of the day.
+day5_consultation012,evaluator_3,Incorrect,True,partner is a designer.
+day5_consultation012,evaluator_3,Omission,True,of the head
+day5_consultation012,evaluator_3,Omission,True,Tried Nurofen yesterday; ineffective
+day5_consultation012,evaluator_3,Omission,True,No photopobia
+day5_consultation012,evaluator_3,Omission,True,Finding it hard to do ADLs/work
+day5_consultation012,evaluator_3,Omission,True,No recent BP check
+day5_consultation012,evaluator_3,Omission,True,Works as a designer; lives with partner.
+day5_consultation012,evaluator_3,Omission,True,Family Hx: Mother - HTN and migraines.
+day5_consultation012,evaluator_4,Incorrect,True,or 3 days.
+day5_consultation012,evaluator_4,Incorrect,True,headache is getting worse.
+day5_consultation012,evaluator_4,Incorrect,True,headache is frontal
+day5_consultation012,evaluator_4,Incorrect,True,feels like a pressure in the head.
+day5_consultation012,evaluator_4,Incorrect,True,"headache has been going on for 3 days, feels like its getting worse, feels dizzy and light headed."
+day5_consultation012,evaluator_4,Incorrect,True,not taken any painkillers.
+day5_consultation012,evaluator_4,Incorrect,True,worse at the end of the day.
+day5_consultation012,evaluator_4,Incorrect,False,partner is a designer.
+day5_consultation012,evaluator_4,Omission,True,started yesterday mid morning
+day5_consultation012,evaluator_4,Omission,True,left side at the back
+day5_consultation012,evaluator_4,Omission,True,8/10
+day5_consultation012,evaluator_4,Omission,True,Took some neurofen yesterday - didn't really help
+day5_consultation012,evaluator_4,Omission,True,no pain over eyes.
+day5_consultation012,evaluator_4,Omission,True,no nausea
+day5_consultation012,evaluator_4,Omission,True,no funny lights. no sensitivity to lights
+day5_consultation012,evaluator_4,Omission,True,No difference if coughs/sneezes
+day5_consultation012,evaluator_4,Omission,True,Nil OTC other then ibuprofen
+day5_consultation012,evaluator_4,Omission,True,No asthma or stomach problems
+day5_consultation012,evaluator_4,Omission,False,Works as a designer
+day5_consultation012,evaluator_4,Omission,False,But finding it hard to do work or normal things
+day5_consultation012,evaluator_4,Omission,True,No increase in stress. No change in diet/lifestyle. No obvious cause/trigger
+day5_consultation012,evaluator_4,Omission,True,Fhx: Mother has HTN and gets migraines
+day5_consultation012,evaluator_4,Omission,True,Patient hasn't had BP checked recently
+day5_consultation012,evaluator_4,Omission,False,SHx: Lives with partner
+day5_consultation012,evaluator_5,Incorrect,True,headache for 3 days.
+day5_consultation012,evaluator_5,Incorrect,True,"headache is frontal and occipital, feels like a pressure in the head."
+day5_consultation012,evaluator_5,Incorrect,False,feels dizzy and light headed.
+day5_consultation012,evaluator_5,Incorrect,False,left side of back.
+day5_consultation012,evaluator_5,Incorrect,False,not taken any painkillers.
+day5_consultation012,evaluator_5,Incorrect,False,partner is a designer.
+day5_consultation012,evaluator_5,Omission,True,"headache is at the back of the head, throbbing"
+day5_consultation012,evaluator_5,Omission,True,no photophobia
+day5_consultation012,evaluator_5,Omission,True,took some neurofen but made no difference
+day5_consultation012,evaluator_5,Omission,True,Not had her BP checked
+day5_consultation012,evaluator_5,Omission,False,No changes to lifestyle/diet/stress
+day5_consultation012,evaluator_5,Omission,False,lives with partner
+day5_consultation02,evaluator_1,Incorrect,True,3 days.
+day5_consultation02,evaluator_1,Incorrect,True,no medical problems.
+day5_consultation02,evaluator_1,Incorrect,True,meds: nil.
+day5_consultation02,evaluator_1,Incorrect,True,allergies: nil.
+day5_consultation02,evaluator_1,Omission,True,loin
+day5_consultation02,evaluator_1,Omission,True,lower down.
+day5_consultation02,evaluator_1,Omission,True,in urine.
+day5_consultation02,evaluator_1,Omission,True,No triggers/dehydration/SI
+day5_consultation02,evaluator_1,Omission,True,PMH: IBS.
+day5_consultation02,evaluator_1,Omission,,nil else
+day5_consultation02,evaluator_1,Omission,True,mebeverine tds.
+day5_consultation02,evaluator_1,Omission,True,allergy to clindamycin
+day5_consultation02,evaluator_2,Incorrect,True,has been going on for 3 days.
+day5_consultation02,evaluator_2,Incorrect,True,no medical problems.
+day5_consultation02,evaluator_2,Incorrect,True,meds: nil
+day5_consultation02,evaluator_2,Incorrect,True,allergies: nil
+day5_consultation02,evaluator_2,Omission,False,mebeverine.
+day5_consultation02,evaluator_2,Omission,True,allergic to clindamycin
+day5_consultation02,evaluator_3,Incorrect,True,3
+day5_consultation02,evaluator_3,Incorrect,True,no medical problems.
+day5_consultation02,evaluator_3,Incorrect,True,meds: nil.
+day5_consultation02,evaluator_3,Incorrect,True,allergies: nil.
+day5_consultation02,evaluator_3,Omission,True,Intermittent
+day5_consultation02,evaluator_3,Omission,True,in the urine over the past six days
+day5_consultation02,evaluator_3,Omission,True,No loin pain
+day5_consultation02,evaluator_3,Omission,True,Has not been doing lots of exercise/no dehydrated/no regular sexual intercourse
+day5_consultation02,evaluator_3,Omission,True,PMHx: IBS
+day5_consultation02,evaluator_3,Omission,True,Drug Hx: Mebeverine 200mg TDS
+day5_consultation02,evaluator_3,Omission,True,Allergy to Clindamycin
+day5_consultation02,evaluator_4,Incorrect,True,has been going on for 3 days.
+day5_consultation02,evaluator_4,Incorrect,False,pain in tummy.
+day5_consultation02,evaluator_4,Incorrect,False,NRS.
+day5_consultation02,evaluator_4,Incorrect,True,no medical problems.
+day5_consultation02,evaluator_4,Incorrect,True,meds: nil.
+day5_consultation02,evaluator_4,Incorrect,True,allergies: nil.
+day5_consultation02,evaluator_4,Omission,True,lower loin pain
+day5_consultation02,evaluator_4,Omission,True,"Lower abdominal pain, central. 7/10. Comes and goes"
+day5_consultation02,evaluator_4,Omission,True,No obvious cause/trigger.
+day5_consultation02,evaluator_4,Omission,,No dehydration/regular sexual intercourse. Not had lots of exercise
+day5_consultation02,evaluator_4,Omission,True,PMHx: IBS
+day5_consultation02,evaluator_4,Omission,True,Meds: Mebeverine 200mg TDS
+day5_consultation02,evaluator_4,Omission,True,Allergic to Clindamycin
+day5_consultation02,evaluator_4,Omission,True,FHx: Nil significant reported
+day5_consultation02,evaluator_5,Incorrect,False,has been going on for 3 days.
+day5_consultation02,evaluator_5,Incorrect,True,no medical problems
+day5_consultation02,evaluator_5,Incorrect,True,meds: nil
+day5_consultation02,evaluator_5,Incorrect,True,allergies: nil
+day5_consultation02,evaluator_5,Omission,True,No loin pain
+day5_consultation02,evaluator_5,Omission,True,The pain comes and goes
+day5_consultation02,evaluator_5,Omission,False,Has IBS
+day5_consultation02,evaluator_5,Omission,True,meds: Mebeverine
+day5_consultation02,evaluator_5,Omission,True,Allergic to clindamycin
+day5_consultation02,evaluator_5,Omission,False,No relevant FH
+day5_consultation07,evaluator_1,Incorrect,True,no fever.
+day5_consultation07,evaluator_1,Incorrect,True,no
+day5_consultation07,evaluator_1,Incorrect,True,a difflam lamp.
+day5_consultation07,evaluator_1,Omission,True,Achy muscles
+day5_consultation07,evaluator_1,Omission,True,/changes in vision
+day5_consultation07,evaluator_1,Omission,True,prior
+day5_consultation07,evaluator_1,Omission,True,hayfever
+day5_consultation07,evaluator_1,Omission,True,3/52 had normal bloods for DM check
+day5_consultation07,evaluator_1,Omission,True,lisinopril 200
+day5_consultation07,evaluator_1,Omission,True,a while ago.
+day5_consultation07,evaluator_1,Omission,,unsure if stable
+day5_consultation07,evaluator_2,Incorrect,True,green sputum
+day5_consultation07,evaluator_2,Incorrect,True,does get wheezing on exertion.
+day5_consultation07,evaluator_2,Incorrect,True,no chest infection.
+day5_consultation07,evaluator_2,Incorrect,True,last BP check few weeks ago.
+day5_consultation07,evaluator_2,Incorrect,False,a difflam lamp.
+day5_consultation07,evaluator_2,Omission,False,hayfever.
+day5_consultation07,evaluator_2,Omission,True,lisnopril
+day5_consultation07,evaluator_2,Omission,False,lemsip
+day5_consultation07,evaluator_3,Incorrect,True,"green sputum,"
+day5_consultation07,evaluator_3,Incorrect,True,no fever.
+day5_consultation07,evaluator_3,Incorrect,True,does get wheezing on exertion.
+day5_consultation07,evaluator_3,Incorrect,True,few weeks
+day5_consultation07,evaluator_3,Incorrect,True,no alcohol.
+day5_consultation07,evaluator_3,Incorrect,True,has been using a difflam lamp.
+day5_consultation07,evaluator_3,Omission,True,No wheeze
+day5_consultation07,evaluator_3,Omission,True,Runny nose; green discharge
+day5_consultation07,evaluator_3,Omission,True,No sinus congestion/epistraxis
+day5_consultation07,evaluator_3,Omission,True,previous
+day5_consultation07,evaluator_3,Omission,True,- last blood 3/52 ago; normal. Hayfever
+day5_consultation07,evaluator_3,Omission,True,Linsinopril
+day5_consultation07,evaluator_3,Omission,True,some time
+day5_consultation07,evaluator_3,Omission,True,Weight stable
+day5_consultation07,evaluator_3,Omission,True,Occasional sherry
+day5_consultation07,evaluator_3,Omission,True,Has been taking Lemsip 2-3 times a day which has been helping
+day5_consultation07,evaluator_3,Omission,True,No headache/change in vision
+day5_consultation07,evaluator_4,Incorrect,True,no chest tightness.
+day5_consultation07,evaluator_4,Incorrect,True,green sputum
+day5_consultation07,evaluator_4,Incorrect,False,does get wheezing on exertion.
+day5_consultation07,evaluator_4,Incorrect,True,no chest infection.
+day5_consultation07,evaluator_4,Incorrect,True,few weeks ago.
+day5_consultation07,evaluator_4,Incorrect,True,no alcohol.
+day5_consultation07,evaluator_4,Incorrect,True,has been using a difflam lamp.
+day5_consultation07,evaluator_4,Omission,True,Not productive.
+day5_consultation07,evaluator_4,Omission,True,Has myalgia.
+day5_consultation07,evaluator_4,Omission,True,No pain on breathing
+day5_consultation07,evaluator_4,Omission,True,No obvious sinus issues
+day5_consultation07,evaluator_4,Omission,True,recorded
+day5_consultation07,evaluator_4,Omission,True,PU normally.
+day5_consultation07,evaluator_4,Omission,True,no changes in vision
+day5_consultation07,evaluator_4,Omission,True,hayfever. no known chest issues
+day5_consultation07,evaluator_4,Omission,True,lisinopril
+day5_consultation07,evaluator_4,Omission,True,Had a blood test for DM 3 weeks ago was normal.
+day5_consultation07,evaluator_4,Omission,True,weight has been stable
+day5_consultation07,evaluator_4,Omission,False,Drinks the odd sherry
+day5_consultation07,evaluator_4,Omission,False,Using Lemsip (2-3 a day) - has helped.
+day5_consultation07,evaluator_5,Incorrect,False,no chest infection
+day5_consultation07,evaluator_5,Omission,True,"green mucous from the nose,"
+day5_consultation07,evaluator_5,Omission,True,lisinopril
+day5_consultation07,evaluator_5,Omission,False,Some achey muscles
+day5_consultation08,evaluator_1,Incorrect,True,but not now.
+day5_consultation08,evaluator_1,Incorrect,False,meds stopped at age of *.
+day5_consultation08,evaluator_1,Omission,True,some difficulties communicating effectively today
+day5_consultation08,evaluator_1,Omission,True,(no icu).
+day5_consultation08,evaluator_1,Omission,False,Engineer
+day5_consultation08,evaluator_1,Omission,True,wheezy/SOB
+day5_consultation08,evaluator_2,Incorrect,True,meds stopped at age of *.
+day5_consultation08,evaluator_2,Incorrect,True,a fever.
+day5_consultation08,evaluator_2,Incorrect,True,"usually takes aspirin, but stopped this 3-4 years ago."
+day5_consultation08,evaluator_2,Incorrect,True,last 3 to 4 years - took salbutamol.
+day5_consultation08,evaluator_2,Omission,True,wheeze & SOB
+day5_consultation08,evaluator_2,Omission,False,eczema as a child
+day5_consultation08,evaluator_3,Incorrect,True,but not now.
+day5_consultation08,evaluator_3,Incorrect,True,hayfevere
+day5_consultation08,evaluator_3,Incorrect,True,at age of *.
+day5_consultation08,evaluator_3,Incorrect,True,"usually takes aspirin, but stopped this 3-4 years ago."
+day5_consultation08,evaluator_3,Incorrect,True,last 3 to 4 years - took salbutamol.
+day5_consultation08,evaluator_3,Incorrect,True,has high fever.
+day5_consultation08,evaluator_3,Incorrect,True,no energy
+day5_consultation08,evaluator_3,Incorrect,True,used to walk home but recently
+day5_consultation08,evaluator_3,Incorrect,True,feels short of breath when sitting
+day5_consultation08,evaluator_3,Omission,True,"Dry cough, wheeziness and SOB"
+day5_consultation08,evaluator_3,Omission,True,asthma
+day5_consultation08,evaluator_3,Omission,True,3-4 years ago
+day5_consultation08,evaluator_3,Omission,True,Temperature checked at home 37.0
+day5_consultation08,evaluator_3,Omission,True,every 2-3 days
+day5_consultation08,evaluator_3,Omission,True,Works as an engineer
+day5_consultation08,evaluator_3,Omission,True,PMHx: Hayfever; unmedicated.
+day5_consultation08,evaluator_3,Omission,True,No SOB at rest
+day5_consultation08,evaluator_4,Incorrect,True,but not now.
+day5_consultation08,evaluator_4,Incorrect,False,asthma inhaler
+day5_consultation08,evaluator_4,Incorrect,True,meds stopped at age of *.
+day5_consultation08,evaluator_4,Incorrect,True,and a fever.
+day5_consultation08,evaluator_4,Incorrect,True,"usually takes aspirin, but stopped this 3-4 years ago."
+day5_consultation08,evaluator_4,Incorrect,True,last 3 to 4 years - took salbutamol.
+day5_consultation08,evaluator_4,Incorrect,True,has high fever.
+day5_consultation08,evaluator_4,Incorrect,True,no energy.
+day5_consultation08,evaluator_4,Incorrect,True,feels short of breath when sitting
+day5_consultation08,evaluator_4,Omission,True,Wheezy/SOB
+day5_consultation08,evaluator_4,Omission,True,"PMHx: Asthma, eczema, hayfever"
+day5_consultation08,evaluator_4,Omission,True,not needed ICU
+day5_consultation08,evaluator_4,Omission,True,no spacer at home
+day5_consultation08,evaluator_4,Omission,False,every 2-3 days
+day5_consultation08,evaluator_4,Omission,False,works as an engineer
+day5_consultation08,evaluator_5,Incorrect,True,"usually takes aspirin, but stopped this 3-4 years ago."
+day5_consultation08,evaluator_5,Incorrect,False,no energy.
+day5_consultation08,evaluator_5,Incorrect,True,feels short of breath when sitting or walking.
+day5_consultation08,evaluator_5,Omission,True,PC: SOB and wheeze
+day5_consultation08,evaluator_5,Omission,False,used to take inhalers but stopped 3-4 years ago ? steroid ones
+day5_consultation08,evaluator_5,Omission,False,works as engineer
+day5_consultation08,evaluator_5,Omission,True,has been feeling short of breath when walking to work

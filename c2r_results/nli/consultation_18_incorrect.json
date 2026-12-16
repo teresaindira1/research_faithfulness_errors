@@ -1,0 +1,132 @@
+{
+  "consultation": 18,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Hearing loss and facial numbness\n.",
+      "category": "accurate",
+      "evidence": "Numbness involves the left ear region and left jawline.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "3 weeks L sided hearing loss and facial numbness.",
+      "category": "accurate",
+      "evidence": "Numbness involves the left ear region and left jawline.",
+      "score": 0.9081
+    },
+    {
+      "note_sentence": "Numbness around L ear and along jawline.",
+      "category": "accurate",
+      "evidence": "Patient reports facial numbness.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Numbness present most of the time.",
+      "category": "accurate",
+      "evidence": "Patient reports ongoing facial numbness present at the time of examination.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Occasionally notices ringing in L ear, associated with dizziness.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No ear discharge/ear pain/fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No weakness/numbness in rest of body.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness or numbness elsewhere in the body.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No difficulty swallowing/speaking.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty speaking.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vision normal.",
+      "category": "accurate",
+      "evidence": "Patient denies visual problems.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No itchiness in ear.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Does not use cotton buds.",
+      "category": "accurate",
+      "evidence": "Patient denies using cotton buds to clean ears.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Nasal polyps (occasional).",
+      "category": "accurate",
+      "evidence": "Patient has a history of nasal polyps.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Labyrinthitis (past).",
+      "category": "accurate",
+      "evidence": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nasal spray (prescription, name unknown, used as needed).",
+      "category": "accurate",
+      "evidence": "Patient was unable to recall the name of the nasal spray.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Rennie's (as needed from chemist).",
+      "category": "accurate",
+      "evidence": "Patient uses Rennie's antacid as needed.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Latex\n.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to latex.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Brother - Neurofibromatosis\n.",
+      "category": "accurate",
+      "evidence": "Patient's brother has neurofibromatosis.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Jockey.",
+      "category": "accurate",
+      "evidence": "Patient works as a jockey.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with partner.",
+      "category": "accurate",
+      "evidence": "Patient lives with a partner.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pets.",
+      "category": "accurate",
+      "evidence": "Patient denies having pets.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Symptoms impacting work and training due to occasional dizziness with ringing.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "score": 0.9998
+    }
+  ]
+}

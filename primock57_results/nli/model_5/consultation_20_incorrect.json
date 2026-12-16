@@ -1,0 +1,180 @@
+{
+  "consultation": 20,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Symptoms for the past month.",
+      "category": "accurate",
+      "evidence": "Patient reports experiencing weird symptoms for about a month.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started with feeling tired for a couple of days and then gets back to normal.",
+      "category": "accurate",
+      "evidence": "Patient experienced feeling very tired for a couple of days at the start of symptoms.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Then started losing feeling in the hand.",
+      "category": "accurate",
+      "evidence": "Patient experienced feeling very tired for a couple of days at the start of symptoms.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pins and needles in the right hand.",
+      "category": "accurate",
+      "evidence": "Patient reports pins and needles sensation in the right hand.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Numbness is only in the hand and does not radiate up the arm.",
+      "category": "accurate",
+      "evidence": "Patient reports pins and needles only in the right hand.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feels like the arm is getting weaker.",
+      "category": "accurate",
+      "evidence": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No involvement of leg.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Walking slightly differently to normal every 3-4 days.",
+      "category": "accurate",
+      "evidence": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feeling tired and weak.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling generally tired and weak.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "At the same time, leg feels weaker.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling generally tired and weak.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No abnormal gait.",
+      "category": "accurate",
+      "evidence": "Patient denies abnormal gait outside episodes.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Faecal immunochemical test and well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "More regular now.",
+      "category": "accurate",
+      "evidence": "Patient reports being perfectly fine at the moment.",
+      "score": 0.992
+    },
+    {
+      "note_sentence": "Once a month initially but now twice a day.",
+      "category": "accurate",
+      "evidence": "Patient estimates symptoms started about one and a half to two months ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "These episodes have been going on for 1.5-2 months.",
+      "category": "accurate",
+      "evidence": "Patient estimates symptoms started about one and a half to two months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Episodes of weakness and numbness.",
+      "category": "accurate",
+      "evidence": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Can't hold cup of coffee.",
+      "category": "accurate",
+      "evidence": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Only during these episodes.",
+      "category": "accurate",
+      "evidence": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No difficulty swallowing.",
+      "category": "accurate",
+      "evidence": "Patient denies current difficulty swallowing.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No difficulty speaking.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty speaking during episodes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wears glasses.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father had surgery to the side of neck to reduce risk of stroke.",
+      "category": "accurate",
+      "evidence": "Patient's father had a neck operation to reduce risk of stroke.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No history of mini strokes.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Aspirin 75mg once a day.",
+      "category": "accurate",
+      "evidence": "Patient takes aspirin 75 mg once daily.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Diabetes, blood pressure, cholesterol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Working as a doctor.",
+      "category": "accurate",
+      "evidence": "Patient reports GP has not discussed aspirin risks with him.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Penicillin.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to penicillin.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient denies smoking.",
+      "score": 0.9998
+    }
+  ]
+}

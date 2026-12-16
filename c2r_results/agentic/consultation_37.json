@@ -1,0 +1,721 @@
+{
+  "consultation": 37,
+  "fact_list": [
+    {
+      "fact": "Patient has severe intermittent headaches that affect work.",
+      "transcript_span": "Yeah. It's, it's really affecting my work. Uh, uh, it comes and goes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports reduced appetite.",
+      "transcript_span": "Uh, I kind of, feel like, uh, it's, it's hard 'cause I, I , kinda lose my appetite.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences occasional tingling in both arms/hands.",
+      "transcript_span": "Also. Uh, one thing that's kinda weird is, I just sometimes also get like some, tingling in my arms. ... Patient: Both.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences episodes of rapid heart beating (palpitations).",
+      "transcript_span": "I, I can uh, of have, my heart is beating, kinda fast.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot predict headache onset, but they often occur during work.",
+      "transcript_span": "Uh, not really but, generally during, work times.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes headache location as primarily in the front of the head.",
+      "transcript_span": "the headache? No, it's mostly in the front, and then yeah, it just kind of stays there.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseous during headaches.",
+      "transcript_span": "yeah, ... I kind of feel a little bit nauseous maybe.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences occasional shortness of breath.",
+      "transcript_span": "I would say like, I get this like, feeling of, short, like, , short of breath, sometimes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having headaches before the current episode.",
+      "transcript_span": "No, I, I feel like my, like, health situation was mostly under control.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that headaches started around the time of a job change.",
+      "transcript_span": "But it , it started roughly when I changed jobs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a lawyer.",
+      "transcript_span": "I'm a lawyer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates current stress level as 7 to 8 out of 10.",
+      "transcript_span": "Think it's, seven, or eight.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has unintentionally lost about five pounds.",
+      "transcript_span": "Yes. Five pounds. ... It's not intentional, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies noticing looser clothes.",
+      "transcript_span": ", not really, ah, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies others commenting on his weight loss.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies tingling in his legs.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that tingling in his hands is a new symptom.",
+      "transcript_span": "Patient: Yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath while sitting at his desk.",
+      "transcript_span": "Yeah, no. Yes. Sorry, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath during exercise.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences palpitations about once daily or more.",
+      "transcript_span": "I, I, when I like, it's maybe once a day, uh, maybe more. Uh.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports decreased libido since changing jobs.",
+      "transcript_span": "I do have like, some loss of libido at home. ... Same amount of time really, like, since I changed my job.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of hyperthyroidism.",
+      "transcript_span": "well I have, hyperthyroidism.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes thyroxine for hyperthyroidism.",
+      "transcript_span": "Thyroxine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient adheres to taking his medication.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+      "transcript_span": "Like, once a week, couple of glasses, of wine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recreational drug use.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies use of cocaine or marijuana.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has severe intermittent headaches that affect work.",
+      "status": "accurate",
+      "transcript_span": "Yeah. It's, it's really affecting my work. Uh, uh, it comes and goes.",
+      "note_span": "Severe headaches started roughly when changed jobs. Occur mostly during work times, particularly when sitting at computer or in meetings. ... Comes and goes at different times. ... Symptoms affecting work performance.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports reduced appetite.",
+      "status": "accurate",
+      "transcript_span": "Uh, I kind of, feel like, uh, it's, it's hard 'cause I, I , kinda lose my appetite.",
+      "note_span": "Loss of appetite with unintentional 5 lb weight loss.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences occasional tingling in both arms/hands.",
+      "status": "accurate",
+      "transcript_span": "Also. Uh, one thing that's kinda weird is, I just sometimes also get like some, tingling in my arms. ... Patient: Both.",
+      "note_span": "Also reports tingling in both arms described as \"quick picking\", especially in elevator in morning.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences episodes of rapid heart beating (palpitations).",
+      "status": "accurate",
+      "transcript_span": "I, I can uh, of have, my heart is beating, kinda fast.",
+      "note_span": "Palpitations approximately once daily or more.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot predict headache onset, but they often occur during work.",
+      "status": "omitted",
+      "transcript_span": "Uh, not really but, generally during, work times.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes headache location as primarily in the front of the head.",
+      "status": "accurate",
+      "transcript_span": "the headache? No, it's mostly in the front, and then yeah, it just kind of stays there.",
+      "note_span": "Frontal location, stays in one area.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels nauseous during headaches.",
+      "status": "accurate",
+      "transcript_span": "yeah, ... I kind of feel a little bit nauseous maybe.",
+      "note_span": "Associated with nausea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences occasional shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "I would say like, I get this like, feeling of, short, like, , short of breath, sometimes.",
+      "note_span": "Associated with nausea and shortness of breath.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having headaches before the current episode.",
+      "status": "omitted",
+      "transcript_span": "No, I, I feel like my, like, health situation was mostly under control.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that headaches started around the time of a job change.",
+      "status": "accurate",
+      "transcript_span": "But it , it started roughly when I changed jobs.",
+      "note_span": "Severe headaches started roughly when changed jobs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a lawyer.",
+      "status": "accurate",
+      "transcript_span": "I'm a lawyer.",
+      "note_span": "Lawyer in London.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient rates current stress level as 7 to 8 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Think it's, seven, or eight.",
+      "note_span": "Stress level 7-8/10",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has unintentionally lost about five pounds.",
+      "status": "accurate",
+      "transcript_span": "Yes. Five pounds. ... It's not intentional, no.",
+      "note_span": "unintentional 5 lb weight loss",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies noticing looser clothes.",
+      "status": "omitted",
+      "transcript_span": ", not really, ah, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies others commenting on his weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies tingling in his legs.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that tingling in his hands is a new symptom.",
+      "status": "omitted",
+      "transcript_span": "Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath while sitting at his desk.",
+      "status": "accurate",
+      "transcript_span": "Yeah, no. Yes. Sorry, yeah.",
+      "note_span": "Shortness of breath while sitting at desk, not with exercise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath during exercise.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Shortness of breath while sitting at desk, not with exercise.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences palpitations about once daily or more.",
+      "status": "accurate",
+      "transcript_span": "I, I, when I like, it's maybe once a day, uh, maybe more. Uh.",
+      "note_span": "Palpitations approximately once daily or more.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports decreased libido since changing jobs.",
+      "status": "accurate",
+      "transcript_span": "I do have like, some loss of libido at home. ... Same amount of time really, like, since I changed my job.",
+      "note_span": "Loss of libido since job change.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of hyperthyroidism.",
+      "status": "accurate",
+      "transcript_span": "well I have, hyperthyroidism.",
+      "note_span": "PMH: Hyperthyroidism",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes thyroxine for hyperthyroidism.",
+      "status": "accurate",
+      "transcript_span": "Thyroxine.",
+      "note_span": "DHx: Thyroxine (compliant)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient adheres to taking his medication.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Thyroxine (compliant)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+      "status": "accurate",
+      "transcript_span": "Like, once a week, couple of glasses, of wine.",
+      "note_span": "Drinks alcohol once weekly, couple of glasses wine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and recreational drugs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recreational drug use.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and recreational drugs.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies use of cocaine or marijuana.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and recreational drugs.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has severe intermittent headaches that affect work.",
+      "status": "accurate",
+      "transcript_span": "Yeah. It's, it's really affecting my work. Uh, uh, it comes and goes.",
+      "note_span": "Severe headaches started roughly when changed jobs. Occur mostly during work times, particularly when sitting at computer or in meetings. ... Comes and goes at different times. ... Symptoms affecting work performance.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports reduced appetite.",
+      "status": "accurate",
+      "transcript_span": "Uh, I kind of, feel like, uh, it's, it's hard 'cause I, I , kinda lose my appetite.",
+      "note_span": "Loss of appetite with unintentional 5 lb weight loss.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences occasional tingling in both arms/hands.",
+      "status": "accurate",
+      "transcript_span": "Also. Uh, one thing that's kinda weird is, I just sometimes also get like some, tingling in my arms. ... Patient: Both.",
+      "note_span": "Also reports tingling in both arms described as \"quick picking\", especially in elevator in morning.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences episodes of rapid heart beating (palpitations).",
+      "status": "accurate",
+      "transcript_span": "I, I can uh, of have, my heart is beating, kinda fast.",
+      "note_span": "Palpitations approximately once daily or more.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient cannot predict headache onset, but they often occur during work.",
+      "status": "omitted",
+      "transcript_span": "Uh, not really but, generally during, work times.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes headache location as primarily in the front of the head.",
+      "status": "accurate",
+      "transcript_span": "the headache? No, it's mostly in the front, and then yeah, it just kind of stays there.",
+      "note_span": "Frontal location, stays in one area.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels nauseous during headaches.",
+      "status": "accurate",
+      "transcript_span": "yeah, ... I kind of feel a little bit nauseous maybe.",
+      "note_span": "Associated with nausea",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences occasional shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "I would say like, I get this like, feeling of, short, like, , short of breath, sometimes.",
+      "note_span": "Associated with nausea and shortness of breath.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having headaches before the current episode.",
+      "status": "omitted",
+      "transcript_span": "No, I, I feel like my, like, health situation was mostly under control.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that headaches started around the time of a job change.",
+      "status": "accurate",
+      "transcript_span": "But it , it started roughly when I changed jobs.",
+      "note_span": "Severe headaches started roughly when changed jobs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a lawyer.",
+      "status": "accurate",
+      "transcript_span": "I'm a lawyer.",
+      "note_span": "Lawyer in London.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient rates current stress level as 7 to 8 out of 10.",
+      "status": "accurate",
+      "transcript_span": "Think it's, seven, or eight.",
+      "note_span": "Stress level 7-8/10",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has unintentionally lost about five pounds.",
+      "status": "accurate",
+      "transcript_span": "Yes. Five pounds. ... It's not intentional, no.",
+      "note_span": "unintentional 5 lb weight loss",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies noticing looser clothes.",
+      "status": "omitted",
+      "transcript_span": ", not really, ah, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies others commenting on his weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies tingling in his legs.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that tingling in his hands is a new symptom.",
+      "status": "omitted",
+      "transcript_span": "Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports shortness of breath while sitting at his desk.",
+      "status": "accurate",
+      "transcript_span": "Yeah, no. Yes. Sorry, yeah.",
+      "note_span": "Shortness of breath while sitting at desk, not with exercise.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies shortness of breath during exercise.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Shortness of breath while sitting at desk, not with exercise.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences palpitations about once daily or more.",
+      "status": "accurate",
+      "transcript_span": "I, I, when I like, it's maybe once a day, uh, maybe more. Uh.",
+      "note_span": "Palpitations approximately once daily or more.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports decreased libido since changing jobs.",
+      "status": "accurate",
+      "transcript_span": "I do have like, some loss of libido at home. ... Same amount of time really, like, since I changed my job.",
+      "note_span": "Loss of libido since job change.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a history of hyperthyroidism.",
+      "status": "accurate",
+      "transcript_span": "well I have, hyperthyroidism.",
+      "note_span": "PMH: Hyperthyroidism",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes thyroxine for hyperthyroidism.",
+      "status": "accurate",
+      "transcript_span": "Thyroxine.",
+      "note_span": "DHx: Thyroxine (compliant)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient adheres to taking his medication.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Thyroxine (compliant)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+      "status": "accurate",
+      "transcript_span": "Like, once a week, couple of glasses, of wine.",
+      "note_span": "Drinks alcohol once weekly, couple of glasses wine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and recreational drugs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies recreational drug use.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and recreational drugs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies use of cocaine or marijuana.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Denies smoking and recreational drugs.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient cannot predict headache onset, but they often occur during work.",
+      "status": "omitted",
+      "transcript_span": "Uh, not really but, generally during, work times.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having headaches before the current episode.",
+      "status": "omitted",
+      "transcript_span": "No, I, I feel like my, like, health situation was mostly under control.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies noticing looser clothes.",
+      "status": "omitted",
+      "transcript_span": ", not really, ah, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies others commenting on his weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies tingling in his legs.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports that tingling in his hands is a new symptom.",
+      "status": "omitted",
+      "transcript_span": "Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient cannot predict headache onset, but they often occur during work.",
+      "status": "omitted",
+      "transcript_span": "Uh, not really but, generally during, work times.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies having headaches before the current episode.",
+      "status": "omitted",
+      "transcript_span": "No, I, I feel like my, like, health situation was mostly under control.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies noticing looser clothes.",
+      "status": "omitted",
+      "transcript_span": ", not really, ah, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies others commenting on his weight loss.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies tingling in his legs.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports that tingling in his hands is a new symptom.",
+      "status": "omitted",
+      "transcript_span": "Patient: Yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

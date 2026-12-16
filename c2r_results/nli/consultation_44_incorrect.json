@@ -1,0 +1,144 @@
+{
+  "consultation": 44,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Chest tightness\n.",
+      "category": "accurate",
+      "evidence": "Patient reports chest tightness for about three hours.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "3 hours chest tightness.",
+      "category": "accurate",
+      "evidence": "Patient reports chest tightness for about three hours.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Associated with shortness of breath and cough.",
+      "category": "accurate",
+      "evidence": "Patient reports wheeze.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Non-productive cough.",
+      "category": "accurate",
+      "evidence": "Patient denies coughing up sputum.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wheezy.",
+      "category": "accurate",
+      "evidence": "Patient reports wheeze.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Recent cold last week with sore throat and runny nose, improving but cough persisting.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Cough slightly worse at night but generally consistent.",
+      "category": "accurate",
+      "evidence": "Patient reports wheeze.",
+      "score": 0.8586
+    },
+    {
+      "note_sentence": "Denies chest pain, describes as tight sensation, difficulty taking full breath.",
+      "category": "accurate",
+      "evidence": "Patient denies dyspnea at rest.",
+      "score": 0.9893
+    },
+    {
+      "note_sentence": "Not short of breath at rest.",
+      "category": "accurate",
+      "evidence": "Patient denies dyspnea at rest.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Becomes more short of breath on walking up stairs.",
+      "category": "accurate",
+      "evidence": "Patient reports increased shortness of breath when climbing stairs.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "States this is scariest episode in a long time.",
+      "category": "accurate",
+      "evidence": "Patient reports sore throat.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Asthma since childhood.",
+      "category": "accurate",
+      "evidence": "Patient was hospitalized for an asthma exacerbation in high school and required intubation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hayfever.",
+      "category": "accurate",
+      "evidence": "Patient has hay fever.",
+      "score": 0.9925
+    },
+    {
+      "note_sentence": "Dust allergies.",
+      "category": "accurate",
+      "evidence": "Patient has dust allergy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Childhood eczema.",
+      "category": "accurate",
+      "evidence": "Patient had eczema in childhood.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Childhood milk protein allergy.",
+      "category": "accurate",
+      "evidence": "Patient had a milk protein allergy in childhood.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Severe asthma exacerbation age 16-17 requiring hospital admission with intubation.",
+      "category": "accurate",
+      "evidence": "Patient was hospitalized for an asthma exacerbation in high school and required intubation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Salbutamol inhaler (Ventolin).",
+      "category": "accurate",
+      "evidence": "Patient uses Ventolin (salbutamol) inhaler.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Clenil Modulite inhaler.",
+      "category": "accurate",
+      "evidence": "Patient uses Clenil inhaler.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Ran out of both inhalers approximately 1 week ago whilst at university and has not been using them.",
+      "category": "accurate",
+      "evidence": "Patient has not used Ventolin or Clenil in the past week due to running out.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Mother - eczema.",
+      "category": "accurate",
+      "evidence": "Patient's mother has eczema.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Father - asthma.",
+      "category": "accurate",
+      "evidence": "Patient's father has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Currently at university.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

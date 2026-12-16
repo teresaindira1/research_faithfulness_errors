@@ -1,0 +1,125 @@
+{
+  "consultation": 17,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports swelling of the left elbow that began about one week ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Swelling on left elbow noticed approximately 1 week ago."
+    },
+    {
+      "fact": "Patient reports the elbow swelling is not painful.",
+      "status": "accurate",
+      "max_entailment": 0.9894,
+      "max_contradiction": 0.9996,
+      "evidence": "Non-painful."
+    },
+    {
+      "fact": "Patient reports the swelling feels slightly warm.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9996,
+      "evidence": "On examination: swelling present, area slightly warm compared to surrounding skin, tender next to swelling, dry skin noted on tip of elbow."
+    },
+    {
+      "fact": "Patient reports a sensation of a little fluid inside the elbow.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9983,
+      "evidence": "On examination: swelling present, area slightly warm compared to surrounding skin, tender next to swelling, dry skin noted on tip of elbow."
+    },
+    {
+      "fact": "Patient denies any injury to the left elbow.",
+      "status": "omitted",
+      "max_entailment": 0.1731,
+      "max_contradiction": 0.9995,
+      "evidence": "Swelling on left elbow noticed approximately 1 week ago."
+    },
+    {
+      "fact": "Patient denies having had similar elbow swelling before.",
+      "status": "accurate",
+      "max_entailment": 0.9076,
+      "max_contradiction": 0.9981,
+      "evidence": "No previous history of similar swelling."
+    },
+    {
+      "fact": "Patient is unsure about family history of rheumatologic diseases such as rheumatoid arthritis or lupus.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0125,
+      "evidence": "No rheumatological diseases reported."
+    },
+    {
+      "fact": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Osteoarthritis diagnosed by GP a few years ago."
+    },
+    {
+      "fact": "Patient is allergic to peanuts.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0027,
+      "evidence": "Peanut allergy."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0019,
+      "max_contradiction": 0.9986,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient denies taking any regular medication.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9904,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient denies having any other illnesses.",
+      "status": "accurate",
+      "max_entailment": 0.9986,
+      "max_contradiction": 0.9973,
+      "evidence": "No rheumatological diseases reported."
+    },
+    {
+      "fact": "Patient denies having eczema.",
+      "status": "accurate",
+      "max_entailment": 0.7975,
+      "max_contradiction": 0.9996,
+      "evidence": "Left elbow examination: swelling visible, slightly warm, tender adjacent to swelling, dry skin on tip of elbow."
+    },
+    {
+      "fact": "Patient reports current skin dryness on the elbow.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "On examination: swelling present, area slightly warm compared to surrounding skin, tender next to swelling, dry skin noted on tip of elbow."
+    },
+    {
+      "fact": "Patient denies dry skin elsewhere on the body.",
+      "status": "accurate",
+      "max_entailment": 0.6192,
+      "max_contradiction": 0.9995,
+      "evidence": "Faecal immunochemical test and well, mobile and active."
+    },
+    {
+      "fact": "Patient reports being physically active, running two to three times per week.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9993,
+      "evidence": "Runs 2-3 times per week."
+    },
+    {
+      "fact": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Desk-based job, no physical demands."
+    }
+  ]
+}

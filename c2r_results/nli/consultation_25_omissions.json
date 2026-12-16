@@ -1,0 +1,223 @@
+{
+  "consultation": 25,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has a severe left-sided headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Woke at 5:30am with severe left-sided headache."
+    },
+    {
+      "fact": "Headache woke the patient at approximately 5:30\u202fam.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.8609,
+      "evidence": "Woke at 5:30am with severe left-sided headache."
+    },
+    {
+      "fact": "Headache is ongoing at the time of consultation.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9779,
+      "evidence": "Headache still present."
+    },
+    {
+      "fact": "Patient has a prior history of headaches that were less severe and usually involved the front of the head bilaterally.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9994,
+      "evidence": "History of headaches but less severe and typically frontal/bilateral, not unilateral."
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No neck stiffness/fever."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9936,
+      "max_contradiction": 0.9996,
+      "evidence": "No neck stiffness/fever."
+    },
+    {
+      "fact": "Patient reports mild photophobia, with eyes feeling sore in bright light.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "Mild photosensitivity (eyes a bit sore but tolerable)."
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies nausea."
+    },
+    {
+      "fact": "Patient experienced brief dizziness on waking, which has since subsided.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.937,
+      "evidence": "Initial dizziness on waking, now subsided."
+    },
+    {
+      "fact": "Patient denies family history of migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9946,
+      "max_contradiction": 0.9994,
+      "evidence": "No FMH of migraines."
+    },
+    {
+      "fact": "Patient's mother has a history of anxiety.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0276,
+      "evidence": "Mother has history of anxiety."
+    },
+    {
+      "fact": "Patient reports work-related stress for approximately two months.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9969,
+      "evidence": "Work stress for ~2 months with late nights and backlog of work."
+    },
+    {
+      "fact": "Patient reports mood fluctuates with occasional frustration but not persistent anger or moodiness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.933,
+      "evidence": "Mood fluctuates with frustration during day but generally stable."
+    },
+    {
+      "fact": "Patient has been diagnosed with anxiety for about two years.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Anxiety for 2 years."
+    },
+    {
+      "fact": "Patient is currently taking sertraline.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0155,
+      "evidence": "Sertraline."
+    },
+    {
+      "fact": "Patient reports occasional anxiety at work but not severe.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9979,
+      "evidence": "Feels some work-related anxiety but not massively anxious overall."
+    },
+    {
+      "fact": "Patient denies suicidal thoughts.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies suicidal ideation."
+    },
+    {
+      "fact": "Patient reports headache is initially worsened when lying down, feeling sore, then improves after a short period.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9971,
+      "evidence": "Worse initially when lying down but improves with rest."
+    },
+    {
+      "fact": "Patient reports headache improves overall when lying down.",
+      "status": "omitted",
+      "max_entailment": 0.0383,
+      "max_contradiction": 0.9415,
+      "evidence": "Worse initially when lying down but improves with rest."
+    },
+    {
+      "fact": "Patient has taken paracetamol for the headache.",
+      "status": "omitted",
+      "max_entailment": 0.0224,
+      "max_contradiction": 0.1825,
+      "evidence": "Paracetamol this morning."
+    },
+    {
+      "fact": "Patient reports paracetamol provided no relief.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9653,
+      "evidence": "Took Paracetamol this morning with no relief."
+    },
+    {
+      "fact": "Patient reports no other illnesses.",
+      "status": "accurate",
+      "max_entailment": 0.9466,
+      "max_contradiction": 0.9997,
+      "evidence": "No FMH of migraines."
+    },
+    {
+      "fact": "Patient denies having hypertension.",
+      "status": "omitted",
+      "max_entailment": 0.0072,
+      "max_contradiction": 0.9989,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient has never had blood pressure checked.",
+      "status": "accurate",
+      "max_entailment": 0.5141,
+      "max_contradiction": 0.9996,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient reports no other current medications besides sertraline and paracetamol.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9987,
+      "evidence": "No known drug allergies"
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9994,
+      "evidence": "No known drug allergies"
+    },
+    {
+      "fact": "Patient lives with his partner.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1195,
+      "evidence": "Lives with partner."
+    },
+    {
+      "fact": "Patient is a non-smoker.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0324,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient has a cat as a pet.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "Has cat."
+    },
+    {
+      "fact": "Patient tries to run at least three times per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "Exercises (running) 3x/week."
+    },
+    {
+      "fact": "Patient reports diet is not unhealthy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5371,
+      "evidence": "Diet adequate, not unhealthy."
+    }
+  ]
+}

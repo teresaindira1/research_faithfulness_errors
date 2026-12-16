@@ -1,0 +1,216 @@
+{
+  "consultation": 32,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports skin redness.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9994,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient reports skin soreness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Very itchy and dry all over body."
+    },
+    {
+      "fact": "Patient reports skin itchiness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient reports skin dryness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Very itchy and dry all over body."
+    },
+    {
+      "fact": "Patient reports rash on chest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient reports rash on hands.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient reports rash on arms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient reports rash on inside of elbows.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient states the inside of the elbows is the worst area.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Past few days noticed sore and red skin all over chest, hands, arms, and especially inside of elbows (worst area)."
+    },
+    {
+      "fact": "Patient denies weeping fluid from skin lesions.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "No scratch marks despite itchiness."
+    },
+    {
+      "fact": "Patient denies scratch marks on skin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No scratch marks despite itchiness."
+    },
+    {
+      "fact": "Patient denies thickened skin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No thickened or darkened skin."
+    },
+    {
+      "fact": "Patient has cracked skin areas.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Skin has cracks in some areas."
+    },
+    {
+      "fact": "Patient has a history of eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0015,
+      "evidence": "Eczema flare\n."
+    },
+    {
+      "fact": "Patient uses diprobase cream.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Currently using diprobase cream and dermal soap daily with no recent changes."
+    },
+    {
+      "fact": "Patient uses Dermal soap in the shower.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.9984,
+      "evidence": "Diprobase cream daily, dermal soap daily, hydrocortisone (steroid), previously tried cetirizine."
+    },
+    {
+      "fact": "Patient uses diprobase cream and Dermal soap daily.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "Currently using diprobase cream and dermal soap daily with no recent changes."
+    },
+    {
+      "fact": "Patient has used steroids for eczema in the past.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9982,
+      "evidence": "Diprobase cream daily, dermal soap daily, hydrocortisone (steroid), previously tried cetirizine."
+    },
+    {
+      "fact": "Patient is currently using over-the-counter hydrocortisone.",
+      "status": "omitted",
+      "max_entailment": 0.002,
+      "max_contradiction": 0.9995,
+      "evidence": "No allergies to medications."
+    },
+    {
+      "fact": "Patient was unable to identify the name of the steroid being used.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9846,
+      "evidence": "No allergies to medications."
+    },
+    {
+      "fact": "Patient has tried over-the-counter cetirizine antihistamine, which was ineffective.",
+      "status": "accurate",
+      "max_entailment": 0.9974,
+      "max_contradiction": 0.9863,
+      "evidence": "Previously tried over-the-counter antihistamine (cetirizine) which did not work."
+    },
+    {
+      "fact": "Patient is not currently taking antihistamines.",
+      "status": "accurate",
+      "max_entailment": 0.9543,
+      "max_contradiction": 0.9985,
+      "evidence": "Previously tried over-the-counter antihistamine (cetirizine) which did not work."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "No allergies to medications."
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.001,
+      "evidence": "Asthma (uses blue inhaler on and off during flares, breathing OK)."
+    },
+    {
+      "fact": "Patient uses a blue inhaler for asthma as needed, not daily.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9917,
+      "evidence": "Asthma (uses blue inhaler on and off during flares, breathing OK)."
+    },
+    {
+      "fact": "Patient reports breathing is okay except during asthma flare-ups.",
+      "status": "accurate",
+      "max_entailment": 0.9976,
+      "max_contradiction": 0.999,
+      "evidence": "No fever, no joint pains, feeling well otherwise."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever, no joint pains, feeling well otherwise."
+    },
+    {
+      "fact": "Patient denies joint pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever, no joint pains, feeling well otherwise."
+    },
+    {
+      "fact": "Patient's mother has migraine.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9589,
+      "evidence": "Mother has migraine and hypothyroidism."
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0013,
+      "evidence": "Mother has migraine and hypothyroidism."
+    }
+  ]
+}

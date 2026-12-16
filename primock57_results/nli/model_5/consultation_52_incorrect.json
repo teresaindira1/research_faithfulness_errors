@@ -1,0 +1,198 @@
+{
+  "consultation": 52,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Location - at home, is in a private place in which to consult.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Complains of dry cough, nasal congestion and nasal discharge.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Cough started 5 days ago.",
+      "category": "accurate",
+      "evidence": "Patient's cough started five days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Is coughing every 20-30 minutes at the moment.",
+      "category": "accurate",
+      "evidence": "Patient coughs every twenty to thirty minutes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has been coughing a lot for 5 days.",
+      "category": "accurate",
+      "evidence": "Patient's cough started five days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest tightness.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient denies shortness of breath.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No haemoptysis.",
+      "category": "accurate",
+      "evidence": "Patient denies blood from the nose.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Past medical history - type 2 diabetes mellitus.",
+      "category": "accurate",
+      "evidence": "Patient is taking metformin.",
+      "score": 0.8877
+    },
+    {
+      "note_sentence": "No blood in the sputum.",
+      "category": "accurate",
+      "evidence": "Patient does not produce phlegm when coughing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Green sputum, no blood visible.",
+      "category": "accurate",
+      "evidence": "Patient denies coughing up blood.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Had been feeling hot and cold.",
+      "category": "accurate",
+      "evidence": "Patient is unsure whether they have fever, reporting feeling hot and sometimes chilly.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Had some diarrhoea but settled.",
+      "category": "accurate",
+      "evidence": "Patient had diarrhoea when symptoms started but is unsure if it was associated; currently no diarrhoea.",
+      "score": 0.9916
+    },
+    {
+      "note_sentence": "Has been holding down fluids.",
+      "category": "accurate",
+      "evidence": "Patient coughs every twenty to thirty minutes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No rash.",
+      "category": "accurate",
+      "evidence": "Patient denies rash.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies headache.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Does get wheezing on exertion.",
+      "category": "accurate",
+      "evidence": "Patient experiences wheezing only with intense exercise.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest infection.",
+      "category": "accurate",
+      "evidence": "Patient denies regular chest infections.",
+      "score": 0.9967
+    },
+    {
+      "note_sentence": "Has hypertension and diabetes.",
+      "category": "accurate",
+      "evidence": "Patient checks diabetes and blood pressure regularly as advised by GP.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Meds - metformin.",
+      "category": "accurate",
+      "evidence": "Patient is taking metformin.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Last blood pressure check few weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient had a normal blood test three weeks ago.",
+      "score": 0.9935
+    },
+    {
+      "note_sentence": "No increased thirst.",
+      "category": "accurate",
+      "evidence": "Patient does not produce phlegm when coughing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Height - 5'5, weight - 65kg.",
+      "category": "accurate",
+      "evidence": "Patient's weight is sixty five kilograms.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No alcohol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives with partner and dog.",
+      "category": "accurate",
+      "evidence": "Patient lives with partner and dog.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as office manager.",
+      "category": "accurate",
+      "evidence": "Patient works as an office manager.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has been using a difflam lamp.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Allergies - nil.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.8883
+    }
+  ]
+}

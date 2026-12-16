@@ -1,0 +1,153 @@
+{
+  "consultation": 39,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Feeling a bit short of breath."
+    },
+    {
+      "fact": "Patient is 40 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0064,
+      "max_contradiction": 0.0391,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Wheezing started about two days ago.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.0035,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Patient suspects an allergy to dust.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0478,
+      "evidence": "Asthma as a child, hayfever."
+    },
+    {
+      "fact": "Wheezing began after approximately one hour of exposure.",
+      "status": "omitted",
+      "max_entailment": 0.0042,
+      "max_contradiction": 0.0759,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Wheezing worsens at night.",
+      "status": "accurate",
+      "max_entailment": 0.98,
+      "max_contradiction": 0.9954,
+      "evidence": "Worse at night."
+    },
+    {
+      "fact": "Patient has not taken any medication for the wheeze.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Patient feels short of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Worse today as finding it hard to breath and talk."
+    },
+    {
+      "fact": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "status": "accurate",
+      "max_entailment": 0.9816,
+      "max_contradiction": 0.127,
+      "evidence": "Worse today as finding it hard to breath and talk."
+    },
+    {
+      "fact": "Patient denies chest pain on deep breath.",
+      "status": "accurate",
+      "max_entailment": 0.9977,
+      "max_contradiction": 0.9997,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Patient denies dizziness.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "No dizziness."
+    },
+    {
+      "fact": "Patient drinks about four to five glasses of water per day.",
+      "status": "accurate",
+      "max_entailment": 0.9965,
+      "max_contradiction": 0.0044,
+      "evidence": "Eating and drinking well."
+    },
+    {
+      "fact": "Patient had asthma as a child.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0007,
+      "evidence": "Asthma as a child, hayfever."
+    },
+    {
+      "fact": "Patient experiences hay fever in the summer.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0033,
+      "evidence": "No dizziness."
+    },
+    {
+      "fact": "Patient does not take medication for hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9956,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Patient has an asthma inhaler and uses it.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.7972,
+      "evidence": "Not taken anything for the wheeze."
+    },
+    {
+      "fact": "Patient does not see a doctor regularly for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1254,
+      "evidence": "Does not see GP regularly for asthma."
+    },
+    {
+      "fact": "Patient reports no known other allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0105,
+      "max_contradiction": 0.9996,
+      "evidence": "Asthma as a child, hayfever."
+    },
+    {
+      "fact": "Patient lives minutes' drive away from a doctor's surgery.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0013,
+      "evidence": "2 days later still not going any better."
+    },
+    {
+      "fact": "Patient does not have any antihistamines at home.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.0336,
+      "evidence": "Triggered by cleaning the house - pt thinks may be allergic to dust."
+    },
+    {
+      "fact": "Patient has previously taken steroids for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.6221,
+      "max_contradiction": 0.3774,
+      "evidence": "Not taken anything for the wheeze."
+    }
+  ]
+}

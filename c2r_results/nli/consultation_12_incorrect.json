@@ -1,0 +1,150 @@
+{
+  "consultation": 12,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Diarrhoea\n.",
+      "category": "accurate",
+      "evidence": "Patient has had diarrhea for three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "3 days diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient has had diarrhea for three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started with vomiting couple of times, now resolved.",
+      "category": "accurate",
+      "evidence": "Patient had a couple of vomiting episodes that have resolved.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Currently 5-6 times daily, watery loose stools.",
+      "category": "accurate",
+      "evidence": "Patient passes stool five to six times per day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No blood in stools.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No abdominal pain.",
+      "category": "accurate",
+      "evidence": "Patient denies abdominal (tummy) pain.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "Feels very dehydrated - drinks fluids but goes to toilet and feels dehydrated again.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Minimal oral intake - not eating solids, poor appetite.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Initially felt warm/slight temperature at onset, now feels fine but very weak.",
+      "category": "accurate",
+      "evidence": "Patient feels very weak.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No headaches or muscle pains.",
+      "category": "accurate",
+      "evidence": "Patient denies headaches and muscle pains.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No recent takeaway/restaurant food.",
+      "category": "accurate",
+      "evidence": "Patient denies recent consumption of takeaway or restaurant food.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known contact with unwell persons.",
+      "category": "accurate",
+      "evidence": "Patient denies known recent exposure to anyone with diarrhea.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Onset while at home working on computer.",
+      "category": "accurate",
+      "evidence": "Patient works as a software engineer.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Asthma - uses blue inhaler infrequently.",
+      "category": "accurate",
+      "evidence": "Patient uses an inhaler infrequently as needed for asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Blue inhaler as needed.",
+      "category": "accurate",
+      "evidence": "Patient uses an inhaler infrequently as needed for asthma.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "No other medications.",
+      "category": "accurate",
+      "evidence": "Patient reports no other regular medications.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies known drug allergies.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Father - died of bowel cancer 10 years ago, previously had hypertension.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mother - type 2 diabetes.",
+      "category": "accurate",
+      "evidence": "Patient's mother has type 2 diabetes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Software engineer.",
+      "category": "accurate",
+      "evidence": "Patient works as a software engineer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has taken 3 days off work due to illness.",
+      "category": "accurate",
+      "evidence": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks alcohol infrequently/socially.",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol infrequently, socially.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    }
+  ]
+}

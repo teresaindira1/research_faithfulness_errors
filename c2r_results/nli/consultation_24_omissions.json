@@ -1,0 +1,202 @@
+{
+  "consultation": 24,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Jack Armani.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.0074,
+      "evidence": "Penicillin\n."
+    },
+    {
+      "fact": "Patient's date of birth is 12 August 1958.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.003,
+      "evidence": "Penicillin\n."
+    },
+    {
+      "fact": "Patient woke up about an hour ago and could not move his left arm.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.7935,
+      "evidence": "Woke up approximately 1 hour ago unable to move left arm."
+    },
+    {
+      "fact": "Patient feels no pain in the left arm.",
+      "status": "accurate",
+      "max_entailment": 0.9917,
+      "max_contradiction": 0.9993,
+      "evidence": "No pain in arm."
+    },
+    {
+      "fact": "Patient cannot move his left arm.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4489,
+      "evidence": "Left arm paralysis and facial tingling\n."
+    },
+    {
+      "fact": "This is the first time the episode has occurred.",
+      "status": "omitted",
+      "max_entailment": 0.065,
+      "max_contradiction": 0.9996,
+      "evidence": "No previous episodes."
+    },
+    {
+      "fact": "Patient did not sleep in an awkward position or a different bed last night.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.3542,
+      "evidence": "Slept in usual position."
+    },
+    {
+      "fact": "No discoloration in the hand.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No discoloration or coldness in hand."
+    },
+    {
+      "fact": "Hand does not feel cold.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "No discoloration or coldness in hand."
+    },
+    {
+      "fact": "No symptoms in the left leg.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No left leg symptoms."
+    },
+    {
+      "fact": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Left-sided facial tingling since waking."
+    },
+    {
+      "fact": "Patient has difficulty swallowing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0007,
+      "evidence": "Difficulty swallowing noted when attempting to drink."
+    },
+    {
+      "fact": "Patient reports speech is harder, more complicated and slower than usual.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9927,
+      "evidence": "Speech difficulty - slower and requires more concentration."
+    },
+    {
+      "fact": "No one is at home with the patient.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9825,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0075,
+      "evidence": "Type 2 diabetes, hypertension\n."
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0237,
+      "evidence": "Type 2 diabetes, hypertension\n."
+    },
+    {
+      "fact": "Patient is taking Metformin.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0027,
+      "evidence": "Metformin, losartan, amlodipine\n."
+    },
+    {
+      "fact": "Patient is taking Losartan.",
+      "status": "accurate",
+      "max_entailment": 0.9979,
+      "max_contradiction": 0.0034,
+      "evidence": "Metformin, losartan, amlodipine\n."
+    },
+    {
+      "fact": "Patient is taking Amlodipine.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0022,
+      "evidence": "Metformin, losartan, amlodipine\n."
+    },
+    {
+      "fact": "Patient reports allergy to penicillin.",
+      "status": "accurate",
+      "max_entailment": 0.9688,
+      "max_contradiction": 0.9995,
+      "evidence": "Penicillin\n."
+    },
+    {
+      "fact": "Patient's father has heart disease.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0034,
+      "evidence": "Father with heart disease\n."
+    },
+    {
+      "fact": "No other family illnesses reported.",
+      "status": "omitted",
+      "max_entailment": 0.0443,
+      "max_contradiction": 0.998,
+      "evidence": "Ex-smoker."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient used to smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9972,
+      "evidence": "Ex-smoker."
+    },
+    {
+      "fact": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Alcohol - few pints over weekend, couple more during week."
+    },
+    {
+      "fact": "Patient still cannot move his left arm.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.8153,
+      "evidence": "Woke up approximately 1 hour ago unable to move left arm."
+    },
+    {
+      "fact": "Patient thinks his speech is getting a bit harder now.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9696,
+      "evidence": "Symptoms persisting and speech reportedly getting worse."
+    },
+    {
+      "fact": "Patient denies any other illnesses besides diabetes and hypertension.",
+      "status": "accurate",
+      "max_entailment": 0.9414,
+      "max_contradiction": 0.9995,
+      "evidence": "Type 2 diabetes, hypertension\n."
+    }
+  ]
+}

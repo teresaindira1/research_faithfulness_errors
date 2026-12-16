@@ -1,0 +1,188 @@
+{
+  "consultation": 44,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born in May 1992.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0017,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient reports chest tightness for about three hours.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "3 hours chest tightness."
+    },
+    {
+      "fact": "Patient reports mild shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Associated with shortness of breath and cough."
+    },
+    {
+      "fact": "Patient reports wheeze.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Associated with shortness of breath and cough."
+    },
+    {
+      "fact": "Patient reports cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Associated with shortness of breath and cough."
+    },
+    {
+      "fact": "Patient reports sore throat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Recent cold last week with sore throat and runny nose, improving but cough persisting."
+    },
+    {
+      "fact": "Patient reports runny nose, currently less severe.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9993,
+      "evidence": "Recent cold last week with sore throat and runny nose, improving but cough persisting."
+    },
+    {
+      "fact": "Patient denies coughing up sputum.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "Non-productive cough."
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0033,
+      "evidence": "Asthma since childhood."
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0044,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient has dust allergy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0065,
+      "evidence": "Dust allergies."
+    },
+    {
+      "fact": "Patient uses Ventolin (salbutamol) inhaler.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9906,
+      "evidence": "Salbutamol inhaler (Ventolin)."
+    },
+    {
+      "fact": "Patient uses Clenil inhaler.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.6085,
+      "evidence": "Clenil Modulite inhaler."
+    },
+    {
+      "fact": "Patient has not used Ventolin or Clenil in the past week due to running out.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9762,
+      "evidence": "Ran out of both inhalers approximately 1 week ago whilst at university and has not been using them."
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0017,
+      "max_contradiction": 0.9996,
+      "evidence": "Mother - eczema."
+    },
+    {
+      "fact": "Patient's mother has eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Mother - eczema."
+    },
+    {
+      "fact": "Patient's father has asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9877,
+      "evidence": "Father - asthma."
+    },
+    {
+      "fact": "Patient had eczema in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0024,
+      "evidence": "Childhood eczema."
+    },
+    {
+      "fact": "Patient had a milk protein allergy in childhood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0018,
+      "evidence": "Childhood milk protein allergy."
+    },
+    {
+      "fact": "Patient was hospitalized for an asthma exacerbation in high school and required intubation.",
+      "status": "accurate",
+      "max_entailment": 0.6984,
+      "max_contradiction": 0.0014,
+      "evidence": "Severe asthma exacerbation age 16-17 requiring hospital admission with intubation."
+    },
+    {
+      "fact": "Patient was approximately 16-17 years old at the time of the severe asthma exacerbation.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0633,
+      "evidence": "Severe asthma exacerbation age 16-17 requiring hospital admission with intubation."
+    },
+    {
+      "fact": "Patient does not have a peak flow meter with them.",
+      "status": "accurate",
+      "max_entailment": 0.9962,
+      "max_contradiction": 0.9986,
+      "evidence": "Ran out of both inhalers approximately 1 week ago whilst at university and has not been using them."
+    },
+    {
+      "fact": "Patient denies dyspnea at rest.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies chest pain, describes as tight sensation, difficulty taking full breath."
+    },
+    {
+      "fact": "Patient reports increased shortness of breath when climbing stairs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Becomes more short of breath on walking up stairs."
+    },
+    {
+      "fact": "Patient is unsure about prior steroid use.",
+      "status": "accurate",
+      "max_entailment": 0.9779,
+      "max_contradiction": 0.0015,
+      "evidence": "Ran out of both inhalers approximately 1 week ago whilst at university and has not been using them."
+    },
+    {
+      "fact": "Patient is uncertain but believes they have a spacer device.",
+      "status": "accurate",
+      "max_entailment": 0.6811,
+      "max_contradiction": 0.0055,
+      "evidence": "Salbutamol inhaler (Ventolin)."
+    }
+  ]
+}

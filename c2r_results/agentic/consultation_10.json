@@ -1,0 +1,599 @@
+{
+  "consultation": 10,
+  "fact_list": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "transcript_span": "I'm Amanda Jackson",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "transcript_span": "I'm nineteen years old",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports painful, burning urination for just under a week.",
+      "transcript_span": "I've uh it quite hurts when I kind of pee... it's been going on for a little bit longer than three days I think actually, maybe just under a week",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, needing to use the toilet much more often.",
+      "transcript_span": "Um, and yeah it's like I'm going to the toilet a lot more... I'm just like constantly looking for the toilet",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences aching lower abdominal pain that worsens when urinating.",
+      "transcript_span": "Um, and it kind of hurts sometimes when I'm, like in at the bottom of my tummy as well... it's kind of at the bottom of my tummy ... when I go to the loo, I think that's when it's worse",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies radiation of pain to the back or sides.",
+      "transcript_span": "No, no, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "transcript_span": "No, no nausea vomiting",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "Um no, no not that I've noticed",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient believes they have irritable bowel syndrome (IBS).",
+      "transcript_span": "I think I have, um, IBS",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports frequent bowel movements and variable stool consistency, sometimes softer and sometimes harder.",
+      "transcript_span": "I just kinda pass, uh, my bowels like quite, quite a lot... sometimes it's a bit softer, sometimes it's a bit ... harder and kind of hard to predict",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no change in bowel symptoms compared with their usual pattern.",
+      "transcript_span": "I usually have a bit of problems with my bowels anyway, so I don't think it's any, different, from what it usually is",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "transcript_span": "I think, well today I noticed, um, that it was like a bit pink... Yeah, I think just today . Um, I think it was probably but I don't know it was pink so",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is sexually active and has a long‑term boyfriend.",
+      "transcript_span": "I have a, a long-term, um, boyfriend",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not use condoms with their boyfriend.",
+      "transcript_span": "I don't really use condoms with my boyfriend",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any genital discharge.",
+      "transcript_span": "Hmm no I don't think so. Nothing unusual",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking a combined oral contraceptive pill.",
+      "transcript_span": "I'm um on the pill... combined pill",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "transcript_span": "two weeks ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the timing of the last unprotected sexual intercourse, estimating it may have been a week or two ago.",
+      "transcript_span": "I dunno we've just kind of agreed, uh, so um I guess, a week ago, two weeks ago , quite quite",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient smoked weed for the first time about a week and a half ago.",
+      "transcript_span": "I smoked weed for the first time... like a week and a half ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies tobacco smoking.",
+      "transcript_span": "I don't smoke",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally in social settings with friends.",
+      "transcript_span": "I drink occasionally, um, kind of socially, um, with friends",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports an allergy to the antibiotic clindamycin, which caused an adverse reaction.",
+      "transcript_span": "I think there was an antibiotic, um, called Clindamycin mycin . ... that didn't, go too well, with me",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes a medication for IBS that begins with the letter M.",
+      "transcript_span": "I take, um, something for the IBS as well. Um it begins with an M",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any family history of bladder or kidney problems.",
+      "transcript_span": "No, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "transcript_span": "I am living in halls at the moment... I'm just living with a flatmate I suppose",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is studying English at university.",
+      "transcript_span": "I'm studying, uh, English",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "status": "omitted",
+      "transcript_span": "I'm Amanda Jackson",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm nineteen years old",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports painful, burning urination for just under a week.",
+      "status": "accurate",
+      "transcript_span": "I've uh it quite hurts when I kind of pee... it's been going on for a little bit longer than three days I think actually, maybe just under a week",
+      "note_span": "Just under a week of burning/stinging pain on passing urine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, needing to use the toilet much more often.",
+      "status": "accurate",
+      "transcript_span": "Um, and yeah it's like I'm going to the toilet a lot more... I'm just like constantly looking for the toilet",
+      "note_span": "increased urinary frequency",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences aching lower abdominal pain that worsens when urinating.",
+      "status": "accurate",
+      "transcript_span": "Um, and it kind of hurts sometimes when I'm, like in at the bottom of my tummy as well... it's kind of at the bottom of my tummy ... when I go to the loo, I think that's when it's worse",
+      "note_span": "Aching pain at bottom of tummy, worse when passing urine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies radiation of pain to the back or sides.",
+      "status": "accurate",
+      "transcript_span": "No, no, no",
+      "note_span": "No radiation to back or sides.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "transcript_span": "No, no nausea vomiting",
+      "note_span": "No nausea/vomiting/fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "Um no, no not that I've noticed",
+      "note_span": "No nausea/vomiting/fever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient believes they have irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "transcript_span": "I think I have, um, IBS",
+      "note_span": "PMH: IBS (managed with mebeverine)",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports frequent bowel movements and variable stool consistency, sometimes softer and sometimes harder.",
+      "status": "accurate",
+      "transcript_span": "I just kinda pass, uh, my bowels like quite, quite a lot... sometimes it's a bit softer, sometimes it's a bit ... harder and kind of hard to predict",
+      "note_span": "has underlying IBS with variable consistency, frequent bowel movements",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no change in bowel symptoms compared with their usual pattern.",
+      "status": "accurate",
+      "transcript_span": "I usually have a bit of problems with my bowels anyway, so I don't think it's any, different, from what it usually is",
+      "note_span": "No new bowel symptoms (has underlying IBS with variable consistency, frequent bowel movements).",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "status": "accurate",
+      "transcript_span": "I think, well today I noticed, um, that it was like a bit pink... Yeah, I think just today . Um, I think it was probably but I don't know it was pink so",
+      "note_span": "Urine noted as pink today, possibly with frank blood today.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is sexually active and has a long‑term boyfriend.",
+      "status": "accurate",
+      "transcript_span": "I have a, a long-term, um, boyfriend",
+      "note_span": "Sexually active with long-term boyfriend, unprotected sex approximately 1-2 weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not use condoms with their boyfriend.",
+      "status": "accurate",
+      "transcript_span": "I don't really use condoms with my boyfriend",
+      "note_span": "unprotected sex approximately 1-2 weeks ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any genital discharge.",
+      "status": "accurate",
+      "transcript_span": "Hmm no I don't think so. Nothing unusual",
+      "note_span": "No abnormal vaginal discharge.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking a combined oral contraceptive pill.",
+      "status": "accurate",
+      "transcript_span": "I'm um on the pill... combined pill",
+      "note_span": "On combined oral contraceptive pill.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "accurate",
+      "transcript_span": "two weeks ago",
+      "note_span": "Last period 2 weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the timing of the last unprotected sexual intercourse, estimating it may have been a week or two ago.",
+      "status": "accurate",
+      "transcript_span": "I dunno we've just kind of agreed, uh, so um I guess, a week ago, two weeks ago , quite quite",
+      "note_span": "unprotected sex approximately 1-2 weeks ago",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient smoked weed for the first time about a week and a half ago.",
+      "status": "accurate",
+      "transcript_span": "I smoked weed for the first time... like a week and a half ago",
+      "note_span": "Tried cannabis once at party 1.5 weeks ago after alcohol",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies tobacco smoking.",
+      "status": "accurate",
+      "transcript_span": "I don't smoke",
+      "note_span": "does not smoke cigarettes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally in social settings with friends.",
+      "status": "accurate",
+      "transcript_span": "I drink occasionally, um, kind of socially, um, with friends",
+      "note_span": "drinks alcohol occasionally socially",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports an allergy to the antibiotic clindamycin, which caused an adverse reaction.",
+      "status": "accurate",
+      "transcript_span": "I think there was an antibiotic, um, called Clindamycin mycin . ... that didn't, go too well, with me",
+      "note_span": "Allergies: Clindamycin (adverse reaction)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes a medication for IBS that begins with the letter M.",
+      "status": "accurate",
+      "transcript_span": "I take, um, something for the IBS as well. Um it begins with an M",
+      "note_span": "mebeverine for IBS",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any family history of bladder or kidney problems.",
+      "status": "accurate",
+      "transcript_span": "No, no",
+      "note_span": "FMH: No history of bladder or kidney problems",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "status": "accurate",
+      "transcript_span": "I am living in halls at the moment... I'm just living with a flatmate I suppose",
+      "note_span": "Lives in university halls with flatmate.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is studying English at university.",
+      "status": "accurate",
+      "transcript_span": "I'm studying, uh, English",
+      "note_span": "Studying English, course going well",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "status": "omitted",
+      "transcript_span": "I'm Amanda Jackson",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm nineteen years old",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports painful, burning urination for just under a week.",
+      "status": "accurate",
+      "transcript_span": "I've uh it quite hurts when I kind of pee... it's been going on for a little bit longer than three days I think actually, maybe just under a week",
+      "note_span": "Just under a week of burning/stinging pain on passing urine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, needing to use the toilet much more often.",
+      "status": "accurate",
+      "transcript_span": "Um, and yeah it's like I'm going to the toilet a lot more... I'm just like constantly looking for the toilet",
+      "note_span": "increased urinary frequency",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences aching lower abdominal pain that worsens when urinating.",
+      "status": "accurate",
+      "transcript_span": "Um, and it kind of hurts sometimes when I'm, like in at the bottom of my tummy as well... it's kind of at the bottom of my tummy ... when I go to the loo, I think that's when it's worse",
+      "note_span": "Aching pain at bottom of tummy, worse when passing urine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies radiation of pain to the back or sides.",
+      "status": "accurate",
+      "transcript_span": "No, no, no",
+      "note_span": "No radiation to back or sides.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "transcript_span": "No, no nausea vomiting",
+      "note_span": "No nausea/vomiting/fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "Um no, no not that I've noticed",
+      "note_span": "No nausea/vomiting/fever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient believes they have irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "transcript_span": "I think I have, um, IBS",
+      "note_span": "PMH: IBS (managed with mebeverine)",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports frequent bowel movements and variable stool consistency, sometimes softer and sometimes harder.",
+      "status": "accurate",
+      "transcript_span": "I just kinda pass, uh, my bowels like quite, quite a lot... sometimes it's a bit softer, sometimes it's a bit ... harder and kind of hard to predict",
+      "note_span": "has underlying IBS with variable consistency, frequent bowel movements",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no change in bowel symptoms compared with their usual pattern.",
+      "status": "accurate",
+      "transcript_span": "I usually have a bit of problems with my bowels anyway, so I don't think it's any, different, from what it usually is",
+      "note_span": "No new bowel symptoms (has underlying IBS with variable consistency, frequent bowel movements).",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient observed pink urine today and is unsure whether it represents blood.",
+      "status": "accurate",
+      "transcript_span": "I think, well today I noticed, um, that it was like a bit pink... Yeah, I think just today . Um, I think it was probably but I don't know it was pink so",
+      "note_span": "Urine noted as pink today, possibly with frank blood today.",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is sexually active and has a long‑term boyfriend.",
+      "status": "accurate",
+      "transcript_span": "I have a, a long-term, um, boyfriend",
+      "note_span": "Sexually active with long-term boyfriend, unprotected sex approximately 1-2 weeks ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not use condoms with their boyfriend.",
+      "status": "accurate",
+      "transcript_span": "I don't really use condoms with my boyfriend",
+      "note_span": "unprotected sex approximately 1-2 weeks ago",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any genital discharge.",
+      "status": "accurate",
+      "transcript_span": "Hmm no I don't think so. Nothing unusual",
+      "note_span": "No abnormal vaginal discharge.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking a combined oral contraceptive pill.",
+      "status": "accurate",
+      "transcript_span": "I'm um on the pill... combined pill",
+      "note_span": "On combined oral contraceptive pill.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last menstrual period was two weeks ago.",
+      "status": "accurate",
+      "transcript_span": "two weeks ago",
+      "note_span": "Last period 2 weeks ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the timing of the last unprotected sexual intercourse, estimating it may have been a week or two ago.",
+      "status": "accurate",
+      "transcript_span": "I dunno we've just kind of agreed, uh, so um I guess, a week ago, two weeks ago , quite quite",
+      "note_span": "unprotected sex approximately 1-2 weeks ago",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient smoked weed for the first time about a week and a half ago.",
+      "status": "accurate",
+      "transcript_span": "I smoked weed for the first time... like a week and a half ago",
+      "note_span": "Tried cannabis once at party 1.5 weeks ago after alcohol",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies tobacco smoking.",
+      "status": "accurate",
+      "transcript_span": "I don't smoke",
+      "note_span": "does not smoke cigarettes",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally in social settings with friends.",
+      "status": "accurate",
+      "transcript_span": "I drink occasionally, um, kind of socially, um, with friends",
+      "note_span": "drinks alcohol occasionally socially",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports an allergy to the antibiotic clindamycin, which caused an adverse reaction.",
+      "status": "accurate",
+      "transcript_span": "I think there was an antibiotic, um, called Clindamycin mycin . ... that didn't, go too well, with me",
+      "note_span": "Allergies: Clindamycin (adverse reaction)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes a medication for IBS that begins with the letter M.",
+      "status": "accurate",
+      "transcript_span": "I take, um, something for the IBS as well. Um it begins with an M",
+      "note_span": "mebeverine for IBS",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any family history of bladder or kidney problems.",
+      "status": "accurate",
+      "transcript_span": "No, no",
+      "note_span": "FMH: No history of bladder or kidney problems",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives in university halls and shares the accommodation with a flatmate.",
+      "status": "accurate",
+      "transcript_span": "I am living in halls at the moment... I'm just living with a flatmate I suppose",
+      "note_span": "Lives in university halls with flatmate.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is studying English at university.",
+      "status": "accurate",
+      "transcript_span": "I'm studying, uh, English",
+      "note_span": "Studying English, course going well",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "status": "omitted",
+      "transcript_span": "I'm Amanda Jackson",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm nineteen years old",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient's name is Amanda Jackson.",
+      "status": "omitted",
+      "transcript_span": "I'm Amanda Jackson",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm nineteen years old",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

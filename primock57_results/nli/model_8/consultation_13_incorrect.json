@@ -1,0 +1,90 @@
+{
+  "consultation": 13,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3-point ID check verified.",
+      "category": "accurate",
+      "evidence": "Patient has had a headache for a few days, approximately three days.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Location checked as private and currently at home.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Location of Pain: Head.",
+      "category": "accurate",
+      "evidence": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Approximately 3 days ago.",
+      "category": "accurate",
+      "evidence": "Patient has had a headache for a few days, approximately three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mechanism of Injury: Insidious onset, nil trauma.",
+      "category": "accurate",
+      "evidence": "Patient denies recent head injury.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "Character of Pain: Constant dull ache.",
+      "category": "accurate",
+      "evidence": "Pain quality is described as dull, with occasional sharper sensations.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "NRS 8/10.",
+      "category": "accurate",
+      "evidence": "Patient rates the headache pain as 8 out of 10.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Redness/Swelling/Bruising: Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies skin rash.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Headache.",
+      "category": "accurate",
+      "evidence": "Patient has had a headache for a few days, approximately three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ibuprofen.",
+      "category": "accurate",
+      "evidence": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "24 heart rate Pattern: Worse in last 3 days.",
+      "category": "accurate",
+      "evidence": "Patient has had a headache for a few days, approximately three days.",
+      "score": 0.878
+    },
+    {
+      "note_sentence": "Nil prev injuries/investigations to head.",
+      "category": "accurate",
+      "evidence": "Patient denies recent head injury.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient reports no loss of vision.",
+      "score": 0.9979
+    },
+    {
+      "note_sentence": "WFH @ present; Computer work.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

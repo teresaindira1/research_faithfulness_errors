@@ -1,0 +1,251 @@
+{
+  "consultation": 9,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9936,
+      "evidence": "Nil relevant to kidneys/bladder/bowels\n."
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0066,
+      "max_contradiction": 0.2068,
+      "evidence": "Sexually active with boyfriend for couple of months, using condoms."
+    },
+    {
+      "fact": "Patient experiences pain when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "3 day history of stinging pain on passing urine."
+    },
+    {
+      "fact": "The urinary pain started a few days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9971,
+      "evidence": "3 day history of stinging pain on passing urine."
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "3 day history of stinging pain on passing urine."
+    },
+    {
+      "fact": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9964,
+      "evidence": "Lower abdominal cramping pain when going to the toilet, not like period cramps."
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0381,
+      "evidence": "No radiation of pain to back/flanks."
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No increased urinary frequency."
+    },
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9975,
+      "evidence": "Small amount of blood in urine earlier today."
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Urine has unusual smell."
+    },
+    {
+      "fact": "Patient denies pain radiation to back or flank.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No radiation of pain to back/flanks."
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No nausea/vomiting/fever."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.972,
+      "max_contradiction": 0.9994,
+      "evidence": "No nausea/vomiting/fever."
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Bowels working normally, no diarrhoea."
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Bowels working normally, no diarrhoea."
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Sexually active with boyfriend for couple of months, using condoms."
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Sexually active with boyfriend for couple of months, using condoms."
+    },
+    {
+      "fact": "Patient denies genital discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No vaginal discharge noticed."
+    },
+    {
+      "fact": "Patient has never had an STD screen.",
+      "status": "omitted",
+      "max_entailment": 0.0927,
+      "max_contradiction": 0.9995,
+      "evidence": "Nil regular."
+    },
+    {
+      "fact": "Patient uses condoms for contraception.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8757,
+      "evidence": "Sexually active with boyfriend for couple of months, using condoms."
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9873,
+      "max_contradiction": 0.0551,
+      "evidence": "Last period couple of weeks ago."
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0125,
+      "evidence": "Denies pregnancy."
+    },
+    {
+      "fact": "Patient feels generally well otherwise.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "Bowels working normally, no diarrhoea."
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9978,
+      "evidence": "IBS\n."
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "status": "omitted",
+      "max_entailment": 0.0054,
+      "max_contradiction": 0.9997,
+      "evidence": "IBS\n."
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0017,
+      "evidence": "Bicarbonate of soda (over the counter) - tried few days ago, not helpful."
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0017,
+      "evidence": "Dysuria\n."
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "status": "accurate",
+      "max_entailment": 0.9851,
+      "max_contradiction": 0.4746,
+      "evidence": "Clindamycin (causes swelling)\n."
+    },
+    {
+      "fact": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "status": "omitted",
+      "max_entailment": 0.0112,
+      "max_contradiction": 0.9997,
+      "evidence": "Last period couple of weeks ago."
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9632,
+      "evidence": "Lives in flat near college with friends."
+    },
+    {
+      "fact": "Patient is a student.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9971,
+      "evidence": "Lives in flat near college with friends."
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1389,
+      "evidence": "Student studying biology."
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.0027,
+      "evidence": "Lives in flat near college with friends."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient drinks alcohol on weekends.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9992,
+      "evidence": "Drinks alcohol socially on weekends."
+    }
+  ]
+}

@@ -1,0 +1,92 @@
+[
+  {
+    "fact": "Patient's full name is John Jones.",
+    "transcript_span": "Uh, , that's, uh, John Jones.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's date of birth is 29 September 1980.",
+    "transcript_span": "Uh, that's, uh, the, twenty ninth of September, nineteen eighty.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has had a cough and cold for about five days.",
+    "transcript_span": "Little bit, uh about like five days around that, uh, yeah it started ... it's been going on for, like a few days now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports a dry cough.",
+    "transcript_span": "No, no, it's like a, it's like a dry cough Sort of like like, almost hacking, hacking kind of like .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no phlegm production.",
+    "transcript_span": "No, no, it's like a, it's like a dry cough ...",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies shortness of breath.",
+    "transcript_span": "No, no, no shortness , like yeah, I'm breathing fine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies wheeze or rattly noises in chest.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has taken paracetamol.",
+    "transcript_span": "Paracetamol, OK.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not take ibuprofen.",
+    "transcript_span": "No",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes metformin for diabetes.",
+    "transcript_span": "I take, um, uh, what's it called, it's like metformin. I'm a diabetic, so.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes lisinopril for blood pressure.",
+    "transcript_span": "I also, like have, uh, lisinopril .",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has had diabetes for about five to six years.",
+    "transcript_span": "maybe five or six years.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient monitors blood sugars at home.",
+    "transcript_span": "Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no issues with blood sugar levels.",
+    "transcript_span": "Uh, no issues nothing like out of the ordinary there.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient measured blood pressure this morning; reading was within normal range.",
+    "transcript_span": "I've been this morning. ... it was within the normal range.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has mild redness at the back of the throat.",
+    "transcript_span": "there's just a bit mild redness at the back of your throat.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has no enlarged tonsils.",
+    "transcript_span": "there's no enlarged tonsils.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies neck gland swelling.",
+    "transcript_span": "No, I haven't had anything like that.",
+    "is_uncertainty_fact": false
+  }
+]

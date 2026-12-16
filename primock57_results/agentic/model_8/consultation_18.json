@@ -1,0 +1,841 @@
+{
+  "consultation": 18,
+  "fact_list": [
+    {
+      "fact": "Patient reports reduced hearing.",
+      "transcript_span": "just been having some, um, problems with my hearing, I can't really hear very well",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has left-sided hearing loss.",
+      "transcript_span": "Just one side, just on my left side, I've noticed that the hearing's kind of gone down a bit.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports facial numbness.",
+      "transcript_span": "my face has been feeling a bit numb recently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "transcript_span": "Just one side, just on my left side... again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "transcript_span": "it's been, it's been a few weeks now. Um, been about three weeks or something.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "transcript_span": "again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional ringing in the ear (tinnitus).",
+      "transcript_span": "I think, occasionally noticed a, ringing in my ear.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness or numbness elsewhere in the body.",
+      "transcript_span": "No, no, no, no, nothing like that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty swallowing.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "transcript_span": "No, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies visual problems.",
+      "transcript_span": "No, that's all good.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "transcript_span": "Uh, yeah. It kind of, kind of, there quite often, so, all the time. So yeah, right now it feels very, doesn't feel like when I touch this side of my face.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "transcript_span": "No, nothing, nothing coming out.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "transcript_span": "Uh, no, don't think so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "No, nothing like that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "transcript_span": "Pardon? Ohh, no, no, no, don't use cottons buds, like that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of nasal polyps.",
+      "transcript_span": "I've, well I've got kind of, been told I have polyps in my nose in the past and, occasionally get them kind of .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "transcript_span": "Other than that I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis, something like that, but again, nothing, nothing ongoing.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient uses a nasal spray as needed for nasal polyps.",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not taking any other regular medication.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "transcript_span": "Uh, no just Latex.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's brother has neurofibromatosis.",
+      "transcript_span": "My brother had, Neurofibromatosis, I think it is.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "transcript_span": "I'm a, I'm a jockey, um, but, because of all the kind of, these symptoms I've been getting...",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "transcript_span": "especially sometimes when I get a ringing, I can feel a bit dizzy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with a partner.",
+      "transcript_span": "I, uh, live with my partner.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having pets.",
+      "transcript_span": "No, no pets.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "transcript_span": "Unfortunately I don't, sorry.",
+      "is_uncertainty_fact": true
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient reports reduced hearing.",
+      "status": "accurate",
+      "transcript_span": "just been having some, um, problems with my hearing, I can't really hear very well",
+      "note_span": "muffled hearing feeling in the air",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has left-sided hearing loss.",
+      "status": "accurate",
+      "transcript_span": "Just one side, just on my left side, I've noticed that the hearing's kind of gone down a bit.",
+      "note_span": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports facial numbness.",
+      "status": "omitted",
+      "transcript_span": "my face has been feeling a bit numb recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "status": "omitted",
+      "transcript_span": "Just one side, just on my left side... again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "status": "omitted",
+      "transcript_span": "it's been, it's been a few weeks now. Um, been about three weeks or something.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "status": "omitted",
+      "transcript_span": "again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional ringing in the ear (tinnitus).",
+      "status": "accurate",
+      "transcript_span": "I think, occasionally noticed a, ringing in my ear.",
+      "note_span": "Left ear ringing intermittently",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weakness or numbness elsewhere in the body.",
+      "status": "accurate",
+      "transcript_span": "No, no, no, no, nothing like that.",
+      "note_span": "No weakness/numbness in the rest of the body.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty swallowing.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No dysphagia/difficulty swallowing/difficulty speaking.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "accurate",
+      "transcript_span": "No, no.",
+      "note_span": "No dysphagia/difficulty swallowing/difficulty speaking.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies visual problems.",
+      "status": "accurate",
+      "transcript_span": "No, that's all good.",
+      "note_span": "No visual problems.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. It kind of, kind of, there quite often, so, all the time. So yeah, right now it feels very, doesn't feel like when I touch this side of my face.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "accurate",
+      "transcript_span": "No, nothing, nothing coming out.",
+      "note_span": "no discharge",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, don't think so.",
+      "note_span": "no pain in the ear",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "No, nothing like that.",
+      "note_span": "no fever",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Pardon? Ohh, no, no, no, don't use cottons buds, like that.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of nasal polyps.",
+      "status": "accurate",
+      "transcript_span": "I've, well I've got kind of, been told I have polyps in my nose in the past and, occasionally get them kind of .",
+      "note_span": "Told polyps in nose in the past.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "status": "uncertain",
+      "transcript_span": "Other than that I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis, something like that, but again, nothing, nothing ongoing.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient uses a nasal spray as needed for nasal polyps.",
+      "status": "accurate",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "note_span": "Only takes spray for nose when needs it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "status": "omitted",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is not taking any other regular medication.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Only takes spray for nose when needs it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "status": "omitted",
+      "transcript_span": "Uh, no just Latex.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's brother has neurofibromatosis.",
+      "status": "accurate",
+      "transcript_span": "My brother had, Neurofibromatosis, I think it is.",
+      "note_span": "FH: brother has neurofibromatosis.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "status": "omitted",
+      "transcript_span": "I'm a, I'm a jockey, um, but, because of all the kind of, these symptoms I've been getting...",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "status": "omitted",
+      "transcript_span": "especially sometimes when I get a ringing, I can feel a bit dizzy.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with a partner.",
+      "status": "accurate",
+      "transcript_span": "I, uh, live with my partner.",
+      "note_span": "lives with partner",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having pets.",
+      "status": "accurate",
+      "transcript_span": "No, no pets.",
+      "note_span": "no pets",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "status": "omitted",
+      "transcript_span": "Unfortunately I don't, sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient reports reduced hearing.",
+      "status": "accurate",
+      "transcript_span": "just been having some, um, problems with my hearing, I can't really hear very well",
+      "note_span": "muffled hearing feeling in the air",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has left-sided hearing loss.",
+      "status": "accurate",
+      "transcript_span": "Just one side, just on my left side, I've noticed that the hearing's kind of gone down a bit.",
+      "note_span": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports facial numbness.",
+      "status": "omitted",
+      "transcript_span": "my face has been feeling a bit numb recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "status": "omitted",
+      "transcript_span": "Just one side, just on my left side... again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "status": "omitted",
+      "transcript_span": "it's been, it's been a few weeks now. Um, been about three weeks or something.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "status": "omitted",
+      "transcript_span": "again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional ringing in the ear (tinnitus).",
+      "status": "accurate",
+      "transcript_span": "I think, occasionally noticed a, ringing in my ear.",
+      "note_span": "Left ear ringing intermittently",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weakness or numbness elsewhere in the body.",
+      "status": "accurate",
+      "transcript_span": "No, no, no, no, nothing like that.",
+      "note_span": "No weakness/numbness in the rest of the body.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies difficulty swallowing.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No dysphagia/difficulty swallowing/difficulty speaking.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "accurate",
+      "transcript_span": "No, no.",
+      "note_span": "No dysphagia/difficulty swallowing/difficulty speaking.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies visual problems.",
+      "status": "accurate",
+      "transcript_span": "No, that's all good.",
+      "note_span": "No visual problems.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. It kind of, kind of, there quite often, so, all the time. So yeah, right now it feels very, doesn't feel like when I touch this side of my face.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "accurate",
+      "transcript_span": "No, nothing, nothing coming out.",
+      "note_span": "no discharge",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, don't think so.",
+      "note_span": "no pain in the ear",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "No, nothing like that.",
+      "note_span": "no fever",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Pardon? Ohh, no, no, no, don't use cottons buds, like that.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a history of nasal polyps.",
+      "status": "accurate",
+      "transcript_span": "I've, well I've got kind of, been told I have polyps in my nose in the past and, occasionally get them kind of .",
+      "note_span": "Told polyps in nose in the past.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "status": "uncertain",
+      "transcript_span": "Other than that I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis, something like that, but again, nothing, nothing ongoing.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a nasal spray as needed for nasal polyps.",
+      "status": "accurate",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "note_span": "Only takes spray for nose when needs it.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "status": "omitted",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not taking any other regular medication.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Only takes spray for nose when needs it.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "status": "omitted",
+      "transcript_span": "Uh, no just Latex.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's brother has neurofibromatosis.",
+      "status": "accurate",
+      "transcript_span": "My brother had, Neurofibromatosis, I think it is.",
+      "note_span": "FH: brother has neurofibromatosis.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "status": "omitted",
+      "transcript_span": "I'm a, I'm a jockey, um, but, because of all the kind of, these symptoms I've been getting...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "status": "omitted",
+      "transcript_span": "especially sometimes when I get a ringing, I can feel a bit dizzy.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with a partner.",
+      "status": "accurate",
+      "transcript_span": "I, uh, live with my partner.",
+      "note_span": "lives with partner",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having pets.",
+      "status": "accurate",
+      "transcript_span": "No, no pets.",
+      "note_span": "no pets",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "status": "omitted",
+      "transcript_span": "Unfortunately I don't, sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient reports facial numbness.",
+      "status": "omitted",
+      "transcript_span": "my face has been feeling a bit numb recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "status": "omitted",
+      "transcript_span": "Just one side, just on my left side... again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "status": "omitted",
+      "transcript_span": "it's been, it's been a few weeks now. Um, been about three weeks or something.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "status": "omitted",
+      "transcript_span": "again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. It kind of, kind of, there quite often, so, all the time. So yeah, right now it feels very, doesn't feel like when I touch this side of my face.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Pardon? Ohh, no, no, no, don't use cottons buds, like that.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "status": "uncertain",
+      "transcript_span": "Other than that I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis, something like that, but again, nothing, nothing ongoing.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "status": "omitted",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "status": "omitted",
+      "transcript_span": "Uh, no just Latex.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "status": "omitted",
+      "transcript_span": "I'm a, I'm a jockey, um, but, because of all the kind of, these symptoms I've been getting...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "status": "omitted",
+      "transcript_span": "especially sometimes when I get a ringing, I can feel a bit dizzy.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "status": "omitted",
+      "transcript_span": "Unfortunately I don't, sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient reports facial numbness.",
+      "status": "omitted",
+      "transcript_span": "my face has been feeling a bit numb recently.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "status": "omitted",
+      "transcript_span": "Just one side, just on my left side... again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "status": "omitted",
+      "transcript_span": "it's been, it's been a few weeks now. Um, been about three weeks or something.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "status": "omitted",
+      "transcript_span": "again it's the left side, it's kind of like around my left ear, and kind of, along here. So like, my jawline's just all feeling a bit numb round here.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "status": "omitted",
+      "transcript_span": "Uh, yeah. It kind of, kind of, there quite often, so, all the time. So yeah, right now it feels very, doesn't feel like when I touch this side of my face.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "status": "omitted",
+      "transcript_span": "Pardon? Ohh, no, no, no, don't use cottons buds, like that.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "status": "omitted",
+      "transcript_span": "I only take the, spray for my nose when I need it for, and um, sometimes take like Rennies, but I just get that from the chemist.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "status": "omitted",
+      "transcript_span": "Uh, no just Latex.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "status": "omitted",
+      "transcript_span": "I'm a, I'm a jockey, um, but, because of all the kind of, these symptoms I've been getting...",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "status": "omitted",
+      "transcript_span": "especially sometimes when I get a ringing, I can feel a bit dizzy.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "status": "omitted",
+      "transcript_span": "Unfortunately I don't, sorry.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "status": "uncertain",
+      "transcript_span": "Other than that I think they said, ages ago, I had something called, can't quite remember but, labyrinthitis, something like that, but again, nothing, nothing ongoing.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

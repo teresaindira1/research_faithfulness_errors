@@ -1,0 +1,216 @@
+{
+  "consultation": 19,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Tracy Chapman.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.4703,
+      "evidence": "Has cat."
+    },
+    {
+      "fact": "Patient's name is Doris.",
+      "status": "omitted",
+      "max_entailment": 0.0028,
+      "max_contradiction": 0.5354,
+      "evidence": "Has cat."
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0312,
+      "max_contradiction": 0.2843,
+      "evidence": "Office worker, desk job."
+    },
+    {
+      "fact": "Patient's address first line is 15 Babylon Street, postcode W65.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.0425,
+      "evidence": "Lives alone in flat."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Shortness of breath and chest pain\n."
+    },
+    {
+      "fact": "Patient experiences right-sided back pain on deep breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1185,
+      "evidence": "Shortness of breath with RHS back pain on deep breathing."
+    },
+    {
+      "fact": "Patient's symptoms started today.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "Onset today."
+    },
+    {
+      "fact": "Patient has a slight fever.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.997,
+      "evidence": "Subjective fever (checked with back of hand, not measured)."
+    },
+    {
+      "fact": "Patient coughed up blood on two occasions.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.5529,
+      "evidence": "Cough productive of blood x2 occasions."
+    },
+    {
+      "fact": "Patient was unable to determine if heart rate is faster than normal; reports feeling heart beating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.004,
+      "evidence": "Shortness of breath with RHS back pain on deep breathing."
+    },
+    {
+      "fact": "Patient feels tired at work.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0245,
+      "evidence": "Tiredness for couple of weeks, difficulty exercising, performing daily activities harder than usual."
+    },
+    {
+      "fact": "Patient finds exercise difficult due to fatigue.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9836,
+      "evidence": "Tiredness for couple of weeks, difficulty exercising, performing daily activities harder than usual."
+    },
+    {
+      "fact": "Patient reports difficulty performing daily activities.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.995,
+      "evidence": "Shortness of breath with RHS back pain on deep breathing."
+    },
+    {
+      "fact": "Patient's fatigue and reduced exercise have been present for a couple of weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0006,
+      "evidence": "Tiredness for couple of weeks, difficulty exercising, performing daily activities harder than usual."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient works in an office (desk job).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9801,
+      "evidence": "Office worker, desk job."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9984,
+      "evidence": "Lives alone in flat."
+    },
+    {
+      "fact": "Patient lives in a flat.",
+      "status": "accurate",
+      "max_entailment": 0.9936,
+      "max_contradiction": 0.9997,
+      "evidence": "Lives alone in flat."
+    },
+    {
+      "fact": "Patient has a cat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0042,
+      "evidence": "Has cat."
+    },
+    {
+      "fact": "Patient is taking methotrexate.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0014,
+      "evidence": "Methotrexate (took this morning)\n."
+    },
+    {
+      "fact": "Patient has systemic lupus erythematosus (SLE).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0104,
+      "evidence": "SLE\n."
+    },
+    {
+      "fact": "Patient denies other diagnoses.",
+      "status": "omitted",
+      "max_entailment": 0.037,
+      "max_contradiction": 0.9989,
+      "evidence": "Yesterday was completely well apart from noticing heart beating."
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.9993,
+      "evidence": "Methotrexate (took this morning)\n."
+    },
+    {
+      "fact": "Patient denies other allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0112,
+      "max_contradiction": 0.9935,
+      "evidence": "Has cat."
+    },
+    {
+      "fact": "Patient took methotrexate this morning.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0005,
+      "evidence": "Methotrexate (took this morning)\n."
+    },
+    {
+      "fact": "Patient reports neck glands feel normal (no enlarged glands).",
+      "status": "accurate",
+      "max_entailment": 0.9919,
+      "max_contradiction": 0.9995,
+      "evidence": "No cervical lymphadenopathy."
+    },
+    {
+      "fact": "Patient denies recent long-haul flight.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9988,
+      "evidence": "Lives alone in flat."
+    },
+    {
+      "fact": "Patient denies known blood clots in legs or lungs.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient denies family history of blood clots.",
+      "status": "omitted",
+      "max_entailment": 0.4856,
+      "max_contradiction": 0.9996,
+      "evidence": "Differential includes PE (though no recent long-haul flights, no personal/family history of venous thromboembolism)."
+    },
+    {
+      "fact": "Patient denies antibiotic allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.9994,
+      "evidence": "Onset today."
+    }
+  ]
+}

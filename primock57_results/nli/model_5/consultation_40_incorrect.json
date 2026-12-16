@@ -1,0 +1,162 @@
+{
+  "consultation": 40,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Calling from Babylon.",
+      "category": "accurate",
+      "evidence": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "score": 0.9929
+    },
+    {
+      "note_sentence": "Looks well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever/sweats.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Not sure what could have caused it.",
+      "category": "accurate",
+      "evidence": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Pain on defecation and some vomiting for the past 3 days.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in vomit.",
+      "score": 0.9977
+    },
+    {
+      "note_sentence": "Asthma, hayfever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Salbutamol, no known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Now having pain and vomiting.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Not improved or worsened.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Diarrhoea for 3 days.",
+      "category": "accurate",
+      "evidence": "Patient has diarrhea lasting three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Needs to go very often.",
+      "category": "accurate",
+      "evidence": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinking plenty of water.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No blood noticed.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "\"diarrhoea\".",
+      "category": "accurate",
+      "evidence": "Patient has diarrhea lasting three days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Abdominal pain.",
+      "category": "accurate",
+      "evidence": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Last vomited this morning.",
+      "category": "accurate",
+      "evidence": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not eaten anything today.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in vomit.",
+      "score": 0.9961
+    },
+    {
+      "note_sentence": "Tried to eat something this morning but not sure if it was breakfast.",
+      "category": "accurate",
+      "evidence": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Had some clothes on and then vomited.",
+      "category": "accurate",
+      "evidence": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No blood.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in vomit.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No blood when vomited.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in vomit.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Some abdominal cramping.",
+      "category": "accurate",
+      "evidence": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Talking and walking ok.",
+      "category": "accurate",
+      "evidence": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

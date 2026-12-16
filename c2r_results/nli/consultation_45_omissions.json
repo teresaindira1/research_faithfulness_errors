@@ -1,0 +1,174 @@
+{
+  "consultation": 45,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has been feeling hot and sweaty for the past two to three days.",
+      "status": "accurate",
+      "max_entailment": 0.9967,
+      "max_contradiction": 0.9994,
+      "evidence": "Feeling hot and sweaty."
+    },
+    {
+      "fact": "Patient reports nausea for the past two days.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "Dull ache below belly button, constant over last 2 days, onset gradual."
+    },
+    {
+      "fact": "Patient describes a constant dull ache below the belly button in the lower abdomen for the past two days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Dull ache below belly button, constant over last 2 days, onset gradual."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9939,
+      "max_contradiction": 0.9996,
+      "evidence": "No discharge."
+    },
+    {
+      "fact": "Patient denies pain when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No pain on passing urine, no urgency, no foul smelling urine."
+    },
+    {
+      "fact": "Patient denies urgency to urinate.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No pain on passing urine, no urgency, no foul smelling urine."
+    },
+    {
+      "fact": "Patient denies foul\u2011smelling urine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No pain on passing urine, no urgency, no foul smelling urine."
+    },
+    {
+      "fact": "Patient denies vaginal or genital discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9996,
+      "evidence": "No pain on passing urine, no urgency, no foul smelling urine."
+    },
+    {
+      "fact": "Patient reports increased frequency of urination.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Increased frequency of urination (drinks lots of water normally)."
+    },
+    {
+      "fact": "Patient reports increased frequency of bowel movements compared with usual.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "Increased frequency of urination (drinks lots of water normally)."
+    },
+    {
+      "fact": "Patient experienced constipation about a week ago, which has now resolved.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.915,
+      "evidence": "History of constipation 1 weeks ago, now resolved - last bowel motion yesterday, now having regular bowel motions."
+    },
+    {
+      "fact": "Patient is allergic to amoxicillin.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.007,
+      "evidence": "No known drug allergies except Amoxicillin allergy."
+    },
+    {
+      "fact": "Patient reports no other drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0013,
+      "evidence": "No known drug allergies except Amoxicillin allergy."
+    },
+    {
+      "fact": "Patient reports no other medical problems.",
+      "status": "accurate",
+      "max_entailment": 0.9876,
+      "max_contradiction": 0.9997,
+      "evidence": "No known drug allergies except Amoxicillin allergy."
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9571,
+      "max_contradiction": 0.9882,
+      "evidence": "Contraceptive implant (Implanon)."
+    },
+    {
+      "fact": "Patient uses a contraceptive implant (Implanon).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0833,
+      "evidence": "Sexually active, using contraceptive implant (Implanon)."
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9917,
+      "evidence": "Sexually active, using contraceptive implant (Implanon)."
+    },
+    {
+      "fact": "Patient is unsure about being pregnant, thinks it is unlikely.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1351,
+      "evidence": "Denies pregnancy but reports slight pink discolouration in urine last couple of days, thought possibly related to expected period."
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately three and a half weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0116,
+      "evidence": "Last menstrual period 3-4 weeks ago."
+    },
+    {
+      "fact": "Patient noticed a small amount of pink discoloration in her urine, which she thought might be spotting.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9974,
+      "evidence": "Denies pregnancy but reports slight pink discolouration in urine last couple of days, thought possibly related to expected period."
+    },
+    {
+      "fact": "Patient lives with her boyfriend.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9955,
+      "evidence": "Lives with boyfriend."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient's brother has type 1 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0071,
+      "evidence": "Brother type 1 diabetes."
+    },
+    {
+      "fact": "Patient denies feeling light\u2011headed or faint.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No pain on passing urine, no urgency, no foul smelling urine."
+    }
+  ]
+}

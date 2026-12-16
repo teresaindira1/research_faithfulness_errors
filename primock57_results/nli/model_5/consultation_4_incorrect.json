@@ -1,0 +1,192 @@
+{
+  "consultation": 4,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Unwell for the past 4 days - sore throat and runny nose and cough.",
+      "category": "accurate",
+      "evidence": "Patient has a dry cough that started yesterday and is constant.",
+      "score": 0.9943
+    },
+    {
+      "note_sentence": "Sore throat improving but cough is getting worse.",
+      "category": "accurate",
+      "evidence": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "score": 0.9978
+    },
+    {
+      "note_sentence": "Throat is slightly red and sore to swallow, no pus on tonsils, no exudates, not short of breath, no shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient had a sore throat that started four days ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Congested.",
+      "category": "accurate",
+      "evidence": "Patient reports constant nasal congestion (stuffed nose).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Dry cough.",
+      "category": "accurate",
+      "evidence": "Patient has a dry cough that started yesterday and is constant.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No night sweats.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Some fever in beginning, now settled.",
+      "category": "accurate",
+      "evidence": "Patient had fever initially, which is now decreasing.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No chest pain, feels bit windy on exertion.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "When resting feels fine.",
+      "category": "accurate",
+      "evidence": "Patient reports normal urination.",
+      "score": 0.9978
+    },
+    {
+      "note_sentence": "Headaches.",
+      "category": "accurate",
+      "evidence": "Patient has intermittent general headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Vision is fine.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No nausea or vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea or vomiting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appetite is ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bowels - ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.944
+    },
+    {
+      "note_sentence": "Appetite is ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bowels - ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.944
+    },
+    {
+      "note_sentence": "No rashes.",
+      "category": "accurate",
+      "evidence": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appetite is ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bowels - ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.944
+    },
+    {
+      "note_sentence": "Appetite is ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bowels - ok.",
+      "category": "accurate",
+      "evidence": "Patient reports increased fluid intake.",
+      "score": 0.944
+    },
+    {
+      "note_sentence": "No rashes.",
+      "category": "accurate",
+      "evidence": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No general muscle pain or joint pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Faecal immunochemical test and well, medications- nil, allergies- nil.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Grandad - diabetes.",
+      "category": "accurate",
+      "evidence": "Patient's grandmother has type 2 diabetes.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Work - accountant.",
+      "category": "accurate",
+      "evidence": "Patient works as an accountant.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Live alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Stress at work.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Smoker- occasionally.",
+      "category": "accurate",
+      "evidence": "Patient occasionally smokes cigars at social events.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Alcohol - not regular.",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol occasionally and is not a heavy drinker.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Socialising well.",
+      "category": "accurate",
+      "evidence": "Patient occasionally smokes cigars at social events.",
+      "score": 0.9981
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "consultation": 28,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Low mood, loss of appetite, fatigue, shortness of breath\n.",
+      "category": "accurate",
+      "evidence": "Patient reports chronic shortness of breath and low energy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms started 3-3.5 months ago coinciding with change to new law firm.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9906
+    },
+    {
+      "note_sentence": "Low mood, feeling down, out of place.",
+      "category": "accurate",
+      "evidence": "Patient reports feeling down and low mood.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Loss of appetite for 3-3.5 months, weight loss approximately 1 stone over 6 months.",
+      "category": "accurate",
+      "evidence": "Patient reports that weight loss started earlier than appetite loss, possibly over six months ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Fatigue and lack of energy.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased appetite for several months, starting about three to three and a half months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Shortness of breath - occurs in lifts and closed spaces with palpitations and racing heart, but denies shortness of breath on walking (can walk about a mile without shortness of breath).",
+      "category": "accurate",
+      "evidence": "Patient denies shortness of breath on walking and can walk about a mile without difficulty.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Nausea every now and then, no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient reports intermittent nausea.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Bowels normal, no diarrhoea, no blood or mucus in stool.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No cough.",
+      "category": "accurate",
+      "evidence": "Patient denies cough.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No acid reflux.",
+      "category": "accurate",
+      "evidence": "Patient denies acid reflux.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wife complaining about loss of interest in nightly activities.",
+      "category": "accurate",
+      "evidence": "Patient experiences shortness of breath and palpitations when in an elevator.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Difficulty concentrating at work with occasional headaches and nausea, but able to continue work.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No particular foods trigger nausea.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Underactive thyroid (hypothyroidism)\n.",
+      "category": "accurate",
+      "evidence": "Patient has a history of underactive thyroid (hypothyroidism).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Thyroxine - stopped taking approximately 3-3.5 months ago when changed doctor.",
+      "category": "accurate",
+      "evidence": "Patient previously took thyroxine but is no longer taking it.",
+      "score": 0.9981
+    },
+    {
+      "note_sentence": "No recent blood tests.",
+      "category": "accurate",
+      "evidence": "Patient has not had a blood test in a long time.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Lawyer.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with wife.",
+      "category": "accurate",
+      "evidence": "Patient lives with his wife.",
+      "score": 0.9999
+    }
+  ]
+}

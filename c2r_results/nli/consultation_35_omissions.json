@@ -1,0 +1,146 @@
+{
+  "consultation": 35,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has had diarrhea for about three days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "3 days diarrhea."
+    },
+    {
+      "fact": "Patient reports occasional diarrhea after certain foods or travel in the past.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Has had diarrhea previously after certain foods or travel."
+    },
+    {
+      "fact": "Patient reports no recent travel.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9991,
+      "evidence": "No recent travel or unusual food intake."
+    },
+    {
+      "fact": "Patient reports no recent changes to diet.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "No recent travel or unusual food intake."
+    },
+    {
+      "fact": "Patient reports mild abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Associated with mild abdominal pain and one episode of vomiting."
+    },
+    {
+      "fact": "Patient vomited once.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9989,
+      "evidence": "Associated with mild abdominal pain and one episode of vomiting."
+    },
+    {
+      "fact": "Patient passes stool 4-5 times per day.",
+      "status": "accurate",
+      "max_entailment": 0.6013,
+      "max_contradiction": 0.9985,
+      "evidence": "No allergies."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No blood or mucus."
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood or mucus."
+    },
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0088,
+      "evidence": "Mild fever noted but not concerning to patient."
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9986,
+      "evidence": "Appetite loss but still drinking plenty of fluids."
+    },
+    {
+      "fact": "Patient reports drinking plenty of fluids.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Appetite loss but still drinking plenty of fluids."
+    },
+    {
+      "fact": "Patient has not taken any medication for diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9734,
+      "max_contradiction": 0.984,
+      "evidence": "3 days diarrhea."
+    },
+    {
+      "fact": "Patient has not taken any medication for abdominal pain.",
+      "status": "omitted",
+      "max_entailment": 0.056,
+      "max_contradiction": 0.9995,
+      "evidence": "Associated with mild abdominal pain and one episode of vomiting."
+    },
+    {
+      "fact": "Patient has a history of asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.996,
+      "evidence": "Asthma (uncertain if current)."
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0038,
+      "evidence": "Father had hypertension and died of bowel cancer at age 62, 10 years ago."
+    },
+    {
+      "fact": "Patient's father died of bowel cancer at age 62.",
+      "status": "accurate",
+      "max_entailment": 0.9986,
+      "max_contradiction": 0.0052,
+      "evidence": "Father had hypertension and died of bowel cancer at age 62, 10 years ago."
+    },
+    {
+      "fact": "Patient is taking Lexapro.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Lexapro (yellow inhaler - patient states for asthma, unclear if appropriate)."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9774,
+      "max_contradiction": 0.9996,
+      "evidence": "4-5 times per day."
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9985,
+      "evidence": "Mild fever noted but not concerning to patient."
+    }
+  ]
+}

@@ -1,0 +1,96 @@
+{
+  "consultation": 39,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "2 days ago was cleaning the house and dust came out of the carpet.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Triggered by cleaning the house - pt thinks may be allergic to dust.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "2 days later still not going any better.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Getting a little worried about it now and would like to get it checked out.",
+      "category": "accurate",
+      "evidence": "Patient denies dizziness.",
+      "score": 0.9676
+    },
+    {
+      "note_sentence": "Worse at night.",
+      "category": "accurate",
+      "evidence": "Wheezing worsens at night.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Worse today as finding it hard to breath and talk.",
+      "category": "accurate",
+      "evidence": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feeling a bit short of breath.",
+      "category": "accurate",
+      "evidence": "Wheezing started about two days ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Unable to complete sentences.",
+      "category": "accurate",
+      "evidence": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pain on taking a deep breath.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain on deep breath.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No dizziness.",
+      "category": "accurate",
+      "evidence": "Patient denies dizziness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Eating and drinking well.",
+      "category": "accurate",
+      "evidence": "Patient drinks about four to five glasses of water per day.",
+      "score": 0.9814
+    },
+    {
+      "note_sentence": "Asthma as a child, hayfever.",
+      "category": "accurate",
+      "evidence": "Patient had asthma as a child.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Does not see GP regularly for asthma.",
+      "category": "accurate",
+      "evidence": "Patient does not see a doctor regularly for asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not taken anything for the wheeze.",
+      "category": "accurate",
+      "evidence": "Patient has not taken any medication for the wheeze.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Looks well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

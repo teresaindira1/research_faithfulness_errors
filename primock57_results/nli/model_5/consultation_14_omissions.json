@@ -1,0 +1,223 @@
+{
+  "consultation": 14,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is April.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.0044,
+      "evidence": "Started 1 week ago."
+    },
+    {
+      "fact": "Patient is 50 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0605,
+      "max_contradiction": 0.1092,
+      "evidence": "No earache or discharge."
+    },
+    {
+      "fact": "Patient has had a dry cough for approximately five to six days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.995,
+      "evidence": "Cough and runny nose for a few days."
+    },
+    {
+      "fact": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "status": "accurate",
+      "max_entailment": 0.996,
+      "max_contradiction": 0.9996,
+      "evidence": "Keeps you up at night."
+    },
+    {
+      "fact": "Patient has a runny nose.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Cough and runny nose for a few days."
+    },
+    {
+      "fact": "Patient has a mild sore throat caused by coughing.",
+      "status": "omitted",
+      "max_entailment": 0.1246,
+      "max_contradiction": 0.9995,
+      "evidence": "Cough and runny nose for a few days."
+    },
+    {
+      "fact": "Patient reports that his ears feel okay and denies ear pain or discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No earache or discharge."
+    },
+    {
+      "fact": "Patient denies labored breathing except when coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9995,
+      "evidence": "Dry cough."
+    },
+    {
+      "fact": "Patient feels generally tired.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Feels tired."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain."
+    },
+    {
+      "fact": "Patient experiences shivering/chills.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Feeling hot and cold at the moment."
+    },
+    {
+      "fact": "Patient was unable to confirm whether they had a fever; they suspect they may have had one.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0138,
+      "evidence": "Had chills and cold a few days ago."
+    },
+    {
+      "fact": "Patient denies nausea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No nausea or vomiting."
+    },
+    {
+      "fact": "Patient denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9994,
+      "evidence": "No nausea or vomiting."
+    },
+    {
+      "fact": "Patient had a brief episode of mild diarrhea that resolved.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9983,
+      "evidence": "Had some diarrhoea at the start but settled."
+    },
+    {
+      "fact": "Patient reports that appetite is okay.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Appetite ok."
+    },
+    {
+      "fact": "Patient denies urinary problems.",
+      "status": "omitted",
+      "max_entailment": 0.0145,
+      "max_contradiction": 0.9996,
+      "evidence": "Passing urine ok."
+    },
+    {
+      "fact": "Patient reports generalized muscle aches in arms and legs.",
+      "status": "omitted",
+      "max_entailment": 0.0116,
+      "max_contradiction": 0.9996,
+      "evidence": "Started 1 week ago."
+    },
+    {
+      "fact": "Patient does Pilates but finds it painful at the moment.",
+      "status": "accurate",
+      "max_entailment": 0.9805,
+      "max_contradiction": 0.9989,
+      "evidence": "Feels tired."
+    },
+    {
+      "fact": "Patient considers themselves generally fit and well.",
+      "status": "accurate",
+      "max_entailment": 0.9938,
+      "max_contradiction": 0.9997,
+      "evidence": "Appetite ok."
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "omitted",
+      "max_entailment": 0.0262,
+      "max_contradiction": 0.3893,
+      "evidence": "Father has type 2 diabetes."
+    },
+    {
+      "fact": "Patient has hypertension (high blood pressure).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8716,
+      "evidence": "Hypertension, diabetes, high blood pressure."
+    },
+    {
+      "fact": "Patient takes Metformin for diabetes.",
+      "status": "omitted",
+      "max_entailment": 0.0398,
+      "max_contradiction": 0.886,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient takes Lisinopril for hypertension.",
+      "status": "omitted",
+      "max_entailment": 0.0046,
+      "max_contradiction": 0.9868,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9995,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's father has type 2 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0028,
+      "evidence": "Father has type 2 diabetes."
+    },
+    {
+      "fact": "Patient lives with their partner.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9686,
+      "evidence": "Lives at home with partner."
+    },
+    {
+      "fact": "Patient works as a developer in the IT field.",
+      "status": "accurate",
+      "max_entailment": 0.8221,
+      "max_contradiction": 0.734,
+      "evidence": "Works as software developer."
+    },
+    {
+      "fact": "Patient reports not being more stressed than usual.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.997,
+      "evidence": "No stress."
+    },
+    {
+      "fact": "Patient is a former smoker who quit about six months ago.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0005,
+      "evidence": "Ex-smoker, lives with partner."
+    },
+    {
+      "fact": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "status": "accurate",
+      "max_entailment": 0.9869,
+      "max_contradiction": 0.9993,
+      "evidence": "Alcohol - 3 units/week."
+    }
+  ]
+}

@@ -1,0 +1,132 @@
+{
+  "consultation": 56,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Patient at home and is in a private place to have today's consultation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "3 Point ID checks cleared.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation undertaken at the time of COVID-19 pandemic.",
+      "category": "accurate",
+      "evidence": "Patient had a severe urinary tract infection that was initially thought to be kidney stones and required an emergency\u2011room visit.",
+      "score": 0.9967
+    },
+    {
+      "note_sentence": "Management decisions taken in line with the necessity and NHS advice at this time, which may be outside of the normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient occasionally takes Aleve (naproxen).",
+      "score": 0.9956
+    },
+    {
+      "note_sentence": "Knee pain.",
+      "category": "accurate",
+      "evidence": "Patient reports pain in the right knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has been training for a marathon, thinks may have over done the workouts.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Knees are hurting and clicking a lot.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Can't run very far without feeling pain in the knees.",
+      "category": "accurate",
+      "evidence": "Patient sometimes stops running because the knee pain worsens.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Also gets some tingling in the toes.",
+      "category": "accurate",
+      "evidence": "Patient reports tingling in the right toes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Prev treatment including GP management: None.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "None.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "NRS at worst: 3/10.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Agg.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Factors : flexion, extension.",
+      "category": "accurate",
+      "evidence": "Clicking occurs when the patient performs abdominal exercises that flex and extend the knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Relieving factors : rest.",
+      "category": "accurate",
+      "evidence": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Safety Netting: Nil giving way, locking, giving way.",
+      "category": "accurate",
+      "evidence": "Patient does not experience a sensation of the knee giving way.",
+      "score": 0.9954
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies pain in the left knee.",
+      "score": 0.9985
+    },
+    {
+      "note_sentence": "24- hour pattern: DOA.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Night pain: Sleeping well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Nil THREADS.",
+      "category": "accurate",
+      "evidence": "Patient denies stomach, asthma, indigestion, or acid\u2011reflux problems.",
+      "score": 0.9974
+    },
+    {
+      "note_sentence": "Ibuprofen as needed.",
+      "category": "accurate",
+      "evidence": "Patient takes ibuprofen up to 400\u202fmg as needed for joint issues.",
+      "score": 0.9998
+    }
+  ]
+}

@@ -1,0 +1,223 @@
+{
+  "consultation": 54,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports generalized aching for approximately six weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "6 weeks of generalised aching, fatigue and feeling run down."
+    },
+    {
+      "fact": "Patient reports feeling very tired and run down for the past six weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9993,
+      "evidence": "General malaise, fatigue, and diffuse aching\n."
+    },
+    {
+      "fact": "Patient is unsure when they were last well, believes it was around Christmas or New Year.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0005,
+      "evidence": "Onset approximately end of January/early February, a couple of weeks after returning from holiday in the States (was well during holiday)."
+    },
+    {
+      "fact": "Patient reports symptom onset a couple of weeks after returning from a holiday in the United States.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Onset approximately end of January/early February, a couple of weeks after returning from holiday in the States (was well during holiday)."
+    },
+    {
+      "fact": "Patient denies having any infections such as chest infection, diarrhoea, or vomiting while on holiday.",
+      "status": "accurate",
+      "max_entailment": 0.9904,
+      "max_contradiction": 0.9996,
+      "evidence": "No recalled insect bites despite frequent walking in shorts and boots."
+    },
+    {
+      "fact": "Patient denies persistent cold symptoms, earaches, sore throat, chest cough, shortness of breath, and phlegm.",
+      "status": "accurate",
+      "max_entailment": 0.9523,
+      "max_contradiction": 0.9995,
+      "evidence": "No persistent cold symptoms, earaches, sore throat, chest cough, shortness of breath."
+    },
+    {
+      "fact": "Patient denies any weight change.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "No weight change but decreased appetite, eating smaller portions."
+    },
+    {
+      "fact": "Patient reports reduced appetite and eating slightly smaller portions.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No weight change but decreased appetite, eating smaller portions."
+    },
+    {
+      "fact": "Patient denies difficulty swallowing, acid reflux, and abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No difficulty swallowing, abdominal pain, change in bowel habit, diarrhoea, vomiting, blood in stool, or urinary symptoms."
+    },
+    {
+      "fact": "Patient denies changes in bowel habit, diarrhoea, vomiting, and blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No difficulty swallowing, abdominal pain, change in bowel habit, diarrhoea, vomiting, blood in stool, or urinary symptoms."
+    },
+    {
+      "fact": "Patient denies difficulty passing urine and blood in urine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "No difficulty swallowing, abdominal pain, change in bowel habit, diarrhoea, vomiting, blood in stool, or urinary symptoms."
+    },
+    {
+      "fact": "Patient denies current rash.",
+      "status": "accurate",
+      "max_entailment": 0.7803,
+      "max_contradiction": 0.9995,
+      "evidence": "No headaches, blurred vision, tingling, or numbness."
+    },
+    {
+      "fact": "Patient had a rash on the back of the calf that appeared around the end of February, lasted a couple of weeks, was not itchy, and then resolved.",
+      "status": "accurate",
+      "max_entailment": 0.9988,
+      "max_contradiction": 0.9801,
+      "evidence": "Rash noted mid to end of February on back of calf (wife noticed it), lasted couple of weeks, no significant itching."
+    },
+    {
+      "fact": "Patient reports a sore throat with possible low\u2011grade fever around the time of the rash.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Associated with mild sore throat and possibly low-grade fever at that time."
+    },
+    {
+      "fact": "Patient denies known bug bites.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No recalled insect bites despite frequent walking in shorts and boots."
+    },
+    {
+      "fact": "Patient denies headaches, blurred vision, tingling, and numbness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No headaches, blurred vision, tingling, or numbness."
+    },
+    {
+      "fact": "Patient reports occasional mild headache.",
+      "status": "omitted",
+      "max_entailment": 0.0279,
+      "max_contradiction": 0.9991,
+      "evidence": "6 weeks of generalised aching, fatigue and feeling run down."
+    },
+    {
+      "fact": "Patient works for a health technology company.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0115,
+      "evidence": "Works for health technology company."
+    },
+    {
+      "fact": "Patient reports reduced exercise compared to usual and is uncertain whether this is due to inability or laziness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0091,
+      "evidence": "6 weeks of generalised aching, fatigue and feeling run down."
+    },
+    {
+      "fact": "Patient reports mental health is currently pretty good.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Mental health good, no significant stress."
+    },
+    {
+      "fact": "Patient reports aching in shoulders, back, hips, and knees.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "General malaise, fatigue, and diffuse aching\n."
+    },
+    {
+      "fact": "Patient denies swelling in joints, including hands, wrists, ankles, and toes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No joint swelling."
+    },
+    {
+      "fact": "Patient has a history of asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0073,
+      "evidence": "Asthma, hay fever\n."
+    },
+    {
+      "fact": "Patient has a history of hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9991,
+      "evidence": "Asthma, hay fever\n."
+    },
+    {
+      "fact": "Patient denies recent asthma flare\u2011ups.",
+      "status": "omitted",
+      "max_entailment": 0.0085,
+      "max_contradiction": 0.9996,
+      "evidence": "No persistent cold symptoms, earaches, sore throat, chest cough, shortness of breath."
+    },
+    {
+      "fact": "Patient possesses a preventative inhaler but reports not using it regularly.",
+      "status": "accurate",
+      "max_entailment": 0.8954,
+      "max_contradiction": 0.1045,
+      "evidence": "Preventative asthma inhaler (using daily morning and night), antihistamine from pharmacy\n."
+    },
+    {
+      "fact": "Patient takes an antihistamine medication.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0005,
+      "evidence": "Preventative asthma inhaler (using daily morning and night), antihistamine from pharmacy\n."
+    },
+    {
+      "fact": "Patient consumes alcohol occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.993,
+      "evidence": "Drinks alcohol occasionally."
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0059,
+      "evidence": "Lives with wife."
+    },
+    {
+      "fact": "Patient is unsure of the cause of their symptoms, stating they do not really know what's been going on.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0008,
+      "evidence": "General malaise, fatigue, and diffuse aching\n."
+    },
+    {
+      "fact": "Patient is uncertain about how effective they have been at work.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0013,
+      "evidence": "Attending work but with reduced concentration and energy levels."
+    }
+  ]
+}

@@ -1,0 +1,160 @@
+{
+  "consultation": 27,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has had a severe headache for the past four days.",
+      "status": "accurate",
+      "max_entailment": 0.9974,
+      "max_contradiction": 0.9994,
+      "evidence": "4 weeks severe headache."
+    },
+    {
+      "fact": "Patient reports feeling hot and thinks they have a fever, but has not measured temperature.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Feels hot, subjective fever (not measured)."
+    },
+    {
+      "fact": "Headache preceded the fever.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.9986,
+      "evidence": "Headache and fever\n."
+    },
+    {
+      "fact": "Patient has taken paracetamol for the headache.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.9996,
+      "evidence": "Paracetamol and Ibuprofen taken but not helping."
+    },
+    {
+      "fact": "Patient has taken ibuprofen for the headache.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.9996,
+      "evidence": "Paracetamol and Ibuprofen taken but not helping."
+    },
+    {
+      "fact": "Patient is unsure about light sensitivity; initially says yes to difficulty looking at light and later says light does not seem to bother them.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9689,
+      "evidence": "Feels cold but denies shivering."
+    },
+    {
+      "fact": "Patient denies neck pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No neck pain on movement."
+    },
+    {
+      "fact": "Patient denies being sick (no nausea or vomiting).",
+      "status": "accurate",
+      "max_entailment": 0.5962,
+      "max_contradiction": 0.9997,
+      "evidence": "Feels cold but denies shivering."
+    },
+    {
+      "fact": "Patient denies cough.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No cough."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No earache."
+    },
+    {
+      "fact": "Patient denies pins and needles in face, arms and legs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No pins and needles."
+    },
+    {
+      "fact": "Patient denies muscle weakness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No muscle weakness."
+    },
+    {
+      "fact": "Patient reports no past medical conditions.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.9997,
+      "evidence": "Recent travel to Thailand 1 week ago with mosquito bites."
+    },
+    {
+      "fact": "Patient denies any surgical history.",
+      "status": "omitted",
+      "max_entailment": 0.0007,
+      "max_contradiction": 0.9995,
+      "evidence": "Paracetamol and Ibuprofen taken but not helping."
+    },
+    {
+      "fact": "Patient traveled to Thailand about a week ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0091,
+      "evidence": "Recent travel to Thailand 1 week ago with mosquito bites."
+    },
+    {
+      "fact": "Patient had mosquito bites during travel.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0009,
+      "evidence": "Recent travel to Thailand 1 week ago with mosquito bites."
+    },
+    {
+      "fact": "Patient feels cold frequently but denies shivering.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Feels cold but denies shivering."
+    },
+    {
+      "fact": "Patient is uncertain about taking any regular medication.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0007,
+      "evidence": "Nil regular medications\n."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.9996,
+      "evidence": "Rash blanches on glass test."
+    },
+    {
+      "fact": "Patient has a diffuse red itchy rash over the body.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9982,
+      "evidence": "Generalized red and itchy rash all over body, non-localized."
+    },
+    {
+      "fact": "Rash blanches on pressure.",
+      "status": "accurate",
+      "max_entailment": 0.6463,
+      "max_contradiction": 0.9996,
+      "evidence": "4 weeks severe headache."
+    },
+    {
+      "fact": "Patient denies any bleeding.",
+      "status": "accurate",
+      "max_entailment": 0.5738,
+      "max_contradiction": 0.9997,
+      "evidence": "Friend also unwell."
+    }
+  ]
+}

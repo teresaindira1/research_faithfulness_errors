@@ -1,0 +1,122 @@
+[
+  {
+    "fact": "Patient reports dysuria (painful urination).",
+    "transcript_span": "It hurts when I pee.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has had dysuria for six days.",
+    "transcript_span": "Uh, six days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports an unpleasant urinary odor.",
+    "transcript_span": "and I've got this very unpleasant smell that comes out.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+    "transcript_span": "I've got, pain in my tummy. In my lower tummy. In the middle.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient rates the abdominal pain as 7 out of 10.",
+    "transcript_span": "Seven.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient describes the abdominal pain as intermittent (comes and goes).",
+    "transcript_span": "Comes and goes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports spotting of blood in the urine.",
+    "transcript_span": "Yes, but I've had spotted, uh, blood in my urine. Spots.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies fever.",
+    "transcript_span": "No, not at all.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies loin (lower back) pain.",
+    "transcript_span": "no loin pain as well.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies weight loss.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies other gastrointestinal or bowel problems.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies other medical problems besides IBS.",
+    "transcript_span": "No medical, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+    "transcript_span": "I had IBS before.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies any past surgeries.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes mebeverine 200 mg three times daily.",
+    "transcript_span": "I've had Mebeverine, Mebeverine. ... Do you take it three times a day? Yes I do. Two hundred milligrams? Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is allergic to clindamycin.",
+    "transcript_span": "Clindamycin.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies any family history of medical problems.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with friends.",
+    "transcript_span": "I live with friends.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works as a support worker.",
+    "transcript_span": "I'm a support worker.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+    "transcript_span": "Occasionally. One glass of wine a week.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports having regular menstrual periods.",
+    "transcript_span": "Yes I do.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not have a thermometer at home.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies vaginal discharge.",
+    "transcript_span": "No, just the blood spot, in my.",
+    "is_uncertainty_fact": false
+  }
+]

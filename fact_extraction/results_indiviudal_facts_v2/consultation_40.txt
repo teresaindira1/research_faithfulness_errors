@@ -1,0 +1,97 @@
+[
+  {
+    "fact": "Patient is 48 years old.",
+    "transcript_span": "I'm forty eight",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has diarrhea lasting three days.",
+    "transcript_span": "it's lasting for like three days",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+    "transcript_span": "the pain is mainly ... focus in, in the centre area of the abdomen, like under the belly, under the belly button",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+    "transcript_span": "when you press on your tummy, does it cause any pain? Patient: it does a little bit",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+    "transcript_span": "I think it was this morning... I had some fruit... I vomited",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports nausea.",
+    "transcript_span": "I got a bit of nausea",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has asthma.",
+    "transcript_span": "I have, I have, I have a, asthma",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses an inhaler for asthma.",
+    "transcript_span": "I take some uh, some uh, um, inhaler",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no known drug allergies (NKDA).",
+    "transcript_span": "I have an allergy. I have N, N, NK, NKDA allergy",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's father died of bowel cancer about ten years ago.",
+    "transcript_span": "my father... died about um, ten years ago of bowel cancer",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies blood in stool.",
+    "transcript_span": "no, I haven't noticed any, any blood",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies blood in vomit.",
+    "transcript_span": "I don't think there is blood because uh, yeah it was, it was the strawberries that I was having for breakfast",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "transcript_span": "no, I haven't , I haven't noticed any chest pain",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+    "transcript_span": "I need to go to the work because I need to go like every... I feel I need to go again... I need to be like close to the toilet all the time",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+    "transcript_span": "I don't know, maybe I'm not drinking enough water, yeah... I think I don't drink enough water",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+    "transcript_span": "I didn't have any fever recently... Not sure if I had a bit of fever, but very, little... I don't think so",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+    "transcript_span": "I've been able to eat and drink... I try not to eat a lot because I... going to the toilet every ten minute",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+    "transcript_span": "walking and talking, yes... I don't walk very far because I need to go to the toilet now and then",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports using the inhaler when experiencing anxiety.",
+    "transcript_span": "when I get a bit of anxiety, I, I use my inhaler",
+    "is_uncertainty_fact": false
+  }
+]

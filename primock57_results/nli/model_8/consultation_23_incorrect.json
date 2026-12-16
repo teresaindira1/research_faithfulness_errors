@@ -1,0 +1,162 @@
+{
+  "consultation": 23,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Fever for the past week.",
+      "category": "accurate",
+      "evidence": "Patient has had fever for the past week (approximately seven days).",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Hot and sweaty all the time.",
+      "category": "accurate",
+      "evidence": "Patient feels hot and sweaty continuously.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Aching muscles all over.",
+      "category": "accurate",
+      "evidence": "Patient reports generalized muscle aches.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feeling nauseous.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseous.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not been able to eat very much.",
+      "category": "accurate",
+      "evidence": "Patient has reduced oral intake, eating very little.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinking small amounts.",
+      "category": "accurate",
+      "evidence": "Patient drinks only a small amount of fluids.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Feeling tired and unwell.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseous.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sweating during the night.",
+      "category": "accurate",
+      "evidence": "Patient experiences night sweats.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Taking ibuprofen and paracetamol not helping.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No cough, cold, sore throat, runny nose.",
+      "category": "accurate",
+      "evidence": "Patient feels generally tired and unwell.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Neck stiffness.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No headache.",
+      "category": "accurate",
+      "evidence": "Patient denies migraines.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "No migraines.",
+      "category": "accurate",
+      "evidence": "Patient denies migraines.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Central headache over the head.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional migraines associated with high pressure days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No rashes.",
+      "category": "accurate",
+      "evidence": "Patient denies any skin rash.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No joints swollen or tender.",
+      "category": "accurate",
+      "evidence": "Patient denies joint swelling or tenderness aside from back pain.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No urinary symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies urinary problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No painful urination.",
+      "category": "accurate",
+      "evidence": "Patient denies painful urination.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Went to Vietnam a few weeks ago and took malaria preventive medication.",
+      "category": "accurate",
+      "evidence": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other illnesses in the past.",
+      "category": "accurate",
+      "evidence": "Patient denies major past illnesses other than chronic back pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Back pain for a while.",
+      "category": "accurate",
+      "evidence": "Patient denies joint swelling or tenderness aside from back pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Father had heart attack.",
+      "category": "accurate",
+      "evidence": "Patient's father suffered a heart attack in his sixties.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hayfever.",
+      "category": "accurate",
+      "evidence": "Patient has a pollen allergy (hay fever).",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Hayfever, pollen allergy.",
+      "category": "accurate",
+      "evidence": "Patient has a pollen allergy (hay fever).",
+      "score": 0.9998
+    }
+  ]
+}

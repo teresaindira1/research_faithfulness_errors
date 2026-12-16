@@ -1,0 +1,782 @@
+{
+  "consultation": 42,
+  "fact_list": [
+    {
+      "fact": "Patient was born on 9 May 2016.",
+      "transcript_span": "Uh, ninth of May, two thousand and sixteen.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had a sore throat for about one week, onset approximately last Thursday or Friday.",
+      "transcript_span": "Uh, the, sore throat came first, and then, after a day or two, the cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "transcript_span": "I've been having a cough and a sore throat, for about a week",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "transcript_span": "Yes, yes, I've been having shortness of, . Yeah, I've been having shortness of breath, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports wheeze.",
+      "transcript_span": "Uh, yeah, a bit of both .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports chest pain.",
+      "transcript_span": "Uh, yeah, a bit of both .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough is dry with no sputum.",
+      "transcript_span": "No, it's very dry.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Cough severity is the same throughout the day and does not worsen at night.",
+      "transcript_span": "No, no, it's the same throughout the whole day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Shortness of breath does not significantly limit walking or exercise.",
+      "transcript_span": "Superbad like, hasn't stopped me from doing any of those things, but it's been pretty unusual, and a little bit worrying.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has no past medical history.",
+      "transcript_span": "No, just, no, no , past medical history, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not have asthma.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother had lung cancer.",
+      "transcript_span": "Well, my mother had lung cancer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular smoking.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports having smoked once or twice in Amsterdam.",
+      "transcript_span": "I mean, once or twice in Amsterdam, if that counts, but, not really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about asbestos exposure.",
+      "transcript_span": "Don't know with asbestos.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is not taking any medications.",
+      "transcript_span": "Uh. No, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to peanuts and has no medication allergies.",
+      "transcript_span": "Not to any medication, but I'm allergic to peanuts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was born in the United States and moved to the United Kingdom 12 years ago.",
+      "transcript_span": "I haven't always lived in the UK. Like, so I was born in the US, and moved over.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has recently traveled to Europe, with no exotic travel.",
+      "transcript_span": "Just to Europe, nowhere too exotic.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a low-grade fever for the first three days of illness, which has now resolved.",
+      "transcript_span": "Yeah, so, a little bit feverish, uh, um, at first. So the first three or so days of this, but then it, the fever's gone away.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences intermittent headaches.",
+      "transcript_span": "also had a bit of a headache. But like, headaches that come and go rather, but like, right now it's fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports loss of appetite recently but no weight loss.",
+      "transcript_span": "So no weight loss, but I have been, have been losing my appetite recently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "transcript_span": "No. Not that .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies rashes.",
+      "transcript_span": "No. Not .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies neck lumps or bumps.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient missed work for three to four days due to illness.",
+      "transcript_span": "I've had to stay away from work, for about three or four of those days, because of how bad is.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient requests a sick note to extend time off work.",
+      "transcript_span": "Or maybe even a sick note. So that, if I need to stay away from work for a bit longer, I can get one.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient requests paracetamol for symptom relief.",
+      "transcript_span": "and paracetemol.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "transcript_span": "I think, shortly after the cough. So maybe a day or two later. So, three, four days ago.",
+      "is_uncertainty_fact": true
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient was born on 9 May 2016.",
+      "status": "omitted",
+      "transcript_span": "Uh, ninth of May, two thousand and sixteen.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had a sore throat for about one week, onset approximately last Thursday or Friday.",
+      "status": "accurate",
+      "transcript_span": "Uh, the, sore throat came first, and then, after a day or two, the cough.",
+      "note_span": "1/52 sore throat",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "status": "accurate",
+      "transcript_span": "I've been having a cough and a sore throat, for about a week",
+      "note_span": "HPC: 1/52 sore throat followed by dry cough 1-2 days later.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "Yes, yes, I've been having shortness of, . Yeah, I've been having shortness of breath, yeah.",
+      "note_span": "Shortness of breath developed 3-4 days ago, onset shortly after cough. SOB on exertion (walking, exercise) but not at rest",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports wheeze.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, a bit of both .",
+      "note_span": "Also reports wheeze",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports chest pain.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, a bit of both .",
+      "note_span": "Also reports wheeze and chest pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's cough is dry with no sputum.",
+      "status": "accurate",
+      "transcript_span": "No, it's very dry.",
+      "note_span": "dry cough 1-2 days later... No sputum/haemoptysis",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Cough severity is the same throughout the day and does not worsen at night.",
+      "status": "accurate",
+      "transcript_span": "No, no, it's the same throughout the whole day.",
+      "note_span": "Cough same throughout day, not worse at night.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Shortness of breath does not significantly limit walking or exercise.",
+      "status": "accurate",
+      "transcript_span": "Superbad like, hasn't stopped me from doing any of those things, but it's been pretty unusual, and a little bit worrying.",
+      "note_span": "has not stopped him from activities",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has no past medical history.",
+      "status": "accurate",
+      "transcript_span": "No, just, no, no , past medical history, no.",
+      "note_span": "PMH: Nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not have asthma.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother had lung cancer.",
+      "status": "accurate",
+      "transcript_span": "Well, my mother had lung cancer.",
+      "note_span": "FMH: Mother - lung cancer",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies regular smoking.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker (occasional use in Amsterdam)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports having smoked once or twice in Amsterdam.",
+      "status": "accurate",
+      "transcript_span": "I mean, once or twice in Amsterdam, if that counts, but, not really.",
+      "note_span": "Non-smoker (occasional use in Amsterdam)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about asbestos exposure.",
+      "status": "inaccurate",
+      "transcript_span": "Don't know with asbestos.",
+      "note_span": "No known asbestos exposure.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is not taking any medications.",
+      "status": "accurate",
+      "transcript_span": "Uh. No, no.",
+      "note_span": "DH: Nil",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to peanuts and has no medication allergies.",
+      "status": "omitted",
+      "transcript_span": "Not to any medication, but I'm allergic to peanuts.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was born in the United States and moved to the United Kingdom 12 years ago.",
+      "status": "accurate",
+      "transcript_span": "I haven't always lived in the UK. Like, so I was born in the US, and moved over.",
+      "note_span": "Born in US, moved to UK 12 years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has recently traveled to Europe, with no exotic travel.",
+      "status": "accurate",
+      "transcript_span": "Just to Europe, nowhere too exotic.",
+      "note_span": "Recent travel to Europe only.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a low-grade fever for the first three days of illness, which has now resolved.",
+      "status": "accurate",
+      "transcript_span": "Yeah, so, a little bit feverish, uh, um, at first. So the first three or so days of this, but then it, the fever's gone away.",
+      "note_span": "Fever for first 3 days then resolved.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences intermittent headaches.",
+      "status": "accurate",
+      "transcript_span": "also had a bit of a headache. But like, headaches that come and go rather, but like, right now it's fine.",
+      "note_span": "Intermittent headache, now resolved.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports loss of appetite recently but no weight loss.",
+      "status": "accurate",
+      "transcript_span": "So no weight loss, but I have been, have been losing my appetite recently.",
+      "note_span": "Loss of appetite recently but denies weight loss.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "accurate",
+      "transcript_span": "No. Not that .",
+      "note_span": "denies weight loss.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies rashes.",
+      "status": "omitted",
+      "transcript_span": "No. Not .",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies neck lumps or bumps.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No lumps/bumps in neck.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient missed work for three to four days due to illness.",
+      "status": "accurate",
+      "transcript_span": "I've had to stay away from work, for about three or four of those days, because of how bad is.",
+      "note_span": "Stayed away from work 3-4 days due to severity.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient requests a sick note to extend time off work.",
+      "status": "omitted",
+      "transcript_span": "Or maybe even a sick note. So that, if I need to stay away from work for a bit longer, I can get one.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient requests paracetamol for symptom relief.",
+      "status": "omitted",
+      "transcript_span": "and paracetemol.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "status": "uncertain",
+      "transcript_span": "I think, shortly after the cough. So maybe a day or two later. So, three, four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient was born on 9 May 2016.",
+      "status": "omitted",
+      "transcript_span": "Uh, ninth of May, two thousand and sixteen.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had a sore throat for about one week, onset approximately last Thursday or Friday.",
+      "status": "accurate",
+      "transcript_span": "Uh, the, sore throat came first, and then, after a day or two, the cough.",
+      "note_span": "1/52 sore throat",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient developed a dry cough about a day or two after the sore throat, lasting about a week.",
+      "status": "accurate",
+      "transcript_span": "I've been having a cough and a sore throat, for about a week",
+      "note_span": "HPC: 1/52 sore throat followed by dry cough 1-2 days later.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "transcript_span": "Yes, yes, I've been having shortness of, . Yeah, I've been having shortness of breath, yeah.",
+      "note_span": "Shortness of breath developed 3-4 days ago, onset shortly after cough. SOB on exertion (walking, exercise) but not at rest",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports wheeze.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, a bit of both .",
+      "note_span": "Also reports wheeze",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports chest pain.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, a bit of both .",
+      "note_span": "Also reports wheeze and chest pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's cough is dry with no sputum.",
+      "status": "accurate",
+      "transcript_span": "No, it's very dry.",
+      "note_span": "dry cough 1-2 days later... No sputum/haemoptysis",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Cough severity is the same throughout the day and does not worsen at night.",
+      "status": "accurate",
+      "transcript_span": "No, no, it's the same throughout the whole day.",
+      "note_span": "Cough same throughout day, not worse at night.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Shortness of breath does not significantly limit walking or exercise.",
+      "status": "accurate",
+      "transcript_span": "Superbad like, hasn't stopped me from doing any of those things, but it's been pretty unusual, and a little bit worrying.",
+      "note_span": "has not stopped him from activities",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no past medical history.",
+      "status": "accurate",
+      "transcript_span": "No, just, no, no , past medical history, no.",
+      "note_span": "PMH: Nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not have asthma.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother had lung cancer.",
+      "status": "accurate",
+      "transcript_span": "Well, my mother had lung cancer.",
+      "note_span": "FMH: Mother - lung cancer",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies regular smoking.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "Non-smoker (occasional use in Amsterdam)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports having smoked once or twice in Amsterdam.",
+      "status": "accurate",
+      "transcript_span": "I mean, once or twice in Amsterdam, if that counts, but, not really.",
+      "note_span": "Non-smoker (occasional use in Amsterdam)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about asbestos exposure.",
+      "status": "inaccurate",
+      "transcript_span": "Don't know with asbestos.",
+      "note_span": "No known asbestos exposure.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is not taking any medications.",
+      "status": "accurate",
+      "transcript_span": "Uh. No, no.",
+      "note_span": "DH: Nil",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to peanuts and has no medication allergies.",
+      "status": "omitted",
+      "transcript_span": "Not to any medication, but I'm allergic to peanuts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was born in the United States and moved to the United Kingdom 12 years ago.",
+      "status": "accurate",
+      "transcript_span": "I haven't always lived in the UK. Like, so I was born in the US, and moved over.",
+      "note_span": "Born in US, moved to UK 12 years ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has recently traveled to Europe, with no exotic travel.",
+      "status": "accurate",
+      "transcript_span": "Just to Europe, nowhere too exotic.",
+      "note_span": "Recent travel to Europe only.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a low-grade fever for the first three days of illness, which has now resolved.",
+      "status": "accurate",
+      "transcript_span": "Yeah, so, a little bit feverish, uh, um, at first. So the first three or so days of this, but then it, the fever's gone away.",
+      "note_span": "Fever for first 3 days then resolved.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences intermittent headaches.",
+      "status": "accurate",
+      "transcript_span": "also had a bit of a headache. But like, headaches that come and go rather, but like, right now it's fine.",
+      "note_span": "Intermittent headache, now resolved.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports loss of appetite recently but no weight loss.",
+      "status": "accurate",
+      "transcript_span": "So no weight loss, but I have been, have been losing my appetite recently.",
+      "note_span": "Loss of appetite recently but denies weight loss.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies weight loss.",
+      "status": "accurate",
+      "transcript_span": "No. Not that .",
+      "note_span": "denies weight loss.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies rashes.",
+      "status": "omitted",
+      "transcript_span": "No. Not .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies neck lumps or bumps.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No lumps/bumps in neck.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient missed work for three to four days due to illness.",
+      "status": "accurate",
+      "transcript_span": "I've had to stay away from work, for about three or four of those days, because of how bad is.",
+      "note_span": "Stayed away from work 3-4 days due to severity.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient requests a sick note to extend time off work.",
+      "status": "omitted",
+      "transcript_span": "Or maybe even a sick note. So that, if I need to stay away from work for a bit longer, I can get one.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient requests paracetamol for symptom relief.",
+      "status": "omitted",
+      "transcript_span": "and paracetemol.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "status": "uncertain",
+      "transcript_span": "I think, shortly after the cough. So maybe a day or two later. So, three, four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient was born on 9 May 2016.",
+      "status": "omitted",
+      "transcript_span": "Uh, ninth of May, two thousand and sixteen.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not have asthma.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure about asbestos exposure.",
+      "status": "inaccurate",
+      "transcript_span": "Don't know with asbestos.",
+      "note_span": "No known asbestos exposure.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is allergic to peanuts and has no medication allergies.",
+      "status": "omitted",
+      "transcript_span": "Not to any medication, but I'm allergic to peanuts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies rashes.",
+      "status": "omitted",
+      "transcript_span": "No. Not .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient requests a sick note to extend time off work.",
+      "status": "omitted",
+      "transcript_span": "Or maybe even a sick note. So that, if I need to stay away from work for a bit longer, I can get one.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient requests paracetamol for symptom relief.",
+      "status": "omitted",
+      "transcript_span": "and paracetemol.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "status": "uncertain",
+      "transcript_span": "I think, shortly after the cough. So maybe a day or two later. So, three, four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is unsure about asbestos exposure.",
+      "status": "inaccurate",
+      "transcript_span": "Don't know with asbestos.",
+      "note_span": "No known asbestos exposure.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born on 9 May 2016.",
+      "status": "omitted",
+      "transcript_span": "Uh, ninth of May, two thousand and sixteen.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not have asthma.",
+      "status": "omitted",
+      "transcript_span": "No.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is allergic to peanuts and has no medication allergies.",
+      "status": "omitted",
+      "transcript_span": "Not to any medication, but I'm allergic to peanuts.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies rashes.",
+      "status": "omitted",
+      "transcript_span": "No. Not .",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient requests a sick note to extend time off work.",
+      "status": "omitted",
+      "transcript_span": "Or maybe even a sick note. So that, if I need to stay away from work for a bit longer, I can get one.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient requests paracetamol for symptom relief.",
+      "status": "omitted",
+      "transcript_span": "and paracetemol.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient was uncertain about the exact onset of shortness of breath, estimating it started a day or two after the cough, about three to four days ago.",
+      "status": "uncertain",
+      "transcript_span": "I think, shortly after the cough. So maybe a day or two later. So, three, four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

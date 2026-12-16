@@ -1,0 +1,216 @@
+{
+  "consultation": 1,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has had diarrhea for the last three days.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.999,
+      "evidence": "3 days loose watery diarrhea, 6-7 times daily."
+    },
+    {
+      "fact": "Stool is loose and watery.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9968,
+      "evidence": "3 days loose watery diarrhea, 6-7 times daily."
+    },
+    {
+      "fact": "Patient goes to the toilet frequently.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9989,
+      "evidence": "Affecting daily activities - needs to stay close to toilet."
+    },
+    {
+      "fact": "Patient passes stool 6-7 times per day.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9896,
+      "evidence": "3 days loose watery diarrhea, 6-7 times daily."
+    },
+    {
+      "fact": "No blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9991,
+      "evidence": "No blood in stools or vomit."
+    },
+    {
+      "fact": "Patient has lower abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0008,
+      "evidence": "Lower left-sided abdominal pain described as cramping, comes and goes."
+    },
+    {
+      "fact": "Pain is located in the left side of the lower abdomen.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0042,
+      "evidence": "Lower left-sided abdominal pain described as cramping, comes and goes."
+    },
+    {
+      "fact": "Pain is described as a muscular cramp.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.4147,
+      "evidence": "Lower left-sided abdominal pain described as cramping, comes and goes."
+    },
+    {
+      "fact": "Patient feels weak and shaky.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Fever noted at symptom onset 3-4 days ago, currently denies fever but feels weak and shaky."
+    },
+    {
+      "fact": "Pain is intermittent (comes and goes).",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.0036,
+      "evidence": "Lower left-sided abdominal pain described as cramping, comes and goes."
+    },
+    {
+      "fact": "Patient was unsure whether the pain radiates, mentioning possibly to the stomach.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0028,
+      "evidence": "Lower left-sided abdominal pain described as cramping, comes and goes."
+    },
+    {
+      "fact": "Patient does not have a current fever.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9992,
+      "evidence": "Fever noted at symptom onset 3-4 days ago, currently denies fever but feels weak and shaky."
+    },
+    {
+      "fact": "Patient had a temperature at symptom onset 3-4 days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0003,
+      "evidence": "Fever noted at symptom onset 3-4 days ago, currently denies fever but feels weak and shaky."
+    },
+    {
+      "fact": "Patient vomited at the start of the symptoms but has stopped vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9981,
+      "max_contradiction": 0.998,
+      "evidence": "Initial vomiting at symptom onset, now resolved."
+    },
+    {
+      "fact": "No blood in vomit.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "No blood in stools or vomit."
+    },
+    {
+      "fact": "Patient has loss of appetite.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.2737,
+      "evidence": "Loss of appetite but tolerating fluids well."
+    },
+    {
+      "fact": "Patient is able to tolerate fluids.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9915,
+      "evidence": "Loss of appetite but tolerating fluids well."
+    },
+    {
+      "fact": "Patient is currently consuming soups, smoothies and other liquid foods.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Eating light foods - soups, smoothies, liquid foods mainly."
+    },
+    {
+      "fact": "Patient ate Chinese takeaway about four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Ate Chinese takeaway 4 days ago."
+    },
+    {
+      "fact": "No other family members have diarrhea; one child had vomiting only.",
+      "status": "omitted",
+      "max_entailment": 0.0556,
+      "max_contradiction": 0.9991,
+      "evidence": "One child at home had vomiting but no diarrhea, wife and other child well."
+    },
+    {
+      "fact": "Patient has a past medical history of asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0011,
+      "evidence": "Inhaler for asthma only."
+    },
+    {
+      "fact": "Asthma is well-controlled.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0093,
+      "evidence": "Asthma - well controlled on inhaler."
+    },
+    {
+      "fact": "Patient uses an inhaler for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0012,
+      "evidence": "Asthma - well controlled on inhaler."
+    },
+    {
+      "fact": "Patient takes no other medications.",
+      "status": "omitted",
+      "max_entailment": 0.213,
+      "max_contradiction": 0.9995,
+      "evidence": "Asthma - well controlled on inhaler."
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0187,
+      "evidence": "Accountant."
+    },
+    {
+      "fact": "Patient has been going to work during the illness.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0078,
+      "evidence": "Has continued to attend work despite symptoms."
+    },
+    {
+      "fact": "Patient lives with his wife and two children.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9566,
+      "evidence": "Lives with wife and two children."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "No alcohol use."
+    },
+    {
+      "fact": "Patient denies other gastrointestinal or bowel problems.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "One child at home had vomiting but no diarrhea, wife and other child well."
+    }
+  ]
+}

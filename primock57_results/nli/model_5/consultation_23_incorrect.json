@@ -1,0 +1,234 @@
+{
+  "consultation": 23,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "\"Not been feeling so well recently, struggling with fever for the past week, hot and sweaty all the time, not feeling well\".",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "7 days history of fever.",
+      "category": "accurate",
+      "evidence": "Patient has had fever for the past week (approximately seven days).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies joint swelling or tenderness aside from back pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Aching all over.",
+      "category": "accurate",
+      "evidence": "Patient reports generalized muscle aches.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Muscles aching.",
+      "category": "accurate",
+      "evidence": "Patient reports generalized muscle aches.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feeling nauseous.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseous.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not been able to eat very much.",
+      "category": "accurate",
+      "evidence": "Patient has reduced oral intake, eating very little.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinking small amounts.",
+      "category": "accurate",
+      "evidence": "Patient drinks only a small amount of fluids.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Feeling tired.",
+      "category": "accurate",
+      "evidence": "Patient feels generally tired and unwell.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sweating at night.",
+      "category": "accurate",
+      "evidence": "Patient experiences night sweats.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Periods of when feeling hot and cold.",
+      "category": "accurate",
+      "evidence": "Patient has had fever for the past week (approximately seven days).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Taking over the counter ibuprofen and paracetamol.",
+      "category": "accurate",
+      "evidence": "Patient is taking Seroxat.",
+      "score": 0.9861
+    },
+    {
+      "note_sentence": "No cough or cold.",
+      "category": "accurate",
+      "evidence": "Patient denies cold symptoms.",
+      "score": 0.9982
+    },
+    {
+      "note_sentence": "No ear pain.",
+      "category": "accurate",
+      "evidence": "Patient denies ear pain or ear problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient denies diarrhea.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No neck stiffness.",
+      "category": "accurate",
+      "evidence": "Patient denies neck stiffness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No headache.",
+      "category": "accurate",
+      "evidence": "Patient denies migraines.",
+      "score": 0.9986
+    },
+    {
+      "note_sentence": "No migraines.",
+      "category": "accurate",
+      "evidence": "Patient denies migraines.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Central headache.",
+      "category": "accurate",
+      "evidence": "Patient's headache location is centralized over the head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No rash.",
+      "category": "accurate",
+      "evidence": "Patient denies any skin rash.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "No swollen joints.",
+      "category": "accurate",
+      "evidence": "Patient denies joint swelling or tenderness aside from back pain.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No urinary symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies urinary problems.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No painful urination.",
+      "category": "accurate",
+      "evidence": "Patient denies painful urination.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Been abroad recently.",
+      "category": "accurate",
+      "evidence": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Went to Vietnam.",
+      "category": "accurate",
+      "evidence": "Patient traveled to Vietnam and returned four weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Took malaria preventive medication.",
+      "category": "accurate",
+      "evidence": "Patient took malaria prophylaxis medication while in Vietnam.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Meds amlodipine daily.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Took another tablet on top of the first one.",
+      "category": "accurate",
+      "evidence": "Patient is unsure of the specific malaria prophylaxis medication; believes it was a daily tablet and possibly an additional tablet.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Recently been on a cycling trip, quite adventurous - cycling through farmland.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Back pain for a while.",
+      "category": "accurate",
+      "evidence": "Patient denies joint swelling or tenderness aside from back pain.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Under physiotherapist.",
+      "category": "accurate",
+      "evidence": "Patient is currently receiving physiotherapy for back pain.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Father passed away in 60s.",
+      "category": "accurate",
+      "evidence": "Patient's father suffered a heart attack in his sixties.",
+      "score": 0.9796
+    },
+    {
+      "note_sentence": "Hayfever.",
+      "category": "accurate",
+      "evidence": "Patient has a pollen allergy (hay fever).",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Allergies - hay fever.",
+      "category": "accurate",
+      "evidence": "Patient has a pollen allergy (hay fever).",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Works as a nurse.",
+      "category": "accurate",
+      "evidence": "Patient works as a nurse.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Moderate alcohol intake.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol in moderation.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Exercise - few times a week.",
+      "category": "accurate",
+      "evidence": "Patient engages in moderate physical exercise a few times per week.",
+      "score": 0.9998
+    }
+  ]
+}

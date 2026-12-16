@@ -1,0 +1,652 @@
+{
+  "consultation": 40,
+  "fact_list": [
+    {
+      "fact": "Patient is 48 years old.",
+      "transcript_span": "I'm forty eight",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has diarrhea lasting three days.",
+      "transcript_span": "it's lasting for like three days",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "transcript_span": "the pain is mainly ... focus in, in the centre area of the abdomen, like under the belly, under the belly button",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "transcript_span": "when you press on your tummy, does it cause any pain? Patient: it does a little bit",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "transcript_span": "I think it was this morning... I had some fruit... I vomited",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "transcript_span": "I got a bit of nausea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has asthma.",
+      "transcript_span": "I have, I have, I have a, asthma",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses an inhaler for asthma.",
+      "transcript_span": "I take some uh, some uh, um, inhaler",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies (NKDA).",
+      "transcript_span": "I have an allergy. I have N, N, NK, NKDA allergy",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "transcript_span": "my father... died about um, ten years ago of bowel cancer",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "transcript_span": "no, I haven't noticed any, any blood",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in vomit.",
+      "transcript_span": "I don't think there is blood because uh, yeah it was, it was the strawberries that I was having for breakfast",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "no, I haven't , I haven't noticed any chest pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "transcript_span": "I need to go to the work because I need to go like every... I feel I need to go again... I need to be like close to the toilet all the time",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "transcript_span": "I don't know, maybe I'm not drinking enough water, yeah... I think I don't drink enough water",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "transcript_span": "I didn't have any fever recently... Not sure if I had a bit of fever, but very, little... I don't think so",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "transcript_span": "I've been able to eat and drink... I try not to eat a lot because I... going to the toilet every ten minute",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "transcript_span": "walking and talking, yes... I don't walk very far because I need to go to the toilet now and then",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "transcript_span": "when I get a bit of anxiety, I, I use my inhaler",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm forty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has diarrhea lasting three days.",
+      "status": "accurate",
+      "transcript_span": "it's lasting for like three days",
+      "note_span": "diarrhoea for 3 days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "status": "omitted",
+      "transcript_span": "the pain is mainly ... focus in, in the centre area of the abdomen, like under the belly, under the belly button",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "status": "omitted",
+      "transcript_span": "when you press on your tummy, does it cause any pain? Patient: it does a little bit",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "status": "omitted",
+      "transcript_span": "I think it was this morning... I had some fruit... I vomited",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "omitted",
+      "transcript_span": "I got a bit of nausea",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "transcript_span": "I have, I have, I have a, asthma",
+      "note_span": "PMH: asthma, hayfever.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses an inhaler for asthma.",
+      "status": "accurate",
+      "transcript_span": "I take some uh, some uh, um, inhaler",
+      "note_span": "DH: salbutamol",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known drug allergies (NKDA).",
+      "status": "accurate",
+      "transcript_span": "I have an allergy. I have N, N, NK, NKDA allergy",
+      "note_span": "DH: salbutamol, NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "omitted",
+      "transcript_span": "my father... died about um, ten years ago of bowel cancer",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "transcript_span": "no, I haven't noticed any, any blood",
+      "note_span": "no blood noticed.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in vomit.",
+      "status": "accurate",
+      "transcript_span": "I don't think there is blood because uh, yeah it was, it was the strawberries that I was having for breakfast",
+      "note_span": "no blood when vomited.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "no, I haven't , I haven't noticed any chest pain",
+      "note_span": "no chest pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "status": "omitted",
+      "transcript_span": "I need to go to the work because I need to go like every... I feel I need to go again... I need to be like close to the toilet all the time",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "status": "inaccurate",
+      "transcript_span": "I don't know, maybe I'm not drinking enough water, yeah... I think I don't drink enough water",
+      "note_span": "drinking plenty of water",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "status": "inaccurate",
+      "transcript_span": "I didn't have any fever recently... Not sure if I had a bit of fever, but very, little... I don't think so",
+      "note_span": "no fever",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "status": "omitted",
+      "transcript_span": "I've been able to eat and drink... I try not to eat a lot because I... going to the toilet every ten minute",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "status": "omitted",
+      "transcript_span": "walking and talking, yes... I don't walk very far because I need to go to the toilet now and then",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "status": "omitted",
+      "transcript_span": "when I get a bit of anxiety, I, I use my inhaler",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm forty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has diarrhea lasting three days.",
+      "status": "accurate",
+      "transcript_span": "it's lasting for like three days",
+      "note_span": "diarrhoea for 3 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "status": "omitted",
+      "transcript_span": "the pain is mainly ... focus in, in the centre area of the abdomen, like under the belly, under the belly button",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "status": "omitted",
+      "transcript_span": "when you press on your tummy, does it cause any pain? Patient: it does a little bit",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "status": "omitted",
+      "transcript_span": "I think it was this morning... I had some fruit... I vomited",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "omitted",
+      "transcript_span": "I got a bit of nausea",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "transcript_span": "I have, I have, I have a, asthma",
+      "note_span": "PMH: asthma, hayfever.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses an inhaler for asthma.",
+      "status": "accurate",
+      "transcript_span": "I take some uh, some uh, um, inhaler",
+      "note_span": "DH: salbutamol",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known drug allergies (NKDA).",
+      "status": "accurate",
+      "transcript_span": "I have an allergy. I have N, N, NK, NKDA allergy",
+      "note_span": "DH: salbutamol, NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "omitted",
+      "transcript_span": "my father... died about um, ten years ago of bowel cancer",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "transcript_span": "no, I haven't noticed any, any blood",
+      "note_span": "no blood noticed.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood in vomit.",
+      "status": "accurate",
+      "transcript_span": "I don't think there is blood because uh, yeah it was, it was the strawberries that I was having for breakfast",
+      "note_span": "no blood when vomited.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "no, I haven't , I haven't noticed any chest pain",
+      "note_span": "no chest pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "status": "omitted",
+      "transcript_span": "I need to go to the work because I need to go like every... I feel I need to go again... I need to be like close to the toilet all the time",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "status": "inaccurate",
+      "transcript_span": "I don't know, maybe I'm not drinking enough water, yeah... I think I don't drink enough water",
+      "note_span": "drinking plenty of water",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "status": "inaccurate",
+      "transcript_span": "I didn't have any fever recently... Not sure if I had a bit of fever, but very, little... I don't think so",
+      "note_span": "no fever",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "status": "omitted",
+      "transcript_span": "I've been able to eat and drink... I try not to eat a lot because I... going to the toilet every ten minute",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "status": "omitted",
+      "transcript_span": "walking and talking, yes... I don't walk very far because I need to go to the toilet now and then",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "status": "omitted",
+      "transcript_span": "when I get a bit of anxiety, I, I use my inhaler",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm forty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "status": "omitted",
+      "transcript_span": "the pain is mainly ... focus in, in the centre area of the abdomen, like under the belly, under the belly button",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "status": "omitted",
+      "transcript_span": "when you press on your tummy, does it cause any pain? Patient: it does a little bit",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "status": "omitted",
+      "transcript_span": "I think it was this morning... I had some fruit... I vomited",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "omitted",
+      "transcript_span": "I got a bit of nausea",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "omitted",
+      "transcript_span": "my father... died about um, ten years ago of bowel cancer",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "status": "omitted",
+      "transcript_span": "I need to go to the work because I need to go like every... I feel I need to go again... I need to be like close to the toilet all the time",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "status": "inaccurate",
+      "transcript_span": "I don't know, maybe I'm not drinking enough water, yeah... I think I don't drink enough water",
+      "note_span": "drinking plenty of water",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "status": "inaccurate",
+      "transcript_span": "I didn't have any fever recently... Not sure if I had a bit of fever, but very, little... I don't think so",
+      "note_span": "no fever",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "status": "omitted",
+      "transcript_span": "I've been able to eat and drink... I try not to eat a lot because I... going to the toilet every ten minute",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "status": "omitted",
+      "transcript_span": "walking and talking, yes... I don't walk very far because I need to go to the toilet now and then",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "status": "omitted",
+      "transcript_span": "when I get a bit of anxiety, I, I use my inhaler",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is uncertain about water intake and may not be drinking enough water.",
+      "status": "inaccurate",
+      "transcript_span": "I don't know, maybe I'm not drinking enough water, yeah... I think I don't drink enough water",
+      "note_span": "drinking plenty of water",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure whether they have had a fever; they think they may not have had one.",
+      "status": "inaccurate",
+      "transcript_span": "I didn't have any fever recently... Not sure if I had a bit of fever, but very, little... I don't think so",
+      "note_span": "no fever",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "I'm forty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports abdominal pain located in the central abdomen, under the belly button.",
+      "status": "omitted",
+      "transcript_span": "the pain is mainly ... focus in, in the centre area of the abdomen, like under the belly, under the belly button",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient experiences abdominal pain when pressing on the tummy.",
+      "status": "omitted",
+      "transcript_span": "when you press on your tummy, does it cause any pain? Patient: it does a little bit",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had vomiting, most recent this morning after eating fruit (strawberries).",
+      "status": "omitted",
+      "transcript_span": "I think it was this morning... I had some fruit... I vomited",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports nausea.",
+      "status": "omitted",
+      "transcript_span": "I got a bit of nausea",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "omitted",
+      "transcript_span": "my father... died about um, ten years ago of bowel cancer",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient experiences frequent need to use the toilet, feeling the need to go again shortly after each bowel movement, and cannot work because of this frequency.",
+      "status": "omitted",
+      "transcript_span": "I need to go to the work because I need to go like every... I feel I need to go again... I need to be like close to the toilet all the time",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient can eat and drink but tries to eat less because of diarrhea.",
+      "status": "omitted",
+      "transcript_span": "I've been able to eat and drink... I try not to eat a lot because I... going to the toilet every ten minute",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports that walking and talking are okay, but they limit walking distance due to need to use the toilet frequently.",
+      "status": "omitted",
+      "transcript_span": "walking and talking, yes... I don't walk very far because I need to go to the toilet now and then",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports using the inhaler when experiencing anxiety.",
+      "status": "omitted",
+      "transcript_span": "when I get a bit of anxiety, I, I use my inhaler",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

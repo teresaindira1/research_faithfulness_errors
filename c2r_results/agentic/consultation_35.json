@@ -1,0 +1,493 @@
+{
+  "consultation": 35,
+  "fact_list": [
+    {
+      "fact": "Patient has had diarrhea for about three days.",
+      "transcript_span": "it's been happening for about, three days now?",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional diarrhea after certain foods or travel in the past.",
+      "transcript_span": "I've had that from time to time after eating certain types of food or going on certain travels",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no recent travel.",
+      "transcript_span": "no travels recently",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no recent changes to diet.",
+      "transcript_span": "nothing funky in my diet",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild abdominal pain.",
+      "transcript_span": "it was like a little bit of abdominal pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient vomited once.",
+      "transcript_span": "I threw up once",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient passes stool 4-5 times per day.",
+      "transcript_span": "four to five",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "transcript_span": "No blood.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "transcript_span": "maybe a little bit, but.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "transcript_span": "Appetite loss I guess worse than normal, but also not something I've",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports drinking plenty of fluids.",
+      "transcript_span": "You're still able to drink quite a bit yeah? You're drinking plenty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not taken any medication for diarrhea.",
+      "transcript_span": "Nothing yet.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not taken any medication for abdominal pain.",
+      "transcript_span": "Uh, nothing yet.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of asthma.",
+      "transcript_span": "I had asthma",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "transcript_span": "my dad had hypertension",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of bowel cancer at age 62.",
+      "transcript_span": "He died of bowel cancer ten years ago. ... sixty-two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Lexapro.",
+      "transcript_span": "Lexapro.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "transcript_span": "nothing else was worrisome",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has had diarrhea for about three days.",
+      "status": "accurate",
+      "transcript_span": "it's been happening for about, three days now?",
+      "note_span": "3 days diarrhea",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional diarrhea after certain foods or travel in the past.",
+      "status": "accurate",
+      "transcript_span": "I've had that from time to time after eating certain types of food or going on certain travels",
+      "note_span": "Has had diarrhea previously after certain foods or travel.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no recent travel.",
+      "status": "accurate",
+      "transcript_span": "no travels recently",
+      "note_span": "No recent travel",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no recent changes to diet.",
+      "status": "accurate",
+      "transcript_span": "nothing funky in my diet",
+      "note_span": "No recent travel or unusual food intake.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports mild abdominal pain.",
+      "status": "accurate",
+      "transcript_span": "it was like a little bit of abdominal pain",
+      "note_span": "Associated with mild abdominal pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient vomited once.",
+      "status": "accurate",
+      "transcript_span": "I threw up once",
+      "note_span": "one episode of vomiting",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient passes stool 4-5 times per day.",
+      "status": "accurate",
+      "transcript_span": "four to five",
+      "note_span": "4-5 times per day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "transcript_span": "No blood.",
+      "note_span": "No blood or mucus.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No blood or mucus.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "status": "inaccurate",
+      "transcript_span": "maybe a little bit, but.",
+      "note_span": "Mild fever noted but not concerning to patient.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "status": "omitted",
+      "transcript_span": "Appetite loss I guess worse than normal, but also not something I've",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports drinking plenty of fluids.",
+      "status": "accurate",
+      "transcript_span": "You're still able to drink quite a bit yeah? You're drinking plenty.",
+      "note_span": "still drinking plenty of fluids",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not taken any medication for diarrhea.",
+      "status": "accurate",
+      "transcript_span": "Nothing yet.",
+      "note_span": "No medication taken so far.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has not taken any medication for abdominal pain.",
+      "status": "accurate",
+      "transcript_span": "Uh, nothing yet.",
+      "note_span": "No medication taken so far.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a history of asthma.",
+      "status": "accurate",
+      "transcript_span": "I had asthma",
+      "note_span": "PMH: Asthma (uncertain if current)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "transcript_span": "my dad had hypertension",
+      "note_span": "Father had hypertension",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of bowel cancer at age 62.",
+      "status": "accurate",
+      "transcript_span": "He died of bowel cancer ten years ago. ... sixty-two.",
+      "note_span": "Father had hypertension and died of bowel cancer at age 62, 10 years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Lexapro.",
+      "status": "accurate",
+      "transcript_span": "Lexapro.",
+      "note_span": "Lexapro (yellow inhaler - patient states for asthma, unclear if appropriate)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "status": "omitted",
+      "transcript_span": "nothing else was worrisome",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has had diarrhea for about three days.",
+      "status": "accurate",
+      "transcript_span": "it's been happening for about, three days now?",
+      "note_span": "3 days diarrhea",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional diarrhea after certain foods or travel in the past.",
+      "status": "accurate",
+      "transcript_span": "I've had that from time to time after eating certain types of food or going on certain travels",
+      "note_span": "Has had diarrhea previously after certain foods or travel.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no recent travel.",
+      "status": "accurate",
+      "transcript_span": "no travels recently",
+      "note_span": "No recent travel",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no recent changes to diet.",
+      "status": "accurate",
+      "transcript_span": "nothing funky in my diet",
+      "note_span": "No recent travel or unusual food intake.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports mild abdominal pain.",
+      "status": "accurate",
+      "transcript_span": "it was like a little bit of abdominal pain",
+      "note_span": "Associated with mild abdominal pain",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient vomited once.",
+      "status": "accurate",
+      "transcript_span": "I threw up once",
+      "note_span": "one episode of vomiting",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient passes stool 4-5 times per day.",
+      "status": "accurate",
+      "transcript_span": "four to five",
+      "note_span": "4-5 times per day.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "transcript_span": "No blood.",
+      "note_span": "No blood or mucus.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies mucus in stool.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No blood or mucus.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "status": "inaccurate",
+      "transcript_span": "maybe a little bit, but.",
+      "note_span": "Mild fever noted but not concerning to patient.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "status": "omitted",
+      "transcript_span": "Appetite loss I guess worse than normal, but also not something I've",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports drinking plenty of fluids.",
+      "status": "accurate",
+      "transcript_span": "You're still able to drink quite a bit yeah? You're drinking plenty.",
+      "note_span": "still drinking plenty of fluids",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not taken any medication for diarrhea.",
+      "status": "accurate",
+      "transcript_span": "Nothing yet.",
+      "note_span": "No medication taken so far.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has not taken any medication for abdominal pain.",
+      "status": "accurate",
+      "transcript_span": "Uh, nothing yet.",
+      "note_span": "No medication taken so far.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a history of asthma.",
+      "status": "accurate",
+      "transcript_span": "I had asthma",
+      "note_span": "PMH: Asthma (uncertain if current)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "transcript_span": "my dad had hypertension",
+      "note_span": "Father had hypertension",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father died of bowel cancer at age 62.",
+      "status": "accurate",
+      "transcript_span": "He died of bowel cancer ten years ago. ... sixty-two.",
+      "note_span": "Father had hypertension and died of bowel cancer at age 62, 10 years ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Lexapro.",
+      "status": "accurate",
+      "transcript_span": "Lexapro.",
+      "note_span": "Lexapro (yellow inhaler - patient states for asthma, unclear if appropriate)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No allergies.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "status": "omitted",
+      "transcript_span": "nothing else was worrisome",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "status": "inaccurate",
+      "transcript_span": "maybe a little bit, but.",
+      "note_span": "Mild fever noted but not concerning to patient.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "status": "omitted",
+      "transcript_span": "Appetite loss I guess worse than normal, but also not something I've",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "status": "omitted",
+      "transcript_span": "nothing else was worrisome",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is unsure about having a slight fever.",
+      "status": "inaccurate",
+      "transcript_span": "maybe a little bit, but.",
+      "note_span": "Mild fever noted but not concerning to patient.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports appetite loss but is still able to eat and drink.",
+      "status": "omitted",
+      "transcript_span": "Appetite loss I guess worse than normal, but also not something I've",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other worrisome symptoms.",
+      "status": "omitted",
+      "transcript_span": "nothing else was worrisome",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

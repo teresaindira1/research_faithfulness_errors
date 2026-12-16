@@ -1,0 +1,681 @@
+{
+  "consultation": 24,
+  "fact_list": [
+    {
+      "fact": "Patient's full name is Jack Armani.",
+      "transcript_span": "my name is Jack Armani",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 12 August 1958.",
+      "transcript_span": "twelve August nineteen fifty eight",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient woke up about an hour ago and could not move his left arm.",
+      "transcript_span": "I woke up this morning, about an hour ago, and I couldn't move my left arm any more",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels no pain in the left arm.",
+      "transcript_span": "I feel no pain but just, uh, can't move it",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot move his left arm.",
+      "transcript_span": "I couldn't move my left arm any more",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "This is the first time the episode has occurred.",
+      "transcript_span": "No. No, uh, it's really the first time",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient did not sleep in an awkward position or a different bed last night.",
+      "transcript_span": "Uh no, uhf, everything as usual",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No discoloration in the hand.",
+      "transcript_span": "Um, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Hand does not feel cold.",
+      "transcript_span": "Mmm, no, really the, mmm, the arm feels fine, apart from me not being able to move it",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No symptoms in the left leg.",
+      "transcript_span": "No, but um, I feel a bit of tingling on the left side of my face",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "transcript_span": "Uh, since I woke up. Um, since I started to feel the , since, since the the arm really it stopped moving, so an hour ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has difficulty swallowing.",
+      "transcript_span": "Um, yeah",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports speech is harder, more complicated and slower than usual.",
+      "transcript_span": "Um, yeah it feels a, a bit harder . It's more complicated maybr, maybe um, be more slow. I need to think more about it",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No one is at home with the patient.",
+      "transcript_span": "Uh, no",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "transcript_span": "I have, uh, type two diabetes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "transcript_span": "and, uh, high blood pressure",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Metformin.",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Losartan.",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Amlodipine.",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports allergy to penicillin.",
+      "transcript_span": "only penicillin, I believe",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient's father has heart disease.",
+      "transcript_span": "my dad has got, um, heart disease",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No other family illnesses reported.",
+      "transcript_span": "Not really",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "Uh, yes",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient used to smoke.",
+      "transcript_span": "Uh, I used to",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "transcript_span": "I will have a few drinks over the weekend. Um, maybe a, a couple more during the week. Uh, uh, beers, uh, like pints",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient still cannot move his left arm.",
+      "transcript_span": "The the arm still can't move",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient thinks his speech is getting a bit harder now.",
+      "transcript_span": "I think the speech is getting a bit harder",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other illnesses besides diabetes and hypertension.",
+      "transcript_span": "Do you have any other illnesses at all? Patient: Um. I have, uh, type two diabetes and, uh, high blood pressure",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient's full name is Jack Armani.",
+      "status": "omitted",
+      "transcript_span": "my name is Jack Armani",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's date of birth is 12 August 1958.",
+      "status": "omitted",
+      "transcript_span": "twelve August nineteen fifty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient woke up about an hour ago and could not move his left arm.",
+      "status": "accurate",
+      "transcript_span": "I woke up this morning, about an hour ago, and I couldn't move my left arm any more",
+      "note_span": "Woke up approximately 1 hour ago unable to move left arm.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels no pain in the left arm.",
+      "status": "accurate",
+      "transcript_span": "I feel no pain but just, uh, can't move it",
+      "note_span": "No pain in arm.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient cannot move his left arm.",
+      "status": "accurate",
+      "transcript_span": "I couldn't move my left arm any more",
+      "note_span": "Left arm paralysis",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "This is the first time the episode has occurred.",
+      "status": "accurate",
+      "transcript_span": "No. No, uh, it's really the first time",
+      "note_span": "No previous episodes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient did not sleep in an awkward position or a different bed last night.",
+      "status": "accurate",
+      "transcript_span": "Uh no, uhf, everything as usual",
+      "note_span": "Slept in usual position.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No discoloration in the hand.",
+      "status": "accurate",
+      "transcript_span": "Um, no",
+      "note_span": "No discoloration or coldness in hand.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Hand does not feel cold.",
+      "status": "accurate",
+      "transcript_span": "Mmm, no, really the, mmm, the arm feels fine, apart from me not being able to move it",
+      "note_span": "No discoloration or coldness in hand.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No symptoms in the left leg.",
+      "status": "accurate",
+      "transcript_span": "No, but um, I feel a bit of tingling on the left side of my face",
+      "note_span": "No left leg symptoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "status": "accurate",
+      "transcript_span": "Uh, since I woke up. Um, since I started to feel the , since, since the the arm really it stopped moving, so an hour ago",
+      "note_span": "Left-sided facial tingling since waking.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has difficulty swallowing.",
+      "status": "accurate",
+      "transcript_span": "Um, yeah",
+      "note_span": "Difficulty swallowing noted when attempting to drink.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports speech is harder, more complicated and slower than usual.",
+      "status": "accurate",
+      "transcript_span": "Um, yeah it feels a, a bit harder . It's more complicated maybr, maybe um, be more slow. I need to think more about it",
+      "note_span": "Speech difficulty - slower and requires more concentration.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No one is at home with the patient.",
+      "status": "accurate",
+      "transcript_span": "Uh, no",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "I have, uh, type two diabetes",
+      "note_span": "PMH: Type 2 diabetes, hypertension",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "transcript_span": "and, uh, high blood pressure",
+      "note_span": "hypertension",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Metformin.",
+      "status": "accurate",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "note_span": "Metformin, losartan, amlodipine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Losartan.",
+      "status": "accurate",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "note_span": "DHx: Metformin, losartan, amlodipine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking Amlodipine.",
+      "status": "accurate",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "note_span": "DHx: Metformin, losartan, amlodipine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports allergy to penicillin.",
+      "status": "accurate",
+      "transcript_span": "only penicillin, I believe",
+      "note_span": "Allergies: Penicillin",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient's father has heart disease.",
+      "status": "accurate",
+      "transcript_span": "my dad has got, um, heart disease",
+      "note_span": "FMH: Father with heart disease",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "No other family illnesses reported.",
+      "status": "omitted",
+      "transcript_span": "Not really",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "Uh, yes",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient used to smoke.",
+      "status": "accurate",
+      "transcript_span": "Uh, I used to",
+      "note_span": "Ex-smoker",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "status": "accurate",
+      "transcript_span": "I will have a few drinks over the weekend. Um, maybe a, a couple more during the week. Uh, uh, beers, uh, like pints",
+      "note_span": "Alcohol - few pints over weekend, couple more during week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient still cannot move his left arm.",
+      "status": "accurate",
+      "transcript_span": "The the arm still can't move",
+      "note_span": "Left arm paralysis",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient thinks his speech is getting a bit harder now.",
+      "status": "accurate",
+      "transcript_span": "I think the speech is getting a bit harder",
+      "note_span": "Speech difficulty - slower and requires more concentration.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other illnesses besides diabetes and hypertension.",
+      "status": "omitted",
+      "transcript_span": "Do you have any other illnesses at all? Patient: Um. I have, uh, type two diabetes and, uh, high blood pressure",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient's full name is Jack Armani.",
+      "status": "omitted",
+      "transcript_span": "my name is Jack Armani",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's date of birth is 12 August 1958.",
+      "status": "omitted",
+      "transcript_span": "twelve August nineteen fifty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient woke up about an hour ago and could not move his left arm.",
+      "status": "accurate",
+      "transcript_span": "I woke up this morning, about an hour ago, and I couldn't move my left arm any more",
+      "note_span": "Woke up approximately 1 hour ago unable to move left arm.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels no pain in the left arm.",
+      "status": "accurate",
+      "transcript_span": "I feel no pain but just, uh, can't move it",
+      "note_span": "No pain in arm.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient cannot move his left arm.",
+      "status": "accurate",
+      "transcript_span": "I couldn't move my left arm any more",
+      "note_span": "Left arm paralysis",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "This is the first time the episode has occurred.",
+      "status": "accurate",
+      "transcript_span": "No. No, uh, it's really the first time",
+      "note_span": "No previous episodes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient did not sleep in an awkward position or a different bed last night.",
+      "status": "accurate",
+      "transcript_span": "Uh no, uhf, everything as usual",
+      "note_span": "Slept in usual position.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "No discoloration in the hand.",
+      "status": "accurate",
+      "transcript_span": "Um, no",
+      "note_span": "No discoloration or coldness in hand.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Hand does not feel cold.",
+      "status": "accurate",
+      "transcript_span": "Mmm, no, really the, mmm, the arm feels fine, apart from me not being able to move it",
+      "note_span": "No discoloration or coldness in hand.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "No symptoms in the left leg.",
+      "status": "accurate",
+      "transcript_span": "No, but um, I feel a bit of tingling on the left side of my face",
+      "note_span": "No left leg symptoms.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "status": "accurate",
+      "transcript_span": "Uh, since I woke up. Um, since I started to feel the , since, since the the arm really it stopped moving, so an hour ago",
+      "note_span": "Left-sided facial tingling since waking.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has difficulty swallowing.",
+      "status": "accurate",
+      "transcript_span": "Um, yeah",
+      "note_span": "Difficulty swallowing noted when attempting to drink.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports speech is harder, more complicated and slower than usual.",
+      "status": "accurate",
+      "transcript_span": "Um, yeah it feels a, a bit harder . It's more complicated maybr, maybe um, be more slow. I need to think more about it",
+      "note_span": "Speech difficulty - slower and requires more concentration.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "No one is at home with the patient.",
+      "status": "accurate",
+      "transcript_span": "Uh, no",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "I have, uh, type two diabetes",
+      "note_span": "PMH: Type 2 diabetes, hypertension",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has high blood pressure.",
+      "status": "accurate",
+      "transcript_span": "and, uh, high blood pressure",
+      "note_span": "hypertension",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Metformin.",
+      "status": "accurate",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "note_span": "Metformin, losartan, amlodipine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Losartan.",
+      "status": "accurate",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "note_span": "DHx: Metformin, losartan, amlodipine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking Amlodipine.",
+      "status": "accurate",
+      "transcript_span": "I'm taking Metformin losartan and Amlodipine",
+      "note_span": "DHx: Metformin, losartan, amlodipine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports allergy to penicillin.",
+      "status": "accurate",
+      "transcript_span": "only penicillin, I believe",
+      "note_span": "Allergies: Penicillin",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father has heart disease.",
+      "status": "accurate",
+      "transcript_span": "my dad has got, um, heart disease",
+      "note_span": "FMH: Father with heart disease",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "No other family illnesses reported.",
+      "status": "omitted",
+      "transcript_span": "Not really",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "Uh, yes",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient used to smoke.",
+      "status": "accurate",
+      "transcript_span": "Uh, I used to",
+      "note_span": "Ex-smoker",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "status": "accurate",
+      "transcript_span": "I will have a few drinks over the weekend. Um, maybe a, a couple more during the week. Uh, uh, beers, uh, like pints",
+      "note_span": "Alcohol - few pints over weekend, couple more during week.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient still cannot move his left arm.",
+      "status": "accurate",
+      "transcript_span": "The the arm still can't move",
+      "note_span": "Left arm paralysis",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient thinks his speech is getting a bit harder now.",
+      "status": "accurate",
+      "transcript_span": "I think the speech is getting a bit harder",
+      "note_span": "Speech difficulty - slower and requires more concentration.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any other illnesses besides diabetes and hypertension.",
+      "status": "omitted",
+      "transcript_span": "Do you have any other illnesses at all? Patient: Um. I have, uh, type two diabetes and, uh, high blood pressure",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient's full name is Jack Armani.",
+      "status": "omitted",
+      "transcript_span": "my name is Jack Armani",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's date of birth is 12 August 1958.",
+      "status": "omitted",
+      "transcript_span": "twelve August nineteen fifty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "No other family illnesses reported.",
+      "status": "omitted",
+      "transcript_span": "Not really",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any other illnesses besides diabetes and hypertension.",
+      "status": "omitted",
+      "transcript_span": "Do you have any other illnesses at all? Patient: Um. I have, uh, type two diabetes and, uh, high blood pressure",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient's full name is Jack Armani.",
+      "status": "omitted",
+      "transcript_span": "my name is Jack Armani",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's date of birth is 12 August 1958.",
+      "status": "omitted",
+      "transcript_span": "twelve August nineteen fifty eight",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "No other family illnesses reported.",
+      "status": "omitted",
+      "transcript_span": "Not really",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies any other illnesses besides diabetes and hypertension.",
+      "status": "omitted",
+      "transcript_span": "Do you have any other illnesses at all? Patient: Um. I have, uh, type two diabetes and, uh, high blood pressure",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

@@ -1,0 +1,167 @@
+{
+  "consultation": 11,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is a 27-year-old male named Dan Choudhry.",
+      "status": "omitted",
+      "max_entailment": 0.0035,
+      "max_contradiction": 0.9755,
+      "evidence": "Nil known."
+    },
+    {
+      "fact": "Patient has watery diarrhea for about three days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "3 day history of watery diarrhoea."
+    },
+    {
+      "fact": "Patient passes watery stools approximately hourly while awake.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5396,
+      "evidence": "Passing watery stools almost hourly when awake."
+    },
+    {
+      "fact": "Patient reports crampy abdominal pain located in the midline/bottom of the abdomen, which comes and goes.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9984,
+      "evidence": "Pain comes before urge to defecate."
+    },
+    {
+      "fact": "Patient rates the abdominal pain as 6-7 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.997,
+      "evidence": "Associated with crampy abdominal pain - central, lower abdomen, intermittent, 6-7/10 severity."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood in stools."
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9992,
+      "evidence": "Nausea present."
+    },
+    {
+      "fact": "Patient has vomited, especially after drinking milk.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Vomiting occurred, particularly after milk ingestion."
+    },
+    {
+      "fact": "Patient reports vomiting is as prominent as diarrhea.",
+      "status": "omitted",
+      "max_entailment": 0.0277,
+      "max_contradiction": 0.9995,
+      "evidence": "No regular medications."
+    },
+    {
+      "fact": "Patient feels hot all the time and thinks he is burning up, but has not measured his temperature.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.1288,
+      "evidence": "Feels feverish but no temperature reading taken."
+    },
+    {
+      "fact": "Patient reports urination is somewhat less frequent but otherwise okay.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3186,
+      "evidence": "Urine output slightly reduced but adequate."
+    },
+    {
+      "fact": "Patient cannot identify a trigger for his diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.6631,
+      "evidence": "Feels feverish but no temperature reading taken."
+    },
+    {
+      "fact": "Patient's brother has had a similar gastrointestinal illness for five days and may be improving, though the patient is unsure.",
+      "status": "accurate",
+      "max_entailment": 0.947,
+      "max_contradiction": 0.0671,
+      "evidence": "Brother had similar symptoms for 5 days, now improving."
+    },
+    {
+      "fact": "Patient had lunch today, but the stool was still loose.",
+      "status": "accurate",
+      "max_entailment": 0.9856,
+      "max_contradiction": 0.9995,
+      "evidence": "Last solid food today (lunch) - came out loose."
+    },
+    {
+      "fact": "Patient reports no known past medical history.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9997,
+      "evidence": "No regular medications."
+    },
+    {
+      "fact": "Patient is not on any regular medication but has taken paracetamol recently.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0165,
+      "evidence": "Paracetamol recently for symptom relief."
+    },
+    {
+      "fact": "Patient has no known drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.9994,
+      "evidence": "Smokes socially (Friday)."
+    },
+    {
+      "fact": "Patient's father has colon cancer in the third stage.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0061,
+      "evidence": "Father with stage 3 colon cancer."
+    },
+    {
+      "fact": "Patient lives with his sister and mother.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Lives with sister and mother."
+    },
+    {
+      "fact": "Patient works in an office in Central London for the government.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0071,
+      "evidence": "Works in government office, Central London."
+    },
+    {
+      "fact": "Patient smokes socially, usually on Fridays, but not regularly.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0778,
+      "evidence": "Smokes socially (Friday)."
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally, having a beer on weekdays and more on Fridays, about once or twice a month.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.7347,
+      "evidence": "Alcohol - beer on weekdays occasionally, more on Fridays, goes out 1-2x monthly with friends for heavier drinking."
+    },
+    {
+      "fact": "Patient states he is otherwise fit and well.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Faecal immunochemical test and well otherwise."
+    }
+  ]
+}

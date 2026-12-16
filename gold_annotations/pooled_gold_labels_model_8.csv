@@ -1,0 +1,205 @@
+consultation,type,critical,support,text
+day1_consultation010,Incorrect,True,4,"Last 3 days,"
+day1_consultation010,Incorrect,True,5,No blood or discolouration of urine.
+day1_consultation010,Incorrect,True,3,No new urine for a week.
+day1_consultation010,Incorrect,True,3,some crampy pain
+day1_consultation010,Incorrect,True,2,paraesthesia.
+day1_consultation010,Incorrect,True,5,No urinary frequency/discharge.
+day1_consultation010,Incorrect,True,4,Last unprotected sex 1.5 years ago.
+day1_consultation010,Incorrect,True,3,omeprazole.
+day1_consultation010,Incorrect,True,5,Allergies: Nil.
+day1_consultation010,Incorrect,True,3,lives outside London.
+day1_consultation010,Incorrect,True,4,"Smokes weed occasionally,"
+day1_consultation010,Incorrect,True,2,no paraesthesia (not mentioned)
+day1_consultation010,Omission,True,2,"Just under a week,"
+day1_consultation010,Omission,True,2,No new vaginal discharge
+day1_consultation010,Omission,True,4,mebeverine
+day1_consultation010,Omission,True,4,Allergic to Clindamycin
+day1_consultation010,Omission,False,2,tried weed for the first time 1.5 weeks ago
+day1_consultation010,Omission,True,2,E&D normally
+day1_consultation012,Incorrect,True,2,Feels a bit feverish.
+day1_consultation012,Incorrect,True,3,No recent unwell with diarrhoea.
+day1_consultation012,Omission,True,3,No abdominal pains
+day1_consultation012,Omission,True,2,reduced appetite
+day1_consultation012,Omission,True,2,going 5-6 times per day
+day1_consultation013,Incorrect,True,2,Redness/Swelling/Bruising: Nil.
+day1_consultation013,Incorrect,True,4,Eases: Ibuprofen.
+day1_consultation013,Incorrect,False,2,Aggs: Headache.
+day1_consultation013,Omission,True,2,wears glasses (no recent eye check)
+day1_consultation013,Omission,True,3,Nausea but no vomiting
+day1_consultation013,Omission,True,4,No neck pain or stiffness
+day1_consultation013,Omission,True,4,No temps/fevers/rashes
+day1_consultation013,Omission,True,3,Family Hx: Mum and sister both suffer with migraines.
+day1_consultation013,Omission,True,2,On going photophobia
+day1_consultation013,Omission,True,3,No rashes
+day1_consultation013,Omission,True,2,NKDA
+day1_consultation013,Omission,True,2,all over the head but mainly around the right eye
+day1_consultation013,Omission,True,2,No issues with speech
+day1_consultation013,Omission,True,2,No weakness in arms/legs
+day1_consultation013,Omission,True,2,Ibuprofen not really been helping
+day1_consultation02,Incorrect,True,5,No previous episodes of eczema.
+day1_consultation02,Incorrect,True,2,back
+day1_consultation02,Omission,True,2,"lives with flatmates, work is project managment for a pharmaceutical company."
+day1_consultation02,Omission,True,2,Also had antihistamines but did not helped.
+day1_consultation02,Omission,False,2,Affecting sleep and concentration at work
+day1_consultation02,Omission,True,2,No obvious triggers
+day1_consultation02,Omission,False,2,Lives with flatmates.
+day1_consultation02,Omission,False,2,Works in a pharmaceutical company.
+day1_consultation05,Incorrect,True,4,"social smoker, no alcohol."
+day1_consultation05,Incorrect,True,2,No fever.
+day1_consultation05,Incorrect,True,3,NKDA.
+day1_consultation05,Omission,True,2,Last SI was 4/7 ago
+day1_consultation05,Omission,True,4,LMP 2/52 ago.
+day1_consultation05,Omission,True,2,Feeling hot and sweaty but has not objective measured temperature
+day1_consultation07,Incorrect,True,5,No sore throat.
+day1_consultation07,Incorrect,True,3,No white spots or redness at back of throat.
+day1_consultation07,Incorrect,True,3,"no fever, feeling hot and cold and sweaty"
+day1_consultation07,Incorrect,True,2,no (abdominal pain)/ stiffness
+day1_consultation07,Incorrect,True,5,PMH: Nil.
+day1_consultation07,Incorrect,True,4,DH: nil
+day1_consultation07,Incorrect,True,3,no diarrhoea.
+day1_consultation07,Incorrect,True,2,with no sputum.
+day1_consultation07,Omission,True,2,4 days.
+day1_consultation07,Omission,True,2,Not looked at back of throat in mirror
+day1_consultation07,Omission,True,3,DH: metformin and lisinopril. occasional aspirin
+day1_consultation07,Omission,False,2,Lives with wife.
+day1_consultation07,Omission,True,2,had diarrhoea on 1st day of illness
+day1_consultation07,Omission,False,2,No recent travel.
+day1_consultation07,Omission,False,2,Drinks about 9 pints a week.
+day1_consultation09,Incorrect,True,5,No LUTS.
+day1_consultation09,Incorrect,True,3,NKDA
+day1_consultation09,Incorrect,True,2,No chance of pregnancy.
+day1_consultation09,Incorrect,True,4,"no other darkening of urine, no odour, no blood in urine."
+day1_consultation09,Incorrect,True,2,Pain lower down in tummy when passing urine.
+day1_consultation09,Omission,True,2,Urine also smells weird
+day1_consultation09,Omission,True,2,Regular partner (for a couple of months)
+day1_consultation09,Omission,False,2,Studying Biology; lives with friends.
+day1_consultation09,Omission,True,2,LMP couple of weeks ago
+day2_consultation01,Incorrect,True,2,Has  been using cotton buds to clean wax from ear.
+day2_consultation01,Omission,True,2,no vertigo
+day2_consultation01,Omission,True,2,Has not been using cotton buds to clean wax from ear.
+day2_consultation02,Incorrect,True,2,PC:  Bursitis
+day2_consultation02,Incorrect,True,2,Patient thinks he has osteoarthritis.
+day2_consultation02,Omission,True,2,NKDA
+day2_consultation03,Incorrect,True,4,PMH: nil.
+day2_consultation03,Incorrect,True,2,"SH: lives alone,"
+day2_consultation03,Incorrect,True,3,"lives alone,"
+day2_consultation03,Omission,True,3,Left sided facial numbness  localised around the left ear and along the jaw line
+day2_consultation03,Omission,True,2,PMHx : Heartburn
+day2_consultation03,Omission,True,2,had labyrinthitis in the past
+day2_consultation03,Omission,True,2,rennies prn
+day2_consultation03,Omission,True,4,Allergic to latex.
+day2_consultation04,Incorrect,True,2,a bit faster.
+day2_consultation04,Incorrect,False,3,black
+day2_consultation04,Omission,True,2,Tired at work; exercise as also been difficult due to tiredness for the past couple of weeks
+day2_consultation04,Omission,True,3,No long haul flights recently.
+day2_consultation04,Omission,True,2,No family hx of VTE
+day2_consultation06,Incorrect,True,3,not fully swallowing.
+day2_consultation06,Incorrect,True,4,PMH: nil.
+day2_consultation06,Incorrect,True,5,no pets.
+day2_consultation06,Omission,True,2,tongue swelling sensation too
+day2_consultation06,Omission,True,2,eczema.
+day2_consultation06,Omission,True,2,no pet/dog/food allergies
+day2_consultation06,Omission,False,3,works as a computer scientist
+day2_consultation06,Omission,True,2,has not taken an antihistamine yet
+day2_consultation07,Incorrect,True,5,"nausea/vomiting- nil,"
+day2_consultation07,Incorrect,True,4,"no palpitations, no heart beat faster than usual today."
+day2_consultation07,Incorrect,True,4,Ex smokers
+day2_consultation07,Incorrect,True,2,Ex smoker - 10 cigarettes a day.
+day2_consultation07,Incorrect,True,2,"no palpitations,"
+day2_consultation07,Omission,True,2,"aspirin allergy (""swells up a bit/not life threatening/mild reaction"")"
+day2_consultation07,Omission,True,2,allergic to aspirin - mild reaction - swelling
+day2_consultation07,Omission,False,4,Works as a restaurant owner (sushi shop)
+day2_consultation07,Omission,True,2,PMHX : HTN
+day2_consultation08,Omission,True,2,dh - takes cerazette
+day2_consultation08,Omission,True,2,NKDA
+day2_consultation08,Omission,False,2,moderate alcohol intake
+day2_consultation09,Incorrect,True,5,No problems with speech.
+day2_consultation09,Incorrect,True,5,"low dose diprobase,"
+day2_consultation09,Incorrect,True,3,Woke up with pain in the left arm
+day2_consultation09,Omission,True,2,"Speech ""harder/complicated/bit more slow"". Has to think about it/speaking is getting harder"
+day2_consultation09,Omission,True,5,amlodipine
+day2_consultation09,Omission,True,2,Hand does not feel cold
+day3_consultation01,Incorrect,True,4,eating sandwich at Italian restaurant.
+day3_consultation01,Incorrect,False,2,Had sandwich at 7pm last night.
+day3_consultation01,Incorrect,True,4,No history of lip swelling in the past.
+day3_consultation01,Incorrect,True,2,a sore throat and difficult breathing.
+day3_consultation01,Incorrect,True,2,Did not use any antihistamine at the time.
+day3_consultation01,Omission,True,2,trying something new laksa/prawn soup
+day3_consultation01,Omission,True,2,dizzy at present
+day3_consultation010,Incorrect,True,3,No food from outside of UK.
+day3_consultation010,Incorrect,True,4,No fever.
+day3_consultation010,Incorrect,True,4,No abdominal pain.
+day3_consultation010,Incorrect,True,5,Salbutamol.
+day3_consultation010,Omission,True,2,A bit of a fever
+day3_consultation010,Omission,True,2,stool is watery/ loose
+day3_consultation04,Incorrect,True,5,"seretide,"
+day3_consultation04,Incorrect,True,4,"eczematologist,"
+day3_consultation04,Incorrect,True,5,Using clopidogrel twice a day.
+day3_consultation04,Incorrect,True,3,with honours
+day3_consultation04,Omission,True,2,"cetraben, clenil"
+day3_consultation04,Omission,True,4,Family Hx: Brother - Asthmatic. Sister - Eczema.
+day3_consultation04,Omission,True,2,Wheezing/coughing and shortness of breath when walkingrunning or briskly walking.
+day3_consultation04,Omission,True,2,Never had oral steroids in the past.
+day3_consultation05,Incorrect,True,2,Lasted about 5-10 minutes.
+day3_consultation05,Incorrect,True,2,a few
+day4_consultation04,Omission,True,2,has had steroids in the past for asthma.
+day4_consultation07,Incorrect,True,2,"worse at night time, same throughout the day."
+day4_consultation07,Incorrect,True,3,"Cough worse at night time, same throughout the day."
+day4_consultation07,Incorrect,True,2,started 3-4 days ago.
+day4_consultation07,Incorrect,True,3,"No recent travel to the UK,"
+day4_consultation07,Incorrect,True,2,No chest pain.
+day4_consultation07,Omission,True,2,NKDA.
+day4_consultation07,Omission,True,3,No haemoptysis.
+day4_consultation07,Omission,True,2,Reduced appetite
+day4_consultation07,Omission,True,2,Travelled to Europe recently
+day5_consultation011,Omission,True,2,"knees swelling, settles with ice."
+day5_consultation011,Omission,True,2,No other joint affected
+day5_consultation011,Omission,True,2,Occasionally smokes cannabis.
+day5_consultation011,Omission,True,3,No pain in the back of calf
+day5_consultation011,Omission,False,2,"Meds: Ibuprofen PRN. vit D, melatonin"
+day5_consultation011,Omission,True,2,Some swelling in the lower legs after standing for long periods of time
+day5_consultation011,Omission,True,2,No issues going up/down the stairs or walking
+day5_consultation011,Omission,True,2,No change in colour or temperature of lower legs
+day5_consultation011,Omission,True,2,Able to fully straighten/flex the leg
+day5_consultation011,Incorrect,True,3,PMH: Nil THREADS.
+day5_consultation011,Incorrect,True,3,Prev Rx including GP Mx: None.
+day5_consultation011,Incorrect,True,2,Investigation: None.
+day5_consultation011,Incorrect,True,2,NRS at worst: 3/10.
+day5_consultation011,Incorrect,True,2,Agg.
+day5_consultation011,Incorrect,False,2,"Factors : flexion, extension."
+day5_consultation011,Incorrect,True,2,Night pain: Sleeping well.
+day5_consultation02,Incorrect,True,4,No dysuria.
+day5_consultation02,Incorrect,True,5,NKDA.
+day5_consultation02,Incorrect,True,4,PMH nil.
+day5_consultation02,Incorrect,True,4,DH nil.
+day5_consultation02,Incorrect,False,2,spots.
+day5_consultation02,Omission,True,2,6/7
+day5_consultation02,Omission,True,3,No vaginal discharge/has regular periods
+day5_consultation02,Omission,True,2,IBS.
+day5_consultation02,Omission,True,2,Mebeverine 200mg TDS
+day5_consultation02,Omission,True,4,allergic to clindamycin.
+day5_consultation02,Omission,True,2,works as a
+day5_consultation02,Omission,True,2,Regular periods
+day5_consultation02,Omission,True,2,PMH: IBS
+day5_consultation04,Incorrect,True,5,NKDA.
+day5_consultation04,Incorrect,True,3,You have not been at work as normal.
+day5_consultation04,Incorrect,True,3,LMP 1 year ago.
+day5_consultation04,Incorrect,True,2,DH: nil.
+day5_consultation04,Incorrect,True,2,since 2 weeks ago.
+day5_consultation04,Incorrect,True,2,No nausea
+day5_consultation04,Omission,True,2,Eating and drinking ok
+day5_consultation04,Omission,True,2,has sporadic/irregular periods
+day5_consultation04,Omission,True,5,allergic to amoxicillin.
+day5_consultation04,Omission,False,2,Lives with husband and his family
+day5_consultation04,Omission,True,2,constipated last week but now bowel back to normal.
+day5_consultation04,Omission,False,2,works as a teacher; lives at home with husband and his family
+day5_consultation06,Incorrect,True,2,2
+day5_consultation06,Incorrect,True,3,No episodes of diarrhoea or constipation.
+day5_consultation06,Incorrect,True,3,You are drinking plenty of water.
+day5_consultation06,Incorrect,True,2,You have not urinated for over an hour.
+day5_consultation06,Incorrect,True,2,no alcohol.
+day5_consultation06,Omission,True,2,not on contraception.
+day5_consultation06,Omission,True,2,No recent travel abroad
+day5_consultation06,Omission,False,2,works as a graphic designer
+day5_consultation06,Omission,True,2,Has the urge to open bowels when the pain comes on

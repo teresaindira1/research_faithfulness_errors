@@ -1,0 +1,156 @@
+{
+  "consultation": 29,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "ID confirmed, you are at home, can speak confidentially, you are in a private location (Babylon), happy to have confidential conversation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath.",
+      "category": "accurate",
+      "evidence": "Patient experienced shortness of breath while running two to three days ago.",
+      "score": 0.996
+    },
+    {
+      "note_sentence": "When walking briskly.",
+      "category": "accurate",
+      "evidence": "Patient experiences shortness of breath when walking briskly now.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Used blue inhaler but not helped.",
+      "category": "accurate",
+      "evidence": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Wheezing a bit, coughing.",
+      "category": "accurate",
+      "evidence": "Patient reports wheezing.",
+      "score": 0.9237
+    },
+    {
+      "note_sentence": "Using it everyday.",
+      "category": "accurate",
+      "evidence": "Patient uses the preventer inhaler twice daily.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Salbutamol, SEPTA, hydrocortisone.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "History of eczema, asthma.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Coughing and wheeze, no sputum.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Using salbutamol twice a day.",
+      "category": "accurate",
+      "evidence": "Patient uses the preventer inhaler twice daily.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Not admitted to hospital.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Last asthma attack 3 to 4 years ago.",
+      "category": "accurate",
+      "evidence": "Patient's last asthma attack occurred three to four years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No oral steroids in past.",
+      "category": "accurate",
+      "evidence": "Patient denies ever having taken oral steroids.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last asthma review with honours 2 years ago.",
+      "category": "accurate",
+      "evidence": "Patient's last asthma review with a nurse was about two years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Asthma was pretty under control until now, just in last 2 to 3 days.",
+      "category": "accurate",
+      "evidence": "Patient's asthma was well controlled until the past two to three days.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Not done a lap since symptoms started.",
+      "category": "accurate",
+      "evidence": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Peak flow reading - normal until 30.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Peak flow reading - normal until 30.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Peak flow reading - normal until 30.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Peak flow reading - normal until 30.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Hayfever.",
+      "category": "accurate",
+      "evidence": "Patient has hay fever.",
+      "score": 0.9925
+    },
+    {
+      "note_sentence": "Meds- nil.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Allergies- nil.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.8883
+    }
+  ]
+}

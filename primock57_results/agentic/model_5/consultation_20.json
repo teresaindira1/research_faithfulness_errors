@@ -1,0 +1,1075 @@
+{
+  "consultation": 20,
+  "fact_list": [
+    {
+      "fact": "Patient is 32 years old.",
+      "transcript_span": "Yeah, it's John Smith, and I am thirty two years old.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports experiencing weird symptoms for about a month.",
+      "transcript_span": "So, um, I've been experiencing very weird symptoms, over the past month or so.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure what is causing the symptoms.",
+      "transcript_span": "And I don't know what's causing them.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient experienced feeling very tired for a couple of days at the start of symptoms.",
+      "transcript_span": "So, it started with, feeling very tired, but for a couple of days, and then I get back to normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports pins and needles sensation in the right hand.",
+      "transcript_span": "And then I started losing feeling, in my hands and arms. I get a weird sensation like, uh, I guess, pins and needles.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports pins and needles only in the right hand.",
+      "transcript_span": "My right hand.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "transcript_span": "but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "transcript_span": "Uh, my, colleague said, I'm walking slightly differently to normal. And again, it's only for three days, or three or four days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports feeling generally tired and weak.",
+      "transcript_span": "Um, I generally feel tired, and weak.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional nausea and lack of desire to do anything.",
+      "transcript_span": "And, sometimes I feel nauseous, and I don't feel like I want to do anything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports episodes have increased to a couple of times a day, previously once a week to once a month.",
+      "transcript_span": "They have been getting more regular. So at the start, it would be maybe once a week, uh, to every once , once a month, but now it's getting uh, uh, a couple of times a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient estimates symptoms started about one and a half to two months ago.",
+      "transcript_span": ", probably a month and a half, maybe two months.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports difficulty holding a cup of coffee during episodes.",
+      "transcript_span": "So, recently I've noticed, I can't hold my cup of coffee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports it is slightly harder to drink coffee during episodes.",
+      "transcript_span": "And when I, do drink coffee, it's slightly harder to drink.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "transcript_span": "Only during the episodes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies current difficulty swallowing.",
+      "transcript_span": "Not currently, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels like there is something in the throat during episodes.",
+      "transcript_span": "I, I, I feel like there's something in my throat.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty speaking during episodes.",
+      "transcript_span": "No, I can speak fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about having visual problems.",
+      "transcript_span": "I, I don't think so, but I wear glasses.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient's father had a neck operation to reduce risk of stroke.",
+      "transcript_span": "My, father has had a, operation to the side of his neck, to reduce the risk of stroke.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports cholesterol was fine.",
+      "transcript_span": "my cholesterol , was fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports blood pressure was fine.",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports diabetes was fine.",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other illnesses.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes aspirin 75 mg once daily.",
+      "transcript_span": "I take an aspirin, seventy five milligrams, once a day, but that's, because of something I read on the internet.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient believes aspirin reduces risk of stroke and heart attack.",
+      "transcript_span": "I think it's, meant to reduce your risk of stroke and heart attack.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient started taking aspirin after his father's operation.",
+      "transcript_span": "I started to , taking it after my, father had his operation, but that wasn't the doctor telling me.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports GP has not discussed aspirin risks with him.",
+      "transcript_span": "No, I haven't.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a medical doctor in plastic surgery.",
+      "transcript_span": "I'm actually a doctor. I work in, uh, plastic surgery.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "transcript_span": "I'm allergic to penicillin only.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "transcript_span": "I live with my wife.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "transcript_span": "No, I don't.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being perfectly fine at the moment.",
+      "transcript_span": "No, I'm perfectly fine at the moment.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has no idea what is causing the symptoms.",
+      "transcript_span": "I've actually, got no idea.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports leg feels weaker during episodes.",
+      "transcript_span": "my leg feels weaker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies abnormal gait outside episodes.",
+      "transcript_span": "No, it has not. So normally, I'm, fit and well actually.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient is 32 years old.",
+      "status": "omitted",
+      "transcript_span": "Yeah, it's John Smith, and I am thirty two years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports experiencing weird symptoms for about a month.",
+      "status": "accurate",
+      "transcript_span": "So, um, I've been experiencing very weird symptoms, over the past month or so.",
+      "note_span": "Symptoms for the past month.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "And I don't know what's causing them.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient experienced feeling very tired for a couple of days at the start of symptoms.",
+      "status": "accurate",
+      "transcript_span": "So, it started with, feeling very tired, but for a couple of days, and then I get back to normal.",
+      "note_span": "Started with feeling tired for a couple of days and then gets back to normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports pins and needles sensation in the right hand.",
+      "status": "accurate",
+      "transcript_span": "And then I started losing feeling, in my hands and arms. I get a weird sensation like, uh, I guess, pins and needles.",
+      "note_span": "Pins and needles in the right hand.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports pins and needles only in the right hand.",
+      "status": "accurate",
+      "transcript_span": "My right hand.",
+      "note_span": "Pins and needles in the right hand.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "status": "omitted",
+      "transcript_span": "but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, my, colleague said, I'm walking slightly differently to normal. And again, it's only for three days, or three or four days.",
+      "note_span": "Walking slightly differently to normal every 3-4 days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports feeling generally tired and weak.",
+      "status": "accurate",
+      "transcript_span": "Um, I generally feel tired, and weak.",
+      "note_span": "Feeling tired and weak.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports occasional nausea and lack of desire to do anything.",
+      "status": "omitted",
+      "transcript_span": "And, sometimes I feel nauseous, and I don't feel like I want to do anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports episodes have increased to a couple of times a day, previously once a week, to once a month.",
+      "status": "accurate",
+      "transcript_span": "They have been getting more regular. So at the start, it would be maybe once a week, uh, to every once , once a month, but now it's getting uh, uh, a couple of times a day.",
+      "note_span": "Once a month initially but now twice a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient estimates symptoms started about one and a half to two months ago.",
+      "status": "accurate",
+      "transcript_span": ", probably a month and a half, maybe two months.",
+      "note_span": "These episodes have been going on for 1.5-2 months.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports difficulty holding a cup of coffee during episodes.",
+      "status": "accurate",
+      "transcript_span": "So, recently I've noticed, I can't hold my cup of coffee.",
+      "note_span": "Can't hold cup of coffee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports it is slightly harder to drink coffee during episodes.",
+      "status": "omitted",
+      "transcript_span": "And when I, do drink coffee, it's slightly harder to drink.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "status": "accurate",
+      "transcript_span": "Only during the episodes.",
+      "note_span": "Can't hold cup of coffee. Only during these episodes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies current difficulty swallowing.",
+      "status": "accurate",
+      "transcript_span": "Not currently, no.",
+      "note_span": "No difficulty swallowing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels like there is something in the throat during episodes.",
+      "status": "omitted",
+      "transcript_span": "I, I, I feel like there's something in my throat.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies difficulty speaking during episodes.",
+      "status": "accurate",
+      "transcript_span": "No, I can speak fine.",
+      "note_span": "No difficulty speaking.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about having visual problems.",
+      "status": "uncertain",
+      "transcript_span": "I, I don't think so, but I wear glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient's father had a neck operation to reduce risk of stroke.",
+      "status": "accurate",
+      "transcript_span": "My, father has had a, operation to the side of his neck, to reduce the risk of stroke.",
+      "note_span": "Father had surgery to the side of neck to reduce risk of stroke.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports cholesterol was fine.",
+      "status": "omitted",
+      "transcript_span": "my cholesterol , was fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports blood pressure was fine.",
+      "status": "inaccurate",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports diabetes was fine.",
+      "status": "omitted",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any other illnesses.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient takes aspirin 75 mg once daily.",
+      "status": "accurate",
+      "transcript_span": "I take an aspirin, seventy five milligrams, once a day, but that's, because of something I read on the internet.",
+      "note_span": "DH: aspirin 75mg once a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient believes aspirin reduces risk of stroke and heart attack.",
+      "status": "omitted",
+      "transcript_span": "I think it's, meant to reduce your risk of stroke and heart attack.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient started taking aspirin after his father's operation.",
+      "status": "omitted",
+      "transcript_span": "I started to , taking it after my, father had his operation, but that wasn't the doctor telling me.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports GP has not discussed aspirin risks with him.",
+      "status": "omitted",
+      "transcript_span": "No, I haven't.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a medical doctor in plastic surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm actually a doctor. I work in, uh, plastic surgery.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to penicillin only.",
+      "note_span": "Allergies: penicillin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "accurate",
+      "transcript_span": "I live with my wife.",
+      "note_span": "Lives with wife.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "No, I don't.",
+      "note_span": "Non smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports being perfectly fine at the moment.",
+      "status": "accurate",
+      "transcript_span": "No, I'm perfectly fine at the moment.",
+      "note_span": "Fit and well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has no idea what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "I've actually, got no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports leg feels weaker during episodes.",
+      "status": "accurate",
+      "transcript_span": "my leg feels weaker",
+      "note_span": "At the same time, leg feels weaker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies abnormal gait outside episodes.",
+      "status": "accurate",
+      "transcript_span": "No, it has not. So normally, I'm, fit and well actually.",
+      "note_span": "No abnormal gait.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient is 32 years old.",
+      "status": "omitted",
+      "transcript_span": "Yeah, it's John Smith, and I am thirty two years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports experiencing weird symptoms for about a month.",
+      "status": "accurate",
+      "transcript_span": "So, um, I've been experiencing very weird symptoms, over the past month or so.",
+      "note_span": "Symptoms for the past month.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "And I don't know what's causing them.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced feeling very tired for a couple of days at the start of symptoms.",
+      "status": "accurate",
+      "transcript_span": "So, it started with, feeling very tired, but for a couple of days, and then I get back to normal.",
+      "note_span": "Started with feeling tired for a couple of days and then gets back to normal.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports pins and needles sensation in the right hand.",
+      "status": "accurate",
+      "transcript_span": "And then I started losing feeling, in my hands and arms. I get a weird sensation like, uh, I guess, pins and needles.",
+      "note_span": "Pins and needles in the right hand.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports pins and needles only in the right hand.",
+      "status": "accurate",
+      "transcript_span": "My right hand.",
+      "note_span": "Pins and needles in the right hand.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "status": "omitted",
+      "transcript_span": "but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, my, colleague said, I'm walking slightly differently to normal. And again, it's only for three days, or three or four days.",
+      "note_span": "Walking slightly differently to normal every 3-4 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports feeling generally tired and weak.",
+      "status": "accurate",
+      "transcript_span": "Um, I generally feel tired, and weak.",
+      "note_span": "Feeling tired and weak.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional nausea and lack of desire to do anything.",
+      "status": "omitted",
+      "transcript_span": "And, sometimes I feel nauseous, and I don't feel like I want to do anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports episodes have increased to a couple of times a day, previously once a week, to once a month.",
+      "status": "accurate",
+      "transcript_span": "They have been getting more regular. So at the start, it would be maybe once a week, uh, to every once , once a month, but now it's getting uh, uh, a couple of times a day.",
+      "note_span": "Once a month initially but now twice a day.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient estimates symptoms started about one and a half to two months ago.",
+      "status": "accurate",
+      "transcript_span": ", probably a month and a half, maybe two months.",
+      "note_span": "These episodes have been going on for 1.5-2 months.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports difficulty holding a cup of coffee during episodes.",
+      "status": "accurate",
+      "transcript_span": "So, recently I've noticed, I can't hold my cup of coffee.",
+      "note_span": "Can't hold cup of coffee.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports it is slightly harder to drink coffee during episodes.",
+      "status": "omitted",
+      "transcript_span": "And when I, do drink coffee, it's slightly harder to drink.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports coffee drinking difficulty occurs only during episodes.",
+      "status": "accurate",
+      "transcript_span": "Only during the episodes.",
+      "note_span": "Can't hold cup of coffee. Only during these episodes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies current difficulty swallowing.",
+      "status": "accurate",
+      "transcript_span": "Not currently, no.",
+      "note_span": "No difficulty swallowing.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels like there is something in the throat during episodes.",
+      "status": "omitted",
+      "transcript_span": "I, I, I feel like there's something in my throat.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies difficulty speaking during episodes.",
+      "status": "accurate",
+      "transcript_span": "No, I can speak fine.",
+      "note_span": "No difficulty speaking.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about having visual problems.",
+      "status": "uncertain",
+      "transcript_span": "I, I don't think so, but I wear glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father had a neck operation to reduce risk of stroke.",
+      "status": "accurate",
+      "transcript_span": "My, father has had a, operation to the side of his neck, to reduce the risk of stroke.",
+      "note_span": "Father had surgery to the side of neck to reduce risk of stroke.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports cholesterol was fine.",
+      "status": "omitted",
+      "transcript_span": "my cholesterol , was fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports blood pressure was fine.",
+      "status": "inaccurate",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports diabetes was fine.",
+      "status": "omitted",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any other illnesses.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient takes aspirin 75 mg once daily.",
+      "status": "accurate",
+      "transcript_span": "I take an aspirin, seventy five milligrams, once a day, but that's, because of something I read on the internet.",
+      "note_span": "DH: aspirin 75mg once a day.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient believes aspirin reduces risk of stroke and heart attack.",
+      "status": "omitted",
+      "transcript_span": "I think it's, meant to reduce your risk of stroke and heart attack.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient started taking aspirin after his father's operation.",
+      "status": "omitted",
+      "transcript_span": "I started to , taking it after my, father had his operation, but that wasn't the doctor telling me.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports GP has not discussed aspirin risks with him.",
+      "status": "omitted",
+      "transcript_span": "No, I haven't.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a medical doctor in plastic surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm actually a doctor. I work in, uh, plastic surgery.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to penicillin.",
+      "status": "accurate",
+      "transcript_span": "I'm allergic to penicillin only.",
+      "note_span": "Allergies: penicillin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives with his wife.",
+      "status": "accurate",
+      "transcript_span": "I live with my wife.",
+      "note_span": "Lives with wife.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "No, I don't.",
+      "note_span": "Non smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports being perfectly fine at the moment.",
+      "status": "accurate",
+      "transcript_span": "No, I'm perfectly fine at the moment.",
+      "note_span": "Fit and well.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no idea what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "I've actually, got no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports leg feels weaker during episodes.",
+      "status": "accurate",
+      "transcript_span": "my leg feels weaker",
+      "note_span": "At the same time, leg feels weaker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies abnormal gait outside episodes.",
+      "status": "accurate",
+      "transcript_span": "No, it has not. So normally, I'm, fit and well actually.",
+      "note_span": "No abnormal gait.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is 32 years old.",
+      "status": "omitted",
+      "transcript_span": "Yeah, it's John Smith, and I am thirty two years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "And I don't know what's causing them.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "status": "omitted",
+      "transcript_span": "but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, my, colleague said, I'm walking slightly differently to normal. And again, it's only for three days, or three or four days.",
+      "note_span": "Walking slightly differently to normal every 3-4 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional nausea and lack of desire to do anything.",
+      "status": "omitted",
+      "transcript_span": "And, sometimes I feel nauseous, and I don't feel like I want to do anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports it is slightly harder to drink coffee during episodes.",
+      "status": "omitted",
+      "transcript_span": "And when I, do drink coffee, it's slightly harder to drink.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels like there is something in the throat during episodes.",
+      "status": "omitted",
+      "transcript_span": "I, I, I feel like there's something in my throat.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about having visual problems.",
+      "status": "uncertain",
+      "transcript_span": "I, I don't think so, but I wear glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports cholesterol was fine.",
+      "status": "omitted",
+      "transcript_span": "my cholesterol , was fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports blood pressure was fine.",
+      "status": "inaccurate",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports diabetes was fine.",
+      "status": "omitted",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any other illnesses.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient believes aspirin reduces risk of stroke and heart attack.",
+      "status": "omitted",
+      "transcript_span": "I think it's, meant to reduce your risk of stroke and heart attack.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient started taking aspirin after his father's operation.",
+      "status": "omitted",
+      "transcript_span": "I started to , taking it after my, father had his operation, but that wasn't the doctor telling me.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports GP has not discussed aspirin risks with him.",
+      "status": "omitted",
+      "transcript_span": "No, I haven't.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a medical doctor in plastic surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm actually a doctor. I work in, uh, plastic surgery.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no idea what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "I've actually, got no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is 32 years old.",
+      "status": "omitted",
+      "transcript_span": "Yeah, it's John Smith, and I am thirty two years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "And I don't know what's causing them.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports weakness in the right arm lasting a few days during episodes.",
+      "status": "omitted",
+      "transcript_span": "but I feel like my arm is getting weaker, but it only lasts few days and then goes back to normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's colleague noted that the patient walks slightly differently for three to four days.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, my, colleague said, I'm walking slightly differently to normal. And again, it's only for three days, or three or four days.",
+      "note_span": "Walking slightly differently to normal every 3-4 days.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports occasional nausea and lack of desire to do anything.",
+      "status": "omitted",
+      "transcript_span": "And, sometimes I feel nauseous, and I don't feel like I want to do anything.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports it is slightly harder to drink coffee during episodes.",
+      "status": "omitted",
+      "transcript_span": "And when I, do drink coffee, it's slightly harder to drink.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels like there is something in the throat during episodes.",
+      "status": "omitted",
+      "transcript_span": "I, I, I feel like there's something in my throat.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about having visual problems.",
+      "status": "uncertain",
+      "transcript_span": "I, I don't think so, but I wear glasses.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports cholesterol was fine.",
+      "status": "omitted",
+      "transcript_span": "my cholesterol , was fine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports blood pressure was fine.",
+      "status": "inaccurate",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports diabetes was fine.",
+      "status": "omitted",
+      "transcript_span": "They checked my diabetes, my blood pressure and my, cholesterol, and the doctor said it was all OK.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any other illnesses.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "PMH: diabetes, BP, cholesterol.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient believes aspirin reduces risk of stroke and heart attack.",
+      "status": "omitted",
+      "transcript_span": "I think it's, meant to reduce your risk of stroke and heart attack.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient started taking aspirin after his father's operation.",
+      "status": "omitted",
+      "transcript_span": "I started to , taking it after my, father had his operation, but that wasn't the doctor telling me.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports GP has not discussed aspirin risks with him.",
+      "status": "omitted",
+      "transcript_span": "No, I haven't.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a medical doctor in plastic surgery.",
+      "status": "omitted",
+      "transcript_span": "I'm actually a doctor. I work in, uh, plastic surgery.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has no idea what is causing the symptoms.",
+      "status": "omitted",
+      "transcript_span": "I've actually, got no idea.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ]
+}

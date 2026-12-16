@@ -1,0 +1,1148 @@
+{
+  "consultation": 5,
+  "fact_list": [
+    {
+      "fact": "Patient has lower abdominal pain located below the belly button.",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states that the abdominal pain started about two days ago.",
+      "transcript_span": "About two days ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "transcript_span": "it hasn't been, it's more gradual and it's just, it is getting a bit worse now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient characterises the pain as burning.",
+      "transcript_span": "it's kind of like a, a, I guess a burning pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "transcript_span": "It's pretty constant, it's like getting worse.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "transcript_span": "It hasn't spread anywhere else.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "transcript_span": "I've just been feeling, quite, hot and sweaty.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "transcript_span": "I had a bit of constipation, but that's better, now. That was like, since last week.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports current bowel movements are normal.",
+      "transcript_span": "my bowel movements are normal now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient notes that his urine is pink in colour.",
+      "transcript_span": "the urine was a little pink, in colour.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies burning or stinging sensation when urinating.",
+      "transcript_span": "it hasn't really been burning, specifically or hurting when I pee and uh. I haven't noticed that it really burns or anything like that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "transcript_span": "I was peeing more, regularly, but I have been drinking lots of fluids.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "transcript_span": "I can't say, I mean maybe.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports slight nausea and denies vomiting.",
+      "transcript_span": "Just a little nauseous, um, but no vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "transcript_span": "I haven't , I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "transcript_span": "I have had the same partner, I am, we were last sexually active about four days ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "transcript_span": "my last STD screen was normal, which was about six months ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having any other sexual partners.",
+      "transcript_span": "No, the .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "transcript_span": "I'm, on the Implanon. I had the Implanon inserted about a year ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "transcript_span": "Yes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "transcript_span": "my last period was about, three weeks ago. I mean, two weeks ago.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "transcript_span": "Theoretically, if the Implanon, hasn't been working then I could be pregnant, but I don't suspect .",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports no surgical history.",
+      "transcript_span": "I haven't had any, surgical, I don't have any surgical history.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no medications other than the Implanon.",
+      "transcript_span": "I'm not on any other medication, I just have the Implanon.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "transcript_span": "I've never had these symptoms before.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known family history of relevant conditions.",
+      "transcript_span": "No, not that I'm aware of, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "transcript_span": "I live in a share house, and with two other, two other room-mates.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "transcript_span": "I am an accountant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "transcript_span": "socially I drink, but uh, I don't think more, more than normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "transcript_span": "I don't feel short of breath uh, or, I'm not having any problems, or I don't have a cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "transcript_span": "Not that it, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies headaches and vision problems.",
+      "transcript_span": "No.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has lower abdominal pain located below the belly button.",
+      "status": "accurate",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "note_span": "Pain below the belly button.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "status": "omitted",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient states that the abdominal pain started about two days ago.",
+      "status": "accurate",
+      "transcript_span": "About two days ago.",
+      "note_span": "Last couple of days, burning pain in the lower abdomen, getting worse",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "status": "omitted",
+      "transcript_span": "it hasn't been, it's more gradual and it's just, it is getting a bit worse now.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient characterises the pain as burning.",
+      "status": "accurate",
+      "transcript_span": "it's kind of like a, a, I guess a burning pain.",
+      "note_span": "burning pain in the lower abdomen",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "status": "omitted",
+      "transcript_span": "It's pretty constant, it's like getting worse.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "status": "omitted",
+      "transcript_span": "It hasn't spread anywhere else.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "omitted",
+      "transcript_span": "I've just been feeling, quite, hot and sweaty.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "status": "omitted",
+      "transcript_span": "I had a bit of constipation, but that's better, now. That was like, since last week.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports current bowel movements are normal.",
+      "status": "accurate",
+      "transcript_span": "my bowel movements are normal now.",
+      "note_span": "bowels are working",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient notes that his urine is pink in colour.",
+      "status": "accurate",
+      "transcript_span": "the urine was a little pink, in colour.",
+      "note_span": "some pink urine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies burning or stinging sensation when urinating.",
+      "status": "accurate",
+      "transcript_span": "it hasn't really been burning, specifically or hurting when I pee and uh. I haven't noticed that it really burns or anything like that.",
+      "note_span": "no burning or stinging pain",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "omitted",
+      "transcript_span": "I was peeing more, regularly, but I have been drinking lots of fluids.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "status": "inaccurate",
+      "transcript_span": "I can't say, I mean maybe.",
+      "note_span": "some pink urine",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports slight nausea and denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "Just a little nauseous, um, but no vomiting.",
+      "note_span": "some nausea but no vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "status": "inaccurate",
+      "transcript_span": "I haven't , I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Currently sexually active, same partner, last STI screen 6 months ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "status": "omitted",
+      "transcript_span": "I have had the same partner, I am, we were last sexually active about four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "status": "omitted",
+      "transcript_span": "my last STD screen was normal, which was about six months ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies having any other sexual partners.",
+      "status": "accurate",
+      "transcript_span": "No, the .",
+      "note_span": "Currently sexually active, same partner, last STI screen 6 months ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "status": "accurate",
+      "transcript_span": "I'm, on the Implanon. I had the Implanon inserted about a year ago.",
+      "note_span": "DH: Implanon inserted 1 year ago, NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "status": "uncertain",
+      "transcript_span": "my last period was about, three weeks ago. I mean, two weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "status": "uncertain",
+      "transcript_span": "Theoretically, if the Implanon, hasn't been working then I could be pregnant, but I don't suspect .",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports no surgical history.",
+      "status": "accurate",
+      "transcript_span": "I haven't had any, surgical, I don't have any surgical history.",
+      "note_span": "PMH: Nil.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no medications other than the Implanon.",
+      "status": "accurate",
+      "transcript_span": "I'm not on any other medication, I just have the Implanon.",
+      "note_span": "Implanon inserted 1 year ago, NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "status": "omitted",
+      "transcript_span": "I've never had these symptoms before.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no known family history of relevant conditions.",
+      "status": "accurate",
+      "transcript_span": "No, not that I'm aware of, no.",
+      "note_span": "FH: nil relevant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "status": "omitted",
+      "transcript_span": "I live in a share house, and with two other, two other room-mates.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "omitted",
+      "transcript_span": "I am an accountant.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "social smoker",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "status": "inaccurate",
+      "transcript_span": "socially I drink, but uh, I don't think more, more than normal.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "status": "omitted",
+      "transcript_span": "I don't feel short of breath uh, or, I'm not having any problems, or I don't have a cough.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "accurate",
+      "transcript_span": "Not that it, no.",
+      "note_span": "No palpitations, no palpitations.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies headaches and vision problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No headaches, no visual disturbance.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has lower abdominal pain located below the belly button.",
+      "status": "accurate",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "note_span": "Pain below the belly button.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "status": "omitted",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient states that the abdominal pain started about two days ago.",
+      "status": "accurate",
+      "transcript_span": "About two days ago.",
+      "note_span": "Last couple of days, burning pain in the lower abdomen, getting worse",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "status": "omitted",
+      "transcript_span": "it hasn't been, it's more gradual and it's just, it is getting a bit worse now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient characterises the pain as burning.",
+      "status": "accurate",
+      "transcript_span": "it's kind of like a, a, I guess a burning pain.",
+      "note_span": "burning pain in the lower abdomen",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "status": "omitted",
+      "transcript_span": "It's pretty constant, it's like getting worse.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "status": "omitted",
+      "transcript_span": "It hasn't spread anywhere else.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "omitted",
+      "transcript_span": "I've just been feeling, quite, hot and sweaty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "status": "omitted",
+      "transcript_span": "I had a bit of constipation, but that's better, now. That was like, since last week.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports current bowel movements are normal.",
+      "status": "accurate",
+      "transcript_span": "my bowel movements are normal now.",
+      "note_span": "bowels are working",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient notes that his urine is pink in colour.",
+      "status": "accurate",
+      "transcript_span": "the urine was a little pink, in colour.",
+      "note_span": "some pink urine",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies burning or stinging sensation when urinating.",
+      "status": "accurate",
+      "transcript_span": "it hasn't really been burning, specifically or hurting when I pee and uh. I haven't noticed that it really burns or anything like that.",
+      "note_span": "no burning or stinging pain",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "omitted",
+      "transcript_span": "I was peeing more, regularly, but I have been drinking lots of fluids.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "status": "inaccurate",
+      "transcript_span": "I can't say, I mean maybe.",
+      "note_span": "some pink urine",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports slight nausea and denies vomiting.",
+      "status": "accurate",
+      "transcript_span": "Just a little nauseous, um, but no vomiting.",
+      "note_span": "some nausea but no vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "status": "inaccurate",
+      "transcript_span": "I haven't , I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "transcript_span": "Yes.",
+      "note_span": "Currently sexually active, same partner, last STI screen 6 months ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "status": "omitted",
+      "transcript_span": "I have had the same partner, I am, we were last sexually active about four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "status": "omitted",
+      "transcript_span": "my last STD screen was normal, which was about six months ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies having any other sexual partners.",
+      "status": "accurate",
+      "transcript_span": "No, the .",
+      "note_span": "Currently sexually active, same partner, last STI screen 6 months ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "status": "accurate",
+      "transcript_span": "I'm, on the Implanon. I had the Implanon inserted about a year ago.",
+      "note_span": "DH: Implanon inserted 1 year ago, NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "status": "uncertain",
+      "transcript_span": "my last period was about, three weeks ago. I mean, two weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "status": "uncertain",
+      "transcript_span": "Theoretically, if the Implanon, hasn't been working then I could be pregnant, but I don't suspect .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no surgical history.",
+      "status": "accurate",
+      "transcript_span": "I haven't had any, surgical, I don't have any surgical history.",
+      "note_span": "PMH: Nil.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no medications other than the Implanon.",
+      "status": "accurate",
+      "transcript_span": "I'm not on any other medication, I just have the Implanon.",
+      "note_span": "Implanon inserted 1 year ago, NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "status": "omitted",
+      "transcript_span": "I've never had these symptoms before.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no known family history of relevant conditions.",
+      "status": "accurate",
+      "transcript_span": "No, not that I'm aware of, no.",
+      "note_span": "FH: nil relevant.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "status": "omitted",
+      "transcript_span": "I live in a share house, and with two other, two other room-mates.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "omitted",
+      "transcript_span": "I am an accountant.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "social smoker",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "status": "inaccurate",
+      "transcript_span": "socially I drink, but uh, I don't think more, more than normal.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "status": "omitted",
+      "transcript_span": "I don't feel short of breath uh, or, I'm not having any problems, or I don't have a cough.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "accurate",
+      "transcript_span": "Not that it, no.",
+      "note_span": "No palpitations, no palpitations.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies headaches and vision problems.",
+      "status": "accurate",
+      "transcript_span": "No.",
+      "note_span": "No headaches, no visual disturbance.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "status": "omitted",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "status": "omitted",
+      "transcript_span": "it hasn't been, it's more gradual and it's just, it is getting a bit worse now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "status": "omitted",
+      "transcript_span": "It's pretty constant, it's like getting worse.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "status": "omitted",
+      "transcript_span": "It hasn't spread anywhere else.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "omitted",
+      "transcript_span": "I've just been feeling, quite, hot and sweaty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "status": "omitted",
+      "transcript_span": "I had a bit of constipation, but that's better, now. That was like, since last week.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "omitted",
+      "transcript_span": "I was peeing more, regularly, but I have been drinking lots of fluids.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "status": "inaccurate",
+      "transcript_span": "I can't say, I mean maybe.",
+      "note_span": "some pink urine",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "status": "inaccurate",
+      "transcript_span": "I haven't , I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "status": "omitted",
+      "transcript_span": "I have had the same partner, I am, we were last sexually active about four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "status": "omitted",
+      "transcript_span": "my last STD screen was normal, which was about six months ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "status": "uncertain",
+      "transcript_span": "my last period was about, three weeks ago. I mean, two weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "status": "uncertain",
+      "transcript_span": "Theoretically, if the Implanon, hasn't been working then I could be pregnant, but I don't suspect .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "status": "omitted",
+      "transcript_span": "I've never had these symptoms before.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "status": "omitted",
+      "transcript_span": "I live in a share house, and with two other, two other room-mates.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "omitted",
+      "transcript_span": "I am an accountant.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "social smoker",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "status": "inaccurate",
+      "transcript_span": "socially I drink, but uh, I don't think more, more than normal.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "status": "omitted",
+      "transcript_span": "I don't feel short of breath uh, or, I'm not having any problems, or I don't have a cough.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "status": "inaccurate",
+      "transcript_span": "I haven't , I felt a bit hot and sweaty, but I haven't really measured it, so I can't really say.",
+      "note_span": "No fever.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "status": "inaccurate",
+      "transcript_span": "I can't say, I mean maybe.",
+      "note_span": "some pink urine",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "inaccurate",
+      "transcript_span": "No.",
+      "note_span": "social smoker",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "status": "inaccurate",
+      "transcript_span": "socially I drink, but uh, I don't think more, more than normal.",
+      "note_span": "no alcohol",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "status": "omitted",
+      "transcript_span": "Uh, like below my belly button, it's like quite, sore when I press on it.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "status": "omitted",
+      "transcript_span": "it hasn't been, it's more gradual and it's just, it is getting a bit worse now.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "status": "omitted",
+      "transcript_span": "It's pretty constant, it's like getting worse.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "status": "omitted",
+      "transcript_span": "It hasn't spread anywhere else.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "omitted",
+      "transcript_span": "I've just been feeling, quite, hot and sweaty.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "status": "omitted",
+      "transcript_span": "I had a bit of constipation, but that's better, now. That was like, since last week.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "omitted",
+      "transcript_span": "I was peeing more, regularly, but I have been drinking lots of fluids.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "status": "omitted",
+      "transcript_span": "I have had the same partner, I am, we were last sexually active about four days ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "status": "omitted",
+      "transcript_span": "my last STD screen was normal, which was about six months ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "status": "omitted",
+      "transcript_span": "Yes.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "status": "omitted",
+      "transcript_span": "I've never had these symptoms before.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "status": "omitted",
+      "transcript_span": "I live in a share house, and with two other, two other room-mates.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "omitted",
+      "transcript_span": "I am an accountant.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "status": "omitted",
+      "transcript_span": "I don't feel short of breath uh, or, I'm not having any problems, or I don't have a cough.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "status": "uncertain",
+      "transcript_span": "my last period was about, three weeks ago. I mean, two weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "status": "uncertain",
+      "transcript_span": "Theoretically, if the Implanon, hasn't been working then I could be pregnant, but I don't suspect .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": true
+    }
+  ]
+}

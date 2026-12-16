@@ -1,0 +1,265 @@
+{
+  "consultation": 3,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has a terrible headache that started at midday.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "L sided throbbing headache started mid-day few hours ago."
+    },
+    {
+      "fact": "Headache is located on the left side.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9911,
+      "evidence": "L sided throbbing headache started mid-day few hours ago."
+    },
+    {
+      "fact": "Patient feels nauseous.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Nausea and vomited twice."
+    },
+    {
+      "fact": "Patient experienced visual zig\u2011zag lines a few minutes before the headache started.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9994,
+      "evidence": "Preceded by zig-zag lines in vision and blurred vision (both eyes) a few minutes before headache onset."
+    },
+    {
+      "fact": "Patient has blurred vision.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Preceded by zig-zag lines in vision and blurred vision (both eyes) a few minutes before headache onset."
+    },
+    {
+      "fact": "Patient has blurred vision in both eyes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Preceded by zig-zag lines in vision and blurred vision (both eyes) a few minutes before headache onset."
+    },
+    {
+      "fact": "Patient experiences photophobia (light hurts the eyes).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Preceded by zig-zag lines in vision and blurred vision (both eyes) a few minutes before headache onset."
+    },
+    {
+      "fact": "Patient vomited twice.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9978,
+      "evidence": "Nausea and vomited twice."
+    },
+    {
+      "fact": "Patient does not have fever.",
+      "status": "accurate",
+      "max_entailment": 0.961,
+      "max_contradiction": 0.9996,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9997,
+      "evidence": "No rash."
+    },
+    {
+      "fact": "Headache is throbbing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "L sided throbbing headache started mid-day few hours ago."
+    },
+    {
+      "fact": "Patient denies radiation of headache to other locations.",
+      "status": "accurate",
+      "max_entailment": 0.949,
+      "max_contradiction": 0.9994,
+      "evidence": "Nil\n."
+    },
+    {
+      "fact": "Patient reports headache worsens with movement (leaning forward, moving head or neck).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Headache worse on movement, particularly leaning forward or moving head/neck."
+    },
+    {
+      "fact": "Patient was unable to characterise the onset of the headache; describes it as \"it just happened\".",
+      "status": "accurate",
+      "max_entailment": 0.9983,
+      "max_contradiction": 0.9953,
+      "evidence": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall."
+    },
+    {
+      "fact": "Patient is not usually prone to headaches.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9979,
+      "evidence": "Not normally prone to headaches."
+    },
+    {
+      "fact": "Patient had a similar headache a few weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9562,
+      "evidence": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work."
+    },
+    {
+      "fact": "The previous similar headache lasted a couple of days.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.8411,
+      "evidence": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work."
+    },
+    {
+      "fact": "Patient took painkillers for the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9967,
+      "evidence": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work."
+    },
+    {
+      "fact": "Patient took a couple of days off work due to the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0013,
+      "evidence": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work."
+    },
+    {
+      "fact": "Patient works in the fashion industry.",
+      "status": "omitted",
+      "max_entailment": 0.0099,
+      "max_contradiction": 0.9996,
+      "evidence": "Works in fashion industry - currently very stressful with manager pressure."
+    },
+    {
+      "fact": "Patient reports work is stressful.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Similar headache episode few weeks ago lasting couple of days, treated with painkillers and rest/time off work."
+    },
+    {
+      "fact": "Patient denies speech problems.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall."
+    },
+    {
+      "fact": "Patient denies limb weakness or numbness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall."
+    },
+    {
+      "fact": "Patient denies balance problems.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall."
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9996,
+      "evidence": "Denies speech difficulties, arm/leg numbness or weakness, balance/coordination problems, head injury/fall."
+    },
+    {
+      "fact": "Patient denies other medical history.",
+      "status": "accurate",
+      "max_entailment": 0.993,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies smoking and alcohol use."
+    },
+    {
+      "fact": "Patient denies personal history of migraines.",
+      "status": "omitted",
+      "max_entailment": 0.3964,
+      "max_contradiction": 0.9997,
+      "evidence": "Not normally prone to headaches."
+    },
+    {
+      "fact": "Patient's mother has migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0192,
+      "evidence": "Mother has migraines and underactive thyroid\n."
+    },
+    {
+      "fact": "Patient's mother has an underactive thyroid.",
+      "status": "accurate",
+      "max_entailment": 0.9989,
+      "max_contradiction": 0.9488,
+      "evidence": "Mother has migraines and underactive thyroid\n."
+    },
+    {
+      "fact": "Patient denies other family brain problems.",
+      "status": "accurate",
+      "max_entailment": 0.9959,
+      "max_contradiction": 0.9994,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient is taking Microgynon (combined oral contraceptive).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9992,
+      "evidence": "Microgynon (pill) for 3 months for contraception\n."
+    },
+    {
+      "fact": "Patient has been taking Microgynon for three months.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Microgynon (pill) for 3 months for contraception\n."
+    },
+    {
+      "fact": "Patient uses Microgynon for contraception.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Microgynon (pill) for 3 months for contraception\n."
+    },
+    {
+      "fact": "Patient denies regular exercise.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9976,
+      "evidence": "No exercise."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "Denies smoking and alcohol use."
+    },
+    {
+      "fact": "Patient denies alcohol consumption.",
+      "status": "accurate",
+      "max_entailment": 0.9988,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies smoking and alcohol use."
+    }
+  ]
+}

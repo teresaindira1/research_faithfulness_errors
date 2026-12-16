@@ -1,0 +1,132 @@
+{
+  "consultation": 37,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Headaches, feeling hot, palpitations\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Severe headaches started roughly when changed jobs.",
+      "category": "accurate",
+      "evidence": "Patient reports that headaches started around the time of a job change.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Occur mostly during work times, particularly when sitting at computer or in meetings.",
+      "category": "accurate",
+      "evidence": "Patient cannot predict headache onset, but they often occur during work.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "Frontal location, stays in one area.",
+      "category": "accurate",
+      "evidence": "Patient describes headache location as primarily in the front of the head.",
+      "score": 0.9896
+    },
+    {
+      "note_sentence": "Associated with nausea and shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseous during headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Comes and goes at different times.",
+      "category": "accurate",
+      "evidence": "Patient reports that headaches started around the time of a job change.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Also reports tingling in both arms described as \"quick picking\", especially in elevator in morning.",
+      "category": "accurate",
+      "evidence": "Patient experiences occasional tingling in both arms/hands.",
+      "score": 0.8574
+    },
+    {
+      "note_sentence": "Palpitations approximately once daily or more.",
+      "category": "accurate",
+      "evidence": "Patient experiences palpitations about once daily or more.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Shortness of breath while sitting at desk, not with exercise.",
+      "category": "accurate",
+      "evidence": "Patient reports shortness of breath while sitting at his desk.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Loss of appetite with unintentional 5 lb weight loss.",
+      "category": "accurate",
+      "evidence": "Patient has unintentionally lost about five pounds.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Loss of libido since job change.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased libido since changing jobs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies feeling hot but reports shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient denies tingling in his legs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms affecting work performance.",
+      "category": "accurate",
+      "evidence": "Patient cannot predict headache onset, but they often occur during work.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hyperthyroidism\n.",
+      "category": "accurate",
+      "evidence": "Patient has a history of hyperthyroidism.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Thyroxine (compliant)\n.",
+      "category": "accurate",
+      "evidence": "Patient takes thyroxine for hyperthyroidism.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lawyer in London.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Stress level 7-8/10, reports law firm always has pressure.",
+      "category": "accurate",
+      "evidence": "Patient rates current stress level as 7 to 8 out of 10.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works 50-50 between meetings and computer work with significant reading.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Drinks alcohol once weekly, couple of glasses wine.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies smoking and recreational drugs.",
+      "category": "accurate",
+      "evidence": "Patient denies use of cocaine or marijuana.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not examined in clinic yet.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

@@ -1,0 +1,152 @@
+[
+  {
+    "fact": "Patient has had diarrhea for the last three days.",
+    "transcript_span": "I've just had some diarrhea for the last three days, um, and it's been affecting me I need to stay close to the toilet.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Stool is loose and watery.",
+    "transcript_span": "Yeah, so it's like loose and watery stool, going to the toilet quite often, uh and like some pain in my, like, lower stomach?",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient goes to the toilet frequently.",
+    "transcript_span": "Yeah, so it's like loose and watery stool, going to the toilet quite often, uh and like some pain in my, like, lower stomach?",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient passes stool 6-7 times per day.",
+    "transcript_span": "Um, probably like six or seven times a day? Yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "No blood in stool.",
+    "transcript_span": "No, no blood, yeah, just watery and loose stool.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has lower abdominal pain.",
+    "transcript_span": "Yeah, so it's like loose and watery stool, going to the toilet quite often, uh and like some pain in my, like, lower stomach?",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Pain is located in the left side of the lower abdomen.",
+    "transcript_span": "Uh, on the left side.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Pain is described as a muscular cramp.",
+    "transcript_span": "it feels, um, like a cramp, like a muscular cramp",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels weak and shaky.",
+    "transcript_span": "and, um, yeah i feel a bit uh weak and shaky.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Pain is intermittent (comes and goes).",
+    "transcript_span": "Uh, it comes and goes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient was unsure whether the pain radiates, mentioning possibly to the stomach.",
+    "transcript_span": "Does the pain move anywhere else, for example towards your back? Patient: Uh...no, just maybe my stomach.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient does not have a current fever.",
+    "transcript_span": "I haven't had a fever, um, at the moment, but I did notice um a temperature when the symptoms started",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had a temperature at symptom onset 3-4 days ago.",
+    "transcript_span": "I haven't had a fever, um, at the moment, but I did notice um a temperature when the symptoms started, so, um, yeah around about three or four days ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient vomited at the start of the symptoms but has stopped vomiting.",
+    "transcript_span": "I vomited at the start of the symptoms but now um I've stopped vomiting.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "No blood in vomit.",
+    "transcript_span": "No no blood, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has loss of appetite.",
+    "transcript_span": "I had a loss of appetite, um, so I haven't been eating as much, but I've been able to hold down fluids.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is able to tolerate fluids.",
+    "transcript_span": "I had a loss of appetite, um, so I haven't been eating as much, but I've been able to hold down fluids.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is currently consuming soups, smoothies and other liquid foods.",
+    "transcript_span": "just soups, and, uh, yeah, light foods. Like smoothies and, yeah, liquid foods mainly.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient ate Chinese takeaway about four days ago.",
+    "transcript_span": "I had takeaway about four days ago, um, uh, but other than that I've, yeah, been, uh, eating normally. Do you remember where you ate? Patient: Um, yeah, I ate at a Chinese restaurant with friends.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "No other family members have diarrhea; one child had vomiting only.",
+    "transcript_span": "no one else in the family, so a wife and two kids and one, um, child was vomiting, but they haven't got diarrhea. There's no one with the same symptoms.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a past medical history of asthma.",
+    "transcript_span": "other than um athsma, um I use an inhaler, everything uh else is fine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Asthma is well-controlled.",
+    "transcript_span": "is your asthma well-controlled? Patient: Uh, yeah, that's fine. I just, yeah, use an inhaler, and uh that's under control.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses an inhaler for asthma.",
+    "transcript_span": "other than um athsma, um I use an inhaler, everything uh else is fine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes no other medications.",
+    "transcript_span": "no, no other medications.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works as an accountant.",
+    "transcript_span": "I work, er. Um, I'm an accountant.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has been going to work during the illness.",
+    "transcript_span": "I've been going to work. Yeah. Yeah, it's been quite difficult.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with his wife and two children.",
+    "transcript_span": "you said you live with your wife and two children, is that right? Patient: Yes, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "do you smoke at all? Patient: Uh, no, I don't smoke.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not drink alcohol.",
+    "transcript_span": "do you drink much in the way of alcohol? Patient: Uh, no, I I don't drink alcohol, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies other gastrointestinal or bowel problems.",
+    "transcript_span": "you don't have any other tummy problem, bowel problems I should be aware of? Patient: No.",
+    "is_uncertainty_fact": false
+  }
+]

@@ -1,0 +1,146 @@
+{
+  "consultation": 41,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.0011,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient reports a strong headache that started this morning with sudden onset.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Came on suddenly."
+    },
+    {
+      "fact": "Patient rates the headache pain as 6 out of 10.",
+      "status": "omitted",
+      "max_entailment": 0.0247,
+      "max_contradiction": 0.9977,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient describes the headache as located on the left side of the head.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Left side only."
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9986,
+      "evidence": "Not behind the eye."
+    },
+    {
+      "fact": "Patient reports blurred vision with zigzag lines.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Vision is a bit blurry, painful and blurred."
+    },
+    {
+      "fact": "Patient feels dizzy.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Feel a little bit dizzy."
+    },
+    {
+      "fact": "Patient feels nauseated and has vomited twice.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7796,
+      "evidence": "Still feel nauseous and want to vomit."
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.8855,
+      "evidence": "Still feel nauseous and want to vomit."
+    },
+    {
+      "fact": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "status": "omitted",
+      "max_entailment": 0.006,
+      "max_contradiction": 0.0095,
+      "evidence": "Tried co-codamol - didn't help."
+    },
+    {
+      "fact": "Patient does not take any regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9986,
+      "max_contradiction": 0.4503,
+      "evidence": "Tried co-codamol - didn't help."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient has a past medical history of kidney stones.",
+      "status": "accurate",
+      "max_entailment": 0.9983,
+      "max_contradiction": 0.9322,
+      "evidence": "Had kidney stone 6 months ago."
+    },
+    {
+      "fact": "Patient's mother has a history of migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Mother has migraines."
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "omitted",
+      "max_entailment": 0.4279,
+      "max_contradiction": 0.0013,
+      "evidence": "Hypothyroidism in the family."
+    },
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "status": "accurate",
+      "max_entailment": 0.8684,
+      "max_contradiction": 0.9932,
+      "evidence": "Hypothyroidism in the family."
+    },
+    {
+      "fact": "Patient denies weakness in arms or legs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No weakness in arms or legs."
+    },
+    {
+      "fact": "Patient denies abnormal gait or walking difficulty.",
+      "status": "omitted",
+      "max_entailment": 0.0462,
+      "max_contradiction": 0.9996,
+      "evidence": "Walking in a straight line."
+    },
+    {
+      "fact": "Patient denies being pregnant.",
+      "status": "omitted",
+      "max_entailment": 0.0665,
+      "max_contradiction": 0.9996,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.093,
+      "evidence": "Mother has migraines."
+    }
+  ]
+}

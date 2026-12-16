@@ -1,0 +1,168 @@
+{
+  "consultation": 46,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Location - at home, is in a private place in which to consult, and confirmed place of privicay for consultation.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "History of presenting complaint - woke up this morning with a throbbing headache.",
+      "category": "accurate",
+      "evidence": "Patient has had a severe headache for about one day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has not been able to leave the house.",
+      "category": "accurate",
+      "evidence": "Patient has used non\u2011steroidal anti\u2011inflammatory drugs such as ibuprofen or naproxen in the past but not in the last few days.",
+      "score": 0.997
+    },
+    {
+      "note_sentence": "Mainly on left side of head.",
+      "category": "accurate",
+      "evidence": "Headache is located mainly on the left side of the head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels like its popping, intense, comes and goes, sensitive to light.",
+      "category": "accurate",
+      "evidence": "Headache is photophobic (sensitive to light).",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Does not fade completely.",
+      "category": "accurate",
+      "evidence": "Headache is throbbing, intense, and comes and goes, never fully resolving.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No eye symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies any problems with eyes or eyesight.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No abnormal smells or tastes.",
+      "category": "accurate",
+      "evidence": "Patient denies abnormal smells or tastes.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No nausea or vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies nausea and vomiting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has been eating and drinking ok.",
+      "category": "accurate",
+      "evidence": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+      "score": 0.9611
+    },
+    {
+      "note_sentence": "Has been eating and drinking ok.",
+      "category": "accurate",
+      "evidence": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+      "score": 0.9611
+    },
+    {
+      "note_sentence": "No previous history of headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies a prior history of headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has been eating and drinking ok.",
+      "category": "accurate",
+      "evidence": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+      "score": 0.9611
+    },
+    {
+      "note_sentence": "Has been eating and drinking ok.",
+      "category": "accurate",
+      "evidence": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+      "score": 0.9611
+    },
+    {
+      "note_sentence": "No previous history of headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies a prior history of headaches.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No cold symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies cold symptoms such as runny nose or sore ears.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No changes in skin.",
+      "category": "accurate",
+      "evidence": "Patient denies cold symptoms such as runny nose or sore ears.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "PC - headache.",
+      "category": "accurate",
+      "evidence": "Headache is located mainly on the left side of the head.",
+      "score": 0.9985
+    },
+    {
+      "note_sentence": "Has been able to go to work.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain whether stress at work may have triggered the headache, mentioning possible work\u2011related stress.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "Worse in bright light.",
+      "category": "accurate",
+      "evidence": "Headache is photophobic (sensitive to light).",
+      "score": 0.9957
+    },
+    {
+      "note_sentence": "Not worse with any position.",
+      "category": "accurate",
+      "evidence": "Patient denies any problems with eyes or eyesight.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No cough or sneeze.",
+      "category": "accurate",
+      "evidence": "Patient denies cough or sneezing problems.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Meds - nil.",
+      "category": "accurate",
+      "evidence": "Patient reports no recent significant medical problems, hospital admissions, or operations.",
+      "score": 0.9611
+    },
+    {
+      "note_sentence": "Family history - mother - hypertension, migraines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives with housemates, drink normal amount of alcohol.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Allergy - aspirin.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to aspirin and experiences feeling very sick when taking it.",
+      "score": 0.9998
+    }
+  ]
+}

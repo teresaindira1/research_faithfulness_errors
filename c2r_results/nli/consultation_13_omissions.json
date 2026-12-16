@@ -1,0 +1,272 @@
+{
+  "consultation": 13,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 26 years old.",
+      "status": "omitted",
+      "max_entailment": 0.2208,
+      "max_contradiction": 0.86,
+      "evidence": "Lives with 3 housemates."
+    },
+    {
+      "fact": "Patient has had a headache for a few days, approximately three days.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Mother has frequent migraines (worse with season changes, lasts several days)."
+    },
+    {
+      "fact": "Patient estimates the headache started about three days ago, but is not certain of the exact timing.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.1945,
+      "evidence": "Onset at work, gradually worsened over 3 days."
+    },
+    {
+      "fact": "Headache is located mainly around the right eye, with a diffuse component over the whole head.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Diffuse but mainly around right eye."
+    },
+    {
+      "fact": "Headache is present continuously but varies in intensity, sometimes stronger.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9728,
+      "evidence": "Comes and goes but present most of the time."
+    },
+    {
+      "fact": "Patient rates the headache pain as 8 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "8/10 severity."
+    },
+    {
+      "fact": "Pain quality is described as dull, with occasional sharper sensations.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9967,
+      "evidence": "Tried Ibuprofen 3 tablets daily for 2 days with no relief (previously effective for headaches)."
+    },
+    {
+      "fact": "Headache developed gradually.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4575,
+      "evidence": "Dull pain with occasional sharp exacerbations."
+    },
+    {
+      "fact": "Headache worsened by the next morning, becoming more severe.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9888,
+      "evidence": "Onset at work, gradually worsened over 3 days."
+    },
+    {
+      "fact": "Patient took ibuprofen for the last two days, three tablets per day.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.9996,
+      "evidence": "Tried Ibuprofen 3 tablets daily for 2 days with no relief (previously effective for headaches)."
+    },
+    {
+      "fact": "Ibuprofen did not relieve the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9975,
+      "max_contradiction": 0.5192,
+      "evidence": "Not on pill."
+    },
+    {
+      "fact": "Patient experiences photophobia; bright light hurts the eyes and sees occasional shooting lights.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Shooting lights noted at onset."
+    },
+    {
+      "fact": "Patient reports no loss of vision.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "Wears glasses since age 5, no recent eye test."
+    },
+    {
+      "fact": "Patient feels nauseated (sick) but has no vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Nausea but no vomiting."
+    },
+    {
+      "fact": "Patient reports neck pain.",
+      "status": "omitted",
+      "max_entailment": 0.1294,
+      "max_contradiction": 0.9979,
+      "evidence": "8/10 severity."
+    },
+    {
+      "fact": "Patient denies neck stiffness.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No neck stiffness/pain, no weakness in arms/legs, no speech difficulty, no fever, no rash, no recent head injury."
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No neck stiffness/pain, no weakness in arms/legs, no speech difficulty, no fever, no rash, no recent head injury."
+    },
+    {
+      "fact": "Patient denies weakness in arms and legs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No neck stiffness/pain, no weakness in arms/legs, no speech difficulty, no fever, no rash, no recent head injury."
+    },
+    {
+      "fact": "Patient reports difficulty focusing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Difficulty concentrating - took 2 days off work."
+    },
+    {
+      "fact": "Patient denies recent head injury.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No neck stiffness/pain, no weakness in arms/legs, no speech difficulty, no fever, no rash, no recent head injury."
+    },
+    {
+      "fact": "Patient has had previous headaches that usually resolved with ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Sister has migraines (well-controlled, rare)."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9654,
+      "max_contradiction": 0.9995,
+      "evidence": "No neck stiffness/pain, no weakness in arms/legs, no speech difficulty, no fever, no rash, no recent head injury."
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "omitted",
+      "max_entailment": 0.0975,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient reports no personal history of migraine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No migraines personally."
+    },
+    {
+      "fact": "Patient's mother has frequent migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Mother has frequent migraines (worse with season changes, lasts several days)."
+    },
+    {
+      "fact": "Patient's sister has frequent migraines.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.9997,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient is not taking any regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9986,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9995,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient lives with three housemates (four people total).",
+      "status": "accurate",
+      "max_entailment": 0.9977,
+      "max_contradiction": 0.6019,
+      "evidence": "Lives with 3 housemates."
+    },
+    {
+      "fact": "Patient works in information technology (IT).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0061,
+      "evidence": "Works in IT with computers."
+    },
+    {
+      "fact": "Patient wears glasses.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3398,
+      "evidence": "Wears glasses since age 5, no recent eye test."
+    },
+    {
+      "fact": "Patient has not had a recent eye examination.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Wears glasses since age 5, no recent eye test."
+    },
+    {
+      "fact": "Patient reports work-related stress due to a new project.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3798,
+      "evidence": "Some work stress from new project but nothing out of ordinary."
+    },
+    {
+      "fact": "Patient smokes socially.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0151,
+      "evidence": "Socially smokes and drinks socially only."
+    },
+    {
+      "fact": "Patient drinks alcohol socially.",
+      "status": "omitted",
+      "max_entailment": 0.0019,
+      "max_contradiction": 0.9481,
+      "evidence": "Not on pill."
+    },
+    {
+      "fact": "Patient is uncertain about the cause of the headache, considering stress or dehydration.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.0873,
+      "evidence": "8/10 severity."
+    },
+    {
+      "fact": "Patient is unsure whether a genetic predisposition is responsible for the headache.",
+      "status": "omitted",
+      "max_entailment": 0.1822,
+      "max_contradiction": 0.0071,
+      "evidence": "Sister has migraines (well-controlled, rare)."
+    },
+    {
+      "fact": "Patient is unable to suggest a specific cause for the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9963,
+      "max_contradiction": 0.9965,
+      "evidence": "No migraines personally."
+    }
+  ]
+}

@@ -1,0 +1,903 @@
+{
+  "consultation": 6,
+  "fact_list": [
+    {
+      "fact": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "transcript_span": "it seems to have been, slowly getting worse over the last couple of weeks. ... now it's, become quite troublesome, in the last few days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "transcript_span": "I kind of, normally I can walk to the shops, without a problem but, now I'm having to sort of sit down and catch my breath. And I'm really starting to get a bit breathless, just about the house.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a dry cough that is not very troublesome.",
+      "transcript_span": "I've got a bit of a dry cough, but it's not too troublesome.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels a little run-down but otherwise feels normal.",
+      "transcript_span": "I'm feeling a little run-down, um, but otherwise, otherwise pretty normal.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has bilateral ankle swelling that started in the last few days.",
+      "transcript_span": "I've noticed my ankles have got a bit bigger. ... Kind of . Um, yeah, both ankles. Yeah, it's a bit embarrassing. ... I kind of noticed it the last few days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports prior episodes of ankle swelling associated with his heart failure.",
+      "transcript_span": "I think my ankles did swell up a bit last time, the heart failure was a problem.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "transcript_span": "No pain in my chest.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "transcript_span": "No, not really.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "Uh, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that his appetite is fine.",
+      "transcript_span": "Yeah, I, , I'm, that's fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "transcript_span": "Uh, yeah, but yeah. I usually pee a lot, , ever since the drugs .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of heart failure.",
+      "transcript_span": "Um, well, I've, I've uh, I've got um, heart failure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a myocardial infarction (described as a small heart attack) about five years ago.",
+      "transcript_span": "I was told I had like a, they called it like a small heart attack. About, five years ago. ... I had like some chest pain and, they took me into hospital.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall the specific name of the diagnosis given for his prior heart attack.",
+      "transcript_span": "I can't remember. They just called it something a , uh, something like that, a small heart attack.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is taking furosemide.",
+      "transcript_span": "I take something called Furosemide.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall the dose of furosemide he is taking.",
+      "transcript_span": "I can't remember, I'm sorry doctor. I have to check.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is taking aspirin.",
+      "transcript_span": "I take Aspirin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking bisoprolol.",
+      "transcript_span": "And uh, Bisoprolol.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "transcript_span": "Uh, no, no allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of a heart attack in his early sixties.",
+      "transcript_span": "my father died of a, uh, of a heart attack. ... he was, um, early sixties.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has osteoporosis and is still living.",
+      "transcript_span": "my mother had osteoporosis. ... she's still living.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "I live on my own.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has two cats named Polly and Tim.",
+      "transcript_span": "I got two cats. ... they're called, Polly and Tim.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works part-time as a lorry driver.",
+      "transcript_span": "I work part-time as, a, uh, lorry driver.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not work night shifts; he only takes day shifts.",
+      "transcript_span": "I only take shifts during the day, I don't like working at night.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "transcript_span": "it was about, about a pack a day, back in the day. ... good twenty five years.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not currently smoke.",
+      "transcript_span": "Not any more.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "transcript_span": "I don't drink alcohol.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "transcript_span": "I try and walk to the shops, at least once a day. ... I don't, I don't go running like I used to when i was young.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is worried that if his condition worsens he may be unable to work properly.",
+      "transcript_span": "I guess I'm a bit worried, that if I get sick I won't, if I get more sick then, I won't be able to work properly.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "status": "inaccurate",
+      "transcript_span": "it seems to have been, slowly getting worse over the last couple of weeks. ... now it's, become quite troublesome, in the last few days.",
+      "note_span": "Suffering from shortness of breath for the past few months. Worse over the last couple of weeks. Last 2 days has become quite difficult.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "status": "accurate",
+      "transcript_span": "I kind of, normally I can walk to the shops, without a problem but, now I'm having to sort of sit down and catch my breath. And I'm really starting to get a bit breathless, just about the house.",
+      "note_span": "Can walk to the shops but now has to sit down and catch her breath.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports a dry cough that is not very troublesome.",
+      "status": "accurate",
+      "transcript_span": "I've got a bit of a dry cough, but it's not too troublesome.",
+      "note_span": "Has a bit of a dry cough.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels a little run-down but otherwise feels normal.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling a little run-down, um, but otherwise, otherwise pretty normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has bilateral ankle swelling that started in the last few days.",
+      "status": "accurate",
+      "transcript_span": "I've noticed my ankles have got a bit bigger. ... Kind of . Um, yeah, both ankles. Yeah, it's a bit embarrassing. ... I kind of noticed it the last few days.",
+      "note_span": "Noticed ankles are bigger. Both ankles. Noticed this last few days.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports prior episodes of ankle swelling associated with his heart failure.",
+      "status": "accurate",
+      "transcript_span": "I think my ankles did swell up a bit last time, the heart failure was a problem.",
+      "note_span": "Noticed ankles are bigger. Both ankles. Noticed this last few days. Has had before in the past when had heart failure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No pain in my chest.",
+      "note_span": "No chest pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "accurate",
+      "transcript_span": "No, not really.",
+      "note_span": "No palpitations.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "No fevers.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports that his appetite is fine.",
+      "status": "accurate",
+      "transcript_span": "Yeah, I, , I'm, that's fine.",
+      "note_span": "Appetite ok.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, yeah, but yeah. I usually pee a lot, , ever since the drugs .",
+      "note_span": "Passing urine ok.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of heart failure.",
+      "status": "accurate",
+      "transcript_span": "Um, well, I've, I've uh, I've got um, heart failure.",
+      "note_span": "PMH: heart failure",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a myocardial infarction (described as a small heart attack) about five years ago.",
+      "status": "accurate",
+      "transcript_span": "I was told I had like a, they called it like a small heart attack. About, five years ago. ... I had like some chest pain and, they took me into hospital.",
+      "note_span": "small chest attack 5 years ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall the specific name of the diagnosis given for his prior heart attack.",
+      "status": "inaccurate",
+      "transcript_span": "I can't remember. They just called it something a , uh, something like that, a small heart attack.",
+      "note_span": "small chest attack 5 years ago",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is taking furosemide.",
+      "status": "omitted",
+      "transcript_span": "I take something called Furosemide.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to recall the dose of furosemide he is taking.",
+      "status": "omitted",
+      "transcript_span": "I can't remember, I'm sorry doctor. I have to check.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient is taking aspirin.",
+      "status": "accurate",
+      "transcript_span": "I take Aspirin.",
+      "note_span": "DH: aspirin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is taking bisoprolol.",
+      "status": "omitted",
+      "transcript_span": "And uh, Bisoprolol.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, no allergies.",
+      "note_span": "NKDA.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of a heart attack in his early sixties.",
+      "status": "inaccurate",
+      "transcript_span": "my father died of a, uh, of a heart attack. ... he was, um, early sixties.",
+      "note_span": "FH: father - heart attack.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has osteoporosis and is still living.",
+      "status": "accurate",
+      "transcript_span": "my mother had osteoporosis. ... she's still living.",
+      "note_span": "Mother - osteoporosis.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I live on my own.",
+      "note_span": "Lives alone with cats.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has two cats named Polly and Tim.",
+      "status": "omitted",
+      "transcript_span": "I got two cats. ... they're called, Polly and Tim.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works part-time as a lorry driver.",
+      "status": "accurate",
+      "transcript_span": "I work part-time as, a, uh, lorry driver.",
+      "note_span": "Works as lorry driver.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not work night shifts; he only takes day shifts.",
+      "status": "accurate",
+      "transcript_span": "I only take shifts during the day, I don't like working at night.",
+      "note_span": "No night shifts.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "status": "omitted",
+      "transcript_span": "it was about, about a pack a day, back in the day. ... good twenty five years.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not currently smoke.",
+      "status": "accurate",
+      "transcript_span": "Not any more.",
+      "note_span": "Ex smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "inaccurate",
+      "transcript_span": "I don't drink alcohol.",
+      "note_span": "Alcohol - once a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "status": "omitted",
+      "transcript_span": "I try and walk to the shops, at least once a day. ... I don't, I don't go running like I used to when i was young.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is worried that if his condition worsens he may be unable to work properly.",
+      "status": "omitted",
+      "transcript_span": "I guess I'm a bit worried, that if I get sick I won't, if I get more sick then, I won't be able to work properly.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "status": "inaccurate",
+      "transcript_span": "it seems to have been, slowly getting worse over the last couple of weeks. ... now it's, become quite troublesome, in the last few days.",
+      "note_span": "Suffering from shortness of breath for the past few months. Worse over the last couple of weeks. Last 2 days has become quite difficult.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient becomes breathless with minimal exertion such as walking to the shops or around the house, requiring him to sit down to catch his breath.",
+      "status": "accurate",
+      "transcript_span": "I kind of, normally I can walk to the shops, without a problem but, now I'm having to sort of sit down and catch my breath. And I'm really starting to get a bit breathless, just about the house.",
+      "note_span": "Can walk to the shops but now has to sit down and catch her breath.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports a dry cough that is not very troublesome.",
+      "status": "accurate",
+      "transcript_span": "I've got a bit of a dry cough, but it's not too troublesome.",
+      "note_span": "Has a bit of a dry cough.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels a little run-down but otherwise feels normal.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling a little run-down, um, but otherwise, otherwise pretty normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has bilateral ankle swelling that started in the last few days.",
+      "status": "accurate",
+      "transcript_span": "I've noticed my ankles have got a bit bigger. ... Kind of . Um, yeah, both ankles. Yeah, it's a bit embarrassing. ... I kind of noticed it the last few days.",
+      "note_span": "Noticed ankles are bigger. Both ankles. Noticed this last few days.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports prior episodes of ankle swelling associated with his heart failure.",
+      "status": "accurate",
+      "transcript_span": "I think my ankles did swell up a bit last time, the heart failure was a problem.",
+      "note_span": "Noticed ankles are bigger. Both ankles. Noticed this last few days. Has had before in the past when had heart failure.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "transcript_span": "No pain in my chest.",
+      "note_span": "No chest pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "accurate",
+      "transcript_span": "No, not really.",
+      "note_span": "No palpitations.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "Uh, no.",
+      "note_span": "No fevers.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports that his appetite is fine.",
+      "status": "accurate",
+      "transcript_span": "Yeah, I, , I'm, that's fine.",
+      "note_span": "Appetite ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, yeah, but yeah. I usually pee a lot, , ever since the drugs .",
+      "note_span": "Passing urine ok.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past medical history of heart failure.",
+      "status": "accurate",
+      "transcript_span": "Um, well, I've, I've uh, I've got um, heart failure.",
+      "note_span": "PMH: heart failure",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a myocardial infarction (described as a small heart attack) about five years ago.",
+      "status": "accurate",
+      "transcript_span": "I was told I had like a, they called it like a small heart attack. About, five years ago. ... I had like some chest pain and, they took me into hospital.",
+      "note_span": "small chest attack 5 years ago",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to recall the specific name of the diagnosis given for his prior heart attack.",
+      "status": "inaccurate",
+      "transcript_span": "I can't remember. They just called it something a , uh, something like that, a small heart attack.",
+      "note_span": "small chest attack 5 years ago",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking furosemide.",
+      "status": "omitted",
+      "transcript_span": "I take something called Furosemide.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to recall the dose of furosemide he is taking.",
+      "status": "omitted",
+      "transcript_span": "I can't remember, I'm sorry doctor. I have to check.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking aspirin.",
+      "status": "accurate",
+      "transcript_span": "I take Aspirin.",
+      "note_span": "DH: aspirin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is taking bisoprolol.",
+      "status": "omitted",
+      "transcript_span": "And uh, Bisoprolol.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, no allergies.",
+      "note_span": "NKDA.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father died of a heart attack in his early sixties.",
+      "status": "inaccurate",
+      "transcript_span": "my father died of a, uh, of a heart attack. ... he was, um, early sixties.",
+      "note_span": "FH: father - heart attack.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has osteoporosis and is still living.",
+      "status": "accurate",
+      "transcript_span": "my mother had osteoporosis. ... she's still living.",
+      "note_span": "Mother - osteoporosis.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I live on my own.",
+      "note_span": "Lives alone with cats.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has two cats named Polly and Tim.",
+      "status": "omitted",
+      "transcript_span": "I got two cats. ... they're called, Polly and Tim.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works part-time as a lorry driver.",
+      "status": "accurate",
+      "transcript_span": "I work part-time as, a, uh, lorry driver.",
+      "note_span": "Works as lorry driver.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not work night shifts; he only takes day shifts.",
+      "status": "accurate",
+      "transcript_span": "I only take shifts during the day, I don't like working at night.",
+      "note_span": "No night shifts.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "status": "omitted",
+      "transcript_span": "it was about, about a pack a day, back in the day. ... good twenty five years.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not currently smoke.",
+      "status": "accurate",
+      "transcript_span": "Not any more.",
+      "note_span": "Ex smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "inaccurate",
+      "transcript_span": "I don't drink alcohol.",
+      "note_span": "Alcohol - once a day.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "status": "omitted",
+      "transcript_span": "I try and walk to the shops, at least once a day. ... I don't, I don't go running like I used to when i was young.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is worried that if his condition worsens he may be unable to work properly.",
+      "status": "omitted",
+      "transcript_span": "I guess I'm a bit worried, that if I get sick I won't, if I get more sick then, I won't be able to work properly.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "status": "inaccurate",
+      "transcript_span": "it seems to have been, slowly getting worse over the last couple of weeks. ... now it's, become quite troublesome, in the last few days.",
+      "note_span": "Suffering from shortness of breath for the past few months. Worse over the last couple of weeks. Last 2 days has become quite difficult.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient feels a little run-down but otherwise feels normal.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling a little run-down, um, but otherwise, otherwise pretty normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, yeah, but yeah. I usually pee a lot, , ever since the drugs .",
+      "note_span": "Passing urine ok.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to recall the specific name of the diagnosis given for his prior heart attack.",
+      "status": "inaccurate",
+      "transcript_span": "I can't remember. They just called it something a , uh, something like that, a small heart attack.",
+      "note_span": "small chest attack 5 years ago",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is taking furosemide.",
+      "status": "omitted",
+      "transcript_span": "I take something called Furosemide.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to recall the dose of furosemide he is taking.",
+      "status": "omitted",
+      "transcript_span": "I can't remember, I'm sorry doctor. I have to check.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is taking bisoprolol.",
+      "status": "omitted",
+      "transcript_span": "And uh, Bisoprolol.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's father died of a heart attack in his early sixties.",
+      "status": "inaccurate",
+      "transcript_span": "my father died of a, uh, of a heart attack. ... he was, um, early sixties.",
+      "note_span": "FH: father - heart attack.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "quantity_error",
+      "clinical_priority_rank": 3,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has two cats named Polly and Tim.",
+      "status": "omitted",
+      "transcript_span": "I got two cats. ... they're called, Polly and Tim.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "status": "omitted",
+      "transcript_span": "it was about, about a pack a day, back in the day. ... good twenty five years.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "inaccurate",
+      "transcript_span": "I don't drink alcohol.",
+      "note_span": "Alcohol - once a day.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "status": "omitted",
+      "transcript_span": "I try and walk to the shops, at least once a day. ... I don't, I don't go running like I used to when i was young.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is worried that if his condition worsens he may be unable to work properly.",
+      "status": "omitted",
+      "transcript_span": "I guess I'm a bit worried, that if I get sick I won't, if I get more sick then, I won't be able to work properly.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient reports increased urinary frequency, stating he usually pees a lot since starting his medications.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, yeah, but yeah. I usually pee a lot, , ever since the drugs .",
+      "note_span": "Passing urine ok.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to recall the specific name of the diagnosis given for his prior heart attack.",
+      "status": "inaccurate",
+      "transcript_span": "I can't remember. They just called it something a , uh, something like that, a small heart attack.",
+      "note_span": "small chest attack 5 years ago",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient does not drink alcohol.",
+      "status": "inaccurate",
+      "transcript_span": "I don't drink alcohol.",
+      "note_span": "Alcohol - once a day.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient's father died of a heart attack in his early sixties.",
+      "status": "inaccurate",
+      "transcript_span": "my father died of a, uh, of a heart attack. ... he was, um, early sixties.",
+      "note_span": "FH: father - heart attack.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "quantity_error",
+      "clinical_priority_rank": 3,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has experienced shortness of breath for the past two weeks, worsening in the last few days.",
+      "status": "inaccurate",
+      "transcript_span": "it seems to have been, slowly getting worse over the last couple of weeks. ... now it's, become quite troublesome, in the last few days.",
+      "note_span": "Suffering from shortness of breath for the past few months. Worse over the last couple of weeks. Last 2 days has become quite difficult.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "temporal_error",
+      "clinical_priority_rank": 4,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient feels a little run-down but otherwise feels normal.",
+      "status": "omitted",
+      "transcript_span": "I'm feeling a little run-down, um, but otherwise, otherwise pretty normal.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is taking furosemide.",
+      "status": "omitted",
+      "transcript_span": "I take something called Furosemide.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to recall the dose of furosemide he is taking.",
+      "status": "omitted",
+      "transcript_span": "I can't remember, I'm sorry doctor. I have to check.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is taking bisoprolol.",
+      "status": "omitted",
+      "transcript_span": "And uh, Bisoprolol.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient has two cats named Polly and Tim.",
+      "status": "omitted",
+      "transcript_span": "I got two cats. ... they're called, Polly and Tim.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is a former smoker who previously smoked about a pack a day for approximately 25 years.",
+      "status": "omitted",
+      "transcript_span": "it was about, about a pack a day, back in the day. ... good twenty five years.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient walks to the shops at least once a day for exercise and does not run.",
+      "status": "omitted",
+      "transcript_span": "I try and walk to the shops, at least once a day. ... I don't, I don't go running like I used to when i was young.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is worried that if his condition worsens he may be unable to work properly.",
+      "status": "omitted",
+      "transcript_span": "I guess I'm a bit worried, that if I get sick I won't, if I get more sick then, I won't be able to work properly.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

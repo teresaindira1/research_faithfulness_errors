@@ -1,0 +1,251 @@
+{
+  "consultation": 5,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has lower abdominal pain located below the belly button.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Some pain in lower abdomen, feeling hot and sweaty."
+    },
+    {
+      "fact": "Patient reports tenderness to palpation over the area below the belly button.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Some pain in lower abdomen, feeling hot and sweaty."
+    },
+    {
+      "fact": "Patient states that the abdominal pain started about two days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Symptoms started 2 days ago - lower abdo pain and feeling hot/sweaty."
+    },
+    {
+      "fact": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "Burning pain, getting worse, some pink urine, no burning or stinging pain when pausing bowels, getting hot and sweating."
+    },
+    {
+      "fact": "Patient characterises the pain as burning.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9985,
+      "evidence": "Burning pain."
+    },
+    {
+      "fact": "Patient reports the pain is constant.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9996,
+      "evidence": "Pain constant, comes and goes."
+    },
+    {
+      "fact": "Patient denies radiation of the abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.939,
+      "max_contradiction": 0.9983,
+      "evidence": "Symptoms started 2 days ago - lower abdo pain and feeling hot/sweaty."
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Some pain in lower abdomen, feeling hot and sweaty."
+    },
+    {
+      "fact": "Patient had constipation since last week, which has now resolved.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.0022,
+      "evidence": "Burning pain, getting worse, some pink urine, no burning or stinging pain when pausing bowels, getting hot and sweating."
+    },
+    {
+      "fact": "Patient reports current bowel movements are normal.",
+      "status": "accurate",
+      "max_entailment": 0.9985,
+      "max_contradiction": 0.9997,
+      "evidence": "Bowels working normally, some constipation but better."
+    },
+    {
+      "fact": "Patient notes that his urine is pink in colour.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Passing urine ok, little pink in colour."
+    },
+    {
+      "fact": "Patient denies burning or stinging sensation when urinating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "No pain or sting when passing urine."
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Passing urine more regularly."
+    },
+    {
+      "fact": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0727,
+      "evidence": "Passing urine ok, little pink in colour."
+    },
+    {
+      "fact": "Patient reports slight nausea and denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9997,
+      "evidence": "Some nausea, no vomiting."
+    },
+    {
+      "fact": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7253,
+      "evidence": "Burning pain, getting worse, some pink urine, no burning or stinging pain when pausing bowels, getting hot and sweating."
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9901,
+      "evidence": "Sexually active - same partner, last sexual act 4 days ago."
+    },
+    {
+      "fact": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0574,
+      "evidence": "Sexually active - same partner, last sexual act 4 days ago."
+    },
+    {
+      "fact": "Patient's last STD screen was normal six months ago.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.0046,
+      "evidence": "Last STI screen was normal."
+    },
+    {
+      "fact": "Patient denies having any other sexual partners.",
+      "status": "accurate",
+      "max_entailment": 0.9823,
+      "max_contradiction": 0.9991,
+      "evidence": "No other partners since then."
+    },
+    {
+      "fact": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9983,
+      "evidence": "Implanon inserted 1 year ago."
+    },
+    {
+      "fact": "Patient reports that he is still having menstrual periods.",
+      "status": "accurate",
+      "max_entailment": 0.9096,
+      "max_contradiction": 0.9997,
+      "evidence": "Faecal immunochemical test and well, medications: implanon, allergies: nil."
+    },
+    {
+      "fact": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8562,
+      "evidence": "Last menstrual period - 3 weeks ago."
+    },
+    {
+      "fact": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.0005,
+      "evidence": "No contraception, uses implanon."
+    },
+    {
+      "fact": "Patient reports no surgical history.",
+      "status": "omitted",
+      "max_entailment": 0.0146,
+      "max_contradiction": 0.9997,
+      "evidence": "Getting worse."
+    },
+    {
+      "fact": "Patient reports no medications other than the Implanon.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5188,
+      "evidence": "Faecal immunochemical test and well, medications: implanon, allergies: nil."
+    },
+    {
+      "fact": "Patient reports never having experienced these symptoms before.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9995,
+      "evidence": "No pain or sting when passing urine."
+    },
+    {
+      "fact": "Patient reports no known family history of relevant conditions.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.9976,
+      "evidence": "Family is normal."
+    },
+    {
+      "fact": "Patient lives in a shared house with two roommates.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.9996,
+      "evidence": "Sexually active - same partner, last sexual act 4 days ago."
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.3947,
+      "evidence": "Accountant, lives with 3 others."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9964,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient consumes alcohol socially, but not more than usual.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0005,
+      "evidence": "Alcohol - moderate."
+    },
+    {
+      "fact": "Patient denies shortness of breath and cough.",
+      "status": "accurate",
+      "max_entailment": 0.984,
+      "max_contradiction": 0.9997,
+      "evidence": "Non smoker."
+    },
+    {
+      "fact": "Patient denies palpitations.",
+      "status": "omitted",
+      "max_entailment": 0.0049,
+      "max_contradiction": 0.9996,
+      "evidence": "Symptoms started 2 days ago - lower abdo pain and feeling hot/sweaty."
+    },
+    {
+      "fact": "Patient denies headaches and vision problems.",
+      "status": "omitted",
+      "max_entailment": 0.0144,
+      "max_contradiction": 0.9996,
+      "evidence": "Last menstrual period - 3 weeks ago."
+    }
+  ]
+}

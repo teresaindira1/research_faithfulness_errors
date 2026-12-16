@@ -1,0 +1,138 @@
+{
+  "consultation": 47,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check done.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "At home.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "In a private place to consult.",
+      "category": "accurate",
+      "evidence": "Patient does not have a thermometer at home.",
+      "score": 0.9827
+    },
+    {
+      "note_sentence": "You have symptoms of dysuria.",
+      "category": "accurate",
+      "evidence": "Patient has had dysuria for six days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain when passing urine.",
+      "category": "accurate",
+      "evidence": "Patient reports dysuria (painful urination).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "An unpleasant smell.",
+      "category": "accurate",
+      "evidence": "Patient reports spotting of blood in the urine.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Pain in the abdomen.",
+      "category": "accurate",
+      "evidence": "Patient rates the abdominal pain as 7 out of 10.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Pain 7/10 on a scale of 10/10.",
+      "category": "accurate",
+      "evidence": "Patient rates the abdominal pain as 7 out of 10.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Spots of blood in the urine spots.",
+      "category": "accurate",
+      "evidence": "Patient reports spotting of blood in the urine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "You have been able to pass urine.",
+      "category": "accurate",
+      "evidence": "Patient has had dysuria for six days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "E+D.\nNo fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No lower back pain.",
+      "category": "accurate",
+      "evidence": "Patient denies loin (lower back) pain.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No dysuria.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No weight loss.",
+      "category": "accurate",
+      "evidence": "Patient denies weight loss.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No change in bowel habit.",
+      "category": "accurate",
+      "evidence": "Patient reports having regular menstrual periods.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "Past medical history nil.",
+      "category": "accurate",
+      "evidence": "Patient denies other medical problems besides IBS.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Drug history nil.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Family history nil.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Social history lives with friends and support worker.",
+      "category": "accurate",
+      "evidence": "Patient lives with friends.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Alcohol occasionally.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    }
+  ]
+}

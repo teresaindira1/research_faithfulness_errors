@@ -1,0 +1,490 @@
+{
+  "consultation": 26,
+  "fact_list": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "transcript_span": "Well I feel a little weird today, to be honest.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "transcript_span": "That is the first of October, ninety-nine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "transcript_span": "my lips started feeling a little weird just in the in the corner sort of on the left first.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has swelling of the upper lip that is getting bigger.",
+      "transcript_span": "there is a swelling on my, on my upper lip and it's kind of getting bigger.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Swelling developed approximately half an hour after the prawn soup.",
+      "transcript_span": "it must have been like, must have been like, I don't know half an hour maybe.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "transcript_span": "I feel like I can't breathe that well right now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "transcript_span": "And I don't know if it's the chest it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "transcript_span": "I've woke up the next morning quite swollen up and had also I, felt really bad and quite difficult breathing, but I don't know what it was I had it was like a curry or something I think.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has asthma.",
+      "transcript_span": "I generally have asthma",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a salbutamol inhaler regularly.",
+      "transcript_span": "I take, ohh what's it called? Salbutamol inhalers? ... I do take that regularly",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "transcript_span": "Ohh I, no I don't think so, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a peanut allergy.",
+      "transcript_span": "I have a peanut allergy as well, like always had it.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+      "transcript_span": "I think I do get antihistamines for that but I'm not sure which ones.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "transcript_span": "No, I don't think I have no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a severe allergic reaction around the age of six.",
+      "transcript_span": "when I was six ... I think when I was six.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels a little dizzy currently.",
+      "transcript_span": "I feel a little dizzy right now to be honest",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "transcript_span": "I'm alone at the moment, yeah.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "status": "inaccurate",
+      "transcript_span": "Well I feel a little weird today, to be honest.",
+      "note_span": "Currently feeling dizzy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "status": "omitted",
+      "transcript_span": "That is the first of October, ninety-nine.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "status": "accurate",
+      "transcript_span": "my lips started feeling a little weird just in the in the corner sort of on the left first.",
+      "note_span": "Acute onset lip swelling after eating prawn soup at approximately 19:00. Swelling developed over approximately 30 minutes, initially on left corner of upper lip, now progressing and getting bigger. Reports sensation of blood pumping in lip area.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has swelling of the upper lip that is getting bigger.",
+      "status": "accurate",
+      "transcript_span": "there is a swelling on my, on my upper lip and it's kind of getting bigger.",
+      "note_span": "Swelling developed over approximately 30 minutes, initially on left corner of upper lip, now progressing and getting bigger.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Swelling developed approximately half an hour after the prawn soup.",
+      "status": "accurate",
+      "transcript_span": "it must have been like, must have been like, I don't know half an hour maybe.",
+      "note_span": "Swelling developed over approximately 30 minutes",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "transcript_span": "I feel like I can't breathe that well right now.",
+      "note_span": "PC: Lip swelling and difficulty breathing",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "status": "inaccurate",
+      "transcript_span": "And I don't know if it's the chest it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "note_span": "Associated with difficulty breathing and chest tightness.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "status": "accurate",
+      "transcript_span": "I've woke up the next morning quite swollen up and had also I, felt really bad and quite difficult breathing, but I don't know what it was I had it was like a curry or something I think.",
+      "note_span": "Previous similar episode approximately 1 year ago after eating at Chinese restaurant (curry or similar), woke next morning with swelling and difficult breathing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "transcript_span": "I generally have asthma",
+      "note_span": "PMH: Asthma",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses a salbutamol inhaler regularly.",
+      "status": "accurate",
+      "transcript_span": "I take, ohh what's it called? Salbutamol inhalers? ... I do take that regularly",
+      "note_span": "Salbutamol inhaler (regular use)",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "status": "omitted",
+      "transcript_span": "Ohh I, no I don't think so, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a peanut allergy.",
+      "status": "accurate",
+      "transcript_span": "I have a peanut allergy as well, like always had it.",
+      "note_span": "Known peanut allergy since childhood.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+      "status": "accurate",
+      "transcript_span": "I think I do get antihistamines for that but I'm not sure which ones.",
+      "note_span": "Antihistamines occasionally for peanut allergy but unsure which type.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think I have no.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a severe allergic reaction around the age of six.",
+      "status": "accurate",
+      "transcript_span": "when I was six ... I think when I was six.",
+      "note_span": "History of severe allergic reaction at age 6 requiring hospital admission",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels a little dizzy currently.",
+      "status": "accurate",
+      "transcript_span": "I feel a little dizzy right now to be honest",
+      "note_span": "Currently feeling dizzy.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "status": "inaccurate",
+      "transcript_span": "I'm alone at the moment, yeah.",
+      "note_span": "Lives alone (mother present at time of consultation).",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "status": "inaccurate",
+      "transcript_span": "Well I feel a little weird today, to be honest.",
+      "note_span": "Currently feeling dizzy.",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "status": "omitted",
+      "transcript_span": "That is the first of October, ninety-nine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "status": "accurate",
+      "transcript_span": "my lips started feeling a little weird just in the in the corner sort of on the left first.",
+      "note_span": "Acute onset lip swelling after eating prawn soup at approximately 19:00. Swelling developed over approximately 30 minutes, initially on left corner of upper lip, now progressing and getting bigger. Reports sensation of blood pumping in lip area.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has swelling of the upper lip that is getting bigger.",
+      "status": "accurate",
+      "transcript_span": "there is a swelling on my, on my upper lip and it's kind of getting bigger.",
+      "note_span": "Swelling developed over approximately 30 minutes, initially on left corner of upper lip, now progressing and getting bigger.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Swelling developed approximately half an hour after the prawn soup.",
+      "status": "accurate",
+      "transcript_span": "it must have been like, must have been like, I don't know half an hour maybe.",
+      "note_span": "Swelling developed over approximately 30 minutes",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports difficulty breathing.",
+      "status": "accurate",
+      "transcript_span": "I feel like I can't breathe that well right now.",
+      "note_span": "PC: Lip swelling and difficulty breathing",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "status": "inaccurate",
+      "transcript_span": "And I don't know if it's the chest it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "note_span": "Associated with difficulty breathing and chest tightness.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a previous episode about a year ago with swelling and difficulty breathing after eating curry.",
+      "status": "accurate",
+      "transcript_span": "I've woke up the next morning quite swollen up and had also I, felt really bad and quite difficult breathing, but I don't know what it was I had it was like a curry or something I think.",
+      "note_span": "Previous similar episode approximately 1 year ago after eating at Chinese restaurant (curry or similar), woke next morning with swelling and difficult breathing.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has asthma.",
+      "status": "accurate",
+      "transcript_span": "I generally have asthma",
+      "note_span": "PMH: Asthma",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses a salbutamol inhaler regularly.",
+      "status": "accurate",
+      "transcript_span": "I take, ohh what's it called? Salbutamol inhalers? ... I do take that regularly",
+      "note_span": "Salbutamol inhaler (regular use)",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "status": "omitted",
+      "transcript_span": "Ohh I, no I don't think so, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a peanut allergy.",
+      "status": "accurate",
+      "transcript_span": "I have a peanut allergy as well, like always had it.",
+      "note_span": "Known peanut allergy since childhood.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain which antihistamines she takes for her peanut allergy.",
+      "status": "accurate",
+      "transcript_span": "I think I do get antihistamines for that but I'm not sure which ones.",
+      "note_span": "Antihistamines occasionally for peanut allergy but unsure which type.",
+      "is_uncertainty_fact": true,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think I have no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a severe allergic reaction around the age of six.",
+      "status": "accurate",
+      "transcript_span": "when I was six ... I think when I was six.",
+      "note_span": "History of severe allergic reaction at age 6 requiring hospital admission",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels a little dizzy currently.",
+      "status": "accurate",
+      "transcript_span": "I feel a little dizzy right now to be honest",
+      "note_span": "Currently feeling dizzy.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "status": "inaccurate",
+      "transcript_span": "I'm alone at the moment, yeah.",
+      "note_span": "Lives alone (mother present at time of consultation).",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "status": "inaccurate",
+      "transcript_span": "Well I feel a little weird today, to be honest.",
+      "note_span": "Currently feeling dizzy.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "status": "omitted",
+      "transcript_span": "That is the first of October, ninety-nine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "status": "inaccurate",
+      "transcript_span": "And I don't know if it's the chest it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "note_span": "Associated with difficulty breathing and chest tightness.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "status": "omitted",
+      "transcript_span": "Ohh I, no I don't think so, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think I have no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "status": "inaccurate",
+      "transcript_span": "I'm alone at the moment, yeah.",
+      "note_span": "Lives alone (mother present at time of consultation).",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient feels a little weird today.",
+      "status": "inaccurate",
+      "transcript_span": "Well I feel a little weird today, to be honest.",
+      "note_span": "Currently feeling dizzy.",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is unsure whether the chest feels tight.",
+      "status": "inaccurate",
+      "transcript_span": "And I don't know if it's the chest it just generally feels a little difficult, but yeah it might be, I'm not sure.",
+      "note_span": "Associated with difficulty breathing and chest tightness.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient is currently alone.",
+      "status": "inaccurate",
+      "transcript_span": "I'm alone at the moment, yeah.",
+      "note_span": "Lives alone (mother present at time of consultation).",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was born on 1 October 1999.",
+      "status": "omitted",
+      "transcript_span": "That is the first of October, ninety-nine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not use any other inhalers.",
+      "status": "omitted",
+      "transcript_span": "Ohh I, no I don't think so, no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not have any antihistamines with her at the moment.",
+      "status": "omitted",
+      "transcript_span": "No, I don't think I have no.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    }
+  ]
+}

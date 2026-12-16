@@ -1,0 +1,107 @@
+[
+  {
+    "fact": "Patient reports wheezing.",
+    "transcript_span": "though, I'm actually feeling a bit wheezy.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is 40 years old.",
+    "transcript_span": "And, I'm forty years old.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Wheezing started about two days ago.",
+    "transcript_span": "it started, like, about two days ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient suspects an allergy to dust.",
+    "transcript_span": "I've always thought that maybe I've got, uh, an allergy to, like, dust. Um, I think so.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Wheezing began after approximately one hour of exposure.",
+    "transcript_span": "it started after maybe, uh, an hour or so",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Wheezing worsens at night.",
+    "transcript_span": "it get's a bit worse, um, at night, I find.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has not taken any medication for the wheeze.",
+    "transcript_span": "And, have you taken anything for the wheeze? Patient: Uh, no. No, I haven't actually.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels short of breath.",
+    "transcript_span": "I'm feeling like a little bit, uh, uh, short of breath.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient sometimes cannot complete sentences when talking due to breathlessness.",
+    "transcript_span": "when I'm, you know, talking, um, to my friends, I start finding that, uh, sometimes, um, I'm unable to , complete my sentences.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies chest pain on deep breath.",
+    "transcript_span": "do you notice any pain? Patient: Mmm, no, no. No pain.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies dizziness.",
+    "transcript_span": "have you noticed yourself feeling dizzy or the rooms spinning more than normal? Patient: Uh, no. No dizziness.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient drinks about four to five glasses of water per day.",
+    "transcript_span": "I think I'm having, like, you know, four or five glasses a day.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient had asthma as a child.",
+    "transcript_span": "I used to have, like, a bit of, um, asthma, uh, as a child.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences hay fever in the summer.",
+    "transcript_span": "and, also in the summer I sometimes get, um, hay fever.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not take medication for hay fever.",
+    "transcript_span": "do you take any medications for it? Patient: Not really.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has an asthma inhaler and uses it.",
+    "transcript_span": "I have, uh, I have, like, an asthma inhaler. I use that.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not see a doctor regularly for asthma.",
+    "transcript_span": "But, you don't see your doctor regularly for asthma? Patient: Uh, no, I don't.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no known other allergies.",
+    "transcript_span": "And, apart from this, do you know if you're allergic to anything? Patient: Uh, not that I know of.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives minutes' drive away from a doctor's surgery.",
+    "transcript_span": "How far are you away from a doctor's surgery at the moment? Patient: Uh, they may be minutes' drive away.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not have any antihistamines at home.",
+    "transcript_span": "I don't have any antihistamines at home, unfortunately.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has previously taken steroids for asthma.",
+    "transcript_span": "I have, before, taken steroids for asthma.",
+    "is_uncertainty_fact": false
+  }
+]

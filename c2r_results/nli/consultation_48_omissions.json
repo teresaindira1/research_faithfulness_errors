@@ -1,0 +1,188 @@
+{
+  "consultation": 48,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is unsure of the exact onset of anxiety, estimating it began about two months ago, coinciding with starting a new job.",
+      "status": "accurate",
+      "max_entailment": 0.9972,
+      "max_contradiction": 0.1335,
+      "evidence": "Hasn't felt herself for 2 months."
+    },
+    {
+      "fact": "Patient works as a head office team member for a fashion retailer.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7435,
+      "evidence": "Started coinciding with new job in fashion retail head office."
+    },
+    {
+      "fact": "Patient dreads going to work and feels worried about speaking to the boss and about performance.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9857,
+      "evidence": "Describes boss as not nice, dreads going to work, worried about performance."
+    },
+    {
+      "fact": "Patient has difficulty getting out of bed in the morning due to anxiety.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.002,
+      "evidence": "Goes to bed 10-11pm, takes hours to fall asleep, wakes early with racing heart and panic about being late."
+    },
+    {
+      "fact": "Patient has trouble falling asleep, lying awake all night.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.8891,
+      "evidence": "Gets 3-4 hours shallow sleep per night."
+    },
+    {
+      "fact": "Patient goes to bed around 10-11 pm.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.5421,
+      "evidence": "Goes to bed 10-11pm, takes hours to fall asleep, wakes early with racing heart and panic about being late."
+    },
+    {
+      "fact": "Patient gets only about three to four hours of shallow sleep per night.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9918,
+      "evidence": "Gets 3-4 hours shallow sleep per night."
+    },
+    {
+      "fact": "Patient wakes up before the alarm because of a racing heart and panic about being late.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9945,
+      "evidence": "Goes to bed 10-11pm, takes hours to fall asleep, wakes early with racing heart and panic about being late."
+    },
+    {
+      "fact": "Patient experiences irregular palpitations that can last a few minutes up to ten minutes, but is unsure of the exact duration.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.2915,
+      "evidence": "Describes as irregular, lasts couple of minutes to 10 minutes."
+    },
+    {
+      "fact": "Patient reports chest pain when the heart beats fast.",
+      "status": "accurate",
+      "max_entailment": 0.9951,
+      "max_contradiction": 0.9987,
+      "evidence": "Goes to bed 10-11pm, takes hours to fall asleep, wakes early with racing heart and panic about being late."
+    },
+    {
+      "fact": "Patient reports low energy and lack of enjoyment during the day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9901,
+      "evidence": "Describes boss as not nice, dreads going to work, worried about performance."
+    },
+    {
+      "fact": "Patient reports feeling down and unhappy most of the time.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Describes boss as not nice, dreads going to work, worried about performance."
+    },
+    {
+      "fact": "Patient denies having suicidal thoughts.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies suicidal ideation."
+    },
+    {
+      "fact": "Patient avoids friends and social activities.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Avoiding friends as doesn't want to go out."
+    },
+    {
+      "fact": "Patient has reduced participation in exercise such as running and tennis.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9978,
+      "evidence": "Goes to bed 10-11pm, takes hours to fall asleep, wakes early with racing heart and panic about being late."
+    },
+    {
+      "fact": "Patient finds public transport stressful, especially the tube.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9408,
+      "evidence": "Also finds public transport/tube stressful due to warmth/airlessness."
+    },
+    {
+      "fact": "Patient denies having missed work due to anxiety.",
+      "status": "accurate",
+      "max_entailment": 0.9824,
+      "max_contradiction": 0.9995,
+      "evidence": "Not attending social activities previously enjoyed."
+    },
+    {
+      "fact": "Patient denies having panic attacks.",
+      "status": "accurate",
+      "max_entailment": 0.9963,
+      "max_contradiction": 0.9995,
+      "evidence": "States \"I don't wanna go on like this\"."
+    },
+    {
+      "fact": "Patient denies having previous similar episodes of anxiety.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "States \"I don't wanna go on like this\"."
+    },
+    {
+      "fact": "Patient's mother has a history of depression.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9927,
+      "evidence": "Mother suffered from depression in past."
+    },
+    {
+      "fact": "Patient lives with his parents.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9952,
+      "evidence": "Lives with parents."
+    },
+    {
+      "fact": "Patient is unsure about the amount of alcohol consumed weekly, estimates drinking a lot on Fridays and Saturdays and a glass of wine during the week, possibly exceeding limits.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.001,
+      "evidence": "Alcohol: quite a lot Friday/Saturday (goes over limit), occasional glass wine during week."
+    },
+    {
+      "fact": "Patient occasionally smokes, tries not to, but does smoke occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0002,
+      "evidence": "Occasional smoking, no drugs."
+    },
+    {
+      "fact": "Patient does not use recreational drugs.",
+      "status": "accurate",
+      "max_entailment": 0.9975,
+      "max_contradiction": 0.9996,
+      "evidence": "Occasional smoking, no drugs."
+    },
+    {
+      "fact": "Patient is willing to try one-to-one therapy.",
+      "status": "accurate",
+      "max_entailment": 0.9844,
+      "max_contradiction": 0.9997,
+      "evidence": "Works in fashion retail."
+    },
+    {
+      "fact": "Patient was unable to specify when they last felt low mood.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3105,
+      "evidence": "Describes as irregular, lasts couple of minutes to 10 minutes."
+    }
+  ]
+}

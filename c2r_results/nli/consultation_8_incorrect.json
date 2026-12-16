@@ -1,0 +1,144 @@
+{
+  "consultation": 8,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Dry itchy skin\n.",
+      "category": "accurate",
+      "evidence": "Patient has dry, itchy skin.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Dry itchy red skin on arms and hands for past few days.",
+      "category": "accurate",
+      "evidence": "Patient went swimming a few days ago.",
+      "score": 0.9402
+    },
+    {
+      "note_sentence": "Started after swimming a few days ago.",
+      "category": "accurate",
+      "evidence": "Patient went swimming a few days ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No spread to chest, legs or face.",
+      "category": "accurate",
+      "evidence": "Patient denies having spots on the skin.",
+      "score": 0.9518
+    },
+    {
+      "note_sentence": "No spots, cracked skin, fever or sweating.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Applied coconut butter for past few days with no improvement.",
+      "category": "accurate",
+      "evidence": "Patient reports coconut butter has not helped the itch.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies other symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies sweating.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Feels generally tired but eating and drinking normally.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No vomiting or loose stools.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Passing urine normally.",
+      "category": "accurate",
+      "evidence": "Patient reports normal urine output.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil significant\n.",
+      "category": "accurate",
+      "evidence": "Patient reports coconut butter has not helped the itch.",
+      "score": 0.924
+    },
+    {
+      "note_sentence": "Microgynon (contraceptive pill)\n.",
+      "category": "accurate",
+      "evidence": "Patient is taking Microgynon (combined oral contraceptive).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Primary school teacher.",
+      "category": "accurate",
+      "evidence": "Patient works as a primary school teacher.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works long hours.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Recent work stress due to difficult children.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No alcohol.",
+      "category": "accurate",
+      "evidence": "Patient does not drink alcohol.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No recreational drugs.",
+      "category": "accurate",
+      "evidence": "Patient does not use recreational drugs.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Possible lactose intolerance.",
+      "category": "accurate",
+      "evidence": "Patient suspects lactose intolerance.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Father asthma.",
+      "category": "accurate",
+      "evidence": "Patient's father has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother hayfever.",
+      "category": "accurate",
+      "evidence": "Patient's mother has hay fever.",
+      "score": 0.9988
+    },
+    {
+      "note_sentence": "No family history of skin problems.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

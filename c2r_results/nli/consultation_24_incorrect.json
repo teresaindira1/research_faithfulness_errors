@@ -1,0 +1,114 @@
+{
+  "consultation": 24,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Left arm paralysis and facial tingling\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Woke up approximately 1 hour ago unable to move left arm.",
+      "category": "accurate",
+      "evidence": "Patient woke up about an hour ago and could not move his left arm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pain in arm.",
+      "category": "accurate",
+      "evidence": "Patient feels no pain in the left arm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No discoloration or coldness in hand.",
+      "category": "accurate",
+      "evidence": "Hand does not feel cold.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Left-sided facial tingling since waking.",
+      "category": "accurate",
+      "evidence": "Patient has tingling on the left side of his face since waking up an hour ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Difficulty swallowing noted when attempting to drink.",
+      "category": "accurate",
+      "evidence": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "score": 0.9693
+    },
+    {
+      "note_sentence": "Speech difficulty - slower and requires more concentration.",
+      "category": "accurate",
+      "evidence": "Patient reports speech is harder, more complicated and slower than usual.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No left leg symptoms.",
+      "category": "accurate",
+      "evidence": "No symptoms in the left leg.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No previous episodes.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Slept in usual position.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Symptoms persisting and speech reportedly getting worse.",
+      "category": "accurate",
+      "evidence": "Patient reports speech is harder, more complicated and slower than usual.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Type 2 diabetes, hypertension\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Metformin, losartan, amlodipine\n.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Penicillin\n.",
+      "category": "accurate",
+      "evidence": "Patient reports allergy to penicillin.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Father with heart disease\n.",
+      "category": "accurate",
+      "evidence": "Patient's father has heart disease.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Ex-smoker.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Alcohol - few pints over weekend, couple more during week.",
+      "category": "accurate",
+      "evidence": "Patient drinks a few beers/pints on the weekend and maybe a couple more during the week.",
+      "score": 0.9998
+    }
+  ]
+}

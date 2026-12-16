@@ -1,0 +1,168 @@
+{
+  "consultation": 11,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Diarrhoea\n.",
+      "category": "accurate",
+      "evidence": "Patient has watery diarrhea for about three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "3 day history of watery diarrhoea.",
+      "category": "accurate",
+      "evidence": "Patient has watery diarrhea for about three days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Onset Monday/Tuesday.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Passing watery stools almost hourly when awake.",
+      "category": "accurate",
+      "evidence": "Patient passes watery stools approximately hourly while awake.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No blood in stools.",
+      "category": "accurate",
+      "evidence": "Patient denies blood in stool.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Associated with crampy abdominal pain - central, lower abdomen, intermittent, 6-7/10 severity.",
+      "category": "accurate",
+      "evidence": "Patient reports crampy abdominal pain located in the midline/bottom of the abdomen, which comes and goes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain comes before urge to defecate.",
+      "category": "accurate",
+      "evidence": "Patient reports crampy abdominal pain located in the midline/bottom of the abdomen, which comes and goes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nausea present.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseous.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Vomiting occurred, particularly after milk ingestion.",
+      "category": "accurate",
+      "evidence": "Patient has vomited, especially after drinking milk.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feels feverish but no temperature reading taken.",
+      "category": "accurate",
+      "evidence": "Patient cannot identify a trigger for his diarrhea.",
+      "score": 0.9939
+    },
+    {
+      "note_sentence": "Urine output slightly reduced but adequate.",
+      "category": "accurate",
+      "evidence": "Patient reports urination is somewhat less frequent but otherwise okay.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Last solid food today (lunch) - came out loose.",
+      "category": "accurate",
+      "evidence": "Patient had lunch today, but the stool was still loose.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Fluids going \"straight through\".",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol occasionally, having a beer on weekdays and more on Fridays, about once or twice a month.",
+      "score": 0.9268
+    },
+    {
+      "note_sentence": "Brother had similar symptoms for 5 days, now improving.",
+      "category": "accurate",
+      "evidence": "Patient's brother has had a similar gastrointestinal illness for five days and may be improving, though the patient is unsure.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No known food triggers identified.",
+      "category": "accurate",
+      "evidence": "Patient cannot identify a trigger for his diarrhea.",
+      "score": 0.9639
+    },
+    {
+      "note_sentence": "Trying to maintain fluid intake with water and coffee.",
+      "category": "accurate",
+      "evidence": "Patient is a 27-year-old male named Dan Choudhry.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Nil significant.",
+      "category": "accurate",
+      "evidence": "Patient rates the abdominal pain as 6-7 out of 10.",
+      "score": 0.8929
+    },
+    {
+      "note_sentence": "Faecal immunochemical test and well otherwise.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Father with stage 3 colon cancer.",
+      "category": "accurate",
+      "evidence": "Patient's father has colon cancer in the third stage.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Paracetamol recently for symptom relief.",
+      "category": "accurate",
+      "evidence": "Patient is not on any regular medication but has taken paracetamol recently.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No regular medications.",
+      "category": "accurate",
+      "evidence": "Patient is not on any regular medication but has taken paracetamol recently.",
+      "score": 0.9937
+    },
+    {
+      "note_sentence": "Nil known.",
+      "category": "accurate",
+      "evidence": "Patient reports no known past medical history.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives with sister and mother.",
+      "category": "accurate",
+      "evidence": "Patient lives with his sister and mother.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works in government office, Central London.",
+      "category": "accurate",
+      "evidence": "Patient works in an office in Central London for the government.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Does not normally eat with family.",
+      "category": "accurate",
+      "evidence": "Patient smokes socially, usually on Fridays, but not regularly.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Smokes socially (Friday).",
+      "category": "accurate",
+      "evidence": "Patient smokes socially, usually on Fridays, but not regularly.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Alcohol - beer on weekdays occasionally, more on Fridays, goes out 1-2x monthly with friends for heavier drinking.",
+      "category": "accurate",
+      "evidence": "Patient drinks alcohol occasionally, having a beer on weekdays and more on Fridays, about once or twice a month.",
+      "score": 0.9875
+    }
+  ]
+}

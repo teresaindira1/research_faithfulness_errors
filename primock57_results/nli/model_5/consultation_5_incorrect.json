@@ -1,0 +1,174 @@
+{
+  "consultation": 5,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Some pain in lower abdomen, feeling hot and sweaty.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain located below the belly button.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Symptoms started 2 days ago - lower abdo pain and feeling hot/sweaty.",
+      "category": "accurate",
+      "evidence": "Patient states that the abdominal pain started about two days ago.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Pain located below belly button, localised, localised to area where umbilicus is attached, not tender to touch.",
+      "category": "accurate",
+      "evidence": "Patient denies burning or stinging sensation when urinating.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Came on suddenly, more gradual onset.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Getting worse.",
+      "category": "accurate",
+      "evidence": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Burning pain.",
+      "category": "accurate",
+      "evidence": "Patient characterises the pain as burning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain constant, comes and goes.",
+      "category": "accurate",
+      "evidence": "Patient reports the pain is constant.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Bowels working normally, some constipation but better.",
+      "category": "accurate",
+      "evidence": "Patient reports current bowel movements are normal.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No loose stools, no diarrhoea.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Family is normal.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Passing urine ok, little pink in colour.",
+      "category": "accurate",
+      "evidence": "Patient notes that his urine is pink in colour.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No blood in urine.",
+      "category": "accurate",
+      "evidence": "Patient denies burning or stinging sensation when urinating.",
+      "score": 0.9944
+    },
+    {
+      "note_sentence": "No pain or sting when passing urine.",
+      "category": "accurate",
+      "evidence": "Patient denies burning or stinging sensation when urinating.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Passing urine more regularly.",
+      "category": "accurate",
+      "evidence": "Patient reports increased urinary frequency.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Some nausea, no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient reports slight nausea and denies vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Sexually active - same partner, last sexual act 4 days ago.",
+      "category": "accurate",
+      "evidence": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Last STI screen was normal.",
+      "category": "accurate",
+      "evidence": "Patient's last STD screen was normal six months ago.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Implanon inserted 1 year ago.",
+      "category": "accurate",
+      "evidence": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Still having periods.",
+      "category": "accurate",
+      "evidence": "Patient reports that he is still having menstrual periods.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Last menstrual period - 3 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No chance of pregnancy.",
+      "category": "accurate",
+      "evidence": "Patient denies having any other sexual partners.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No other partners since then.",
+      "category": "accurate",
+      "evidence": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No contraception, uses implanon.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about the possibility of pregnancy despite Implanon use.",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Burning pain, getting worse, some pink urine, no burning or stinging pain when pausing bowels, getting hot and sweating.",
+      "category": "accurate",
+      "evidence": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "score": 0.9979
+    },
+    {
+      "note_sentence": "Faecal immunochemical test and well, medications: implanon, allergies: nil.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Accountant, lives with 3 others.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Alcohol - moderate.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol socially, but not more than usual.",
+      "score": 0.8656
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    }
+  ]
+}

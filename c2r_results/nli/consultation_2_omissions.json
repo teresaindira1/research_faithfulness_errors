@@ -1,0 +1,174 @@
+{
+  "consultation": 2,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports symptom onset four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "4 days of very itchy, sore, red skin with cracking in some areas."
+    },
+    {
+      "fact": "Patient reports sore, red, and very itchy skin for several days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "4 days of very itchy, sore, red skin with cracking in some areas."
+    },
+    {
+      "fact": "Patient reports inability to sleep at night due to itching.",
+      "status": "accurate",
+      "max_entailment": 0.9648,
+      "max_contradiction": 0.9994,
+      "evidence": "Bought steroid cream from pharmacy last night with no improvement."
+    },
+    {
+      "fact": "Patient reports itching located on chest, hands, arms, and inside elbows.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Itchy and sore skin rash\n."
+    },
+    {
+      "fact": "Patient reports skin is cracked in some areas.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Itchy and sore skin rash\n."
+    },
+    {
+      "fact": "Patient denies any bleeding, pus, or blood from the skin.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever, no bleeding or discharge from skin."
+    },
+    {
+      "fact": "Patient denies involvement of the face.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9996,
+      "evidence": "No facial involvement."
+    },
+    {
+      "fact": "Patient denies fever or other systemic symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "No fever, no bleeding or discharge from skin."
+    },
+    {
+      "fact": "Patient denies cough and breathing difficulties.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Bowels, chest, cough, breathing, and urinary symptoms all normal."
+    },
+    {
+      "fact": "Patient is uncertain whether urination is normal, stating \"I think so\".",
+      "status": "accurate",
+      "max_entailment": 0.8769,
+      "max_contradiction": 0.419,
+      "evidence": "No identified triggers - denies change in shower gel or clothing."
+    },
+    {
+      "fact": "Patient has a past history of eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7774,
+      "evidence": "More extensive than previous eczema which was only on arms."
+    },
+    {
+      "fact": "Patient had asthma in the past but no longer has it.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0009,
+      "evidence": "Asthma in past (no longer present)."
+    },
+    {
+      "fact": "Patient reports not taking any regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9952,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0013,
+      "max_contradiction": 0.9997,
+      "evidence": "Mainly affecting chest, hands, and inside elbows."
+    },
+    {
+      "fact": "Patient lives with several flatmates.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Lives with flatmates."
+    },
+    {
+      "fact": "Patient is 31 years old.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0052,
+      "evidence": "Age 31."
+    },
+    {
+      "fact": "Patient works as a project manager at a pharmaceutical company.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0345,
+      "evidence": "Full-time project manager at pharmaceutical company."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient consumes a few beers per week, drinking occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5383,
+      "evidence": "Drinks few beers per week."
+    },
+    {
+      "fact": "Patient tried an over-the-counter steroid cream, which did not relieve the itching.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0585,
+      "evidence": "Bought steroid cream from pharmacy last night with no improvement."
+    },
+    {
+      "fact": "Patient tried antihistamines recently, which did not help.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.1087,
+      "evidence": "Has tried antihistamines lately without benefit."
+    },
+    {
+      "fact": "Patient is unsure of the cause of the current skin symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0052,
+      "evidence": "No identified triggers - denies change in shower gel or clothing."
+    },
+    {
+      "fact": "Patient describes the skin as painful.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "4 days of very itchy, sore, red skin with cracking in some areas."
+    },
+    {
+      "fact": "Patient takes daily showers in an attempt to relieve itching.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Takes daily showers to try to ease itching."
+    }
+  ]
+}

@@ -1,0 +1,210 @@
+{
+  "consultation": 56,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Calling from Babylon.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "\"Knee pain and clicking\".",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Cannot run very far without feeling pain in knees and clicking.",
+      "category": "accurate",
+      "evidence": "Patient sometimes stops running because the knee pain worsens.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Also gets tingling in toes.",
+      "category": "accurate",
+      "evidence": "Patient reports tingling in the right toes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 weeks history of knee pain and clicking.",
+      "category": "accurate",
+      "evidence": "Knee symptoms started about two weeks ago.",
+      "score": 0.9718
+    },
+    {
+      "note_sentence": "No joint problems before.",
+      "category": "accurate",
+      "evidence": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "score": 0.9833
+    },
+    {
+      "note_sentence": "Ice hockey injury few months ago - bruise.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Training for marathon - 7 mile runs.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No giving way.",
+      "category": "accurate",
+      "evidence": "Patient does not experience a sensation of the knee giving way.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Pain starts after 20 mins.",
+      "category": "accurate",
+      "evidence": "Knee pain begins after approximately twenty minutes of running, around 2.5\u20113 miles.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not sure kilometers and miles.",
+      "category": "accurate",
+      "evidence": "Knee pain begins after approximately twenty minutes of running, around 2.5\u20113 miles.",
+      "score": 0.9967
+    },
+    {
+      "note_sentence": "Can run through the pain.",
+      "category": "accurate",
+      "evidence": "Knee pain begins after approximately twenty minutes of running, around 2.5\u20113 miles.",
+      "score": 0.9982
+    },
+    {
+      "note_sentence": "Last few times had to stop.",
+      "category": "accurate",
+      "evidence": "Patient occasionally smokes a joint (cannabis).",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "Feels like it is getting worse.",
+      "category": "accurate",
+      "evidence": "Patient sometimes stops running because the knee pain worsens.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "When doing abs - clicking heard.",
+      "category": "accurate",
+      "evidence": "Clicking occurs when the patient performs abdominal exercises that flex and extend the knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain is located to right side of knee.",
+      "category": "accurate",
+      "evidence": "Patient reports pain in the right knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Looks well.",
+      "category": "accurate",
+      "evidence": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "score": 0.9951
+    },
+    {
+      "note_sentence": "No pain on flexion.",
+      "category": "accurate",
+      "evidence": "Patient does not experience a sensation of the knee giving way.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Some fluid on the knee.",
+      "category": "accurate",
+      "evidence": "Patient reports pain in the right knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No pain when running.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No problems going up and down stairs.",
+      "category": "accurate",
+      "evidence": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Able to fully straighten the knee.",
+      "category": "accurate",
+      "evidence": "Patient can fully straighten the knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Taking ibuprofen 400mg.",
+      "category": "accurate",
+      "evidence": "Patient takes ibuprofen up to 400\u202fmg as needed for joint issues.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No back pain.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No swelling in the knee.",
+      "category": "accurate",
+      "evidence": "Patient does not experience a sensation of the knee giving way.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Some swelling in the calf.",
+      "category": "accurate",
+      "evidence": "Patient was uncertain whether they had ever performed a pitting\u2011edema test on the knee.",
+      "score": 0.996
+    },
+    {
+      "note_sentence": "No swelling of the lower legs.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No temperature of lower legs.",
+      "category": "accurate",
+      "evidence": "Patient denies pain in the left knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Some tingling and numbness in the toes after the run.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No pain in the arch of the foot.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No problems walking around.",
+      "category": "accurate",
+      "evidence": "Patient denies problems standing up, climbing stairs, or walking normally due to the knee.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Meds - Ibuprofen.",
+      "category": "accurate",
+      "evidence": "Patient takes ibuprofen up to 400\u202fmg as needed for joint issues.",
+      "score": 0.9964
+    },
+    {
+      "note_sentence": "Vitamin D. melatonin.",
+      "category": "accurate",
+      "evidence": "Patient occasionally takes Xanax for sleep when having hard times.",
+      "score": 0.9896
+    },
+    {
+      "note_sentence": "Acid reflux.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

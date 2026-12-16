@@ -1,0 +1,286 @@
+{
+  "consultation": 4,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has been feeling unwell for the past four days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9978,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient had a sore throat that started four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.2873,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient had a runny nose that started four days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.1398,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient's sore throat was painful for a couple of days and has now improved.",
+      "status": "accurate",
+      "max_entailment": 0.9941,
+      "max_contradiction": 0.0189,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient experienced painful swallowing for one to two days.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9992,
+      "evidence": "Throat is slightly red and sore to swallow, no pus on tonsils, no exudates, not short of breath, no shortness of breath."
+    },
+    {
+      "fact": "Patient did not examine the back of his throat with a mirror.",
+      "status": "accurate",
+      "max_entailment": 0.9377,
+      "max_contradiction": 0.9988,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient did not notice abnormal white spots or redness in the back of his throat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "No night sweats."
+    },
+    {
+      "fact": "Patient reports nasal discharge is clearing up (clear).",
+      "status": "omitted",
+      "max_entailment": 0.0578,
+      "max_contradiction": 0.9997,
+      "evidence": "No nausea or vomiting."
+    },
+    {
+      "fact": "Patient reports constant nasal congestion (stuffed nose).",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Congested."
+    },
+    {
+      "fact": "Patient reports being quite congested.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9992,
+      "evidence": "Congested."
+    },
+    {
+      "fact": "Patient has a dry cough that started yesterday and is constant.",
+      "status": "omitted",
+      "max_entailment": 0.1267,
+      "max_contradiction": 0.9986,
+      "evidence": "Dry cough."
+    },
+    {
+      "fact": "Patient describes the cough as constant and not worse at any particular time of day.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain, feels bit windy on exertion."
+    },
+    {
+      "fact": "Patient reports night sweats.",
+      "status": "accurate",
+      "max_entailment": 0.9808,
+      "max_contradiction": 0.9996,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient had fever initially, which is now decreasing.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0004,
+      "evidence": "Some fever in beginning, now settled."
+    },
+    {
+      "fact": "Patient is taking paracetamol for fever.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.9968,
+      "evidence": "Faecal immunochemical test and well, medications- nil, allergies- nil."
+    },
+    {
+      "fact": "Patient is taking ibuprofen for fever.",
+      "status": "omitted",
+      "max_entailment": 0.0015,
+      "max_contradiction": 0.9994,
+      "evidence": "Appetite is ok."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain, feels bit windy on exertion."
+    },
+    {
+      "fact": "Patient experiences shortness of breath on exertion but not at rest.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9995,
+      "evidence": "No chest pain, feels bit windy on exertion."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "omitted",
+      "max_entailment": 0.0074,
+      "max_contradiction": 0.9997,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient denies ear blockage or discharge.",
+      "status": "omitted",
+      "max_entailment": 0.0046,
+      "max_contradiction": 0.9997,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient has intermittent general headaches.",
+      "status": "omitted",
+      "max_entailment": 0.3684,
+      "max_contradiction": 0.9996,
+      "evidence": "Headaches."
+    },
+    {
+      "fact": "Patient reports the headaches are general in location and come and go.",
+      "status": "omitted",
+      "max_entailment": 0.0031,
+      "max_contradiction": 0.9994,
+      "evidence": "When resting feels fine."
+    },
+    {
+      "fact": "Patient denies visual disturbances associated with headaches.",
+      "status": "accurate",
+      "max_entailment": 0.6535,
+      "max_contradiction": 0.9993,
+      "evidence": "Headaches."
+    },
+    {
+      "fact": "Patient denies photophobia.",
+      "status": "omitted",
+      "max_entailment": 0.1384,
+      "max_contradiction": 0.9988,
+      "evidence": "Socialising well."
+    },
+    {
+      "fact": "Patient denies nausea or vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No nausea or vomiting."
+    },
+    {
+      "fact": "Patient reports normal bowel movements.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9997,
+      "evidence": "Bowels - ok."
+    },
+    {
+      "fact": "Patient reports normal urination.",
+      "status": "accurate",
+      "max_entailment": 0.9608,
+      "max_contradiction": 0.9998,
+      "evidence": "Appetite is ok."
+    },
+    {
+      "fact": "Patient reports increased fluid intake.",
+      "status": "accurate",
+      "max_entailment": 0.9988,
+      "max_contradiction": 0.9995,
+      "evidence": "Appetite is ok."
+    },
+    {
+      "fact": "Patient reports slightly reduced food intake.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.999,
+      "evidence": "Bowels - ok."
+    },
+    {
+      "fact": "Patient denies skin rash.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9996,
+      "evidence": "No rashes."
+    },
+    {
+      "fact": "Patient reports muscle and joint aches that started in the past couple days.",
+      "status": "accurate",
+      "max_entailment": 0.9978,
+      "max_contradiction": 0.9996,
+      "evidence": "Unwell for the past 4 days - sore throat and runny nose and cough."
+    },
+    {
+      "fact": "Patient reports no chronic medical conditions.",
+      "status": "accurate",
+      "max_entailment": 0.9856,
+      "max_contradiction": 0.9997,
+      "evidence": "Faecal immunochemical test and well, medications- nil, allergies- nil."
+    },
+    {
+      "fact": "Patient reports not taking any regular medications aside from occasional paracetamol and ibuprofen.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0127,
+      "evidence": "Faecal immunochemical test and well, medications- nil, allergies- nil."
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9235,
+      "evidence": "Faecal immunochemical test and well, medications- nil, allergies- nil."
+    },
+    {
+      "fact": "Patient's grandmother has type 2 diabetes.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0046,
+      "evidence": "Grandad - diabetes."
+    },
+    {
+      "fact": "Patient's great-grandfather had eczema.",
+      "status": "omitted",
+      "max_entailment": 0.0004,
+      "max_contradiction": 0.9995,
+      "evidence": "Faecal immunochemical test and well, medications- nil, allergies- nil."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient works as an accountant.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9992,
+      "evidence": "Work - accountant."
+    },
+    {
+      "fact": "Patient occasionally smokes cigars at social events.",
+      "status": "omitted",
+      "max_entailment": 0.4877,
+      "max_contradiction": 0.3054,
+      "evidence": "Live alone."
+    },
+    {
+      "fact": "Patient drinks alcohol occasionally and is not a heavy drinker.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0177,
+      "evidence": "Alcohol - not regular."
+    }
+  ]
+}

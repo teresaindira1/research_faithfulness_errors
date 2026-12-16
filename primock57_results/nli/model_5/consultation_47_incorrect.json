@@ -1,0 +1,174 @@
+{
+  "consultation": 47,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Calling from Babylon.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "You are in a private place and able to have a consultation today.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Hurts when peeing.",
+      "category": "accurate",
+      "evidence": "Patient reports dysuria (painful urination).",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Has been going on for 3 days.",
+      "category": "accurate",
+      "evidence": "Patient takes mebeverine 200\u202fmg three times daily.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "6 days history of dysuria.",
+      "category": "accurate",
+      "evidence": "Patient has had dysuria for six days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Unpleasant smell that comes out when passes urine.",
+      "category": "accurate",
+      "evidence": "Patient reports dysuria (painful urination).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No lower back pain.",
+      "category": "accurate",
+      "evidence": "Patient denies loin (lower back) pain.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Pain in tummy.",
+      "category": "accurate",
+      "evidence": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Pain is in the middle.",
+      "category": "accurate",
+      "evidence": "Patient reports lower abdominal pain located in the middle of the lower tummy.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "7/10NRS.",
+      "category": "accurate",
+      "evidence": "Patient rates the abdominal pain as 7 out of 10.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Some spotting of blood.",
+      "category": "accurate",
+      "evidence": "Patient reports spotting of blood in the urine.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Able to pass water.",
+      "category": "accurate",
+      "evidence": "Patient reports an unpleasant urinary odor.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Able to eat and drink.",
+      "category": "accurate",
+      "evidence": "Patient reports dysuria (painful urination).",
+      "score": 0.9977
+    },
+    {
+      "note_sentence": "Not had these symptoms before.",
+      "category": "accurate",
+      "evidence": "Patient denies any family history of medical problems.",
+      "score": 0.9862
+    },
+    {
+      "note_sentence": "No vaginal discharge.",
+      "category": "accurate",
+      "evidence": "Patient denies vaginal discharge.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Regular periods.",
+      "category": "accurate",
+      "evidence": "Patient reports having regular menstrual periods.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "No medical problems.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No kidney problems.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No fever.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No change in bowel habit.",
+      "category": "accurate",
+      "evidence": "Patient reports having regular menstrual periods.",
+      "score": 0.9989
+    },
+    {
+      "note_sentence": "No weight loss.",
+      "category": "accurate",
+      "evidence": "Patient denies weight loss.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies other gastrointestinal or bowel problems.",
+      "score": 0.994
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies other gastrointestinal or bowel problems.",
+      "score": 0.994
+    },
+    {
+      "note_sentence": "Lives with friends.",
+      "category": "accurate",
+      "evidence": "Patient lives with friends.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as support worker.",
+      "category": "accurate",
+      "evidence": "Patient works as a support worker.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Occasionally drinks alcohol.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol occasionally, about one glass of wine per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No feverish symptoms.",
+      "category": "accurate",
+      "evidence": "Patient denies fever.",
+      "score": 0.9997
+    }
+  ]
+}

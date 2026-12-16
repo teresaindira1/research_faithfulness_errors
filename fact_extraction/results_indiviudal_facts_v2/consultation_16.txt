@@ -1,0 +1,67 @@
+[
+  {
+    "fact": "Patient's full name is Jack Smith.",
+    "transcript_span": "Jack Smith",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's date of birth is 31 October 1990.",
+    "transcript_span": "thirty first October nineteen ninety",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+    "transcript_span": "Uh about six weeks.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+    "transcript_span": "Um I had something maybe, about a year ago, but it only lasted a couple of days, it wasn't anything as long as this.",
+    "is_uncertainty_fact": true
+  },
+  {
+    "fact": "Patient reports occasional ringing (tinnitus) in the left ear.",
+    "transcript_span": "I occasionally get like a ringing in my left ear",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports occasional dizziness.",
+    "transcript_span": "there's actually been a few times when I felt kind of a bit sick or a bit dizzy as well",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's hearing difficulty is limited to the left ear.",
+    "transcript_span": "just the left ear",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+    "transcript_span": "it's kind of on and off. Like some things trigger it as well. So, for example, if I'm watching TV or listen to music or something that'll solve the ringing in the ear.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies ear pain.",
+    "transcript_span": "Uh no my left ear.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies fever.",
+    "transcript_span": "not specifically apart from the dizziness so much",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient uses cotton buds to clean ears.",
+    "transcript_span": "Uh nah I'll do it",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+    "transcript_span": "nothing major it's just kind of uh it's, it's not the kind of dizziness you get with nausea, like uh not, not proper room spinning or anything like that but just, just a little bit kind of off balance",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies chest pain.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  }
+]

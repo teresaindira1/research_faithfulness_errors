@@ -1,0 +1,188 @@
+{
+  "consultation": 50,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has lower abdominal pain for the last two days.",
+      "status": "omitted",
+      "max_entailment": 0.3188,
+      "max_contradiction": 0.6759,
+      "evidence": "2 weeks lower abdominal pain in middle of abdomen."
+    },
+    {
+      "fact": "Patient feels hot and sweaty.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Associated with feeling hot and sweaty."
+    },
+    {
+      "fact": "Patient denies prior similar abdominal pain.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9991,
+      "evidence": "No abdominal pain higher up, no acid reflux."
+    },
+    {
+      "fact": "Patient reports mild nausea and denies vomiting.",
+      "status": "accurate",
+      "max_entailment": 0.9955,
+      "max_contradiction": 0.9854,
+      "evidence": "Nausea but no vomiting."
+    },
+    {
+      "fact": "Patient was constipated last week but bowel movements are now normal.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0011,
+      "evidence": "Had constipation last week but now resolved."
+    },
+    {
+      "fact": "Patient last voided urine about two hours ago.",
+      "status": "accurate",
+      "max_entailment": 0.9972,
+      "max_contradiction": 0.0174,
+      "evidence": "Frequency of urination increased slightly but attributes this to not drinking much recently."
+    },
+    {
+      "fact": "Patient reports slight pink urine indicating some blood in the urine.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.999,
+      "evidence": "Slight pink discolouration in urine, no previous history of this."
+    },
+    {
+      "fact": "Patient denies previous episodes of blood in urine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Slight pink discolouration in urine, no previous history of this."
+    },
+    {
+      "fact": "Patient denies pain when passing urine (no dysuria).",
+      "status": "omitted",
+      "max_entailment": 0.0677,
+      "max_contradiction": 0.9995,
+      "evidence": "No abdominal pain higher up, no acid reflux."
+    },
+    {
+      "fact": "Patient reports increased urinary frequency.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Frequency of urination increased slightly but attributes this to not drinking much recently."
+    },
+    {
+      "fact": "Patient reports increased thirst.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Associated with feeling hot and sweaty."
+    },
+    {
+      "fact": "Patient measured temperature around 37\u202f\u00b0C.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9928,
+      "evidence": "Temperature measured 1 hour ago was 37\u00b0C."
+    },
+    {
+      "fact": "Patient denies other episodes of raised temperature.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9815,
+      "evidence": "Normal colds/flu."
+    },
+    {
+      "fact": "Patient denies genital discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9996,
+      "evidence": "No vaginal discharge."
+    },
+    {
+      "fact": "Patient denies significant past medical problems.",
+      "status": "omitted",
+      "max_entailment": 0.307,
+      "max_contradiction": 0.9989,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient is allergic to amoxicillin.",
+      "status": "omitted",
+      "max_entailment": 0.0011,
+      "max_contradiction": 0.8871,
+      "evidence": "Nil over-the-counter medications."
+    },
+    {
+      "fact": "Patient takes no regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Nil regular medications."
+    },
+    {
+      "fact": "Patient takes no over\u2011the\u2011counter medications.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "Nil over-the-counter medications."
+    },
+    {
+      "fact": "Patient had an internal contraceptive implant for one year, now discontinued.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0068,
+      "evidence": "Contraceptive implant for 1 year (now removed)."
+    },
+    {
+      "fact": "Patient has regular menstrual periods.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "Regular periods, no intermenstrual or post-coital bleeding."
+    },
+    {
+      "fact": "Patient denies intermenstrual or post\u2011coital bleeding.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Regular periods, no intermenstrual or post-coital bleeding."
+    },
+    {
+      "fact": "Patient's mother had breast cancer.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0365,
+      "evidence": "Mother - breast cancer (treated)\n."
+    },
+    {
+      "fact": "Patient lives with his/her parents.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7235,
+      "evidence": "Lives with parents."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.8296,
+      "evidence": "Does not smoke."
+    },
+    {
+      "fact": "Patient drinks about one beer per occasion, four times per week.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9981,
+      "evidence": "Drinks alcohol 4 times per week, approximately 1 beer per occasion."
+    },
+    {
+      "fact": "Patient denies back pain.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9996,
+      "evidence": "No back pain."
+    }
+  ]
+}

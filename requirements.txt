@@ -1,0 +1,25 @@
+# Core pipeline dependencies (imported by the live code under
+# fact_extraction/, agentic_ai/, nli/, gold_annotations/, ai_reports/).
+# Pin exact versions after `pip freeze` for full reproducibility.
+
+# --- LLM access (fact extraction + agentic method) ---
+openai                 # client for the VU "Nebula" endpoint (FAST.gpt-oss:120b)
+python-dotenv          # loads ANTHROPIC_API_KEY / NEBULA_API_KEY from .env
+
+# --- Agentic workflow ---
+langgraph              # StateGraph orchestration of the 4-node agent
+langchain-core         # RunnableConfig and shared primitives
+
+# --- NLI baseline ---
+torch                  # PubMedBERT-MNLI-MedNLI inference backend
+transformers           # AutoTokenizer / AutoModelForSequenceClassification
+spacy                  # sentence splitting of AI notes (uses the blank "en" pipe)
+
+# --- Gold-annotation pooling + omission verified-genuine check ---
+sentence-transformers  # all-MiniLM-L6-v2 embeddings + cosine similarity
+
+# --- Analysis / scoring / figures (analysis/ scripts; restore from git) ---
+numpy
+scipy                  # McNemar (statsmodels alternative) / Fisher exact tests
+matplotlib             # Figures 5-7 in the thesis
+pandas                 # results tables

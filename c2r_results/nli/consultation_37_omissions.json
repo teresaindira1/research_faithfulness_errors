@@ -1,0 +1,202 @@
+{
+  "consultation": 37,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient has severe intermittent headaches that affect work.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Severe headaches started roughly when changed jobs."
+    },
+    {
+      "fact": "Patient reports reduced appetite.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Loss of appetite with unintentional 5 lb weight loss."
+    },
+    {
+      "fact": "Patient experiences occasional tingling in both arms/hands.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9992,
+      "evidence": "Also reports tingling in both arms described as \"quick picking\", especially in elevator in morning."
+    },
+    {
+      "fact": "Patient experiences episodes of rapid heart beating (palpitations).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Headaches, feeling hot, palpitations\n."
+    },
+    {
+      "fact": "Patient cannot predict headache onset, but they often occur during work.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0394,
+      "evidence": "Severe headaches started roughly when changed jobs."
+    },
+    {
+      "fact": "Patient describes headache location as primarily in the front of the head.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.9996,
+      "evidence": "Frontal location, stays in one area."
+    },
+    {
+      "fact": "Patient feels nauseous during headaches.",
+      "status": "accurate",
+      "max_entailment": 0.583,
+      "max_contradiction": 0.9994,
+      "evidence": "Headaches, feeling hot, palpitations\n."
+    },
+    {
+      "fact": "Patient experiences occasional shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.997,
+      "evidence": "Associated with nausea and shortness of breath."
+    },
+    {
+      "fact": "Patient denies having headaches before the current episode.",
+      "status": "omitted",
+      "max_entailment": 0.0092,
+      "max_contradiction": 0.999,
+      "evidence": "Palpitations approximately once daily or more."
+    },
+    {
+      "fact": "Patient reports that headaches started around the time of a job change.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Severe headaches started roughly when changed jobs."
+    },
+    {
+      "fact": "Patient works as a lawyer.",
+      "status": "accurate",
+      "max_entailment": 0.9986,
+      "max_contradiction": 0.9737,
+      "evidence": "Lawyer in London."
+    },
+    {
+      "fact": "Patient rates current stress level as 7 to 8 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Stress level 7-8/10, reports law firm always has pressure."
+    },
+    {
+      "fact": "Patient has unintentionally lost about five pounds.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9579,
+      "evidence": "Loss of appetite with unintentional 5 lb weight loss."
+    },
+    {
+      "fact": "Patient denies noticing looser clothes.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies smoking and recreational drugs."
+    },
+    {
+      "fact": "Patient denies others commenting on his weight loss.",
+      "status": "accurate",
+      "max_entailment": 0.5897,
+      "max_contradiction": 0.9976,
+      "evidence": "Loss of appetite with unintentional 5 lb weight loss."
+    },
+    {
+      "fact": "Patient denies tingling in his legs.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.9996,
+      "evidence": "Denies feeling hot but reports shortness of breath."
+    },
+    {
+      "fact": "Patient reports that tingling in his hands is a new symptom.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9987,
+      "evidence": "Also reports tingling in both arms described as \"quick picking\", especially in elevator in morning."
+    },
+    {
+      "fact": "Patient reports shortness of breath while sitting at his desk.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Shortness of breath while sitting at desk, not with exercise."
+    },
+    {
+      "fact": "Patient denies shortness of breath during exercise.",
+      "status": "omitted",
+      "max_entailment": 0.0685,
+      "max_contradiction": 0.9995,
+      "evidence": "Shortness of breath while sitting at desk, not with exercise."
+    },
+    {
+      "fact": "Patient experiences palpitations about once daily or more.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Also reports tingling in both arms described as \"quick picking\", especially in elevator in morning."
+    },
+    {
+      "fact": "Patient reports decreased libido since changing jobs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9992,
+      "evidence": "Loss of libido since job change."
+    },
+    {
+      "fact": "Patient has a history of hyperthyroidism.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.002,
+      "evidence": "Hyperthyroidism\n."
+    },
+    {
+      "fact": "Patient takes thyroxine for hyperthyroidism.",
+      "status": "omitted",
+      "max_entailment": 0.2746,
+      "max_contradiction": 0.9989,
+      "evidence": "Thyroxine (compliant)\n."
+    },
+    {
+      "fact": "Patient adheres to taking his medication.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9983,
+      "evidence": "Thyroxine (compliant)\n."
+    },
+    {
+      "fact": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Drinks alcohol once weekly, couple of glasses wine."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.1409,
+      "evidence": "Denies smoking and recreational drugs."
+    },
+    {
+      "fact": "Patient denies recreational drug use.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Denies smoking and recreational drugs."
+    },
+    {
+      "fact": "Patient denies use of cocaine or marijuana.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Denies smoking and recreational drugs."
+    }
+  ]
+}

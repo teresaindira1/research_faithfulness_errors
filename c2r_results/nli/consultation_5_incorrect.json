@@ -1,0 +1,150 @@
+{
+  "consultation": 5,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Lower abdominal pain\n.",
+      "category": "accurate",
+      "evidence": "Patient has lower abdominal pain located below the belly button.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 weeks lower abdominal pain below belly button.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Gradual onset, getting worse.",
+      "category": "accurate",
+      "evidence": "Patient describes the pain onset as gradual and notes that it is getting worse.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Burning pain, constant but patient still able to walk and function.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Hot and sweaty feeling.",
+      "category": "accurate",
+      "evidence": "Patient feels hot and sweaty.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Recent constipation last week now resolved, bowels normal.",
+      "category": "accurate",
+      "evidence": "Patient had constipation since last week, which has now resolved.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Pink-tinged urine noted, no dysuria or stinging.",
+      "category": "accurate",
+      "evidence": "Patient denies burning or stinging sensation when urinating.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Increased urinary frequency but has been drinking lots of fluids.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mild nausea, no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient reports slight nausea and denies vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No fever measured but felt hot and sweaty.",
+      "category": "accurate",
+      "evidence": "Patient feels hot and sweaty but has not measured temperature and cannot confirm fever.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Sexually active with same partner x 4 days ago.",
+      "category": "accurate",
+      "evidence": "Patient has a single sexual partner and last sexual activity was about four days ago.",
+      "score": 0.9926
+    },
+    {
+      "note_sentence": "Last STD screen normal 6 months ago.",
+      "category": "accurate",
+      "evidence": "Patient's last STD screen was normal six months ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On Implanon for 1 year.",
+      "category": "accurate",
+      "evidence": "Patient uses the Implanon contraceptive, which was inserted about one year ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Last period 2 weeks ago.",
+      "category": "accurate",
+      "evidence": "Patient is uncertain about the exact timing of his last period, estimating it was two to three weeks ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No other barrier contraception used.",
+      "category": "accurate",
+      "evidence": "Patient reports no medications other than the Implanon.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Denies pregnancy suspected but acknowledges theoretical possibility if Implanon failure.",
+      "category": "accurate",
+      "evidence": "Patient was unable to confirm the presence of blood in his urine, responding \"maybe\".",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "No chest pain/shortness of breath/cough/palpitations/headaches/visual problems.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No surgical history, no previous operations.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Implanon only.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Lives in share house with 2 roommates.",
+      "category": "accurate",
+      "evidence": "Patient lives in a shared house with two roommates.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Accountant.",
+      "category": "accurate",
+      "evidence": "Patient works as an accountant.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Drinks socially.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol socially, but not more than usual.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No relevant family history.",
+      "category": "accurate",
+      "evidence": "Patient reports no known family history of relevant conditions.",
+      "score": 0.9998
+    }
+  ]
+}

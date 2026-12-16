@@ -1,0 +1,146 @@
+{
+  "consultation": 41,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 22 March 1990.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.9886,
+      "evidence": "Denies\n."
+    },
+    {
+      "fact": "Patient reports a strong headache that started this morning with sudden onset.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Sudden onset left-sided headache this morning, 4 hours ago."
+    },
+    {
+      "fact": "Patient rates the headache pain as 6 out of 10.",
+      "status": "accurate",
+      "max_entailment": 0.8562,
+      "max_contradiction": 0.9994,
+      "evidence": "6/10 severity (compares to previous kidney stone as 10/10)."
+    },
+    {
+      "fact": "Patient describes the headache as located on the left side of the head.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Sudden onset left-sided headache this morning, 4 hours ago."
+    },
+    {
+      "fact": "Patient was unable to describe whether the pain is behind the eye.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.998,
+      "evidence": "Denies\n."
+    },
+    {
+      "fact": "Patient reports blurred vision with zigzag lines.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9997,
+      "evidence": "Associated with blurred vision and zigzag lines."
+    },
+    {
+      "fact": "Patient feels dizzy.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9989,
+      "evidence": "Dizziness."
+    },
+    {
+      "fact": "Patient feels nauseated and has vomited twice.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9548,
+      "evidence": "Nausea and vomited twice at onset of headache."
+    },
+    {
+      "fact": "Patient says she is about to vomit again.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9978,
+      "evidence": "Nausea and vomited twice at onset of headache."
+    },
+    {
+      "fact": "Patient took paracetamol about three hours ago and it did not relieve the headache.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4721,
+      "evidence": "Paracetamol taken 3 hours ago with no improvement."
+    },
+    {
+      "fact": "Patient does not take any regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.4503,
+      "evidence": "Nil regular medications\n."
+    },
+    {
+      "fact": "Patient reports no known drug allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0005,
+      "max_contradiction": 0.9995,
+      "evidence": "Mother has migraines."
+    },
+    {
+      "fact": "Patient has a past medical history of kidney stones.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0027,
+      "evidence": "6/10 severity (compares to previous kidney stone as 10/10)."
+    },
+    {
+      "fact": "Patient's mother has a history of migraines.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Mother has migraines."
+    },
+    {
+      "fact": "Patient's mother has hypothyroidism.",
+      "status": "omitted",
+      "max_entailment": 0.0152,
+      "max_contradiction": 0.002,
+      "evidence": "Hypothyroidism in family."
+    },
+    {
+      "fact": "Patient reports no other relevant family history.",
+      "status": "accurate",
+      "max_entailment": 0.9526,
+      "max_contradiction": 0.9807,
+      "evidence": "Hypothyroidism in family."
+    },
+    {
+      "fact": "Patient denies weakness in arms or legs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No weakness in arms/legs."
+    },
+    {
+      "fact": "Patient denies abnormal gait or walking difficulty.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Gait normal."
+    },
+    {
+      "fact": "Patient denies being pregnant.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Denies pregnancy\n."
+    },
+    {
+      "fact": "Patient is uncertain whether her current headache represents a migraine.",
+      "status": "accurate",
+      "max_entailment": 0.999,
+      "max_contradiction": 0.7909,
+      "evidence": "Mother has migraines."
+    }
+  ]
+}

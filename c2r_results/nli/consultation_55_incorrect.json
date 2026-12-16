@@ -1,0 +1,192 @@
+{
+  "consultation": 55,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Blinding headache\n.",
+      "category": "accurate",
+      "evidence": "Patient has a blinding headache for a few days, which makes it hard to focus and prevents working.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "3 weeks headache.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Woke up with it 3 days ago and persistent.",
+      "category": "accurate",
+      "evidence": "Headache started suddenly upon waking three days ago and has persisted since.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "8/10 severity, reduces to 5/10 with Ibuprofen but doesn't resolve completely.",
+      "category": "accurate",
+      "evidence": "Ibuprofen provides only slight improvement and does not fully relieve the headache.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Bilateral but stronger over right eye.",
+      "category": "accurate",
+      "evidence": "Headache is diffuse but feels stronger over the right eye.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Light sensitivity - doesn't tolerate strong lights.",
+      "category": "accurate",
+      "evidence": "Patient was unable to clearly describe visual changes, describing them as a weird kind of vision.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "Reports shooting lights/visual disturbance.",
+      "category": "accurate",
+      "evidence": "Patient is sensitive to bright lights (photophobia).",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nausea but no vomiting.",
+      "category": "accurate",
+      "evidence": "Patient feels a bit sick (nauseated) but has no vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Constant presence, present on waking.",
+      "category": "accurate",
+      "evidence": "Headache started suddenly upon waking three days ago and has persisted since.",
+      "score": 0.9735
+    },
+    {
+      "note_sentence": "Sometimes stabbing pain on standing quickly or with head movement - feels like something moving inside.",
+      "category": "accurate",
+      "evidence": "Patient experiences stabbing pain on rapid standing and a sensation of something moving inside the head when moving the head.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No tingling/numbness/weakness/change in smell or taste.",
+      "category": "accurate",
+      "evidence": "Patient denies tingling, numbness, and weakness.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No fever/cold symptoms/sore throat/sore ears/sinus pain/cough/nose bleeds.",
+      "category": "accurate",
+      "evidence": "Patient denies cold symptoms, sore throat, ear pain, sinus pain, cough, and phlegm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No worse with cough/sneeze/bending.",
+      "category": "accurate",
+      "evidence": "Patient denies nosebleeds and coughing up blood.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Sleeping well, not waking at night.",
+      "category": "accurate",
+      "evidence": "Patient reports sleeping well.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Unable to focus on work - worked from home all 3 days, took 1 full day off, stopped work mid-morning today.",
+      "category": "accurate",
+      "evidence": "Patient works from home, sometimes unable to work due to headache, took a full day off and missed part of work on the third day.",
+      "score": 0.9545
+    },
+    {
+      "note_sentence": "Previous headaches: occasional, on and off, one lasted 2 days recently, resolved with Ibuprofen.",
+      "category": "accurate",
+      "evidence": "Patient had previous intermittent headaches, including one lasting about two days that resolved with ibuprofen.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Described as pressure between eyes, nothing major.",
+      "category": "accurate",
+      "evidence": "Patient reports no increase in headache frequency since starting the pill.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No visual symptoms/flashing lights/nausea/vomiting with previous headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies visual symptoms with past headaches.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No change in weight.",
+      "category": "accurate",
+      "evidence": "Patient reports no change in weight.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Lack of energy attributed to headaches.",
+      "category": "accurate",
+      "evidence": "Headache does not wake patient at night, but they wake with headache in the morning.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Recent eye check - no vision change.",
+      "category": "accurate",
+      "evidence": "Recent eye examination showed no change in vision.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No recent travel.",
+      "category": "accurate",
+      "evidence": "Patient has not been abroad recently.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Pain when younger, no cause found, resolved.",
+      "category": "accurate",
+      "evidence": "Patient had a pain in younger years, cause not found, resolved; no other medical problems.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Oral contraceptive pill (started 1 year ago), Ibuprofen occasionally.",
+      "category": "accurate",
+      "evidence": "Patient is taking a pill, started about a year ago.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Works from home.",
+      "category": "accurate",
+      "evidence": "Patient works from home, sometimes unable to work due to headache, took a full day off and missed part of work on the third day.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone.",
+      "category": "accurate",
+      "evidence": "Patient lives alone.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non-smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Alcohol 3 units once weekly.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol about three drinks per week, typically once a week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother has migraines with vomiting.",
+      "category": "accurate",
+      "evidence": "Patient's mother suffers from migraines with vomiting.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Blood pressure checked 1 year ago at pharmacy - normal.",
+      "category": "accurate",
+      "evidence": "Blood pressure check occurred a year ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Temperature not checked.",
+      "category": "accurate",
+      "evidence": "Patient has not measured temperature and does not feel feverish.",
+      "score": 0.9998
+    }
+  ]
+}

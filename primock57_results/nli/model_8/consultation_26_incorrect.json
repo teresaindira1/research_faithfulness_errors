@@ -1,0 +1,90 @@
+{
+  "consultation": 26,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "accurate",
+      "evidence": "Patient does not have any antihistamines with her at the moment.",
+      "score": 0.9546
+    },
+    {
+      "note_sentence": "Swelling of lips.",
+      "category": "accurate",
+      "evidence": "Patient has swelling of the upper lip that is getting bigger.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Left upper lip swelling after eating sandwich at Italian restaurant.",
+      "category": "accurate",
+      "evidence": "Patient experienced a weird feeling on the left corner of the lips after eating prawn soup.",
+      "score": 0.9846
+    },
+    {
+      "note_sentence": "Had sandwich at 7pm last night.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Swelling developed in half an hour.",
+      "category": "accurate",
+      "evidence": "Swelling developed approximately half an hour after the prawn soup.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No history of lip swelling in the past.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "1 year ago was out with friends and went to a late night Chinese place and woke up the next morning with a sore throat and difficult breathing.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Did not use any antihistamine at the time.",
+      "category": "accurate",
+      "evidence": "Patient does not have any antihistamines with her at the moment.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Asthma.",
+      "category": "accurate",
+      "evidence": "Patient has asthma.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Salbutamol inhalers.",
+      "category": "accurate",
+      "evidence": "Patient uses a salbutamol inhaler regularly.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Peanut allergy.",
+      "category": "accurate",
+      "evidence": "Patient has a peanut allergy.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "On examination: Looks well, alert, talking full sentences, good colour, no dib, no pallor.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

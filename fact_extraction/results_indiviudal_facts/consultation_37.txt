@@ -1,0 +1,142 @@
+[
+  {
+    "fact": "Patient has severe intermittent headaches that affect work.",
+    "transcript_span": "Yeah. It's, it's really affecting my work. Uh, uh, it comes and goes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports reduced appetite.",
+    "transcript_span": "Uh, I kind of, feel like, uh, it's, it's hard 'cause I, I , kinda lose my appetite.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences occasional tingling in both arms/hands.",
+    "transcript_span": "Also. Uh, one thing that's kinda weird is, I just sometimes also get like some, tingling in my arms. ... Patient: Both.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences episodes of rapid heart beating (palpitations).",
+    "transcript_span": "I, I can uh, of have, my heart is beating, kinda fast.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient cannot predict headache onset, but they often occur during work.",
+    "transcript_span": "Uh, not really but, generally during, work times.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient describes headache location as primarily in the front of the head.",
+    "transcript_span": "the headache? No, it's mostly in the front, and then yeah, it just kind of stays there.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient feels nauseous during headaches.",
+    "transcript_span": "yeah, ... I kind of feel a little bit nauseous maybe.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences occasional shortness of breath.",
+    "transcript_span": "I would say like, I get this like, feeling of, short, like, , short of breath, sometimes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies having headaches before the current episode.",
+    "transcript_span": "No, I, I feel like my, like, health situation was mostly under control.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that headaches started around the time of a job change.",
+    "transcript_span": "But it , it started roughly when I changed jobs.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient works as a lawyer.",
+    "transcript_span": "I'm a lawyer.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient rates current stress level as 7 to 8 out of 10.",
+    "transcript_span": "Think it's, seven, or eight.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has unintentionally lost about five pounds.",
+    "transcript_span": "Yes. Five pounds. ... It's not intentional, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies noticing looser clothes.",
+    "transcript_span": ", not really, ah, no.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies others commenting on his weight loss.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies tingling in his legs.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that tingling in his hands is a new symptom.",
+    "transcript_span": "Patient: Yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports shortness of breath while sitting at his desk.",
+    "transcript_span": "Yeah, no. Yes. Sorry, yeah.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies shortness of breath during exercise.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient experiences palpitations about once daily or more.",
+    "transcript_span": "I, I, when I like, it's maybe once a day, uh, maybe more. Uh.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports decreased libido since changing jobs.",
+    "transcript_span": "I do have like, some loss of libido at home. ... Same amount of time really, like, since I changed my job.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has a history of hyperthyroidism.",
+    "transcript_span": "well I have, hyperthyroidism.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes thyroxine for hyperthyroidism.",
+    "transcript_span": "Thyroxine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient adheres to taking his medication.",
+    "transcript_span": "Yes.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+    "transcript_span": "Like, once a week, couple of glasses, of wine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies recreational drug use.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies use of cocaine or marijuana.",
+    "transcript_span": "No.",
+    "is_uncertainty_fact": false
+  }
+]

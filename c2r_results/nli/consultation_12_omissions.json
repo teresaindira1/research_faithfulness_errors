@@ -1,0 +1,195 @@
+{
+  "consultation": 12,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0313,
+      "max_contradiction": 0.8924,
+      "evidence": "No known contact with unwell persons."
+    },
+    {
+      "fact": "Patient has had diarrhea for three days.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9982,
+      "evidence": "3 days diarrhoea."
+    },
+    {
+      "fact": "Patient passes stool five to six times per day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "Currently 5-6 times daily, watery loose stools."
+    },
+    {
+      "fact": "Stool is watery and loose.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.999,
+      "evidence": "Currently 5-6 times daily, watery loose stools."
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No blood in stools."
+    },
+    {
+      "fact": "Patient had a couple of vomiting episodes that have resolved.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9131,
+      "evidence": "Started with vomiting couple of times, now resolved."
+    },
+    {
+      "fact": "Patient denies abdominal (tummy) pain.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9997,
+      "evidence": "No abdominal pain."
+    },
+    {
+      "fact": "Patient feels very dehydrated.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Feels very dehydrated - drinks fluids but goes to toilet and feels dehydrated again."
+    },
+    {
+      "fact": "Patient reports decreased appetite.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Minimal oral intake - not eating solids, poor appetite."
+    },
+    {
+      "fact": "Patient had a low-grade fever at the beginning of the illness but is now afebrile.",
+      "status": "omitted",
+      "max_entailment": 0.0073,
+      "max_contradiction": 0.9924,
+      "evidence": "Initially felt warm/slight temperature at onset, now feels fine but very weak."
+    },
+    {
+      "fact": "Patient feels very weak.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "Initially felt warm/slight temperature at onset, now feels fine but very weak."
+    },
+    {
+      "fact": "Patient denies headaches and muscle pains.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No headaches or muscle pains."
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9981,
+      "evidence": "No known contact with unwell persons."
+    },
+    {
+      "fact": "Patient denies recent consumption of takeaway or restaurant food.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.9996,
+      "evidence": "No recent takeaway/restaurant food."
+    },
+    {
+      "fact": "Patient denies known recent exposure to anyone with diarrhea.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No recent takeaway/restaurant food."
+    },
+    {
+      "fact": "Patient has a past medical history of asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Asthma - uses blue inhaler infrequently."
+    },
+    {
+      "fact": "Patient uses an inhaler infrequently as needed for asthma.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.869,
+      "evidence": "Asthma - uses blue inhaler infrequently."
+    },
+    {
+      "fact": "Patient reports no other regular medications.",
+      "status": "accurate",
+      "max_entailment": 0.9968,
+      "max_contradiction": 0.9995,
+      "evidence": "Asthma - uses blue inhaler infrequently."
+    },
+    {
+      "fact": "Patient denies known drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9991,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "max_entailment": 0.9964,
+      "max_contradiction": 0.0029,
+      "evidence": "Father - died of bowel cancer 10 years ago, previously had hypertension."
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0033,
+      "evidence": "Father - died of bowel cancer 10 years ago, previously had hypertension."
+    },
+    {
+      "fact": "Patient's mother has type 2 diabetes.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.0029,
+      "evidence": "Mother - type 2 diabetes."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Lives alone."
+    },
+    {
+      "fact": "Patient works as a software engineer.",
+      "status": "accurate",
+      "max_entailment": 0.9977,
+      "max_contradiction": 0.9981,
+      "evidence": "Software engineer."
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0035,
+      "evidence": "Has taken 3 days off work due to illness."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient drinks alcohol infrequently, socially.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Drinks alcohol infrequently/socially."
+    }
+  ]
+}

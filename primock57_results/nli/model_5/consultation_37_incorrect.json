@@ -1,0 +1,234 @@
+{
+  "consultation": 37,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You are at home and ok to chat.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9685
+    },
+    {
+      "note_sentence": "You are in a private space and ok to talk.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9948
+    },
+    {
+      "note_sentence": "Feels hot and has severe headaches.",
+      "category": "accurate",
+      "evidence": "Patient has severe intermittent headaches that affect work.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Affecting work.",
+      "category": "accurate",
+      "evidence": "Patient has severe intermittent headaches that affect work.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tingling in arms especially when comes into elevator in the morning.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels heart is beating in the thoracic region.",
+      "category": "accurate",
+      "evidence": "Patient experiences palpitations about once daily or more.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not happening at the same time.",
+      "category": "accurate",
+      "evidence": "Patient denies having headaches before the current episode.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not sure when headache will start.",
+      "category": "accurate",
+      "evidence": "Patient denies having headaches before the current episode.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Usually at work in meeting or on laptop.",
+      "category": "accurate",
+      "evidence": "Patient cannot predict headache onset, but they often occur during work.",
+      "score": 0.9726
+    },
+    {
+      "note_sentence": "Frontal headache.",
+      "category": "accurate",
+      "evidence": "Patient describes headache location as primarily in the front of the head.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Stays there for a while.",
+      "category": "accurate",
+      "evidence": "Patient reports shortness of breath while sitting at his desk.",
+      "score": 0.999
+    },
+    {
+      "note_sentence": "No nausea.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feels a bit nauseous.",
+      "category": "accurate",
+      "evidence": "Patient feels nauseous during headaches.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Not normally get headaches.",
+      "category": "accurate",
+      "evidence": "Patient denies having headaches before the current episode.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started when changed jobs.",
+      "category": "accurate",
+      "evidence": "Patient reports that headaches started around the time of a job change.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as a lawyer.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives in London.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Mostly when at work.",
+      "category": "accurate",
+      "evidence": "Patient cannot predict headache onset, but they often occur during work.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "50/50 sit at computer.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Was a lawyer before.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Works at a law firm.",
+      "category": "accurate",
+      "evidence": "Patient works as a lawyer.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Reduced appetite.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced appetite.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Has lost weight.",
+      "category": "accurate",
+      "evidence": "Patient has unintentionally lost about five pounds.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Unintentional.",
+      "category": "accurate",
+      "evidence": "Patient has unintentionally lost about five pounds.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Clothes feel looser.",
+      "category": "accurate",
+      "evidence": "Patient has unintentionally lost about five pounds.",
+      "score": 0.9993
+    },
+    {
+      "note_sentence": "No unintentional weight loss.",
+      "category": "accurate",
+      "evidence": "Patient denies noticing looser clothes.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Also noticed tingling both hands.",
+      "category": "accurate",
+      "evidence": "Patient experiences occasional tingling in both arms/hands.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Feeling hot.",
+      "category": "accurate",
+      "evidence": "Patient describes headache location as primarily in the front of the head.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Feeling short of breath.",
+      "category": "accurate",
+      "evidence": "Patient reports reduced appetite.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No shortness of breath when exercising.",
+      "category": "accurate",
+      "evidence": "Patient denies shortness of breath during exercise.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Short of breath once a day.",
+      "category": "accurate",
+      "evidence": "Patient experiences occasional shortness of breath.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Loss of libido at home.",
+      "category": "accurate",
+      "evidence": "Patient reports shortness of breath while sitting at his desk.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hypothyroidism.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Thyroxine.",
+      "category": "accurate",
+      "evidence": "Patient takes thyroxine for hyperthyroidism.",
+      "score": 0.9995
+    },
+    {
+      "note_sentence": "Drink once a week.",
+      "category": "accurate",
+      "evidence": "Patient consumes alcohol about once a week, a couple of glasses of wine.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Non smoker.",
+      "category": "accurate",
+      "evidence": "Patient does not smoke.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Never taken cocaine or marijuana.",
+      "category": "accurate",
+      "evidence": "Patient denies recreational drug use.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

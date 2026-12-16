@@ -1,0 +1,202 @@
+{
+  "consultation": 18,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient reports reduced hearing.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9996,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient has left-sided hearing loss.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.119,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient reports facial numbness.",
+      "status": "accurate",
+      "max_entailment": 0.7557,
+      "max_contradiction": 0.9993,
+      "evidence": "Nasal spray from chemist."
+    },
+    {
+      "fact": "Patient has left-sided facial numbness.",
+      "status": "accurate",
+      "max_entailment": 0.6428,
+      "max_contradiction": 0.9994,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Symptoms have been present for about three weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.4234,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Numbness involves the left ear region and left jawline.",
+      "status": "omitted",
+      "max_entailment": 0.1793,
+      "max_contradiction": 0.9995,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient reports occasional ringing in the ear (tinnitus).",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient denies weakness or numbness elsewhere in the body.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No weakness/numbness in the rest of the body."
+    },
+    {
+      "fact": "Patient denies difficulty swallowing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No dysphagia/difficulty swallowing/difficulty speaking."
+    },
+    {
+      "fact": "Patient denies difficulty speaking.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No dysphagia/difficulty swallowing/difficulty speaking."
+    },
+    {
+      "fact": "Patient denies visual problems.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9997,
+      "evidence": "No visual problems."
+    },
+    {
+      "fact": "Patient reports ongoing facial numbness present at the time of examination.",
+      "status": "accurate",
+      "max_entailment": 0.9694,
+      "max_contradiction": 0.9993,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9995,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9979,
+      "max_contradiction": 0.9997,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient denies using cotton buds to clean ears.",
+      "status": "accurate",
+      "max_entailment": 0.9875,
+      "max_contradiction": 0.9986,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient has a history of nasal polyps.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.3934,
+      "evidence": "Told polyps in nose in the past."
+    },
+    {
+      "fact": "Patient reports a prior episode of labyrinthitis, but is unsure of the exact diagnosis.",
+      "status": "accurate",
+      "max_entailment": 0.9988,
+      "max_contradiction": 0.0121,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient uses a nasal spray as needed for nasal polyps.",
+      "status": "accurate",
+      "max_entailment": 0.9993,
+      "max_contradiction": 0.199,
+      "evidence": "Only takes spray for nose when needs it."
+    },
+    {
+      "fact": "Patient uses Rennie's antacid as needed.",
+      "status": "omitted",
+      "max_entailment": 0.0035,
+      "max_contradiction": 0.9988,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is not taking any other regular medication.",
+      "status": "accurate",
+      "max_entailment": 0.9992,
+      "max_contradiction": 0.0004,
+      "evidence": "Only takes spray for nose when needs it."
+    },
+    {
+      "fact": "Patient is allergic to latex.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9746,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's brother has neurofibromatosis.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.538,
+      "evidence": "Brother has neurofibromatosis."
+    },
+    {
+      "fact": "Patient works as a jockey.",
+      "status": "omitted",
+      "max_entailment": 0.0251,
+      "max_contradiction": 0.9997,
+      "evidence": "Nil."
+    },
+    {
+      "fact": "Patient reports occasional dizziness associated with ringing in the ear, affecting work.",
+      "status": "accurate",
+      "max_entailment": 0.6713,
+      "max_contradiction": 0.9995,
+      "evidence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear."
+    },
+    {
+      "fact": "Patient lives with a partner.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Lives alone, lives with partner, no pets."
+    },
+    {
+      "fact": "Patient denies having pets.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9995,
+      "evidence": "Lives alone, lives with partner, no pets."
+    },
+    {
+      "fact": "Patient was unable to recall the name of the nasal spray.",
+      "status": "accurate",
+      "max_entailment": 0.9982,
+      "max_contradiction": 0.9866,
+      "evidence": "Nasal spray from chemist."
+    }
+  ]
+}

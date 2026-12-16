@@ -1,0 +1,223 @@
+{
+  "consultation": 29,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0007,
+      "evidence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone."
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "max_entailment": 0.0016,
+      "max_contradiction": 0.1554,
+      "evidence": "Currently at home - in a private location to talk."
+    },
+    {
+      "fact": "Patient experienced shortness of breath while running two to three days ago.",
+      "status": "omitted",
+      "max_entailment": 0.0118,
+      "max_contradiction": 0.0006,
+      "evidence": "2-3 days of wheezing/shortness of breath."
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9834,
+      "evidence": "Wheezing/coughing and shortness of breath when walking."
+    },
+    {
+      "fact": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "status": "accurate",
+      "max_entailment": 0.9968,
+      "max_contradiction": 0.0051,
+      "evidence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone."
+    },
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9991,
+      "evidence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily."
+    },
+    {
+      "fact": "Patient reports coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.999,
+      "evidence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily."
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0143,
+      "evidence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily."
+    },
+    {
+      "fact": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0191,
+      "evidence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone."
+    },
+    {
+      "fact": "Patient is taking Salbutamol.",
+      "status": "accurate",
+      "max_entailment": 0.9999,
+      "max_contradiction": 0.013,
+      "evidence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily."
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "max_entailment": 0.0076,
+      "max_contradiction": 0.8866,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is taking Hydrocortisone.",
+      "status": "accurate",
+      "max_entailment": 0.9978,
+      "max_contradiction": 0.0009,
+      "evidence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone."
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "accurate",
+      "max_entailment": 0.5646,
+      "max_contradiction": 0.9939,
+      "evidence": "Shortness of breath, wheezing and coughing, using salbutamol inhaler daily."
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0007,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0008,
+      "evidence": "3 point ID check completed."
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9487,
+      "evidence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone."
+    },
+    {
+      "fact": "Patient denies producing sputum or phlegm.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No sputum."
+    },
+    {
+      "fact": "Patient uses a preventer inhaler every day.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0052,
+      "evidence": "Using blue inhaler daily, salbutamols, seretide, eczema, eczematologist, hydrocortisone, hydrocorotisone."
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "omitted",
+      "max_entailment": 0.1586,
+      "max_contradiction": 0.0157,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's last asthma attack occurred three to four years ago.",
+      "status": "omitted",
+      "max_entailment": 0.0065,
+      "max_contradiction": 0.995,
+      "evidence": "2-3 days of wheezing/shortness of breath."
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "accurate",
+      "max_entailment": 0.9854,
+      "max_contradiction": 0.9937,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies ever having taken oral steroids.",
+      "status": "omitted",
+      "max_entailment": 0.0198,
+      "max_contradiction": 0.9994,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.8986,
+      "evidence": "Last asthma review with honours 2 years ago."
+    },
+    {
+      "fact": "Patient's asthma was well controlled until the past two to three days.",
+      "status": "omitted",
+      "max_entailment": 0.1597,
+      "max_contradiction": 0.9981,
+      "evidence": "Last asthma review with honours 2 years ago."
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9895,
+      "max_contradiction": 0.9989,
+      "evidence": "Peak flow reading: 380/min."
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Peak flow reading: 380/min."
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9953,
+      "max_contradiction": 0.9992,
+      "evidence": "Eczema, asthma, hayfever."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9995,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "accurate",
+      "max_entailment": 0.9844,
+      "max_contradiction": 0.0169,
+      "evidence": "2-3 days of wheezing/shortness of breath."
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "omitted",
+      "max_entailment": 0.3039,
+      "max_contradiction": 0.9996,
+      "evidence": "Currently at home - in a private location to talk."
+    }
+  ]
+}

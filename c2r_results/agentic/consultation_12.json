@@ -1,0 +1,620 @@
+{
+  "consultation": 12,
+  "fact_list": [
+    {
+      "fact": "Patient is 48 years old.",
+      "transcript_span": "Um, I'm forty eight.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had diarrhea for three days.",
+      "transcript_span": "I've been having, uh, diarrhoea, for like, let's say past three days, more or less.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient passes stool five to six times per day.",
+      "transcript_span": "around, five to six times a day.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Stool is watery and loose.",
+      "transcript_span": "Yes, it's definitely, definitely watery, uh, loose stools, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "transcript_span": "No, not that I could see.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a couple of vomiting episodes that have resolved.",
+      "transcript_span": "it started with vomiting, so I vomited a couple of times. Uh, but then, that went away, and, uh, yeah it's just diarrhoea now.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies abdominal (tummy) pain.",
+      "transcript_span": "any other symptoms, like tummy pain? Patient: Uh, not, not really, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels very dehydrated.",
+      "transcript_span": "I feel very dehydrated.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports decreased appetite.",
+      "transcript_span": "I don't really feel like, uh, I have appetite.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a low-grade fever at the beginning of the illness but is now afebrile.",
+      "transcript_span": "I feel a little bit warm, um, probably at, at the beginning I was feeling I had a bit of temperature, but now I feel, I feel kind of fine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels very weak.",
+      "transcript_span": "I feel very weak though.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies headaches and muscle pains.",
+      "transcript_span": "Any headaches or muscle pains? Patient: Not, not really, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "transcript_span": "not that I, I remember, what was I doing, I, I was at home I was working, on my computer and. Yeah, just felt, like some nausea and I had to, to vomit, and then I had some diarrhoea, straight after that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent consumption of takeaway or restaurant food.",
+      "transcript_span": "Did you have any takeaway food, or any dodgy restaurant food? Patient: Uh, not that I remember, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies known recent exposure to anyone with diarrhea.",
+      "transcript_span": "Have you been around anyone unwell, with diarrhea recently, last week or so? Patient: Hmm, not that I know, not that I.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of asthma.",
+      "transcript_span": "I do suffer of asthma.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses an inhaler infrequently as needed for asthma.",
+      "transcript_span": "I do have my inhalers, uh, that I you know, I need, I use infrequently, let's say only when I have, uh, a bit of .",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other regular medications.",
+      "transcript_span": "Uh, no, nothing.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies known drug allergies.",
+      "transcript_span": "Um, not that I know of.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "transcript_span": "my father has, high uh, well used to have high blood pressure.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "transcript_span": "He actually, so he actually died, of, bowel cancer, like ten years ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has type 2 diabetes.",
+      "transcript_span": "she has diabetes. ... it's type two.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "transcript_span": "I, I live alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a software engineer.",
+      "transcript_span": "I'm a software engineer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "transcript_span": "I haven't been able to work in the past few days, but yes , like given, uh, my uh. ... these last three days I've been feeling, really unwell, so I couldn't work.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "transcript_span": "I don't smoke.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol infrequently, socially.",
+      "transcript_span": "I drink infrequently, like socially let's say.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "Um, I'm forty eight.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has had diarrhea for three days.",
+      "status": "accurate",
+      "transcript_span": "I've been having, uh, diarrhoea, for like, let's say past three days, more or less.",
+      "note_span": "3/7 diarrhoea.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient passes stool five to six times per day.",
+      "status": "accurate",
+      "transcript_span": "around, five to six times a day.",
+      "note_span": "Currently 5-6 times daily, watery loose stools.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Stool is watery and loose.",
+      "status": "accurate",
+      "transcript_span": "Yes, it's definitely, definitely watery, uh, loose stools, yeah.",
+      "note_span": "watery loose stools",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "transcript_span": "No, not that I could see.",
+      "note_span": "No blood in stools.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a couple of vomiting episodes that have resolved.",
+      "status": "accurate",
+      "transcript_span": "it started with vomiting, so I vomited a couple of times. Uh, but then, that went away, and, uh, yeah it's just diarrhoea now.",
+      "note_span": "Started with vomiting couple of times, now resolved.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies abdominal (tummy) pain.",
+      "status": "accurate",
+      "transcript_span": "any other symptoms, like tummy pain? Patient: Uh, not, not really, no.",
+      "note_span": "No abdominal pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels very dehydrated.",
+      "status": "accurate",
+      "transcript_span": "I feel very dehydrated.",
+      "note_span": "Feels very dehydrated - drinks fluids but goes to toilet and feels dehydrated again.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports decreased appetite.",
+      "status": "accurate",
+      "transcript_span": "I don't really feel like, uh, I have appetite.",
+      "note_span": "Minimal oral intake - not eating solids, poor appetite.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient had a low-grade fever at the beginning of the illness but is now afebrile.",
+      "status": "accurate",
+      "transcript_span": "I feel a little bit warm, um, probably at, at the beginning I was feeling I had a bit of temperature, but now I feel, I feel kind of fine.",
+      "note_span": "Initially felt warm/slight temperature at onset, now feels fine but very weak.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient feels very weak.",
+      "status": "accurate",
+      "transcript_span": "I feel very weak though.",
+      "note_span": "now feels fine but very weak",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies headaches and muscle pains.",
+      "status": "accurate",
+      "transcript_span": "Any headaches or muscle pains? Patient: Not, not really, no.",
+      "note_span": "No headaches or muscle pains.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "status": "omitted",
+      "transcript_span": "not that I, I remember, what was I doing, I, I was at home I was working, on my computer and. Yeah, just felt, like some nausea and I had to, to vomit, and then I had some diarrhoea, straight after that.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies recent consumption of takeaway or restaurant food.",
+      "status": "accurate",
+      "transcript_span": "Did you have any takeaway food, or any dodgy restaurant food? Patient: Uh, not that I remember, no.",
+      "note_span": "No recent takeaway/restaurant food.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies known recent exposure to anyone with diarrhea.",
+      "status": "accurate",
+      "transcript_span": "Patient: Hmm, not that I know, not that I.",
+      "note_span": "No known contact with unwell persons.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of asthma.",
+      "status": "accurate",
+      "transcript_span": "I do suffer of asthma.",
+      "note_span": "Asthma - uses blue inhaler infrequently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses an inhaler infrequently as needed for asthma.",
+      "status": "accurate",
+      "transcript_span": "I do have my inhalers, uh, that I you know, I need, I use infrequently, let's say only when I have, uh, a bit of .",
+      "note_span": "Asthma - uses blue inhaler infrequently.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports no other regular medications.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, nothing.",
+      "note_span": "No other medications.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Um, not that I know of.",
+      "note_span": "No known drug allergies.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "transcript_span": "my father has, high uh, well used to have high blood pressure.",
+      "note_span": "Father - died of bowel cancer 10 years ago, previously had hypertension.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "accurate",
+      "transcript_span": "He actually, so he actually died, of, bowel cancer, like ten years ago.",
+      "note_span": "Father - died of bowel cancer 10 years ago",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's mother has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "she has diabetes. ... it's type two.",
+      "note_span": "Mother - type 2 diabetes.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I, I live alone.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient works as a software engineer.",
+      "status": "accurate",
+      "transcript_span": "I'm a software engineer.",
+      "note_span": "Software engineer.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "status": "accurate",
+      "transcript_span": "I haven't been able to work in the past few days, but yes , like given, uh, my uh. ... these last three days I've been feeling, really unwell, so I couldn't work.",
+      "note_span": "Has taken 3 days off work due to illness.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "I don't smoke.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol infrequently, socially.",
+      "status": "accurate",
+      "transcript_span": "I drink infrequently, like socially let's say.",
+      "note_span": "Drinks alcohol infrequently/socially.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "Um, I'm forty eight.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has had diarrhea for three days.",
+      "status": "accurate",
+      "transcript_span": "I've been having, uh, diarrhoea, for like, let's say past three days, more or less.",
+      "note_span": "3/7 diarrhoea.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient passes stool five to six times per day.",
+      "status": "accurate",
+      "transcript_span": "around, five to six times a day.",
+      "note_span": "Currently 5-6 times daily, watery loose stools.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Stool is watery and loose.",
+      "status": "accurate",
+      "transcript_span": "Yes, it's definitely, definitely watery, uh, loose stools, yeah.",
+      "note_span": "watery loose stools",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies blood in stool.",
+      "status": "accurate",
+      "transcript_span": "No, not that I could see.",
+      "note_span": "No blood in stools.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a couple of vomiting episodes that have resolved.",
+      "status": "accurate",
+      "transcript_span": "it started with vomiting, so I vomited a couple of times. Uh, but then, that went away, and, uh, yeah it's just diarrhoea now.",
+      "note_span": "Started with vomiting couple of times, now resolved.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies abdominal (tummy) pain.",
+      "status": "accurate",
+      "transcript_span": "any other symptoms, like tummy pain? Patient: Uh, not, not really, no.",
+      "note_span": "No abdominal pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels very dehydrated.",
+      "status": "accurate",
+      "transcript_span": "I feel very dehydrated.",
+      "note_span": "Feels very dehydrated - drinks fluids but goes to toilet and feels dehydrated again.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports decreased appetite.",
+      "status": "accurate",
+      "transcript_span": "I don't really feel like, uh, I have appetite.",
+      "note_span": "Minimal oral intake - not eating solids, poor appetite.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient had a low-grade fever at the beginning of the illness but is now afebrile.",
+      "status": "accurate",
+      "transcript_span": "I feel a little bit warm, um, probably at, at the beginning I was feeling I had a bit of temperature, but now I feel, I feel kind of fine.",
+      "note_span": "Initially felt warm/slight temperature at onset, now feels fine but very weak.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels very weak.",
+      "status": "accurate",
+      "transcript_span": "I feel very weak though.",
+      "note_span": "now feels fine but very weak",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies headaches and muscle pains.",
+      "status": "accurate",
+      "transcript_span": "Any headaches or muscle pains? Patient: Not, not really, no.",
+      "note_span": "No headaches or muscle pains.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "status": "omitted",
+      "transcript_span": "not that I, I remember, what was I doing, I, I was at home I was working, on my computer and. Yeah, just felt, like some nausea and I had to, to vomit, and then I had some diarrhoea, straight after that.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies recent consumption of takeaway or restaurant food.",
+      "status": "accurate",
+      "transcript_span": "Did you have any takeaway food, or any dodgy restaurant food? Patient: Uh, not that I remember, no.",
+      "note_span": "No recent takeaway/restaurant food.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies known recent exposure to anyone with diarrhea.",
+      "status": "accurate",
+      "transcript_span": "Patient: Hmm, not that I know, not that I.",
+      "note_span": "No known contact with unwell persons.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past medical history of asthma.",
+      "status": "accurate",
+      "transcript_span": "I do suffer of asthma.",
+      "note_span": "Asthma - uses blue inhaler infrequently.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses an inhaler infrequently as needed for asthma.",
+      "status": "accurate",
+      "transcript_span": "I do have my inhalers, uh, that I you know, I need, I use infrequently, let's say only when I have, uh, a bit of .",
+      "note_span": "Asthma - uses blue inhaler infrequently.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports no other regular medications.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, nothing.",
+      "note_span": "No other medications.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies known drug allergies.",
+      "status": "accurate",
+      "transcript_span": "Um, not that I know of.",
+      "note_span": "No known drug allergies.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father had hypertension.",
+      "status": "accurate",
+      "transcript_span": "my father has, high uh, well used to have high blood pressure.",
+      "note_span": "Father - died of bowel cancer 10 years ago, previously had hypertension.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's father died of bowel cancer about ten years ago.",
+      "status": "accurate",
+      "transcript_span": "He actually, so he actually died, of, bowel cancer, like ten years ago.",
+      "note_span": "Father - died of bowel cancer 10 years ago",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's mother has type 2 diabetes.",
+      "status": "accurate",
+      "transcript_span": "she has diabetes. ... it's type two.",
+      "note_span": "Mother - type 2 diabetes.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "transcript_span": "I, I live alone.",
+      "note_span": "Lives alone.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient works as a software engineer.",
+      "status": "accurate",
+      "transcript_span": "I'm a software engineer.",
+      "note_span": "Software engineer.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has been unable to work for the past three days due to illness and has taken time off.",
+      "status": "accurate",
+      "transcript_span": "I haven't been able to work in the past few days, but yes , like given, uh, my uh. ... these last three days I've been feeling, really unwell, so I couldn't work.",
+      "note_span": "Has taken 3 days off work due to illness.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "transcript_span": "I don't smoke.",
+      "note_span": "Non-smoker.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol infrequently, socially.",
+      "status": "accurate",
+      "transcript_span": "I drink infrequently, like socially let's say.",
+      "note_span": "Drinks alcohol infrequently/socially.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "Um, I'm forty eight.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "status": "omitted",
+      "transcript_span": "not that I, I remember, what was I doing, I, I was at home I was working, on my computer and. Yeah, just felt, like some nausea and I had to, to vomit, and then I had some diarrhoea, straight after that.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient is 48 years old.",
+      "status": "omitted",
+      "transcript_span": "Um, I'm forty eight.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient does not recall any specific trigger for the diarrhea.",
+      "status": "omitted",
+      "transcript_span": "not that I, I remember, what was I doing, I, I was at home I was working, on my computer and. Yeah, just felt, like some nausea and I had to, to vomit, and then I had some diarrhoea, straight after that.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    }
+  ]
+}

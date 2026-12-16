@@ -1,0 +1,146 @@
+{
+  "consultation": 30,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born in 1980.",
+      "status": "omitted",
+      "max_entailment": 0.0003,
+      "max_contradiction": 0.0026,
+      "evidence": "Current problem: feeling dizzy."
+    },
+    {
+      "fact": "Patient feels very sick.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "Current problem: feeling dizzy."
+    },
+    {
+      "fact": "Patient reports dizziness with a sensation that the room is spinning.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9994,
+      "evidence": "You were at home, suddenly felt fuzzy and dizzy."
+    },
+    {
+      "fact": "Patient reports unsteady gait and not walking straight.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.0033,
+      "evidence": "Spiralling, unable to walk properly, ears buzzing, feeling off."
+    },
+    {
+      "fact": "Patient reports ear buzzing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Spiralling, unable to walk properly, ears buzzing, feeling off."
+    },
+    {
+      "fact": "Patient's current symptoms started about two hours ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9716,
+      "evidence": "Started 2 hours ago."
+    },
+    {
+      "fact": "Patient had a similar episode about a month ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8578,
+      "evidence": "Similar episode a month ago, lasted about 5-10 mins."
+    },
+    {
+      "fact": "The prior episode lasted about five to ten minutes.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.6227,
+      "evidence": "Similar episode a month ago, lasted about 5-10 mins."
+    },
+    {
+      "fact": "Patient felt fuzzy, dizzy, and shaky at onset.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9393,
+      "evidence": "You were at home, suddenly felt fuzzy and dizzy."
+    },
+    {
+      "fact": "Patient reports the dizziness is continuous and present for the whole time.",
+      "status": "omitted",
+      "max_entailment": 0.0062,
+      "max_contradiction": 0.9996,
+      "evidence": "Spiralling, unable to walk properly, ears buzzing, feeling off."
+    },
+    {
+      "fact": "Patient denies recent viral illness (no cold, cough) in the past couple weeks.",
+      "status": "accurate",
+      "max_entailment": 0.5461,
+      "max_contradiction": 0.9995,
+      "evidence": "No recent viral illness."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No ear pain."
+    },
+    {
+      "fact": "Patient denies ear discharge.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.9997,
+      "evidence": "Started 2 hours ago."
+    },
+    {
+      "fact": "Patient denies having a fever.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9996,
+      "evidence": "No fever."
+    },
+    {
+      "fact": "Patient denies weakness of arms and legs.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No weakness of arms and legs."
+    },
+    {
+      "fact": "Patient denies hearing problems.",
+      "status": "omitted",
+      "max_entailment": 0.001,
+      "max_contradiction": 0.9996,
+      "evidence": "Spiralling, unable to walk properly, ears buzzing, feeling off."
+    },
+    {
+      "fact": "Patient has premature ovarian failure.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0053,
+      "evidence": "Past medical history: premature ovarian failure, hormone replacement therapy."
+    },
+    {
+      "fact": "Patient has taken hormone replacement therapy (HRT).",
+      "status": "accurate",
+      "max_entailment": 0.9215,
+      "max_contradiction": 0.0023,
+      "evidence": "Past medical history: premature ovarian failure, hormone replacement therapy."
+    },
+    {
+      "fact": "Patient denies taking any current medications.",
+      "status": "omitted",
+      "max_entailment": 0.0101,
+      "max_contradiction": 0.9627,
+      "evidence": "Past medical history: premature ovarian failure, hormone replacement therapy."
+    },
+    {
+      "fact": "Patient denies any drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9839,
+      "evidence": "No known drug allergies."
+    }
+  ]
+}

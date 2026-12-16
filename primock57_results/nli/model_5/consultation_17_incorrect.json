@@ -1,0 +1,90 @@
+{
+  "consultation": 17,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "You are at home and ok to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "In a private place and able to speak freely.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Noticed a week ago, weird feeling on the elbow, when in the shower it is not painful, feels warm and like fluid inside, not painful.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Left elbow.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No injury or trauma.",
+      "category": "accurate",
+      "evidence": "Patient denies any injury to the left elbow.",
+      "score": 0.9976
+    },
+    {
+      "note_sentence": "Not happened before.",
+      "category": "accurate",
+      "evidence": "Patient denies having had similar elbow swelling before.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Thinks has osteoarthritis.",
+      "category": "accurate",
+      "evidence": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Left elbow.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Peanuts.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to peanuts.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Warm compared to surrounding skin.",
+      "category": "accurate",
+      "evidence": "Patient reports the swelling feels slightly warm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Tip of the elbow is a bit warmer and tender.",
+      "category": "accurate",
+      "evidence": "Patient reports the swelling feels slightly warm.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No dry skin anywhere else.",
+      "category": "accurate",
+      "evidence": "Patient denies dry skin elsewhere on the body.",
+      "score": 0.9999
+    },
+    {
+      "note_sentence": "Nil no known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies medication allergies.",
+      "score": 0.9559
+    },
+    {
+      "note_sentence": "Desk based, running 2-3 times a week.",
+      "category": "accurate",
+      "evidence": "Patient reports being physically active, running two to three times per week.",
+      "score": 0.9826
+    }
+  ]
+}

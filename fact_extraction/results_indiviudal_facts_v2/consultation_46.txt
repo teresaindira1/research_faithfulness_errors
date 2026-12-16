@@ -1,0 +1,152 @@
+[
+  {
+    "fact": "Patient was born on 20 April 1990.",
+    "transcript_span": "Uh, it's the twentieth, of the fourth, nineteen ninety.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has had a severe headache for about one day.",
+    "transcript_span": "I've got a really bad headache, had it for about a day now.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Headache started yesterday morning upon waking.",
+    "transcript_span": "just ever since yesterday morning, since I woke up really.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Headache is located mainly on the left side of the head.",
+    "transcript_span": "mainly on the left side.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Headache is throbbing, intense, and comes and goes, never fully resolving.",
+    "transcript_span": "kind of throbbing headache... it just, kind of feels like it's throbbing, it's quite intense, sort of comes and goes... just kind of fades, so it's still there a little bit but, it kind of gets more or less, severe.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Headache is photophobic (sensitive to light).",
+    "transcript_span": "quite sensitive to light",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies any problems with eyes or eyesight.",
+    "transcript_span": "Any problems with your eyes, or your eyesight? Patient: Uh, no, not at all.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies abnormal smells or tastes.",
+    "transcript_span": "Any abnormal smells or tastes? Patient: No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies nausea and vomiting.",
+    "transcript_span": "Any, any nausea, vomiting? Patient: Uh, no, no, been feeling fine actually.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no fever and has not checked temperature.",
+    "transcript_span": "Have you checked your temperature at all? ... Patient: Um, I haven't. Um, I don't feel like I'm feverish, but I haven't checked.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies cold symptoms such as runny nose or sore ears.",
+    "transcript_span": "any other symptoms, like feeling feverish, , runny nose, sore ears? Patient: No, not really any sort of, cold symptoms, I seemed OK the day before.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies any changes in skin.",
+    "transcript_span": "Have you had any changes in your skin? Patient: No, skin feeling fine.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies weakness, tingling, or numbness in arms or legs.",
+    "transcript_span": "any problems with weakness, tingling, numbness in your arms or legs? Patient: No, not at all.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies cough or sneezing problems.",
+    "transcript_span": "Any problems if you cough or sneeze? Patient: Uh, no, but I haven't really got a cough or anything.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient denies a prior history of headaches.",
+    "transcript_span": "normally, do you get any headaches? Patient: Uh, no not really, it's not something I've, ever had before.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports that her last menstrual period was about a week ago and the headache is not related to her menstrual cycle.",
+    "transcript_span": "has it occurred at a particular term in your menstrual cycle? Patient: Um, no, not particularly, and my period was about a week ago.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient reports no recent significant medical problems, hospital admissions, or operations.",
+    "transcript_span": "any significant medical problems? Any hospital admissions, operations, something like that? Patient: Uh, no, not recently, nothing.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is not taking any regular medication except contraception.",
+    "transcript_span": "Do you take any medication? Patient: Uh, no, just contraception.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient takes the oral contraceptive Microgynon pill, started about six years ago, with no notable side effects.",
+    "transcript_span": "And which contraception do you take? Patient: Uh, Microgynon, pill. When did you start that one? Patient: Uh, about six years ago. Do you get any side effects from it? Patient: Um, not really, um, no, not too much.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is taking paracetamol for the headache.",
+    "transcript_span": "What tablets have you been taking already, for it? Patient: Uh, just Paracetamol.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is allergic to aspirin and experiences feeling very sick when taking it.",
+    "transcript_span": "I'm allergic to Aspirin, so I haven't been taking that. What happens when you get a, when you take Aspirin? Patient: Um, I just feel really sick.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient has used non‑steroidal anti‑inflammatory drugs such as ibuprofen or naproxen in the past but not in the last few days.",
+    "transcript_span": "have you ever, taken any, non-steroidal anti-inflammatories, like Ibuprofen, Naproxen, anything like that? Patient: Um, I have in the past, I haven't been taking it, last few days.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has high blood pressure.",
+    "transcript_span": "my mum had, uh, high blood pressure",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's mother has a history of migraines.",
+    "transcript_span": "and she's got a history of migraines",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient's blood pressure was last checked about six months ago and was reported as fine.",
+    "transcript_span": "when you've had the repeat prescription done? Patient: Yeah, yeah, so uh, probably about six months ago. Do you know if there's been any problems with it? Patient: Um, it's always been fine I think.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient lives with housemates who are friends.",
+    "transcript_span": "who do you live with at home? Patient: Uh, just with housemates, um, just friends.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient consumes a normal amount of alcohol, typically a few drinks on weekends.",
+    "transcript_span": "do you drink much alcohol day-to-day? Patient: Um, I'd say a normal amount, um, probably, you know, a few drinks at the weekend.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not smoke.",
+    "transcript_span": "Do you smoke? Patient: No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient does not use recreational drugs.",
+    "transcript_span": "Do you take any other drugs of any sort? Patient: No.",
+    "is_uncertainty_fact": false
+  },
+  {
+    "fact": "Patient is uncertain whether stress at work may have triggered the headache, mentioning possible work‑related stress.",
+    "transcript_span": "any, anything you've done recently might've, triggered it? Patient: Uh, not that I can think of, um, may have been a bit stressed out at work, that kind of thing, but .",
+    "is_uncertainty_fact": true
+  }
+]

@@ -1,0 +1,97 @@
+{
+  "consultation": 16,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's full name is Jack Smith.",
+      "status": "omitted",
+      "max_entailment": 0.0001,
+      "max_contradiction": 0.0012,
+      "evidence": "Consultation carried out during time of Covid-19 pandemic."
+    },
+    {
+      "fact": "Patient's date of birth is 31 October 1990.",
+      "status": "omitted",
+      "max_entailment": 0.0002,
+      "max_contradiction": 0.0019,
+      "evidence": "On and off for 6 weeks."
+    },
+    {
+      "fact": "Patient has experienced progressive hearing loss in the left ear for six weeks.",
+      "status": "omitted",
+      "max_entailment": 0.461,
+      "max_contradiction": 0.9949,
+      "evidence": "6 weeks history of ringing in left ear and feeling dizzy and nauseous."
+    },
+    {
+      "fact": "Patient possibly had a brief hearing problem about a year ago that lasted a couple of days.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.1668,
+      "evidence": "6 weeks history of ringing in left ear and feeling dizzy and nauseous."
+    },
+    {
+      "fact": "Patient reports occasional ringing (tinnitus) in the left ear.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9993,
+      "evidence": "6 weeks history of ringing in left ear and feeling dizzy and nauseous."
+    },
+    {
+      "fact": "Patient reports occasional dizziness.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "6 weeks history of ringing in left ear and feeling dizzy and nauseous."
+    },
+    {
+      "fact": "Patient's hearing difficulty is limited to the left ear.",
+      "status": "omitted",
+      "max_entailment": 0.0022,
+      "max_contradiction": 0.0008,
+      "evidence": "6 weeks history of ringing in left ear and feeling dizzy and nauseous."
+    },
+    {
+      "fact": "Patient describes tinnitus as intermittent and sometimes relieved by watching TV or listening to music.",
+      "status": "accurate",
+      "max_entailment": 0.9565,
+      "max_contradiction": 0.9991,
+      "evidence": "On and off for 6 weeks."
+    },
+    {
+      "fact": "Patient denies ear pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No pain, no discharge, no fever, no itchy ear."
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No pain, no discharge, no fever, no itchy ear."
+    },
+    {
+      "fact": "Patient uses cotton buds to clean ears.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9865,
+      "evidence": "Has been using cotton buds to clean wax from ear."
+    },
+    {
+      "fact": "Patient describes dizziness as mild, not associated with nausea or true vertigo, feeling off-balance.",
+      "status": "omitted",
+      "max_entailment": 0.1199,
+      "max_contradiction": 0.9988,
+      "evidence": "On and off for 6 weeks."
+    },
+    {
+      "fact": "Patient denies chest pain.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "No chest pain, palpitations or palpitations, no chest pain, no palpitations."
+    }
+  ]
+}

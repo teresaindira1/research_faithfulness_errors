@@ -1,0 +1,223 @@
+{
+  "consultation": 29,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient was born on 14 November 1996.",
+      "status": "omitted",
+      "max_entailment": 0.0012,
+      "max_contradiction": 0.0015,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient's address is 28 Great Road SW, 191 EZ.",
+      "status": "omitted",
+      "max_entailment": 0.006,
+      "max_contradiction": 0.9953,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient experienced shortness of breath while running two to three days ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.001,
+      "evidence": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath."
+    },
+    {
+      "fact": "Patient experiences shortness of breath when walking briskly now.",
+      "status": "accurate",
+      "max_entailment": 0.996,
+      "max_contradiction": 0.9897,
+      "evidence": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath."
+    },
+    {
+      "fact": "Patient used a blue inhaler during shortness of breath episodes but it did not provide relief.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.0028,
+      "evidence": "Used blue inhaler but not helped."
+    },
+    {
+      "fact": "Patient reports wheezing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Wheezing a bit, coughing."
+    },
+    {
+      "fact": "Patient reports coughing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Wheezing a bit, coughing."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9931,
+      "evidence": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath."
+    },
+    {
+      "fact": "Patient uses the blue inhaler as needed for symptoms.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9962,
+      "evidence": "Using salbutamol twice a day."
+    },
+    {
+      "fact": "Patient uses the blue inhaler in the morning and evening as a preventive measure.",
+      "status": "accurate",
+      "max_entailment": 0.9962,
+      "max_contradiction": 0.9341,
+      "evidence": "Using salbutamol twice a day."
+    },
+    {
+      "fact": "Patient is taking Salbutamol.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9996,
+      "evidence": "Salbutamol, SEPTA, hydrocortisone."
+    },
+    {
+      "fact": "Patient is taking Flanel Bactroban.",
+      "status": "omitted",
+      "max_entailment": 0.0637,
+      "max_contradiction": 0.9994,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient is taking Hydrocortisone.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9995,
+      "evidence": "Salbutamol, SEPTA, hydrocortisone."
+    },
+    {
+      "fact": "Patient is taking Cetraben.",
+      "status": "accurate",
+      "max_entailment": 0.7323,
+      "max_contradiction": 0.9993,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient's brother has asthma.",
+      "status": "omitted",
+      "max_entailment": 0.0006,
+      "max_contradiction": 0.1146,
+      "evidence": "Allergies- nil."
+    },
+    {
+      "fact": "Patient's sister has eczema.",
+      "status": "omitted",
+      "max_entailment": 0.002,
+      "max_contradiction": 0.0092,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient suspects they may have eczema.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7692,
+      "evidence": "History of eczema, asthma."
+    },
+    {
+      "fact": "Patient denies producing sputum or phlegm.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9989,
+      "evidence": "Coughing and wheeze, no sputum."
+    },
+    {
+      "fact": "Patient uses a preventer inhaler every day.",
+      "status": "accurate",
+      "max_entailment": 0.9983,
+      "max_contradiction": 0.9995,
+      "evidence": "Using salbutamol twice a day."
+    },
+    {
+      "fact": "Patient uses the preventer inhaler twice daily.",
+      "status": "accurate",
+      "max_entailment": 0.8175,
+      "max_contradiction": 0.9988,
+      "evidence": "Using salbutamol twice a day."
+    },
+    {
+      "fact": "Patient's last asthma attack occurred three to four years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.995,
+      "evidence": "Last asthma attack 3 to 4 years ago."
+    },
+    {
+      "fact": "Patient was unable to recall whether oral steroids or antibiotics were used during the last asthma attack.",
+      "status": "accurate",
+      "max_entailment": 0.9819,
+      "max_contradiction": 0.9937,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient denies ever having taken oral steroids.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9997,
+      "evidence": "No oral steroids in past."
+    },
+    {
+      "fact": "Patient's last asthma review with a nurse was about two years ago.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9385,
+      "evidence": "Last asthma review with honours 2 years ago."
+    },
+    {
+      "fact": "Patient's asthma was well controlled until the past two to three days.",
+      "status": "accurate",
+      "max_entailment": 0.9991,
+      "max_contradiction": 0.8236,
+      "evidence": "Asthma was pretty under control until now, just in last 2 to 3 days."
+    },
+    {
+      "fact": "Patient uses a peak flow meter only occasionally.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.9989,
+      "evidence": "Used blue inhaler but not helped."
+    },
+    {
+      "fact": "Patient's normal peak flow reading is approximately 380 L/min.",
+      "status": "omitted",
+      "max_entailment": 0.1209,
+      "max_contradiction": 0.9988,
+      "evidence": "Peak flow reading - normal until 30."
+    },
+    {
+      "fact": "Patient has hay fever.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9994,
+      "evidence": "Hayfever."
+    },
+    {
+      "fact": "Patient denies medication allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0068,
+      "max_contradiction": 0.9996,
+      "evidence": "No oral steroids in past."
+    },
+    {
+      "fact": "Patient is unsure whether shortness of breath occurs during normal walking.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.0013,
+      "evidence": "2-3 days ago, was running with a friend, could talk to her but found herself short of breath."
+    },
+    {
+      "fact": "Patient has no further questions.",
+      "status": "accurate",
+      "max_entailment": 0.9868,
+      "max_contradiction": 0.9996,
+      "evidence": "ID confirmed, you are at home, can speak confidentially, you are in a private location (Babylon), happy to have confidential conversation."
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "consultation": 18,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "3 point ID check completed.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Currently at home - in a private location to talk.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Consultation during COVID crisis so advice/treatment may be outside of normal guidelines.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Bell's Palsy.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Left ear ringing intermittently, muffled hearing feeling in the air, no discharge, no pain in the ear, no fever, no itchiness in the ear.",
+      "category": "accurate",
+      "evidence": "Patient reports occasional ringing in the ear (tinnitus).",
+      "score": 0.9992
+    },
+    {
+      "note_sentence": "No weakness/numbness in the rest of the body.",
+      "category": "accurate",
+      "evidence": "Patient denies weakness or numbness elsewhere in the body.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No dysphagia/difficulty swallowing/difficulty speaking.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No visual problems.",
+      "category": "accurate",
+      "evidence": "Patient denies visual problems.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No other illnesses.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Told polyps in nose in the past.",
+      "category": "accurate",
+      "evidence": "Patient uses a nasal spray as needed for nasal polyps.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Only takes spray for nose when needs it.",
+      "category": "accurate",
+      "evidence": "Patient was unable to recall the name of the nasal spray.",
+      "score": 0.9948
+    },
+    {
+      "note_sentence": "Nil.",
+      "category": "accurate",
+      "evidence": "Patient denies difficulty swallowing.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Nasal spray from chemist.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Brother has neurofibromatosis.",
+      "category": "accurate",
+      "evidence": "Patient's brother has neurofibromatosis.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives alone, lives with partner, no pets.",
+      "category": "accurate",
+      "evidence": "Patient lives with a partner.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "On examination: appears well, alert and orientated on video.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}

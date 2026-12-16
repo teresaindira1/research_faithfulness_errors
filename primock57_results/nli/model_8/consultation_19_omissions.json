@@ -1,0 +1,216 @@
+{
+  "consultation": 19,
+  "method": "nli",
+  "omission_flags": [
+    {
+      "fact": "Patient's name is Tracy Chapman.",
+      "status": "omitted",
+      "max_entailment": 0.0008,
+      "max_contradiction": 0.9987,
+      "evidence": "On video, alert and orientated, talking in full sentences, good colour, no resp distress, heart rate 66-74."
+    },
+    {
+      "fact": "Patient's name is Doris.",
+      "status": "omitted",
+      "max_entailment": 0.0009,
+      "max_contradiction": 0.0193,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient is 45 years old.",
+      "status": "omitted",
+      "max_entailment": 0.0064,
+      "max_contradiction": 0.965,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient's address first line is 15 Babylon Street, postcode W65.",
+      "status": "omitted",
+      "max_entailment": 0.0015,
+      "max_contradiction": 0.64,
+      "evidence": "Slight fever, coughing up blood on 2 occasions, yesterday before this could feel heart beating a bit faster."
+    },
+    {
+      "fact": "Patient reports shortness of breath.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9987,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient experiences right-sided back pain on deep breathing.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9988,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient's symptoms started today.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.9964,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient has a slight fever.",
+      "status": "accurate",
+      "max_entailment": 0.9997,
+      "max_contradiction": 0.9918,
+      "evidence": "Slight fever, coughing up blood on 2 occasions, yesterday before this could feel heart beating a bit faster."
+    },
+    {
+      "fact": "Patient coughed up blood on two occasions.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0119,
+      "evidence": "Slight fever, coughing up blood on 2 occasions, yesterday before this could feel heart beating a bit faster."
+    },
+    {
+      "fact": "Patient was unable to determine if heart rate is faster than normal; reports feeling heart beating.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0187,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient feels tired at work.",
+      "status": "accurate",
+      "max_entailment": 0.9852,
+      "max_contradiction": 0.1213,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient finds exercise difficult due to fatigue.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.8435,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient reports difficulty performing daily activities.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.7645,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient's fatigue and reduced exercise have been present for a couple of weeks.",
+      "status": "accurate",
+      "max_entailment": 0.9995,
+      "max_contradiction": 0.0003,
+      "evidence": "Shortness of breath and pain on taking deep breath on right side of back."
+    },
+    {
+      "fact": "Patient does not smoke.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.2701,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient works in an office (desk job).",
+      "status": "accurate",
+      "max_entailment": 0.6913,
+      "max_contradiction": 0.9984,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient lives alone.",
+      "status": "accurate",
+      "max_entailment": 0.9967,
+      "max_contradiction": 0.4344,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient lives in a flat.",
+      "status": "omitted",
+      "max_entailment": 0.0039,
+      "max_contradiction": 0.9997,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient has a cat.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0006,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient is taking methotrexate.",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.0017,
+      "evidence": "Methotrexate."
+    },
+    {
+      "fact": "Patient has systemic lupus erythematosus (SLE).",
+      "status": "accurate",
+      "max_entailment": 0.9998,
+      "max_contradiction": 0.5856,
+      "evidence": "SLE."
+    },
+    {
+      "fact": "Patient denies other diagnoses.",
+      "status": "accurate",
+      "max_entailment": 0.9845,
+      "max_contradiction": 0.9996,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies drug allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9996,
+      "max_contradiction": 0.9986,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient denies other allergies.",
+      "status": "accurate",
+      "max_entailment": 0.9564,
+      "max_contradiction": 0.9935,
+      "evidence": "No known drug allergies."
+    },
+    {
+      "fact": "Patient took methotrexate this morning.",
+      "status": "omitted",
+      "max_entailment": 0.1329,
+      "max_contradiction": 0.051,
+      "evidence": "Methotrexate."
+    },
+    {
+      "fact": "Patient reports neck glands feel normal (no enlarged glands).",
+      "status": "omitted",
+      "max_entailment": 0.0034,
+      "max_contradiction": 0.9995,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient denies recent long-haul flight.",
+      "status": "accurate",
+      "max_entailment": 0.8866,
+      "max_contradiction": 0.9983,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient denies known blood clots in legs or lungs.",
+      "status": "accurate",
+      "max_entailment": 0.9994,
+      "max_contradiction": 0.9997,
+      "evidence": "Non-smoker."
+    },
+    {
+      "fact": "Patient denies family history of blood clots.",
+      "status": "omitted",
+      "max_entailment": 0.4982,
+      "max_contradiction": 0.9994,
+      "evidence": "Desk job, lives alone, black cat."
+    },
+    {
+      "fact": "Patient denies antibiotic allergies.",
+      "status": "omitted",
+      "max_entailment": 0.0051,
+      "max_contradiction": 0.3071,
+      "evidence": "No known drug allergies."
+    }
+  ]
+}

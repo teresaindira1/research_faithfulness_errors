@@ -1,0 +1,120 @@
+{
+  "consultation": 44,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Calling from Buffalo.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Chest tightness since this morning.",
+      "category": "accurate",
+      "evidence": "Patient reports chest tightness for about three hours.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Chest tight feeling since this morning, no chest pain, no shortness of breath, no cough, no fever, no vomiting, not unwell in self.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Chest feels tight, no pain, no cough.",
+      "category": "accurate",
+      "evidence": "Patient reports chest tightness for about three hours.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Looks well.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Sore throat, runny nose.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Had a cold last week, feeling under the weather.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Still has symptoms of a cold.",
+      "category": "accurate",
+      "evidence": "Patient has not used Ventolin or Clenil in the past week due to running out.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Asthma, hayfever, dust allergy.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Salbutamol inhaler.",
+      "category": "accurate",
+      "evidence": "Patient uses Ventolin (salbutamol) inhaler.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient denies drug allergies.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Not using inhaler as was away at uni last week.",
+      "category": "accurate",
+      "evidence": "Patient has not used Ventolin or Clenil in the past week due to running out.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Not on ventolin currently.",
+      "category": "accurate",
+      "evidence": "Patient reports runny nose, currently less severe.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Mother has eczema, father has asthma.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non productive cough.",
+      "category": "accurate",
+      "evidence": "Patient denies coughing up sputum.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Cough worse at night time.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Tight chest, 3 hours.",
+      "category": "accurate",
+      "evidence": "Patient reports chest tightness for about three hours.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Able to walk up stairs without getting short of breath.",
+      "category": "accurate",
+      "evidence": "Patient denies dyspnea at rest.",
+      "score": 0.9991
+    },
+    {
+      "note_sentence": "Not short of breath at rest, no breathlessness, no wheeze.",
+      "category": "accurate",
+      "evidence": "Patient denies dyspnea at rest.",
+      "score": 0.9993
+    }
+  ]
+}

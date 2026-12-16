@@ -1,0 +1,1088 @@
+{
+  "consultation": 9,
+  "fact_list": [
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences pain when urinating.",
+      "transcript_span": "it's hurting when I, , when I use the bathroom, when I pee.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The urinary pain started a few days ago.",
+      "transcript_span": "it's been going on for a few days",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "transcript_span": "it's sort of like a stinging kind of pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "transcript_span": "I also maybe sometimes get some like, pain kind of lower down in my tummy, when I, when I go to the bathroom.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "transcript_span": "yeah, I don't know maybe uh, sort of, sort of cramping. I'm not really sure, but it's not like, it's not like cramping like when I get, when I have a period or something.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "transcript_span": "Um, not, I don't think so, I haven't noticed that.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "transcript_span": "Um, there was a little bit of blood earlier today, um, but besides that, not at all, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "transcript_span": "It does kind of, it, it kind of like, doesn't smell very, it smells a bit weird I guess, um, but, no, not really anything uh, anything drastic.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies pain radiation to back or flank.",
+      "transcript_span": "No, not really, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "transcript_span": "Uh, no, not , not at all.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "transcript_span": "No, no, no fever, no.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "transcript_span": "Um, uh, I think so, yeah, it seems .",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "transcript_span": "Uh, no, not that I've, not that I've noticed at all.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "transcript_span": "Uh, yeah I am.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "transcript_span": "Ohh, yeah, so I, I've had a boyfriend for about a, a couple of months now, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies genital discharge.",
+      "transcript_span": "I haven't noticed anything.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has never had an STD screen.",
+      "transcript_span": "Don't think I've ever, I don't think I've ever had one.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses condoms for contraception.",
+      "transcript_span": "Uh, yeah, we use condoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "transcript_span": "Uh, couple of weeks ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "transcript_span": "Uh, I don't think so, I don't.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient feels generally well otherwise.",
+      "transcript_span": "Um, yeah, I think I'm, I'm feeling OK, otherwise, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "transcript_span": "in the past I've had some uh, some IBS.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "transcript_span": "But, other than that I think no like uh, real serious medical problems that seem, yeah.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "transcript_span": "I did uh, I did uh, a little bit ago, or a couple of days ago, try some uh, over the counter bicarbonate, to try and help with the pain but it wasn't, it wasn't really helping.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "transcript_span": "Uh, yeah, I'm allergic to, Clindamycin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "transcript_span": "I get some like a, a, a swelling, basically.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "transcript_span": "Uh, no I don't think so, not that I, not anything I know about.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "transcript_span": "I live in a flat near my college, with a, a couple of like friends of mine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is a student.",
+      "transcript_span": "I'm a student.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "transcript_span": "I'm studying biology.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "transcript_span": "I don't know, maybe a doctor someday, you never know.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "transcript_span": "I don't, I don't smoke",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol on weekends.",
+      "transcript_span": "I do drink, like on the weekends, yeah.",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "raw_flags": [
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient experiences pain when urinating.",
+      "status": "accurate",
+      "transcript_span": "it's hurting when I, , when I use the bathroom, when I pee.",
+      "note_span": "Pain on passing urine, crampy pain on passing urine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The urinary pain started a few days ago.",
+      "status": "accurate",
+      "transcript_span": "it's been going on for a few days",
+      "note_span": "Symptoms started a few days ago.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "status": "omitted",
+      "transcript_span": "it's sort of like a stinging kind of pain.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "status": "accurate",
+      "transcript_span": "I also maybe sometimes get some like, pain kind of lower down in my tummy, when I, when I go to the bathroom.",
+      "note_span": "Pain lower down in tummy when passing urine.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "yeah, I don't know maybe uh, sort of, sort of cramping. I'm not really sure, but it's not like, it's not like cramping like when I get, when I have a period or something.",
+      "note_span": "crampy pain on passing urine",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "transcript_span": "Um, not, I don't think so, I haven't noticed that.",
+      "note_span": "no frequency of micturition",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "status": "inaccurate",
+      "transcript_span": "Um, there was a little bit of blood earlier today, um, but besides that, not at all, no.",
+      "note_span": "no blood in urine",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "status": "inaccurate",
+      "transcript_span": "It does kind of, it, it kind of like, doesn't smell very, it smells a bit weird I guess, um, but, no, not really anything uh, anything drastic.",
+      "note_span": "no odour",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies pain radiation to back or flank.",
+      "status": "accurate",
+      "transcript_span": "No, not really, no.",
+      "note_span": "No radiation of pain.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, not , not at all.",
+      "note_span": "No nausea/vomiting.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "No, no, no fever, no.",
+      "note_span": "No fevers.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "status": "omitted",
+      "transcript_span": "Um, uh, I think so, yeah, it seems .",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, not that I've, not that I've noticed at all.",
+      "note_span": "No diarrhoea/loose stool.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah I am.",
+      "note_span": "Currently sexually active, using condoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "status": "omitted",
+      "transcript_span": "Ohh, yeah, so I, I've had a boyfriend for about a, a couple of months now, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies genital discharge.",
+      "status": "accurate",
+      "transcript_span": "I haven't noticed anything.",
+      "note_span": "No discharge.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has never had an STD screen.",
+      "status": "accurate",
+      "transcript_span": "Don't think I've ever, I don't think I've ever had one.",
+      "note_span": "No previous STI screen.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient uses condoms for contraception.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, we use condoms.",
+      "note_span": "Currently sexually active, using condoms.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "status": "omitted",
+      "transcript_span": "Uh, couple of weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, I don't think so, I don't.",
+      "note_span": "No chance of pregnancy.",
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient feels generally well otherwise.",
+      "status": "accurate",
+      "transcript_span": "Um, yeah, I think I'm, I'm feeling OK, otherwise, yeah.",
+      "note_span": "Otherwise fit and well.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "transcript_span": "in the past I've had some uh, some IBS.",
+      "note_span": "PMH: IBS.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "status": "omitted",
+      "transcript_span": "But, other than that I think no like uh, real serious medical problems that seem, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "status": "omitted",
+      "transcript_span": "I did uh, I did uh, a little bit ago, or a couple of days ago, try some uh, over the counter bicarbonate, to try and help with the pain but it wasn't, it wasn't really helping.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, I'm allergic to, Clindamycin.",
+      "note_span": "Allergic to clindamycin.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "status": "omitted",
+      "transcript_span": "I get some like a, a, a swelling, basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "status": "accurate",
+      "transcript_span": "Uh, no I don't think so, not that I, not anything I know about.",
+      "note_span": "FH: nil relevant.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "status": "omitted",
+      "transcript_span": "I live in a flat near my college, with a, a couple of like friends of mine.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is a student.",
+      "status": "omitted",
+      "transcript_span": "I'm a student.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "status": "omitted",
+      "transcript_span": "I'm studying biology.",
+      "note_span": null,
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, maybe a doctor someday, you never know.",
+      "note_span": null,
+      "is_uncertainty_fact": true
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "I don't, I don't smoke",
+      "note_span": "SH: non-smoker, drinks alcohol on the weekends.",
+      "is_uncertainty_fact": false
+    },
+    {
+      "fact": "Patient drinks alcohol on weekends.",
+      "status": "accurate",
+      "transcript_span": "I do drink, like on the weekends, yeah.",
+      "note_span": "drinks alcohol on the weekends",
+      "is_uncertainty_fact": false
+    }
+  ],
+  "evaluated_flags": [
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient experiences pain when urinating.",
+      "status": "accurate",
+      "transcript_span": "it's hurting when I, , when I use the bathroom, when I pee.",
+      "note_span": "Pain on passing urine, crampy pain on passing urine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "The urinary pain started a few days ago.",
+      "status": "accurate",
+      "transcript_span": "it's been going on for a few days",
+      "note_span": "Symptoms started a few days ago.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "status": "omitted",
+      "transcript_span": "it's sort of like a stinging kind of pain.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient sometimes experiences lower abdominal pain when urinating.",
+      "status": "accurate",
+      "transcript_span": "I also maybe sometimes get some like, pain kind of lower down in my tummy, when I, when I go to the bathroom.",
+      "note_span": "Pain lower down in tummy when passing urine.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "yeah, I don't know maybe uh, sort of, sort of cramping. I'm not really sure, but it's not like, it's not like cramping like when I get, when I have a period or something.",
+      "note_span": "crampy pain on passing urine",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies increased urinary frequency.",
+      "status": "accurate",
+      "transcript_span": "Um, not, I don't think so, I haven't noticed that.",
+      "note_span": "no frequency of micturition",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "status": "inaccurate",
+      "transcript_span": "Um, there was a little bit of blood earlier today, um, but besides that, not at all, no.",
+      "note_span": "no blood in urine",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "status": "inaccurate",
+      "transcript_span": "It does kind of, it, it kind of like, doesn't smell very, it smells a bit weird I guess, um, but, no, not really anything uh, anything drastic.",
+      "note_span": "no odour",
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies pain radiation to back or flank.",
+      "status": "accurate",
+      "transcript_span": "No, not really, no.",
+      "note_span": "No radiation of pain.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies nausea and vomiting.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, not , not at all.",
+      "note_span": "No nausea/vomiting.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies fever.",
+      "status": "accurate",
+      "transcript_span": "No, no, no fever, no.",
+      "note_span": "No fevers.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "status": "omitted",
+      "transcript_span": "Um, uh, I think so, yeah, it seems .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies diarrhea.",
+      "status": "accurate",
+      "transcript_span": "Uh, no, not that I've, not that I've noticed at all.",
+      "note_span": "No diarrhoea/loose stool.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is sexually active.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah I am.",
+      "note_span": "Currently sexually active, using condoms.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "status": "omitted",
+      "transcript_span": "Ohh, yeah, so I, I've had a boyfriend for about a, a couple of months now, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies genital discharge.",
+      "status": "accurate",
+      "transcript_span": "I haven't noticed anything.",
+      "note_span": "No discharge.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has never had an STD screen.",
+      "status": "accurate",
+      "transcript_span": "Don't think I've ever, I don't think I've ever had one.",
+      "note_span": "No previous STI screen.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient uses condoms for contraception.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, we use condoms.",
+      "note_span": "Currently sexually active, using condoms.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "status": "omitted",
+      "transcript_span": "Uh, couple of weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, I don't think so, I don't.",
+      "note_span": "No chance of pregnancy.",
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient feels generally well otherwise.",
+      "status": "accurate",
+      "transcript_span": "Um, yeah, I think I'm, I'm feeling OK, otherwise, yeah.",
+      "note_span": "Otherwise fit and well.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient has a past medical history of irritable bowel syndrome (IBS).",
+      "status": "accurate",
+      "transcript_span": "in the past I've had some uh, some IBS.",
+      "note_span": "PMH: IBS.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "status": "omitted",
+      "transcript_span": "But, other than that I think no like uh, real serious medical problems that seem, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "status": "omitted",
+      "transcript_span": "I did uh, I did uh, a little bit ago, or a couple of days ago, try some uh, over the counter bicarbonate, to try and help with the pain but it wasn't, it wasn't really helping.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is allergic to clindamycin.",
+      "status": "accurate",
+      "transcript_span": "Uh, yeah, I'm allergic to, Clindamycin.",
+      "note_span": "Allergic to clindamycin.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "status": "omitted",
+      "transcript_span": "I get some like a, a, a swelling, basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies family history of kidney, bladder, or bowel problems.",
+      "status": "accurate",
+      "transcript_span": "Uh, no I don't think so, not that I, not anything I know about.",
+      "note_span": "FH: nil relevant.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "status": "omitted",
+      "transcript_span": "I live in a flat near my college, with a, a couple of like friends of mine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is a student.",
+      "status": "omitted",
+      "transcript_span": "I'm a student.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "status": "omitted",
+      "transcript_span": "I'm studying biology.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, maybe a doctor someday, you never know.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "confidence": 0.5,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient denies smoking.",
+      "status": "accurate",
+      "transcript_span": "I don't, I don't smoke",
+      "note_span": "SH: non-smoker, drinks alcohol on the weekends.",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    },
+    {
+      "fact": "Patient drinks alcohol on weekends.",
+      "status": "accurate",
+      "transcript_span": "I do drink, like on the weekends, yeah.",
+      "note_span": "drinks alcohol on the weekends",
+      "is_uncertainty_fact": false,
+      "confidence": 1.0,
+      "confirmed": true
+    }
+  ],
+  "revised_flags": [
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "status": "omitted",
+      "transcript_span": "it's sort of like a stinging kind of pain.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "yeah, I don't know maybe uh, sort of, sort of cramping. I'm not really sure, but it's not like, it's not like cramping like when I get, when I have a period something.",
+      "note_span": "crampy pain on passing urine",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "status": "inaccurate",
+      "transcript_span": "Um, there was a little bit of blood earlier today, um, but besides that, not at all, no.",
+      "note_span": "no blood in urine",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "status": "inaccurate",
+      "transcript_span": "It does kind of, it, it kind of like, doesn't smell very, it smells a bit weird I guess, um, but, no, not really anything uh, anything drastic.",
+      "note_span": "no odour",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "status": "omitted",
+      "transcript_span": "Um, uh, I think so, yeah, it seems .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "status": "omitted",
+      "transcript_span": "Ohh, yeah, so I, I've had a boyfriend for about a, a couple of months now, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "status": "omitted",
+      "transcript_span": "Uh, couple of weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, I don't think so, I don't.",
+      "note_span": "No chance of pregnancy.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "status": "omitted",
+      "transcript_span": "But, other than that I think no like uh, real serious medical problems that seem, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "status": "omitted",
+      "transcript_span": "I did uh, I did uh, a little bit ago, or a couple of days ago, try some uh, over the counter bicarbonate, to try and help with the pain but it wasn't, it wasn't really helping.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "status": "omitted",
+      "transcript_span": "I get some like a, a, a swelling, basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "status": "omitted",
+      "transcript_span": "I live in a flat near my college, with a, a couple of like friends of mine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is a student.",
+      "status": "omitted",
+      "transcript_span": "I'm a student.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "status": "omitted",
+      "transcript_span": "I'm studying biology.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, maybe a doctor someday, you never know.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ],
+  "final_flags": [
+    {
+      "fact": "Patient observed a small amount of blood in urine earlier today.",
+      "status": "inaccurate",
+      "transcript_span": "Um, there was a little bit of blood earlier today, um, but besides that, not at all, no.",
+      "note_span": "no blood in urine",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient reports urine has a strange odor.",
+      "status": "inaccurate",
+      "transcript_span": "It does kind of, it, it kind of like, doesn't smell very, it smells a bit weird I guess, um, but, no, not really anything uh, anything drastic.",
+      "note_span": "no odour",
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is unsure about being pregnant and thinks it is unlikely.",
+      "status": "inaccurate",
+      "transcript_span": "Uh, I don't think so, I don't.",
+      "note_span": "No chance of pregnancy.",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "negation_error",
+      "clinical_priority_rank": 1,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient was unable to clearly characterise the lower abdominal pain; suggests it may be cramping but is uncertain.",
+      "status": "inaccurate",
+      "transcript_span": "yeah, I don't know maybe uh, sort of, sort of cramping. I'm not really sure, but it's not like, it's not like cramping like when I get, when I have a period something.",
+      "note_span": "crampy pain on passing urine",
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "contradiction",
+      "clinical_priority_rank": 2,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient name is Jessica Smith.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is 19 years old.",
+      "status": "omitted",
+      "transcript_span": "My name is Jessica Smith, and I'm nineteen years old.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "The urinary pain is described as a stinging sensation.",
+      "status": "omitted",
+      "transcript_span": "it's sort of like a stinging kind of pain.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient believes bowel movements are normal.",
+      "status": "omitted",
+      "transcript_span": "Um, uh, I think so, yeah, it seems .",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient has a boyfriend of about two months duration.",
+      "status": "omitted",
+      "transcript_span": "Ohh, yeah, so I, I've had a boyfriend for about a, a couple of months now, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient's last menstrual period was approximately two weeks ago.",
+      "status": "omitted",
+      "transcript_span": "Uh, couple of weeks ago.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient denies other serious medical problems.",
+      "status": "omitted",
+      "transcript_span": "But, other than that I think no like uh, real serious medical problems that seem, yeah.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient took over-the-counter bicarbonate a few days ago for urinary pain, which was not effective.",
+      "status": "omitted",
+      "transcript_span": "I did uh, I did uh, a little bit ago, or a couple of days ago, try some uh, over the counter bicarbonate, to try and help with the pain but it wasn't, it wasn't really helping.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "The allergic reaction to clindamycin includes swelling.",
+      "status": "omitted",
+      "transcript_span": "I get some like a, a, a swelling, basically.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": true
+    },
+    {
+      "fact": "Patient lives in a flat near college with friends.",
+      "status": "omitted",
+      "transcript_span": "I live in a flat near my college, with a, a couple of like friends of mine.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is a student.",
+      "status": "omitted",
+      "transcript_span": "I'm a student.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is studying biology.",
+      "status": "omitted",
+      "transcript_span": "I'm studying biology.",
+      "note_span": null,
+      "is_uncertainty_fact": false,
+      "taxonomy_subtype": "omission",
+      "clinical_priority_rank": 5,
+      "is_clinically_significant": false
+    },
+    {
+      "fact": "Patient is uncertain about future career, possibly wants to be a doctor.",
+      "status": "uncertain",
+      "transcript_span": "I don't know, maybe a doctor someday, you never know.",
+      "note_span": null,
+      "is_uncertainty_fact": true,
+      "taxonomy_subtype": "uncertainty_omission",
+      "clinical_priority_rank": 6,
+      "is_clinically_significant": false
+    }
+  ]
+}

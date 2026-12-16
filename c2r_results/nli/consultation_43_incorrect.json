@@ -1,0 +1,138 @@
+{
+  "consultation": 43,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Fatigue and low mood\n.",
+      "category": "accurate",
+      "evidence": "Patient reports low energy and fatigue for approximately two months.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "2 months of difficulty getting up in the morning, low energy throughout the day, poor appetite, and difficulty sleeping.",
+      "category": "accurate",
+      "evidence": "Patient reports low energy and fatigue for approximately two months.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Symptoms started around the time of new job 2 months ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Difficulty concentrating, easily distracted.",
+      "category": "accurate",
+      "evidence": "Patient reports difficulty concentrating and being easily distracted.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lower mood noted recently.",
+      "category": "accurate",
+      "evidence": "Patient reports low energy and fatigue for approximately two months.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Decreased sex drive over past few months with loss of interest in sexual activity.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased libido over the past few months.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies morning erections recently but states this is not a change.",
+      "category": "accurate",
+      "evidence": "Patient reports absence of morning erections.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No suicidal ideation or thoughts of harming others.",
+      "category": "accurate",
+      "evidence": "Patient denies suicidal thoughts.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Some enjoyment from daily activities but finds it difficult to breathe during sports compared to couple months ago - more shortness of breath and fatigue with exertion.",
+      "category": "accurate",
+      "evidence": "Patient reports low energy and fatigue for approximately two months.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Wants to return to previous functional state.",
+      "category": "accurate",
+      "evidence": "Patient reports decreased libido over the past few months.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Hypothyroidism.",
+      "category": "accurate",
+      "evidence": "Patient has a history of hypothyroidism.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Father died by suicide 15 years ago.",
+      "category": "accurate",
+      "evidence": "Patient's father died by suicide approximately fifteen years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Thyroxine.",
+      "category": "accurate",
+      "evidence": "Patient is currently taking Thyroxine (Thyrocsin).",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient has no known medication allergies.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Father suicide 15 years ago.",
+      "category": "accurate",
+      "evidence": "Patient's father died by suicide approximately fifteen years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Mother well.",
+      "category": "accurate",
+      "evidence": "Patient's mother is alive and well.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Only child.",
+      "category": "accurate",
+      "evidence": "Patient is an only child.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No depression or psychiatric conditions in family.",
+      "category": "accurate",
+      "evidence": "Patient denies family history of medical or psychiatric conditions.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Married for many years.",
+      "category": "accurate",
+      "evidence": "Patient is married.",
+      "score": 0.9966
+    },
+    {
+      "note_sentence": "Recently started new job (2 months ago).",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No change in vision.",
+      "category": "accurate",
+      "evidence": "Patient denies visual changes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Denies suicidal ideation.",
+      "category": "accurate",
+      "evidence": "Patient denies suicidal thoughts.",
+      "score": 0.9998
+    }
+  ]
+}

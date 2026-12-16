@@ -1,0 +1,222 @@
+{
+  "consultation": 14,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Cough and runny nose for a few days.",
+      "category": "accurate",
+      "evidence": "Patient has had a dry cough for approximately five to six days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Coughing up phlegm and nose running.",
+      "category": "accurate",
+      "evidence": "Patient has a mild sore throat caused by coughing.",
+      "score": 0.9983
+    },
+    {
+      "note_sentence": "Cough and nose running for a couple of days.",
+      "category": "accurate",
+      "evidence": "Patient has had a dry cough for approximately five to six days.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Started 5-6 days ago.",
+      "category": "accurate",
+      "evidence": "Patient has had a dry cough for approximately five to six days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Started 1 week ago.",
+      "category": "accurate",
+      "evidence": "Patient's name is April.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "Dry cough.",
+      "category": "accurate",
+      "evidence": "Patient has had a dry cough for approximately five to six days.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Keeps you up at night.",
+      "category": "accurate",
+      "evidence": "Patient's cough is continuous, occurs all day and keeps the patient up at night.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No sore throat.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No earache or discharge.",
+      "category": "accurate",
+      "evidence": "Patient reports that his ears feel okay and denies ear pain or discharge.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Breathing not labored.",
+      "category": "accurate",
+      "evidence": "Patient denies labored breathing except when coughing.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Feels tired.",
+      "category": "accurate",
+      "evidence": "Patient feels generally tired.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "No chest pain.",
+      "category": "accurate",
+      "evidence": "Patient denies chest pain.",
+      "score": 0.9994
+    },
+    {
+      "note_sentence": "No nausea or vomiting.",
+      "category": "accurate",
+      "evidence": "Patient denies vomiting.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Appetite ok.",
+      "category": "accurate",
+      "evidence": "Patient reports that appetite is okay.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appetite ok.",
+      "category": "accurate",
+      "evidence": "Patient reports that appetite is okay.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Had some diarrhoea at the start but settled.",
+      "category": "accurate",
+      "evidence": "Patient had a brief episode of mild diarrhea that resolved.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Appetite ok.",
+      "category": "accurate",
+      "evidence": "Patient reports that appetite is okay.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Appetite ok.",
+      "category": "accurate",
+      "evidence": "Patient reports that appetite is okay.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Had some diarrhoea at the start but settled.",
+      "category": "accurate",
+      "evidence": "Patient had a brief episode of mild diarrhea that resolved.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No problems with waterworks.",
+      "category": "accurate",
+      "evidence": "Patient reports that his ears feel okay and denies ear pain or discharge.",
+      "score": 0.9984
+    },
+    {
+      "note_sentence": "Passing urine ok.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Drinking plenty of fluids.",
+      "category": "accurate",
+      "evidence": "Patient reports that appetite is okay.",
+      "score": 0.973
+    },
+    {
+      "note_sentence": "No skin rashes or problems with muscles.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Had chills and cold a few days ago.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Feeling hot and cold at the moment.",
+      "category": "accurate",
+      "evidence": "Patient experiences shivering/chills.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "No shortness of breath.",
+      "category": "accurate",
+      "evidence": "Patient denies labored breathing except when coughing.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Hypertension, diabetes, high blood pressure.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Inoperable for hypertension.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No known drug allergies.",
+      "category": "accurate",
+      "evidence": "Patient reports no known drug allergies.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Father has type 2 diabetes.",
+      "category": "accurate",
+      "evidence": "Patient's father has type 2 diabetes.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Lives at home with partner.",
+      "category": "accurate",
+      "evidence": "Patient lives with their partner.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Works as software developer.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "No stress.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Ex-smoker, lives with partner.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Alcohol - 3 units/week.",
+      "category": "accurate",
+      "evidence": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "score": 0.9959
+    },
+    {
+      "note_sentence": "Wine.",
+      "category": "accurate",
+      "evidence": "Patient drinks wine, typically 2-3 glasses on up to three evenings per week, and rarely gets drunk.",
+      "score": 0.9986
+    }
+  ]
+}

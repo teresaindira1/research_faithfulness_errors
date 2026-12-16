@@ -1,0 +1,132 @@
+{
+  "consultation": 17,
+  "method": "nli",
+  "incorrect_flags": [
+    {
+      "note_sentence": "Left elbow swelling\n.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9997
+    },
+    {
+      "note_sentence": "Swelling on left elbow noticed approximately 1 week ago.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Discovered in shower.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Non-painful.",
+      "category": "accurate",
+      "evidence": "Patient reports the elbow swelling is not painful.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Slightly warm to touch.",
+      "category": "accurate",
+      "evidence": "Patient reports the swelling feels slightly warm.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Patient reports feeling fluid inside.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Full range of movement preserved.",
+      "category": "accurate",
+      "evidence": "Patient denies any injury to the left elbow.",
+      "score": 0.8987
+    },
+    {
+      "note_sentence": "No preceding trauma or injury.",
+      "category": "accurate",
+      "evidence": "Patient denies any injury to the left elbow.",
+      "score": 0.9835
+    },
+    {
+      "note_sentence": "No previous history of similar swelling.",
+      "category": "accurate",
+      "evidence": "Patient denies having had similar elbow swelling before.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Desk-based job, no physical demands.",
+      "category": "accurate",
+      "evidence": "Patient reports his occupation involves sitting at a desk with minimal physical activity.",
+      "score": 0.9872
+    },
+    {
+      "note_sentence": "On examination: swelling present, area slightly warm compared to surrounding skin, tender next to swelling, dry skin noted on tip of elbow.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "Osteoarthritis diagnosed by GP a few years ago.",
+      "category": "accurate",
+      "evidence": "Patient has a diagnosis of osteoarthritis, confirmed by a GP a few years ago.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Peanut allergy.",
+      "category": "accurate",
+      "evidence": "Patient is allergic to peanuts.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Nil regular medications.",
+      "category": "accurate",
+      "evidence": "Patient denies taking any regular medication.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Runs 2-3 times per week.",
+      "category": "accurate",
+      "evidence": "Patient reports being physically active, running two to three times per week.",
+      "score": 0.9998
+    },
+    {
+      "note_sentence": "Faecal immunochemical test and well, mobile and active.",
+      "category": "accurate",
+      "evidence": "Patient reports being physically active, running two to three times per week.",
+      "score": 0.9592
+    },
+    {
+      "note_sentence": "No rheumatological diseases reported.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Age 53.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    },
+    {
+      "note_sentence": "Left elbow examination: swelling visible, slightly warm, tender adjacent to swelling, dry skin on tip of elbow.",
+      "category": "accurate",
+      "evidence": "Patient reports swelling of the left elbow that began about one week ago.",
+      "score": 0.9996
+    },
+    {
+      "note_sentence": "No signs of septic arthritis.",
+      "category": "accurate",
+      "evidence": "Patient denies having had similar elbow swelling before.",
+      "score": 0.9141
+    },
+    {
+      "note_sentence": "Left elbow bursitis.",
+      "category": "hallucination",
+      "evidence": null,
+      "score": null
+    }
+  ]
+}
